@@ -69,6 +69,22 @@ async function runViewportChecks(browser, viewport, label) {
     throw new Error(`[${label}] Today & Mistake Revision Hub missing after reload`);
   }
 
+  if (!isMobile) {
+    const overlap = await page.evaluate(() => {
+      const b = document.querySelector('.brand')?.getBoundingClientRect();
+      const n = document.querySelector('.desktop-nav')?.getBoundingClientRect();
+      if (!b || !n) return null;
+      return {
+        brandRight: Math.round(b.right),
+        navLeft: Math.round(n.left),
+        overlaps: b.right > n.left + 2,
+      };
+    });
+    if (!overlap || overlap.overlaps) {
+      throw new Error(`[${label}] Topbar brand overlaps desktop nav: ${JSON.stringify(overlap)}`);
+    }
+  }
+
   const navScope = isMobile ? '.mobile-nav' : '.desktop-nav';
 
   // Navigate to PYQ Practice tab
@@ -174,6 +190,18 @@ async function runViewportChecks(browser, viewport, label) {
   const reviseAfterTxt = await page.textContent('body');
   if (!/My Micro-Notes \(1\)/i.test(reviseAfterTxt) || !/Recent Timed Mini-Mocks/i.test(reviseAfterTxt)) {
     throw new Error(`[${label}] Today & Revise hub missing saved Micro-Note count or Mock History`);
+  }
+  await page.locator('button:visible:has-text("Jan 24 Plan")').first().click();
+  await page.waitForTimeout(200);
+  const planTxt = await page.textContent('body');
+  if (!/53-Day Group-I Prelims Sprint/i.test(planTxt) || !/Days 1-2/i.test(planTxt)) {
+    throw new Error(`[${label}] Today & Revise Jan 24 Plan tab did not render daily blocks`);
+  }
+  await page.locator('button:visible:has-text("Exam Order")').first().click();
+  await page.waitForTimeout(200);
+  const orderTxt = await page.textContent('body');
+  if (!/Priority #1/i.test(orderTxt) || !/24 Jan 2027/i.test(orderTxt)) {
+    throw new Error(`[${label}] Today & Revise Exam Order tab did not render ordered schedule`);
   }
 
   // 4. Test Basics & Prerequisites view

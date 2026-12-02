@@ -3,20 +3,22 @@
  * Verified Drive Pack Mappings, and 1-Click Offline Homework Plan Exporters.
  */
 
+import { DAY_BY_DAY_BLOCKS, EXAM_PRIORITY_ORDER } from './dailyStudyPlan.js';
+
 export const DRIVE_PACK_SUMMARY = {
   zipFileName: 'APPSC_Complete_Study_Pack.zip',
-  totalFilesInPack: 331,
+  totalFilesInPack: 393,
   folders: [
     { folder: '00_APPSC_Notifications_And_PYQs', files: 55, coverage: 'Official Notifications, Syllabus PDFs & Solved PYQ Papers' },
-    { folder: '01_NCERT_Books', files: 92, coverage: 'NCERT Classes 6-12 Social, Science, History & Geography PDFs' },
+    { folder: '01_NCERT_Books', files: 136, coverage: 'NCERT Classes 6-12 History, Polity, Society, Science & Geography PDFs' },
     { folder: '02_AP_History_Culture', files: 4, coverage: 'NCERT Fine Arts + SCERT AP Heritage & History PDFs' },
-    { folder: '03_Polity_Bare_Acts', files: 37, coverage: 'Constitution of India, RTI Act 2005, AP Reorganisation Act 2014 (75p) & NCERT Polity' },
-    { folder: '04_Economy_Surveys', files: 41, coverage: 'Union Survey + 12 AP Budget 26-27 Brief/Outcome/FRBM/SC-ST Sub-Plans + NCERT Econ' },
+    { folder: '03_Polity_Bare_Acts', files: 41, coverage: 'Constitution of India, RTI Act 2005, AP Reorganisation Act 2014 (75p) & NCERT Polity Cl 7-11' },
+    { folder: '04_Economy_Surveys', files: 39, coverage: 'Union Survey + 12 AP Budget 26-27 Brief/Outcome/FRBM/SC-ST Sub-Plans + NCERT Econ Cl 11-12' },
     { folder: '05_AEE_Electrical', files: 18, coverage: 'NCERT Cl-12 Physics Pt 1 & 2 (EM, AC, Semiconductors)' },
-    { folder: '06_IPO_Management', files: 57, coverage: 'NCERT Cl 11-12 Physics, Chem, Computer Science & Business Studies' },
+    { folder: '06_IPO_Management', files: 61, coverage: 'NCERT Cl 11-12 Physics (Pt 1 & 2), Chem, Computer Science & Business Studies' },
     { folder: '07_ASWO_Welfare_Acts', files: 3, coverage: 'Indian Society Notes + SC/ST PoA Act 1989 (14p) + RPwD Act 2016 (35p)' },
     { folder: '08_EO_Endowments_Act30', files: 1, coverage: 'AP Endowments Act 30 of 1987 Complete PDF (181 pages)' },
-    { folder: '09_Science_ISRO_NDMA', files: 2, coverage: 'NDMA National Disaster Management Plan 2019 & Biology notes' },
+    { folder: '09_Science_ISRO_NDMA', files: 14, coverage: 'NDMA National Disaster Management Plan 2019 + NCERT Cl-12 Biology (13 chapters incl. Biotech & Ecology)' },
     { folder: '10_Mental_Ability_Ethics', files: 21, coverage: 'RS Agarwal Aptitude Book PDF + NCERT Cl-11 Math Statistics/Permutations' },
   ],
 };
@@ -286,7 +288,7 @@ export const SUBJECT_BOOK_PLANS = {
       {
         title: 'Additional Rules / Disability Guidelines & Welfare Rules (PESA 1996, JJ Act 2015, Maintenance of Parents 2007)',
         status: 'Govt Portal Rules Reference',
-        reason: 'Core SC/ST PoA 1989 & RPwD 2016 Bare Acts are already in Folder 07; check DePwD rules portal for最新 disability assessment notifications.',
+        reason: 'Core SC/ST PoA 1989 & RPwD 2016 Bare Acts are already in Folder 07; check DePwD rules portal for latest disability assessment notifications.',
         chapters: 'Exact Sections & Authorities: Protection of Civil Rights Act 1955 (Secs 3-10), SC/ST PoA Act 1989 & 2015 Amendment (Sec 3 atrocities, Sec 14 Special Courts, Sec 15A Victim Rights), PESA 1996 (Sec 4 Gram Sabha powers), RPwD Act 2016 (21 disabilities, 4% reservation, Sec 34), JJ Act 2015 (CWC vs JJB)',
         manualUrl: 'https://depwd.gov.in/acts/',
       },
@@ -447,9 +449,9 @@ export function buildHomeworkMarkdown({ exam, subjects = [], progress = {} }) {
   lines.push(`Generated: ${today}`);
   lines.push('');
   lines.push('> How to use this single Homework sheet offline:');
-  lines.push('> 1. Extract `APPSC_Complete_Study_Pack.zip` (or open your shared Google Drive folder) for the 314 free NCERT, Bare Act, Economic Survey, NDMA & PYQ PDFs.');
+  lines.push(`> 1. Extract \`${DRIVE_PACK_SUMMARY.zipFileName}\` (or open your shared Google Drive folder) for the ${DRIVE_PACK_SUMMARY.totalFilesInPack} free NCERT, Bare Act, Economic Survey, NDMA & PYQ PDFs.`);
   lines.push('> 2. For commercial paperbacks not included due to copyright (Laxmikanth, Spectrum, Vivek/Ramesh Singh, Theraja, O.P. Khanna, Harshananda, Telugu Akademi), read ONLY the exact chapters listed below.');
-  lines.push('> 3. For protected `.gov.in` Bare Acts (`AP Endowments Act 30/1987`, `SC/ST PoA`, `AP Reorganisation Act`), open the direct official links in Chrome or run `download-remaining-acts.ps1`.');
+  lines.push('> 3. AP Endowments Act 30/1987, SC/ST PoA 1989, RPwD 2016 & AP Reorganisation Act 2014 PDFs are ALREADY in Folders 03, 07 & 08; run `download-ap-finance-selected.ps1` only to refresh future-year `apfinance.gov.in` Budgets.');
   lines.push('');
 
   let totalTopics = 0;
@@ -498,6 +500,24 @@ export function buildHomeworkMarkdown({ exam, subjects = [], progress = {} }) {
     lines.push('---');
     lines.push('');
   });
+
+  lines.push('## Exam Priority Roadmap (Scheduled Timeline Order)');
+  EXAM_PRIORITY_ORDER.forEach((ex) => {
+    lines.push(`- **Priority #${ex.priority}: ${ex.title}** — ${ex.targetDateLabel}`);
+    lines.push(`  - Strategy: ${ex.overlapStrategy}`);
+  });
+  lines.push('');
+
+  lines.push('## 53-Day Group-I Prelims Day-by-Day Schedule (Dec 2, 2026 -> Jan 24, 2027)');
+  DAY_BY_DAY_BLOCKS.forEach((b) => {
+    const chk = completedSet.has(b.id) ? 'x' : ' ';
+    lines.push(`- [${chk}] **${b.days} — ${b.title}** _(${b.phase} | Subject: ${b.subject})_`);
+    lines.push(`  - Drive Pack PDFs: ${b.driveFiles}`);
+    lines.push(`  - Paperback Chapters: ${b.paperbackRead}`);
+    lines.push(`  - PYQ Drill: ${b.pyqDrill}`);
+    lines.push(`  - How to Master: ${b.masteryTip}`);
+  });
+  lines.push('');
 
   lines.push('## Local Drive Upload Pack Inventory');
   DRIVE_PACK_SUMMARY.folders.forEach((f) => {

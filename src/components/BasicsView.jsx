@@ -283,7 +283,26 @@ export default function BasicsView({
                       </span>
                     )}
                   </div>
-                  <h3 style={{ margin: '2px 0', fontSize: '1.04rem' }}>{mod.title}</h3>
+                  <h3 style={{ margin: '2px 0', fontSize: '1.04rem' }}>
+                    <button
+                      type="button"
+                      onClick={() => onExploreSubject?.(mod.examIds[0], mod.subject)}
+                      style={{
+                        background: 'none',
+                        border: 'none',
+                        padding: 0,
+                        margin: 0,
+                        font: 'inherit',
+                        fontWeight: 700,
+                        color: 'var(--primary)',
+                        cursor: 'pointer',
+                        textAlign: 'left',
+                      }}
+                      title="Click heading to explore matching PYQs for this subject"
+                    >
+                      {mod.title} &rarr;
+                    </button>
+                  </h3>
                   <div className="xs muted" style={{ marginTop: 2 }}>
                     <strong>Study Sequence (Paperback / NCERT):</strong> {mod.paperbackGuide}
                   </div>

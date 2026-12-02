@@ -3,7 +3,9 @@ import {
   AlertCircle,
   ArrowRight,
   Bookmark,
+  Calendar,
   CheckCircle2,
+  Circle,
   Clock,
   Compass,
   FileText,
@@ -20,6 +22,10 @@ import {
   getExamShortName,
   getOptionLetter,
 } from '../lib/constants';
+import {
+  DAY_BY_DAY_BLOCKS,
+  EXAM_PRIORITY_ORDER,
+} from '../data/dailyStudyPlan';
 
 const MS_7_DAYS = 7 * 24 * 60 * 60 * 1000;
 
@@ -32,6 +38,7 @@ export default function TodayRevisionView({
   syllabus = { exams: [], commonGsmaUnits: [] },
   progress = {},
   onNavigateTab,
+  onToggleUnitCompleted,
   onExploreFilter,
   onRecordAttempt,
   onToggleRevised,
@@ -39,7 +46,8 @@ export default function TodayRevisionView({
   onSaveNote,
   onResumeSession,
 }) {
-  const [deckTab, setDeckTab] = useState('mistakes'); // mistakes | bookmarks | due | notes
+  const [deckTab, setDeckTab] = useState('mistakes'); // mistakes | bookmarks | due | notes | schedule | exam_order
+  const [planPhaseFilter, setPlanPhaseFilter] = useState('all');
   const [revealedIds, setRevealedIds] = useState(() => new Set());
   const [draftNotes, setDraftNotes] = useState({});
   const [savedNoticeId, setSavedNoticeId] = useState('');
@@ -320,50 +328,93 @@ export default function TodayRevisionView({
             gap: 10,
           }}
         >
-          <div className="unit-card">
+          <div
+            className="unit-card"
+            role="button"
+            tabIndex={0}
+            style={{ cursor: 'pointer' }}
+            onClick={() => onNavigateTab?.('basics')}
+            onKeyDown={(e) => e.key === 'Enter' && onNavigateTab?.('basics')}
+          >
             <div className="badge badge-primary" style={{ marginBottom: 4 }}>1. Basics First</div>
-            <div style={{ fontWeight: 700, fontSize: '0.92rem' }}>Step 0 Prerequisites ({basicsReadyCount}/7)</div>
+            <div style={{ fontWeight: 700, fontSize: '0.92rem', color: 'var(--primary)' }}>
+              Step 0 Prerequisites ({basicsReadyCount}/7) &rarr;
+            </div>
             <p className="xs muted" style={{ margin: '4px 0 8px' }}>
               Build math, polity, timeline &amp; technical basics before reading big textbooks.
             </p>
-            <button type="button" className="btn btn-sm" onClick={() => onNavigateTab?.('basics')}>
+            <span className="btn btn-sm">
               Open Basics
               <ArrowRight size={12} />
-            </button>
+            </span>
           </div>
 
-          <div className="unit-card">
+          <div
+            className="unit-card"
+            role="button"
+            tabIndex={0}
+            style={{ cursor: 'pointer' }}
+            onClick={() => onNavigateTab?.('paths')}
+            onKeyDown={(e) => e.key === 'Enter' && onNavigateTab?.('paths')}
+          >
             <div className="badge badge-info" style={{ marginBottom: 4 }}>2. Book Order</div>
-            <div style={{ fontWeight: 700, fontSize: '0.92rem' }}>Study Paths &amp; Homework</div>
+            <div style={{ fontWeight: 700, fontSize: '0.92rem', color: 'var(--primary)' }}>
+              Study Paths &amp; Homework &rarr;
+            </div>
             <p className="xs muted" style={{ margin: '4px 0 8px' }}>
               Exact Drive PDFs vs paperback chapters per subject + 1-click Homework export.
             </p>
-            <button type="button" className="btn btn-sm" onClick={() => onNavigateTab?.('paths')}>
+            <span className="btn btn-sm">
               <Compass size={12} />
               Study Paths
-            </button>
+            </span>
           </div>
 
-          <div className="unit-card">
+          <div
+            className="unit-card"
+            role="button"
+            tabIndex={0}
+            style={{ cursor: 'pointer' }}
+            onClick={() => onExploreFilter?.({ resetOthers: true, filters: { unattemptedOnly: true } })}
+            onKeyDown={(e) =>
+              e.key === 'Enter' &&
+              onExploreFilter?.({ resetOthers: true, filters: { unattemptedOnly: true } })
+            }
+          >
             <div className="badge badge-warning" style={{ marginBottom: 4 }}>3. Daily Drill</div>
-            <div style={{ fontWeight: 700, fontSize: '0.92rem' }}>Topic PYQs &amp; -1/3 Mocks</div>
+            <div style={{ fontWeight: 700, fontSize: '0.92rem', color: 'var(--primary)' }}>
+              Topic PYQs &amp; -1/3 Mocks &rarr;
+            </div>
             <p className="xs muted" style={{ margin: '4px 0 8px' }}>
               Solve 25 topic questions or start a timed 25Q sprint with negative marking.
             </p>
-            <button
-              type="button"
-              className="btn btn-sm btn-primary"
-              onClick={() => onExploreFilter?.({ resetOthers: true, filters: { unattemptedOnly: true } })}
-            >
+            <span className="btn btn-sm btn-primary">
               <Target size={12} />
               Practice Unseen PYQs
-            </button>
+            </span>
           </div>
 
-          <div className="unit-card">
+          <div
+            className="unit-card"
+            role="button"
+            tabIndex={0}
+            style={{ cursor: wrongQuestions.length > 0 ? 'pointer' : 'default' }}
+            onClick={() => {
+              if (wrongQuestions.length > 0) {
+                onExploreFilter?.({ resetOthers: true, filters: { wrongOnly: true } });
+              } else {
+                setDeckTab('mistakes');
+              }
+            }}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' && wrongQuestions.length > 0) {
+                onExploreFilter?.({ resetOthers: true, filters: { wrongOnly: true } });
+              }
+            }}
+          >
             <div className="badge badge-accent" style={{ marginBottom: 4 }}>4. Revisit Loop</div>
-            <div style={{ fontWeight: 700, fontSize: '0.92rem' }}>
-              {wrongQuestions.length} Mistakes &middot; {notedEntries.length} Notes
+            <div style={{ fontWeight: 700, fontSize: '0.92rem', color: 'var(--primary)' }}>
+              {wrongQuestions.length} Mistakes &middot; {notedEntries.length} Notes &rarr;
             </div>
             <p className="xs muted" style={{ margin: '4px 0 8px' }}>
               Every wrong answer lands here automatically for rapid retry &amp; memory notes.
@@ -372,9 +423,10 @@ export default function TodayRevisionView({
               type="button"
               className="btn btn-sm"
               disabled={wrongQuestions.length === 0}
-              onClick={() =>
-                onExploreFilter?.({ resetOthers: true, filters: { wrongOnly: true } })
-              }
+              onClick={(e) => {
+                e.stopPropagation();
+                onExploreFilter?.({ resetOthers: true, filters: { wrongOnly: true } });
+              }}
             >
               <RotateCcw size={12} />
               Drill Mistakes ({wrongQuestions.length})
@@ -491,6 +543,11 @@ export default function TodayRevisionView({
               { id: 'bookmarks', label: `Bookmarked Hard (${bookmarkedQuestions.length})` },
               { id: 'due', label: `Due for Revision (${dueRevisionQuestions.length})` },
               { id: 'notes', label: `My Micro-Notes (${notedEntries.length})` },
+              {
+                id: 'schedule',
+                label: `Jan 24 Plan (${DAY_BY_DAY_BLOCKS.filter((b) => completedSet.has(b.id)).length}/${DAY_BY_DAY_BLOCKS.length})`,
+              },
+              { id: 'exam_order', label: `Exam Order (${EXAM_PRIORITY_ORDER.length})` },
             ].map((t) => (
               <button
                 key={t.id}
@@ -579,6 +636,209 @@ export default function TodayRevisionView({
                 </div>
               ))
             )}
+          </div>
+        )}
+
+        {deckTab === 'schedule' && (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+            <div
+              style={{
+                display: 'flex',
+                flexWrap: 'wrap',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                gap: 8,
+                padding: '10px 12px',
+                borderRadius: 8,
+                background: 'var(--primary-soft)',
+              }}
+            >
+              <div className="xs">
+                <strong style={{ color: 'var(--primary)' }}>
+                  <Calendar size={13} style={{ verticalAlign: 'text-bottom', marginRight: 5 }} />
+                  53-Day Group-I Prelims Sprint (Dec 2, 2026 → Jan 24, 2027)
+                </strong>
+                <div className="muted" style={{ marginTop: 2 }}>
+                  Finish Paper-I + Paper-II systematically, then pivot smoothly to Group-II (Feb 21) &amp; specialized exams. Tick each block as completed — progress syncs to your Google Sheet.
+                </div>
+              </div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                {[
+                  'all',
+                  'Phase 1: Foundation & Polity',
+                  'Phase 2: History & AP Culture',
+                  'Phase 3: Economy & Geography',
+                  'Phase 4: Prelims Paper-II S&T, Env & Aptitude',
+                  'Phase 5: CA, Mistake Revisit & Full Mocks',
+                ].map((ph) => (
+                  <button
+                    key={ph}
+                    type="button"
+                    className={`btn btn-sm ${planPhaseFilter === ph ? 'btn-primary' : 'btn-ghost'}`}
+                    onClick={() => setPlanPhaseFilter(ph)}
+                  >
+                    {ph === 'all' ? 'All Phases' : ph.split(':')[0]}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {DAY_BY_DAY_BLOCKS.filter(
+              (b) => planPhaseFilter === 'all' || b.phase === planPhaseFilter
+            ).map((block) => {
+              const isDone = completedSet.has(block.id);
+              return (
+                <div
+                  key={block.id}
+                  style={{
+                    padding: '12px 14px',
+                    borderRadius: 10,
+                    border: `1px solid ${isDone ? 'var(--success)' : 'var(--border)'}`,
+                    background: isDone ? 'var(--success-soft)' : 'var(--bg-subtle)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 8,
+                  }}
+                >
+                  <div
+                    style={{
+                      display: 'flex',
+                      flexWrap: 'wrap',
+                      justifyContent: 'space-between',
+                      alignItems: 'center',
+                      gap: 8,
+                    }}
+                  >
+                    <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 6 }}>
+                      <button
+                        type="button"
+                        className="btn btn-sm btn-ghost"
+                        style={{ padding: '2px 6px' }}
+                        onClick={() => onToggleUnitCompleted?.(block.id)}
+                        title={isDone ? 'Mark day block incomplete' : 'Mark day block completed'}
+                      >
+                        {isDone ? (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        ) : (
+                          <Circle size={16} />
+                        )}
+                      </button>
+                      <span className="badge badge-primary">{block.days}</span>
+                      <span className="badge badge-info">{block.subject}</span>
+                      <span className="xs muted">{block.phase}</span>
+                    </div>
+                    <button
+                      type="button"
+                      className="btn btn-sm btn-primary"
+                      onClick={() =>
+                        onExploreFilter?.({ examId: 'group1', subject: block.subject })
+                      }
+                    >
+                      <Play size={12} /> Practice {block.subject} PYQs
+                    </button>
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() => onExploreFilter?.({ examId: 'group1', subject: block.subject })}
+                    style={{
+                      background: 'none',
+                      border: 'none',
+                      padding: 0,
+                      textAlign: 'left',
+                      cursor: 'pointer',
+                      fontWeight: 700,
+                      fontSize: '0.96rem',
+                      color: 'var(--primary)',
+                      textDecoration: isDone ? 'line-through' : 'none',
+                    }}
+                  >
+                    {block.title}
+                  </button>
+
+                  <div className="xs" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+                    <div>
+                      <strong>Drive Pack PDFs:</strong>{' '}
+                      <span className="muted">{block.driveFiles}</span>
+                    </div>
+                    <div>
+                      <strong>Paperback Chapters:</strong>{' '}
+                      <span className="muted">{block.paperbackRead}</span>
+                    </div>
+                    <div>
+                      <strong>PYQ Target:</strong>{' '}
+                      <span className="muted">{block.pyqDrill}</span>
+                    </div>
+                    <div style={{ color: 'var(--primary)' }}>
+                      <strong>How to Master:</strong> {block.masteryTip}
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+
+        {deckTab === 'exam_order' && (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+            <div className="xs muted" style={{ padding: '4px 2px' }}>
+              Ordered strictly by exam schedule &amp; shared GSMA syllabus overlap so your Group-I Prelims effort compounds into all remaining APPSC notifications.
+            </div>
+            {EXAM_PRIORITY_ORDER.map((item) => (
+              <div
+                key={item.examId}
+                style={{
+                  padding: '12px 14px',
+                  borderRadius: 10,
+                  border: '1px solid var(--border)',
+                  background: 'var(--bg-subtle)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 6,
+                }}
+              >
+                <div
+                  style={{
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    gap: 8,
+                  }}
+                >
+                  <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>
+                    <span className="badge badge-primary">Priority #{item.priority}</span>
+                    <button
+                      type="button"
+                      onClick={() => onNavigateTab?.(item.nextActionTab || 'paths')}
+                      style={{
+                        background: 'none',
+                        border: 'none',
+                        padding: 0,
+                        textAlign: 'left',
+                        cursor: 'pointer',
+                        fontWeight: 700,
+                        fontSize: '0.96rem',
+                        color: 'var(--primary)',
+                      }}
+                    >
+                      {item.title}
+                    </button>
+                  </div>
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-secondary"
+                    onClick={() => onExploreFilter?.({ examId: item.examId })}
+                  >
+                    Practice {getExamShortName(item.examId)} PYQs <ArrowRight size={13} />
+                  </button>
+                </div>
+                <div className="xs" style={{ fontWeight: 600 }}>
+                  {item.targetDateLabel}
+                </div>
+                <div className="xs muted">{item.overlapStrategy}</div>
+              </div>
+            ))}
           </div>
         )}
       </section>

@@ -98,7 +98,7 @@ export default function LearningPathsView({
   const commonUnits = syllabus?.commonGsmaUnits || [];
   const [selectedExamId, setSelectedExamId] = useState(exams[0]?.id || 'group1');
   const [stageMode, setStageMode] = useState('all'); // all | prelims | mains
-  const [expandedSubjects, setExpandedSubjects] = useState(() => new Set());
+  const [expandedSubjects, setExpandedSubjects] = useState(null);
 
   const completedSet = useMemo(
     () => new Set(progress?.completedUnits || []),
@@ -251,10 +251,12 @@ export default function LearningPathsView({
 
   function toggleSubject(sub) {
     setExpandedSubjects((prev) => {
-      const next = new Set(prev);
-      if (next.has(sub)) next.delete(sub);
-      else next.add(sub);
-      return next;
+      const base = prev === null
+        ? new Set(roadmap.subjects[0] ? [roadmap.subjects[0].subject] : [])
+        : new Set(prev);
+      if (base.has(sub)) base.delete(sub);
+      else base.add(sub);
+      return base;
     });
   }
 
@@ -444,7 +446,7 @@ export default function LearningPathsView({
       {/* Subject-Level Roadmap Cards -> Expand to Topic-Level Checklist */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 18 }}>
         {roadmap.subjects.map((sub, idx) => {
-          const isOpen = expandedSubjects.has(sub.subject) || idx === 0 && expandedSubjects.size === 0;
+          const isOpen = expandedSubjects === null ? idx === 0 : expandedSubjects.has(sub.subject);
           const bookPlan = getBookPlanForSubject(sub.subject);
           return (
             <section key={sub.subject} className="card card-pad">
@@ -457,7 +459,14 @@ export default function LearningPathsView({
                   gap: 10,
                 }}
               >
-                <div style={{ flex: '1 1 250px', minWidth: 0 }}>
+                <div
+                  role="button"
+                  tabIndex={0}
+                  onClick={() => toggleSubject(sub.subject)}
+                  onKeyDown={(e) => e.key === 'Enter' && toggleSubject(sub.subject)}
+                  style={{ flex: '1 1 250px', minWidth: 0, cursor: 'pointer' }}
+                  title="Click heading to expand / collapse subject book plan & topics"
+                >
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: 4 }}>
                     <span className="badge badge-primary">Step {idx + 1}</span>
                     {sub.highCount > 0 && (
@@ -480,7 +489,9 @@ export default function LearningPathsView({
                     )}
                   </div>
 
-                  <div style={{ fontWeight: 700, fontSize: '0.98rem' }}>{sub.subject}</div>
+                  <div style={{ fontWeight: 700, fontSize: '0.98rem', color: 'var(--primary)' }}>
+                    {sub.subject}
+                  </div>
                   <div className="xs muted" style={{ marginTop: 2 }}>
                     Topics: {sub.doneUnits}/{sub.totalUnits} ({sub.pct}%) &middot; PYQs Revised: {sub.pyqRevised}/{sub.pyqCount}
                   </div>

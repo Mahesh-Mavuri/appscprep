@@ -811,7 +811,28 @@ export default function ReferencesView({
                       >
                         <BookMarked size={17} style={{ color: 'var(--primary)' }} />
                         <h3 style={{ margin: 0, fontSize: '1.06rem' }}>
-                          {subNode.subject}
+                          <button
+                            type="button"
+                            onClick={() =>
+                              onSelectUnitForPyqs?.(
+                                activeExamNode.exam.id,
+                                subNode.topics[0]?.unitId || 'all'
+                              )
+                            }
+                            style={{
+                              background: 'none',
+                              border: 'none',
+                              padding: 0,
+                              font: 'inherit',
+                              fontWeight: 700,
+                              color: 'var(--primary)',
+                              cursor: 'pointer',
+                              textAlign: 'left',
+                            }}
+                            title="Click heading to practice PYQs for this subject"
+                          >
+                            {subNode.subject} &rarr;
+                          </button>
                         </h3>
                         <span className="badge badge-primary">
                           {subNode.preparedCount}/{subNode.topics.length} Topics
@@ -959,7 +980,28 @@ export default function ReferencesView({
                               )}
                             </div>
                             <h4 style={{ margin: '2px 0', fontSize: '0.98rem' }}>
-                              {topic.title}
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  onSelectUnitForPyqs?.(
+                                    activeExamNode.exam.id,
+                                    topic.unitId
+                                  )
+                                }
+                                style={{
+                                  background: 'none',
+                                  border: 'none',
+                                  padding: 0,
+                                  font: 'inherit',
+                                  fontWeight: 700,
+                                  color: 'var(--primary)',
+                                  cursor: 'pointer',
+                                  textAlign: 'left',
+                                }}
+                                title="Click topic heading to open PYQs for this topic"
+                              >
+                                {topic.title} &rarr;
+                              </button>
                             </h4>
                             <div className="xs muted">
                               {topic.stage} &mdash; {topic.paperName}

@@ -534,6 +534,7 @@ export default function App() {
             syllabus={syllabus}
             progress={progress}
             onNavigateTab={(t) => setActiveTab(t)}
+            onToggleUnitCompleted={handleToggleUnitCompleted}
             onExploreFilter={(presetPatch) => {
               setExplorerPreset(presetPatch);
               setActiveTab('explorer');
