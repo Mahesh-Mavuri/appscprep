@@ -160,11 +160,16 @@ export function mergeProgress(local = {}, remote = {}) {
     new Set([...(local.completedUnits || []), ...(remote.completedUnits || [])])
   );
 
-  const attempts = { ...(remote.attempts || {}) };
-  for (const [qId, att] of Object.entries(local.attempts || {})) {
-    const rem = attempts[qId];
-    if (!rem || (att?.at || 0) >= (rem?.at || 0)) {
-      attempts[qId] = att;
+  const wrongResetAt = Math.max(Number(local.wrongResetAt) || 0, Number(remote.wrongResetAt) || 0);
+  const attempts = {};
+  for (const srcMap of [remote.attempts || {}, local.attempts || {}]) {
+    for (const [qId, att] of Object.entries(srcMap)) {
+      if (!att) continue;
+      if (att.isCorrect === false && (att.at || 0) <= wrongResetAt) continue;
+      const prev = attempts[qId];
+      if (!prev || (att.at || 0) >= (prev.at || 0)) {
+        attempts[qId] = att;
+      }
     }
   }
 
@@ -209,6 +214,7 @@ export function mergeProgress(local = {}, remote = {}) {
     revised,
     completedUnits,
     attempts,
+    wrongResetAt,
     notes,
     revisedAt,
     srs,

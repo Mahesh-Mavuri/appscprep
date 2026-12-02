@@ -54,6 +54,7 @@ const DEFAULT_FILTERS = {
   stageBucket: 'all', // all | prelims | mains
   stages: [],
   subjects: [],
+  topics: [],
   syllabusUnitIds: [],
   clauseSearch: '',
   sourceIds: [],
@@ -90,6 +91,9 @@ function normalizePresetFilters(raw = {}) {
   if (Array.isArray(raw.subjects)) out.subjects = raw.subjects;
   else if (raw.subject && raw.subject !== 'all') out.subjects = [raw.subject];
 
+  if (Array.isArray(raw.topics)) out.topics = raw.topics;
+  else if (raw.topic && raw.topic !== 'all') out.topics = [raw.topic];
+
   if (Array.isArray(raw.syllabusUnitIds)) out.syllabusUnitIds = raw.syllabusUnitIds;
   else if (raw.syllabusUnitId && raw.syllabusUnitId !== 'all') out.syllabusUnitIds = [raw.syllabusUnitId];
 
@@ -120,6 +124,7 @@ export default function PyqExplorer({
   onToggleRevised,
   onRateRecall,
   onRecordAttempt,
+  onClearWrongAttempts,
   onSaveNote,
   onSaveMockResult,
   onTrackLastSession,
@@ -248,6 +253,17 @@ export default function PyqExplorer({
     return stageScopedQuestions.filter((q) => set.has(q.subject));
   }, [stageScopedQuestions, filters.subjects]);
 
+  // Cascading Fine-Grained Sub-Topics (q.topic) matching Exam + Stage + Subject
+  const topicOptions = useMemo(() => {
+    const counts = new Map();
+    for (const q of subjectScopedQuestions) {
+      if (q.topic) counts.set(q.topic, (counts.get(q.topic) || 0) + 1);
+    }
+    return Array.from(counts.entries())
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .map(([val, count]) => ({ value: val, label: val, count }));
+  }, [subjectScopedQuestions]);
+
   // Cascading Syllabus Unit options strictly matching Exam(s) + StageBucket + Subject(s)
   const availableUnits = useMemo(() => {
     let list = [];
@@ -357,6 +373,9 @@ export default function PyqExplorer({
           return false;
         }
         if (filters.subjects.length > 0 && !filters.subjects.includes(q.subject)) {
+          return false;
+        }
+        if (filters.topics.length > 0 && !filters.topics.includes(q.topic)) {
           return false;
         }
         if (!matchesUnit(q, filters.syllabusUnitIds, filters.includeOverlap)) {
@@ -483,6 +502,7 @@ export default function PyqExplorer({
     if (filters.stageBucket !== 'all') count++;
     if (filters.stages.length > 0) count++;
     if (filters.subjects.length > 0) count++;
+    if (filters.topics.length > 0) count++;
     if (filters.syllabusUnitIds.length > 0) count++;
     if (filters.clauseSearch) count++;
     if (filters.sourceIds.length > 0) count++;
@@ -523,12 +543,15 @@ export default function PyqExplorer({
       if (key === 'examIds' || key === 'stageBucket') {
         next.stages = [];
         next.subjects = [];
+        next.topics = [];
         next.syllabusUnitIds = [];
         next.sourceIds = [];
       } else if (key === 'stages') {
         next.subjects = [];
+        next.topics = [];
         next.syllabusUnitIds = [];
       } else if (key === 'subjects') {
+        next.topics = [];
         next.syllabusUnitIds = [];
       }
       return next;
@@ -742,6 +765,27 @@ export default function PyqExplorer({
             <AlertCircle size={15} />
             Mistakes ({wrongCount})
           </button>
+
+          {wrongCount > 0 && onClearWrongAttempts && (
+            <button
+              type="button"
+              className="btn"
+              onClick={() => {
+                if (
+                  window.confirm(
+                    `Reset all ${wrongCount} wrong attempts? Your bookmarks, micro-notes, revised flags & correct attempts will stay untouched.`
+                  )
+                ) {
+                  setSessionPinnedIds(new Set());
+                  onClearWrongAttempts();
+                }
+              }}
+              title="Reset Mistakes count cleanly to 0 across devices"
+            >
+              <RotateCcw size={14} />
+              Reset Mistakes
+            </button>
+          )}
 
           <button
             type="button"
@@ -1044,11 +1088,19 @@ export default function PyqExplorer({
               />
 
               <MultiSelectFilter
-                label={`2026 Syllabus Topics (${availableUnits.length})`}
+                label={`Sub-Topics (${topicOptions.length})`}
+                options={topicOptions}
+                selected={filters.topics}
+                onChange={(vals) => updateFilter('topics', vals)}
+                placeholder="All Sub-Topics"
+              />
+
+              <MultiSelectFilter
+                label={`2026 Syllabus Units (${availableUnits.length})`}
                 options={availableUnits}
                 selected={filters.syllabusUnitIds}
                 onChange={(vals) => updateFilter('syllabusUnitIds', vals)}
-                placeholder="All Topics / Units"
+                placeholder="All Syllabus Units"
               />
 
               <div>
@@ -1317,13 +1369,12 @@ export default function PyqExplorer({
                     </span>
                   ) : (
                     <span
-                      className={`badge ${
-                        keyMeta.tone === 'success'
-                          ? 'badge-success'
-                          : keyMeta.tone === 'info'
+                      className={`badge ${keyMeta.tone === 'success'
+                        ? 'badge-success'
+                        : keyMeta.tone === 'info'
                           ? 'badge-info'
                           : ''
-                      }`}
+                        }`}
                     >
                       {keyMeta.shortLabel}
                     </span>
@@ -2167,8 +2218,8 @@ function QuestionDetailDrawer({
                   ? 'Revised · Next'
                   : 'Mark Revised & Next'
                 : isRevised
-                ? 'Revised ✓'
-                : 'Mark Revised'}
+                  ? 'Revised ✓'
+                  : 'Mark Revised'}
             </button>
           </div>
 

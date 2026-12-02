@@ -369,6 +369,23 @@ export default function App() {
     [updateProgress]
   );
 
+  const handleClearWrongAttempts = useCallback(() => {
+    const now = Date.now();
+    updateProgress((prev) => {
+      const nextAttempts = {};
+      for (const [qId, att] of Object.entries(prev.attempts || {})) {
+        if (att && att.isCorrect !== false) {
+          nextAttempts[qId] = att;
+        }
+      }
+      return {
+        ...prev,
+        attempts: nextAttempts,
+        wrongResetAt: now,
+      };
+    });
+  }, [updateProgress]);
+
   // Admin question mutations update live decrypted session immediately
   const handleUpsertQuestion = useCallback((question) => {
     setSession((prev) => {
@@ -583,6 +600,7 @@ export default function App() {
               setActiveTab('explorer');
             }}
             onRecordAttempt={handleRecordAttempt}
+            onClearWrongAttempts={handleClearWrongAttempts}
             onToggleRevised={handleToggleRevised}
             onRateRecall={handleRateRecall}
             onToggleBookmark={handleToggleBookmark}
@@ -610,6 +628,7 @@ export default function App() {
             onToggleRevised={handleToggleRevised}
             onRateRecall={handleRateRecall}
             onRecordAttempt={handleRecordAttempt}
+            onClearWrongAttempts={handleClearWrongAttempts}
             onSaveNote={handleSaveNote}
             onSaveMockResult={handleSaveMockResult}
             onTrackLastSession={handleTrackLastSession}

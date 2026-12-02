@@ -582,6 +582,7 @@ export function loadUserProgress(username) {
     revised: [],
     completedUnits: [],
     attempts: {},
+    wrongResetAt: 0,
     notes: {},
     revisedAt: {},
     srs: {},
@@ -603,6 +604,7 @@ export function loadUserProgress(username) {
         parsed.attempts && typeof parsed.attempts === 'object'
           ? parsed.attempts
           : {},
+      wrongResetAt: Number(parsed.wrongResetAt) || 0,
       notes:
         parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : {},
       revisedAt:

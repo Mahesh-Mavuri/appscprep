@@ -55,6 +55,7 @@ export default function TodayRevisionView({
   onToggleUnitCompleted,
   onExploreFilter,
   onRecordAttempt,
+  onClearWrongAttempts,
   onToggleRevised,
   onRateRecall,
   onToggleBookmark,
@@ -753,15 +754,37 @@ export default function TodayRevisionView({
             ))}
           </div>
           {(deckTab === 'mistakes' || deckTab === 'bookmarks' || deckTab === 'due') && (
-            <button
-              type="button"
-              className={`btn btn-sm ${activeRecallHideOpts ? 'btn-primary' : ''}`}
-              onClick={() => setActiveRecallHideOpts((v) => !v)}
-              title="Hide choices so you actively reproduce the answer from memory before seeing A/B/C/D"
-            >
-              {activeRecallHideOpts ? <EyeOff size={13} /> : <Eye size={13} />}
-              {activeRecallHideOpts ? 'Active Recall (Hide Options): ON' : 'Active Recall (Hide Options)'}
-            </button>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, alignItems: 'center' }}>
+              {deckTab === 'mistakes' && wrongQuestions.length > 0 && onClearWrongAttempts && (
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  onClick={() => {
+                    if (
+                      window.confirm(
+                        `Reset all ${wrongQuestions.length} wrong attempts so you can re-practice cleanly? Your bookmarks, notes & correct answers stay intact.`
+                      )
+                    ) {
+                      setSessionPinnedIds(new Set());
+                      onClearWrongAttempts();
+                    }
+                  }}
+                  title="Clear wrong attempts across devices while keeping bookmarks, notes & correct answers"
+                >
+                  <RotateCcw size={13} />
+                  Reset Mistakes ({wrongQuestions.length})
+                </button>
+              )}
+              <button
+                type="button"
+                className={`btn btn-sm ${activeRecallHideOpts ? 'btn-primary' : ''}`}
+                onClick={() => setActiveRecallHideOpts((v) => !v)}
+                title="Hide choices so you actively reproduce the answer from memory before seeing A/B/C/D"
+              >
+                {activeRecallHideOpts ? <EyeOff size={13} /> : <Eye size={13} />}
+                {activeRecallHideOpts ? 'Active Recall (Hide Options): ON' : 'Active Recall (Hide Options)'}
+              </button>
+            </div>
           )}
         </div>
 

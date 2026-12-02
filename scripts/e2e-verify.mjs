@@ -138,6 +138,9 @@ async function runViewportChecks(browser, viewport, label) {
   if (/Hindu Philosophy/i.test(cascadeTxt)) {
     throw new Error(`[${label}] Cascading filter failed: AEE Electrical Mains showed Hindu Philosophy subject!`);
   }
+  if (!/Sub-Topics \(/i.test(cascadeTxt)) {
+    throw new Error(`[${label}] Sub-Topics filter dropdown not rendered inside Filters drawer`);
+  }
   await page.locator('.tabs-scroll button:visible:has-text("All Exams")').first().click();
   await page.locator('button:visible:has-text("All Stages")').first().click();
   await page.waitForTimeout(200);
@@ -212,6 +215,16 @@ async function runViewportChecks(browser, viewport, label) {
   }
   await page.locator('button:visible:has-text("Dismiss")').first().click();
   await page.waitForTimeout(150);
+  const resetMisBtn = page.locator('button:visible:has-text("Reset Mistakes")').first();
+  if (await resetMisBtn.isVisible()) {
+    page.once('dialog', (d) => d.accept());
+    await resetMisBtn.click();
+    await page.waitForTimeout(200);
+    const afterResetTxt = await page.textContent('body');
+    if (!/Mistakes \(0\)/i.test(afterResetTxt)) {
+      throw new Error(`[${label}] Reset Mistakes button did not clear wrong attempts to 0`);
+    }
+  }
   await page.locator('.tabs-scroll button:visible:has-text("All Exams")').first().click();
   await page.locator('button:visible:has-text("All Stages")').first().click();
   await page.waitForTimeout(200);
