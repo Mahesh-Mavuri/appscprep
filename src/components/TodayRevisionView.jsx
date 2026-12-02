@@ -409,27 +409,44 @@ export default function TodayRevisionView({
 
         {isRevealed && (
           <div
-            className="xs"
+            className="small"
             style={{
-              padding: '8px 10px',
+              padding: '10px 12px',
               borderRadius: 8,
               background: 'var(--bg-card)',
               border: '1px solid var(--border)',
-              lineHeight: 1.5,
+              lineHeight: 1.58,
             }}
           >
-            <div>
-              <strong>Official Answer:</strong> {official || q.finalAnswer || 'See explanation'}
-              {att?.selected && official && (
-                <span style={{ marginLeft: 8, fontWeight: 700, color: att.isCorrect ? 'var(--success)' : 'var(--danger, #dc2626)' }}>
-                  {att.isCorrect ? '✓ Your Choice Correct' : `✗ You picked ${att.selected}`}
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, alignItems: 'center', marginBottom: 6 }}>
+              <span>
+                <strong>Official Key:</strong> {official || q.finalAnswer || 'See explanation'}
+                {att?.selected && official && (
+                  <span style={{ marginLeft: 8, fontWeight: 700, color: att.isCorrect ? 'var(--success)' : 'var(--danger, #dc2626)' }}>
+                    {att.isCorrect ? '✓ Your Choice Correct' : `✗ You picked ${att.selected}`}
+                  </span>
+                )}
+              </span>
+              {q.subject && (
+                <span className="badge badge-info">
+                  Topic: {q.subject}{q.topic && q.topic !== q.subject ? ` · ${q.topic}` : ''}
                 </span>
               )}
-              {q.sourceChapter ? ` | Citation: ${q.sourceChapter}` : ''}
+              <span className="badge">
+                Picked from: {getExamShortName(q.examId)} {q.year}
+                {q.pdfOrigin ? ` · ${q.pdfOrigin}` : ''}
+              </span>
             </div>
             {(q.answerExplanation || q.explanation) && (
-              <div className="muted" style={{ marginTop: 3 }}>
+              <div style={{ marginTop: 4, color: 'var(--text-secondary)' }}>
+                <strong style={{ color: 'var(--text)' }}>Quick Explanation: </strong>
                 {q.answerExplanation || q.explanation}
+              </div>
+            )}
+            {(q.sourceTitle || q.sourceChapter) && (
+              <div className="xs muted" style={{ marginTop: 5 }}>
+                <strong>Source:</strong> {q.sourceTitle || 'Syllabus Reference'}
+                {q.sourceChapter ? ` — ${q.sourceChapter}` : ''}
               </div>
             )}
           </div>

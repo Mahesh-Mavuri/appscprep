@@ -1532,13 +1532,22 @@ export default function PyqExplorer({
                         </span>
                       ) : null}
 
-                      {q.syllabusUnitTitle && (
-                        <span className="xs muted">{q.syllabusUnitTitle}</span>
+                      {q.subject && (
+                        <span className="badge badge-info">
+                          Topic: {q.subject}
+                          {q.topic && q.topic !== q.subject ? ` · ${q.topic}` : ''}
+                        </span>
                       )}
+                      <span className="badge">
+                        Picked from: {getExamShortName(q.examId)} {q.year}
+                        {q.stage ? ` (${q.stage})` : ''}
+                        {q.pdfOrigin ? ` · ${q.pdfOrigin}` : ''}
+                      </span>
                     </div>
 
                     {q.answerExplanation && (
-                      <p style={{ margin: '4px 0 0', color: 'var(--text-secondary)' }}>
+                      <p style={{ margin: '6px 0 0', color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: 1.62 }}>
+                        <strong style={{ color: 'var(--text)' }}>Quick Explanation: </strong>
                         {q.answerExplanation}
                       </p>
                     )}
