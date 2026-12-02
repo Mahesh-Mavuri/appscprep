@@ -409,14 +409,15 @@ export default function LearningPathsView({
                 onClick={() => {
                   const script = buildBareActsHelperScript();
                   triggerTextDownload(
-                    'download-remaining-acts.ps1',
+                    'fetch-apfinance-docs.ps1',
                     script,
                     'text/plain;charset=utf-8'
                   );
                 }}
+                title="Smart PowerShell script that downloads only APPSC-relevant Budget Brief, FRBM & Outcome PDFs from apfinance.gov.in"
               >
                 <FileText size={14} />
-                Bare-Act Helper (.ps1)
+                AP Finance Fetcher (.ps1)
               </button>
               {driveConfig?.folderUrl && (
                 <a

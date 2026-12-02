@@ -198,11 +198,11 @@ export function getQuestionUnitIds(question, includeOverlap = true) {
 const SOURCE_DRIVE_RULES = {
   src_laxmikanth: {
     folder: '03_Polity_Bare_Acts',
-    preferred: ['constitution_of_india_official.pdf', 'rti_act_2005_official.pdf', 'keps1'],
+    preferred: ['constitution_of_india_official.pdf', 'ap_reorganisation_act_2014.pdf', 'rti_act_2005_official.pdf', 'keps1'],
   },
   src_constitution_bare_act: {
     folder: '03_Polity_Bare_Acts',
-    preferred: ['constitution_of_india_official.pdf', 'rti_act_2005_official.pdf'],
+    preferred: ['constitution_of_india_official.pdf', 'ap_reorganisation_act_2014.pdf', 'rti_act_2005_official.pdf'],
   },
   src_spectrum_modern_india: {
     folder: '01_NCERT_Books',
@@ -222,15 +222,15 @@ const SOURCE_DRIVE_RULES = {
   },
   src_ap_socio_economic_survey: {
     folder: '04_Economy_Surveys',
-    preferred: ['union_economic_survey_full.pdf', 'keec1', 'leec1'],
+    preferred: ['ap_budget_26-27_volume-vi.pdf', 'ap_frbm_frbm_be_2026-27_bookfinal.pdf', 'union_economic_survey_full.pdf', 'keec1', 'leec1'],
   },
   src_indian_economy_ramesh: {
     folder: '04_Economy_Surveys',
-    preferred: ['leec1', 'keec1', 'union_economic_survey_full.pdf'],
+    preferred: ['leec1', 'keec1', 'ap_budget_26-27_volume-vi.pdf', 'union_economic_survey_full.pdf'],
   },
   src_ignou_indian_society_welfare: {
     folder: '07_ASWO_Welfare_Acts',
-    preferred: ['indian society notes.pdf'],
+    preferred: ['sc_st_prevention_of_atrocities_act_1989.pdf', 'rpwd_act_2016.pdf', 'indian society notes.pdf'],
   },
   src_igov_science_isro_ndma: {
     folder: '09_Science_ISRO_NDMA',
@@ -254,7 +254,7 @@ const SOURCE_DRIVE_RULES = {
   },
   src_eo_ttd_act30_endowments: {
     folder: '08_EO_Endowments_Act30',
-    preferred: ['act', 'endowments', 'eo_'],
+    preferred: ['ap_endowments_act_30_1987.pdf', 'act', 'endowments', 'eo_'],
   },
   src_ethics_arc_law: {
     folder: '10_Mental_Ability_Ethics',
@@ -321,6 +321,10 @@ export function findDriveFileForSource(src, driveOrFiles = {}, chapterHint = '')
 
     // Direct keyword-to-filename shortcuts for unambiguous high-frequency bare acts / books
     const directNeedles = [];
+    if (/reorganisation|2014|bifurcation/i.test(combinedHint)) directNeedles.push('ap_reorganisation_act_2014');
+    if (/atrocity|atrocities|sc\/st|poa/i.test(combinedHint)) directNeedles.push('sc_st_prevention_of_atrocities_act_1989');
+    if (/rpwd|disabilit/i.test(combinedHint)) directNeedles.push('rpwd_act_2016');
+    if (/frbm|budget in brief/i.test(combinedHint)) directNeedles.push('ap_budget_26-27_volume-vi', 'ap_frbm_frbm_be_2026-27_bookfinal');
     if (/\brti\b|right to information/i.test(combinedHint)) directNeedles.push('rti_act_2005');
     if (/constitution|art\.?\s*\d+|fundamental|dpsp|president|governor|parliament/i.test(combinedHint)) {
       directNeedles.push('constitution_of_india');

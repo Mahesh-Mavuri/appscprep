@@ -5,17 +5,17 @@
 
 export const DRIVE_PACK_SUMMARY = {
   zipFileName: 'APPSC_Complete_Study_Pack.zip',
-  totalFilesInPack: 314,
+  totalFilesInPack: 331,
   folders: [
     { folder: '00_APPSC_Notifications_And_PYQs', files: 55, coverage: 'Official Notifications, Syllabus PDFs & Solved PYQ Papers' },
     { folder: '01_NCERT_Books', files: 92, coverage: 'NCERT Classes 6-12 Social, Science, History & Geography PDFs' },
     { folder: '02_AP_History_Culture', files: 4, coverage: 'NCERT Fine Arts + SCERT AP Heritage & History PDFs' },
-    { folder: '03_Polity_Bare_Acts', files: 36, coverage: 'Constitution of India, RTI Act 2005 & NCERT Cl 7-11 Polity' },
-    { folder: '04_Economy_Surveys', files: 28, coverage: 'Union Economic Survey PDF + NCERT Cl 11-12 Economics' },
+    { folder: '03_Polity_Bare_Acts', files: 37, coverage: 'Constitution of India, RTI Act 2005, AP Reorganisation Act 2014 (75p) & NCERT Polity' },
+    { folder: '04_Economy_Surveys', files: 41, coverage: 'Union Survey + 12 AP Budget 26-27 Brief/Outcome/FRBM/SC-ST Sub-Plans + NCERT Econ' },
     { folder: '05_AEE_Electrical', files: 18, coverage: 'NCERT Cl-12 Physics Pt 1 & 2 (EM, AC, Semiconductors)' },
     { folder: '06_IPO_Management', files: 57, coverage: 'NCERT Cl 11-12 Physics, Chem, Computer Science & Business Studies' },
-    { folder: '07_ASWO_Welfare_Acts', files: 1, coverage: 'Indian Society Notes PDF (+ Manual Central Welfare Bare Acts list)' },
-    { folder: '08_EO_Endowments_Act30', files: 0, coverage: 'Use verified Bare Act link (IndianKanoon/Print-to-PDF) in 1-Click Helper below' },
+    { folder: '07_ASWO_Welfare_Acts', files: 3, coverage: 'Indian Society Notes + SC/ST PoA Act 1989 (14p) + RPwD Act 2016 (35p)' },
+    { folder: '08_EO_Endowments_Act30', files: 1, coverage: 'AP Endowments Act 30 of 1987 Complete PDF (181 pages)' },
     { folder: '09_Science_ISRO_NDMA', files: 2, coverage: 'NDMA National Disaster Management Plan 2019 & Biology notes' },
     { folder: '10_Mental_Ability_Ethics', files: 21, coverage: 'RS Agarwal Aptitude Book PDF + NCERT Cl-11 Math Statistics/Permutations' },
   ],
@@ -26,9 +26,9 @@ export const SUBJECT_BOOK_PLANS = {
     driveFolder: '03_Polity_Bare_Acts',
     coveredInDrive: [
       '03_Polity_Bare_Acts: Constitution_of_India_Official.pdf (Parts I-XXII, Schedules 1-12)',
-      '03_Polity_Bare_Acts: RTI_Act_2005_Official.pdf (Sections 1-31)',
-      '03_Polity_Bare_Acts: NCERT Cl 9-11 Democratic Politics & Indian Constitution at Work',
-      '00_APPSC_Notifications_And_PYQs: AP Reorganisation Act 2014 & Group-I/II Polity PYQs',
+      '03_Polity_Bare_Acts: AP_Reorganisation_Act_2014.pdf (Full 75-page Act No. 6 of 2014 & Schedules)',
+      '03_Polity_Bare_Acts: RTI_Act_2005_Official.pdf (Sections 1-31) + NCERT Cl 9-11 Polity',
+      '00_APPSC_Notifications_And_PYQs: Group-I & II Polity PYQs',
     ],
     uncoveredBooks: [
       {
@@ -36,13 +36,6 @@ export const SUBJECT_BOOK_PLANS = {
         status: 'Paperback Self-Study',
         reason: 'Copyrighted textbook — keep in paperback; cross-checked by exact chapters below.',
         chapters: 'Ch 3 (Salient Features), Ch 7 (Fundamental Rights), Ch 8 (DPSP), Ch 9 (Fundamental Duties), Ch 10-11 (Amendment & Basic Structure), Ch 12-16 (Parliamentary, Federal & Emergency), Ch 17-24 (President, PM, Parliament, Supreme Court), Ch 30-35 (Governor, CM, State Legislature, High Court), Ch 38-39 (Panchayati Raj & Municipalities), Ch 42-55 (ECI, CAG, UPSC, NCSC/NCST, Finance Commission)',
-      },
-      {
-        title: 'AP Reorganisation Act 2014 & 73rd/74th Schedules (Bare Act)',
-        status: 'Govt Portal Verified Link',
-        reason: 'Open directly on Legislative Dept portal (Chrome Print -> Save as PDF into 03_Polity_Bare_Acts if offline needed).',
-        chapters: 'Sections 1-15 (Succession of Territories), Sections 46-54 (Revenue & GST/Tax Apportionment), Schedules 9, 10, 11, 13 (Polavaram, Steel Plant, Metro & Institutions)',
-        manualUrl: 'https://www.legislative.gov.in/actsofparliamentfromtheyear/andhra-pradesh-reorganisation-act-2014',
       },
     ],
     studySequence: [
@@ -105,6 +98,7 @@ export const SUBJECT_BOOK_PLANS = {
   Economy: {
     driveFolder: '04_Economy_Surveys',
     coveredInDrive: [
+      '04_Economy_Surveys: AP_Budget_26-27_Volume-VI.pdf (Budget in Brief) + AP_FRBM_FRBM_BE_2026-27_BookFinal.pdf + Outcome/SC/ST Sub-Plans',
       '04_Economy_Surveys: Union_Economic_Survey_Full.pdf (Latest GDP, Fiscal, Agriculture, Industry, Infrastructure chapters)',
       '04_Economy_Surveys: NCERT Cl 11 Indian Economic Development + Cl 12 Introductory Macroeconomics (Money, Banking, BoP, Budget)',
     ],
@@ -116,11 +110,11 @@ export const SUBJECT_BOOK_PLANS = {
         chapters: 'Ch 1-2 (National Income, GDP/GNP, Growth vs Inclusive Growth), Ch 3-4 (Money, RBI Monetary Policy Tools — Repo/CRR/SLR/MPC, Banking Reforms), Ch 5-6 (Fiscal Policy, FRBM, GST, 15th/16th Finance Commission), Ch 8-9 (Inflation, Capital Markets, BoP & Forex), Ch 11-13 (Agriculture MSP/PDS, WTO Boxes, Poverty & Unemployment indices)',
       },
       {
-        title: 'AP Socio-Economic Survey (Latest AP Planning Dept / DES PDF)',
-        status: 'Govt Portal Browser Download',
-        reason: 'Large dynamic AP Planning portal — download latest single full PDF directly.',
-        chapters: 'Ch 1 (AP GSDP Growth, Sectoral Share, Per Capita Income), Ch 3 (Agriculture, Horticulture, Fisheries & Polavaram/Irrigation), Ch 5 (Industries, MSME & AP Industrial Policy), Ch 7-9 (Navaratnalu / Welfare, Health, Education, SDG Index)',
-        manualUrl: 'https://apfinance.gov.in/',
+        title: 'AP Finance Budget & FRBM Portal (Refresh for Future Years via Smart Fetcher Script)',
+        status: 'Verified Govt Portal + Smart PS1 Filter',
+        reason: 'apfinance.gov.in lists 400+ granular PDFs; use AP Finance Fetcher (.ps1) above to download ONLY Budget-in-Brief, FRBM, Outcome & Sub-Plans (skipping Volume-III DDO grants).',
+        chapters: 'Focus Sections: Revenue Deficit, Fiscal Deficit % of GSDP, Debt/GSDP ratio (FRBM), Top Sector Allocations, Navaratnalu / Welfare & Polavaram Outlays',
+        manualUrl: 'https://apfinance.gov.in/budget.html',
       },
     ],
     studySequence: [
@@ -284,16 +278,17 @@ export const SUBJECT_BOOK_PLANS = {
   'Indian Society & Welfare': {
     driveFolder: '07_ASWO_Welfare_Acts',
     coveredInDrive: [
+      '07_ASWO_Welfare_Acts: SC_ST_Prevention_of_Atrocities_Act_1989.pdf (14p full Bare Act) + RPwD_Act_2016.pdf (35p full Bare Act)',
       '07_ASWO_Welfare_Acts: Indian Society Notes.pdf (Caste, Tribe, Family, Marriage, Kinship, Social Stratification)',
       '01_NCERT_Books: Class 11-12 Sociology (Introducing Sociology, Indian Society, Social Change & Development in India)',
     ],
     uncoveredBooks: [
       {
-        title: 'Social Welfare Legislation Bare Acts (PCR 1955, SC/ST PoA 1989, PESA 1996, RPwD 2016, JJ Act 2015, POSH 2013, Maintenance of Parents 2007)',
-        status: 'Govt Portal Verified Link',
-        reason: 'ASWO/ATWO/BC Welfare Paper-II tests exact section numbers & punishments — open verified Legislative Dept portal.',
-        chapters: 'Exact Sections & Authorities: Protection of Civil Rights Act 1955 (Secs 3-10), SC/ST PoA Act 1989 & 2015 Amendment (Sec 3 atrocities, Sec 14 Special Courts, Sec 15A Victim Rights), PESA 1996 (Sec 4 Gram Sabha powers), RPwD Act 2016 (21 disabilities, 4% reservation, Sec 34), JJ Act 2015 (CWC vs JJB), Domestic Violence Act 2005 & Dowry Prohibition Act 1961',
-        manualUrl: 'https://www.legislative.gov.in/acts-no-33-1989-scheduled-castes-and-the-scheduled-tribes-prevention-atrocities-act-1989',
+        title: 'Additional Rules / Disability Guidelines & Welfare Rules (PESA 1996, JJ Act 2015, Maintenance of Parents 2007)',
+        status: 'Govt Portal Rules Reference',
+        reason: 'Core SC/ST PoA 1989 & RPwD 2016 Bare Acts are already in Folder 07; check DePwD rules portal for最新 disability assessment notifications.',
+        chapters: 'Exact Sections & Authorities: Protection of Civil Rights Act 1955 (Secs 3-10), SC/ST PoA Act 1989 & 2015 Amendment (Sec 3 atrocities, Sec 14 Special Courts, Sec 15A Victim Rights), PESA 1996 (Sec 4 Gram Sabha powers), RPwD Act 2016 (21 disabilities, 4% reservation, Sec 34), JJ Act 2015 (CWC vs JJB)',
+        manualUrl: 'https://depwd.gov.in/acts/',
       },
       {
         title: 'Indian Social Problems — Ram Ahuja + Tribal India — Nadeem Hasnain (Paperbacks)',
@@ -383,6 +378,7 @@ export const SUBJECT_BOOK_PLANS = {
   'Hindu Philosophy & Endowments': {
     driveFolder: '08_EO_Endowments_Act30',
     coveredInDrive: [
+      '08_EO_Endowments_Act30: AP_Endowments_Act_30_1987.pdf (Complete 181-page Bare Act with all Chapters & Sections!)',
       '00_APPSC_Notifications_And_PYQs: EO Grade-III 2022 & 2026 Previous Question Papers & Final Keys',
       '02_AP_History_Culture: NCERT Cl-11 Introduction to Indian Art Pt 1 (Hindu/Buddhist/Jain Temple Architecture — Nagara, Dravida, Vesara)',
     ],
@@ -393,19 +389,12 @@ export const SUBJECT_BOOK_PLANS = {
         reason: 'Standard Ramakrishna Math paperback used verbatim for EO Grade-III Paper-II.',
         chapters: 'Vedic Samhitas/Upanishads/Shad-Darshanas (Nyaya, Vaisheshika, Sankhya, Yoga, Mimamsa, Vedanta), Epics (Ramayana 7 Kandas, Mahabharata 18 Parvas, Bhagavad Gita 18 Chapters), 18 Maha Puranas, Agama Shastras (Vaikhanasa, Pancharatra, Shaiva), Temple Parts (Garbhagriha, Antarala, Mandapa, Gopura, Dwajasthamba, Balipitha), 16 Samskaras, 12 Jyotirlingas, 18 Shakti Peethas, Bhakti Alvars & Nayanars, Shankaracharya-Ramanujacharya-Madhvacharya',
       },
-      {
-        title: 'AP Charitable & Hindu Religious Institutions and Endowments Act 30 of 1987 (incl. Act 36/2023 Amendments)',
-        status: 'Full Section Text Online (Save-as-PDF to Folder 08)',
-        reason: 'IndiaCode handle URLs return EdgeSuite errors; open verified full-section Bare Act text directly and Print -> Save as PDF into 08_EO_Endowments_Act30.',
-        chapters: 'High-Yield Sections: Sec 2 (Definitions), Sec 6 (Classification of Institutions: 6(a), 6(b), 6(c)), Sec 15-22 (Trust Board & Founder Family Members), Sec 29 (Executive Officer Powers & Duties), Sec 43 (Register of Institutions & Properties), Sec 65 (Common Good Fund & Audit), Sec 82-84 (Encroachments & Archakas / Hereditary Rights Amendments + Act 36 of 2023 updates)',
-        manualUrl: 'https://indiankanoon.org/doc/1577174/',
-      },
     ],
     studySequence: [
-      'Step 1 (Bare Act Download First!): Click the AP Endowments Act 30/1987 link above in Chrome, save the PDF into Drive folder 08_EO_Endowments_Act30.',
+      'Step 1 (Bare Act — Already In Drive!): Open AP_Endowments_Act_30_1987.pdf inside 08_EO_Endowments_Act30 and map Sections 2, 6, 15-29, 43, 65, 82-84.',
       'Step 2 (Philosophy & Temple Basics — Paperback): Read Swami Harshananda ("Hindu Gods & Goddesses" + "All About Hindu Temples") + NCERT Fine Arts Ch 6 (Temple Architecture).',
-      'Step 3 (Act 30/1987 Section Mastery): Memorize Sec 2, 6, 15-29, 43, 65, 82-84 + AP Temples official Tirumala/Simhachalam/Srisailam/Kanaka Durga Agama facts.',
-      'Step 4 (EO PYQs): Revise all 150 questions of EO Paper-II with the exact explanation & chapter citations.',
+      'Step 3 (Amendments & AP Temples): Revise Act 36 of 2023 updates inside PYQ explanations + Tirumala/Simhachalam/Srisailam/Kanaka Durga Agama facts.',
+      'Step 4 (EO PYQs): Revise all 150 questions of EO Paper-II with exact explanation & chapter citations.',
     ],
   },
 };
@@ -522,29 +511,46 @@ export function buildHomeworkMarkdown({ exam, subjects = [], progress = {} }) {
  * Generates a PowerShell script that opens/fetches remaining gov.in bare acts
  * which reject headless CLI downloads (`indiacode.nic.in`, `apfinance.gov.in`, `darpg.gov.in`).
  */
+/**
+ * Generates a PowerShell smart decision script that inspects apfinance.gov.in/budget.html,
+ * budget-speech.html, and frbmreport.html, filters out low-yield granular DDO/circular PDFs,
+ * and downloads ONLY high-yield APPSC Economy/Welfare documents.
+ */
 export function buildBareActsHelperScript() {
   return [
-    '# APPSC Bare Acts & Survey Browser Opener Helper (PowerShell)',
-    '# All URLs below are verified HTTP 200 OK (replaced broken indiacode/handle links).',
-    '# In Chrome, press Ctrl+P -> Save as PDF into the matching Drive_Upload_Pack folder.',
+    '# APPSC Smart AP Finance Downloader (apfinance.gov.in)',
+    '# Automatically decides which PDFs on apfinance.gov.in match APPSC Economy/Welfare',
+    '# and SKIPS granular department demand grants (Volume-III), pay scales & circulars.',
     '',
-    '$urls = @(',
-    '  "https://indiankanoon.org/doc/1577174/",                                                               # AP Endowments Act 30 of 1987 -> save to 08_EO_Endowments_Act30',
-    '  "https://www.legislative.gov.in/actsofparliamentfromtheyear/andhra-pradesh-reorganisation-act-2014",     # AP Reorganisation Act 2014 -> save to 03_Polity_Bare_Acts',
-    '  "https://www.legislative.gov.in/acts-no-33-1989-scheduled-castes-and-the-scheduled-tribes-prevention-atrocities-act-1989", # SC/ST PoA Act 1989 -> 07_ASWO_Welfare_Acts',
-    '  "https://www.legislative.gov.in/actsofparliamentfromtheyear/rights-persons-disabilities-act-2016",       # RPwD Act 2016 -> save to 07_ASWO_Welfare_Acts',
-    '  "https://www.legislative.gov.in/actsofparliamentfromtheyear/protection-of-civil-rights-act-1955",        # PCR Act 1955 -> save to 07_ASWO_Welfare_Acts',
-    '  "https://depwd.gov.in/acts/",                                                                            # Dept of Empowerment of PwD Acts -> 07_ASWO_Welfare_Acts',
-    '  "https://darpg.gov.in/arc-reports",                                                                      # 2nd ARC 4th Report (Ethics in Governance) -> 10_Mental_Ability_Ethics',
-    '  "https://apfinance.gov.in/"                                                                              # AP Finance / Socio-Economic Survey Portal -> 04_Economy_Surveys',
+    'param(',
+    '  [string]$OutDir = "C:\\Users\\mahes\\OneDrive\\Desktop\\APPSC\\Drive_Upload_Pack\\04_Economy_Surveys",',
+    '  [string]$BudgetYearTag = "26-27"',
     ')',
+    'New-Item -ItemType Directory -Force -Path $OutDir | Out-Null',
     '',
-    'Write-Host "Opening verified official APPSC Bare Act & Survey portals in your default browser..." -ForegroundColor Cyan',
-    'foreach ($u in $urls) {',
-    '  Start-Process $u',
-    '  Start-Sleep -Milliseconds 600',
+    'function Test-ApFinancePdfRelevance([string]$Href) {',
+    '  $h = $Href.ToLowerInvariant()',
+    '  if ($h -match "volume-iii|volume-viii|suppl|pay_scales|go%27s|go ms|smart_metering|incometax|tel\\.pdf|speechtelugu") { return $false }',
+    '  return ($h -match "volume-vi\\.pdf|volume-i-1\\.pdf|volume-vii-[123]\\.pdf|backward-classes|gender-budget|child-budget|speechenglish\\.pdf|frbm_be_.*book|frbm_2025-26_book")',
     '}',
-    'Write-Host "Done! Use Print -> Save as PDF (or Download) into each matching Drive_Upload_Pack folder." -ForegroundColor Green',
+    '',
+    'foreach ($pageUrl in @("https://apfinance.gov.in/budget.html","https://apfinance.gov.in/budget-speech.html","https://apfinance.gov.in/frbmreport.html")) {',
+    '  Write-Host "Scanning $pageUrl ..." -ForegroundColor Cyan',
+    '  $links = (Invoke-WebRequest -Uri $pageUrl -UseBasicParsing -TimeoutSec 25).Links | Where-Object { $_.href -match "\\.pdf$" } | Select-Object -ExpandProperty href -Unique',
+    '  foreach ($href in $links) {',
+    '    if ($pageUrl -match "budget" -and $href -match "20\\d{2}-\\d{2}|Bud@et" -and $href -notmatch [regex]::Escape($BudgetYearTag)) { continue }',
+    '    if (-not (Test-ApFinancePdfRelevance $href)) { continue }',
+    '    $u = if ($href -match "^https?://") { $href } else { "https://apfinance.gov.in/$($href.TrimStart("/"))" }',
+    '    $leaf = [IO.Path]::GetFileName(($u -split "\\?")[0])',
+    '    $prefix = if ($u -match "frbm") { "AP_FRBM_" } else { "AP_Budget_${BudgetYearTag}_" }',
+    '    $dest = Join-Path $OutDir ($prefix + $leaf)',
+    '    if (-not (Test-Path $dest)) {',
+    '      Write-Host "[DOWNLOAD] $u" -ForegroundColor Yellow',
+    '      Invoke-WebRequest -Uri $u -OutFile $dest -UseBasicParsing -TimeoutSec 40',
+    '    }',
+    '  }',
+    '}',
+    'Write-Host "Done! High-yield AP Finance PDFs saved to $OutDir" -ForegroundColor Green',
   ].join('\r\n');
 }
 
