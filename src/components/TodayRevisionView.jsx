@@ -28,6 +28,7 @@ import {
   getCanonicalPaperLabel,
   getExamShortName,
   getOptionLetter,
+  hasSelectableMcqOptions,
 } from '../lib/constants';
 import {
   DAILY_LIVING_ROUTINE,
@@ -64,6 +65,7 @@ export default function TodayRevisionView({
   const [planPhaseFilter, setPlanPhaseFilter] = useState('all');
   const [activeRecallHideOpts, setActiveRecallHideOpts] = useState(false);
   const [revealedIds, setRevealedIds] = useState(() => new Set());
+  const [sessionPinnedIds, setSessionPinnedIds] = useState(() => new Set());
   const [draftNotes, setDraftNotes] = useState({});
   const [savedNoticeId, setSavedNoticeId] = useState('');
 
@@ -107,13 +109,17 @@ export default function TodayRevisionView({
         const sub = q.subject || 'General';
         if (!subjAcc.has(sub)) subjAcc.set(sub, { subject: sub, right: 0, wrong: 0 });
         const sa = subjAcc.get(sub);
-        if (att.isCorrect === true) sa.right += 1;
-        else if (att.isCorrect === false) {
+        if (att.isCorrect === true) {
+          sa.right += 1;
+          if (sessionPinnedIds.has(q.id)) {
+            wrong.push({ q, att });
+          }
+        } else if (att.isCorrect === false) {
           sa.wrong += 1;
           wrong.push({ q, att });
           const ratedAfterMistake = srs && srs.lastAt >= (att.at || 0) && srs.rating !== 'again';
-          if (!ratedAfterMistake) {
-            due.push({ q, reason: 'Active Mistake (Box 1)', revisedAt: srs?.lastAt || att.at || 0 });
+          if (!ratedAfterMistake || sessionPinnedIds.has(q.id)) {
+            due.push({ q, reason: ratedAfterMistake ? 'Reviewed Just Now' : 'Active Mistake (Box 1)', revisedAt: srs?.lastAt || att.at || 0 });
             dueIds.add(q.id);
           }
         }
@@ -121,10 +127,10 @@ export default function TodayRevisionView({
       if (bookmarkSet.has(q.id)) {
         bookmarked.push(q);
       }
-      if (!dueIds.has(q.id) && srs && srs.nextAt <= now) {
+      if (!dueIds.has(q.id) && srs && (srs.nextAt <= now || sessionPinnedIds.has(q.id))) {
         due.push({
           q,
-          reason: `Scheduled Box ${srs.box || 1} (${srs.intervalDays || 1}d) Due`,
+          reason: srs.nextAt <= now ? `Scheduled Box ${srs.box || 1} (${srs.intervalDays || 1}d) Due` : `Scheduled Box ${srs.box} (+${srs.intervalDays}d)`,
           revisedAt: srs.lastAt || 0,
         });
         dueIds.add(q.id);
@@ -170,7 +176,7 @@ export default function TodayRevisionView({
       weakSubjects: weak,
       basicsReadyCount: bCount,
     };
-  }, [questions, attempts, bookmarkSet, revisedSet, revisedAtMap, srsMap, notesMap, qById, completedSet]);
+  }, [questions, attempts, bookmarkSet, revisedSet, revisedAtMap, srsMap, notesMap, qById, completedSet, sessionPinnedIds]);
 
   function handleSaveInlineNote(entityId) {
     const val = (draftNotes[entityId] ?? notesMap[entityId]?.text ?? '').trim();
@@ -318,38 +324,86 @@ export default function TodayRevisionView({
               Reveal Answer &amp; Options
             </button>
           </div>
+        ) : hasSelectableMcqOptions(q) ? (
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 6 }}>
+            {q.options.map((opt, idx) => {
+              const letter = getOptionLetter(opt, idx);
+              const isAns = isRevealed && official && letter === official;
+              const isPicked = att?.selected === letter;
+              const isWrongPicked = isRevealed && isPicked && official && letter !== official;
+              return (
+                <button
+                  key={idx}
+                  type="button"
+                  className={`btn btn-sm ${isAns ? 'btn-primary' : ''}`}
+                  style={{
+                    justifyContent: 'flex-start',
+                    textAlign: 'left',
+                    whiteSpace: 'normal',
+                    height: 'auto',
+                    padding: '6px 9px',
+                    ...(isAns
+                      ? { background: 'var(--success)', borderColor: 'var(--success)', color: '#fff' }
+                      : isWrongPicked
+                      ? { background: 'rgba(220, 38, 38, 0.14)', borderColor: 'var(--danger, #dc2626)', color: 'var(--danger, #b91c1c)' }
+                      : {}),
+                  }}
+                  onClick={() => {
+                    const correct = official ? letter === official : null;
+                    setSessionPinnedIds((prev) => new Set(prev).add(q.id));
+                    onRecordAttempt?.(q.id, letter, correct);
+                    setRevealedIds((prev) => new Set(prev).add(q.id));
+                  }}
+                >
+                  {opt}
+                </button>
+              );
+            })}
+          </div>
         ) : (
-          Array.isArray(q.options) &&
-          q.options.length > 0 && (
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 6 }}>
-              {q.options.map((opt, idx) => {
-                const letter = getOptionLetter(opt, idx);
-                const isAns = isRevealed && official && letter === official;
-                return (
-                  <button
-                    key={idx}
-                    type="button"
-                    className={`btn btn-sm ${isAns ? 'btn-primary' : ''}`}
-                    style={{
-                      justifyContent: 'flex-start',
-                      textAlign: 'left',
-                      whiteSpace: 'normal',
-                      height: 'auto',
-                      padding: '6px 9px',
-                      ...(isAns ? { background: 'var(--success)', borderColor: 'var(--success)' } : {}),
-                    }}
-                    onClick={() => {
-                      const correct = official ? letter === official : null;
-                      onRecordAttempt?.(q.id, letter, correct);
-                      setRevealedIds((prev) => new Set(prev).add(q.id));
-                    }}
-                  >
-                    {opt}
-                  </button>
-                );
-              })}
-            </div>
-          )
+          <div
+            className="xs muted"
+            style={{
+              padding: '8px 10px',
+              borderRadius: 8,
+              background: 'var(--bg-card)',
+              border: '1px dashed var(--border)',
+              display: 'flex',
+              flexWrap: 'wrap',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              gap: 8,
+            }}
+          >
+            <span>Commission Final-Key / Descriptive prompt (no A/B/C/D options in official PDF).</span>
+            {q.finalAnswer && (
+              <div style={{ display: 'flex', gap: 6 }}>
+                <button
+                  type="button"
+                  className={`btn btn-sm ${att?.isCorrect === true ? 'btn-primary' : ''}`}
+                  style={att?.isCorrect === true ? { background: 'var(--success)', borderColor: 'var(--success)' } : {}}
+                  onClick={() => {
+                    setSessionPinnedIds((prev) => new Set(prev).add(q.id));
+                    onRecordAttempt?.(q.id, q.finalAnswer, true);
+                    setRevealedIds((prev) => new Set(prev).add(q.id));
+                  }}
+                >
+                  I Recalled Right ✓
+                </button>
+                <button
+                  type="button"
+                  className={`btn btn-sm ${att?.isCorrect === false ? 'btn-accent' : ''}`}
+                  onClick={() => {
+                    setSessionPinnedIds((prev) => new Set(prev).add(q.id));
+                    onRecordAttempt?.(q.id, 'Missed', false);
+                    setRevealedIds((prev) => new Set(prev).add(q.id));
+                  }}
+                >
+                  Missed It ✗
+                </button>
+              </div>
+            )}
+          </div>
         )}
 
         {isRevealed && (
@@ -364,10 +418,19 @@ export default function TodayRevisionView({
             }}
           >
             <div>
-              <strong>Official Answer:</strong> {official || 'See explanation'}
+              <strong>Official Answer:</strong> {official || q.finalAnswer || 'See explanation'}
+              {att?.selected && official && (
+                <span style={{ marginLeft: 8, fontWeight: 700, color: att.isCorrect ? 'var(--success)' : 'var(--danger, #dc2626)' }}>
+                  {att.isCorrect ? '✓ Your Choice Correct' : `✗ You picked ${att.selected}`}
+                </span>
+              )}
               {q.sourceChapter ? ` | Citation: ${q.sourceChapter}` : ''}
             </div>
-            {q.explanation && <div className="muted" style={{ marginTop: 3 }}>{q.explanation}</div>}
+            {(q.answerExplanation || q.explanation) && (
+              <div className="muted" style={{ marginTop: 3 }}>
+                {q.answerExplanation || q.explanation}
+              </div>
+            )}
           </div>
         )}
 
@@ -385,7 +448,10 @@ export default function TodayRevisionView({
                 type="button"
                 className={`btn btn-sm ${srsEntry?.rating === lvl.id ? 'btn-primary' : ''}`}
                 style={{ fontSize: '0.73rem', padding: '3px 8px' }}
-                onClick={() => onRateRecall(q.id, lvl.id)}
+                onClick={() => {
+                  setSessionPinnedIds((prev) => new Set(prev).add(q.id));
+                  onRateRecall(q.id, lvl.id);
+                }}
               >
                 {lvl.label}
               </button>
@@ -677,7 +743,10 @@ export default function TodayRevisionView({
                 key={t.id}
                 type="button"
                 className={`tab-btn ${deckTab === t.id ? 'active' : ''}`}
-                onClick={() => setDeckTab(t.id)}
+                onClick={() => {
+                  setSessionPinnedIds(new Set());
+                  setDeckTab(t.id);
+                }}
               >
                 {t.label}
               </button>

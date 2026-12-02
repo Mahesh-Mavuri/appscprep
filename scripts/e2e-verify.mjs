@@ -157,6 +157,26 @@ async function runViewportChecks(browser, viewport, label) {
   await page.waitForTimeout(200);
   await page.locator('button:visible:has-text("All Papers")').first().click();
   await page.waitForTimeout(200);
+  await page.locator('button:visible:has-text("MCQs Only")').first().click();
+  await page.locator('button:visible:has-text("Unattempted")').first().click();
+  await page.locator('button:visible:has-text("Hide Answers / Self-Test")').first().click();
+  await page.waitForTimeout(200);
+  const firstStemBefore = await page.locator('.question-card .q-stem').first().textContent();
+  await page.locator('.question-card .option-btn').first().click();
+  await page.waitForTimeout(200);
+  const firstStemAfter = await page.locator('.question-card .q-stem').first().textContent();
+  const firstCardAfter = await page.locator('.question-card').first().textContent();
+  if (firstStemBefore !== firstStemAfter || !/(Official Key:|Question Deleted in Official Final Key)/i.test(firstCardAfter || '')) {
+    throw new Error(`[${label}] Answering under Unattempted+SelfTest hid the card or failed to reveal Key/Notice!`);
+  }
+  const fakeKeyOptCount = await page.locator('.option-btn:has-text("Final Key Answer:")').count();
+  if (fakeKeyOptCount > 0) {
+    throw new Error(`[${label}] 1-item Final Key Answer placeholder rendered as selectable option button!`);
+  }
+  await page.locator('button:visible:has-text("Self-Test Mode: ON")').first().click();
+  await page.locator('button:visible:has-text("Unattempted")').first().click();
+  await page.locator('button:visible:has-text("MCQs Only")').first().click();
+  await page.waitForTimeout(200);
   await page.locator('button:visible:has-text("Shuffle Papers")').first().click();
   await page.waitForTimeout(200);
   await page.locator('button:visible:has-text("Start Q-by-Q Flow (Q1)")').first().click();

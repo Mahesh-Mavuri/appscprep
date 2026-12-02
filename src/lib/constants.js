@@ -535,6 +535,18 @@ export function formatQuestionAppearanceTooltip(q = {}) {
 }
 
 /**
+ * Returns true only when a PYQ has >= 2 selectable MCQ options (excludes descriptive prompts
+ * and APPSC official key-only items whose single element is "Final Key Answer: ...").
+ */
+export function hasSelectableMcqOptions(q) {
+  return (
+    Array.isArray(q?.options) &&
+    q.options.length >= 2 &&
+    !/^Final Key Answer:/i.test(String(q.options[0] || '').trim())
+  );
+}
+
+/**
  * Normalizes option letter (e.g. "A) Text" -> "A") for comparison with `finalAnswer`.
  */
 export function getOptionLetter(optionText, index) {

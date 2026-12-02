@@ -40,6 +40,7 @@ import {
   getExamShortName,
   getOptionLetter,
   getStageBucket,
+  hasSelectableMcqOptions,
   matchesExam,
   matchesUnit,
   resolveReferenceUrls,
@@ -62,6 +63,7 @@ const DEFAULT_FILTERS = {
   weightages: [],
   progressFilter: 'all',
   repeatedOnly: false,
+  mcqsOnly: false,
 };
 
 function normalizePresetFilters(raw = {}) {
@@ -71,6 +73,7 @@ function normalizePresetFilters(raw = {}) {
   if (raw.includeOverlap !== undefined) out.includeOverlap = raw.includeOverlap;
   if (raw.stageBucket !== undefined) out.stageBucket = raw.stageBucket;
   if (raw.repeatedOnly !== undefined) out.repeatedOnly = raw.repeatedOnly;
+  if (raw.mcqsOnly !== undefined) out.mcqsOnly = raw.mcqsOnly;
   if (raw.progressFilter !== undefined) out.progressFilter = raw.progressFilter;
   if (raw.wrongOnly) out.progressFilter = 'incorrect';
   if (raw.unattemptedOnly) out.progressFilter = 'unattempted';
@@ -130,6 +133,7 @@ export default function PyqExplorer({
   const [sortMode, setSortMode] = useState('subject_topic'); // subject_topic | shuffle | newest
   const [shuffleSeed, setShuffleSeed] = useState(1);
   const [revealedIds, setRevealedIds] = useState(() => new Set());
+  const [sessionPinnedIds, setSessionPinnedIds] = useState(() => new Set());
   const [selectedQuestionId, setSelectedQuestionId] = useState(null);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [mockState, setMockState] = useState(null);
@@ -374,24 +378,30 @@ export default function PyqExplorer({
         if (filters.repeatedOnly && !(Number(q.repeatedCount) >= 2)) {
           return false;
         }
-        if (filters.progressFilter === 'bookmarked' && !bookmarkSet.has(q.id)) {
+        if (filters.mcqsOnly && !hasSelectableMcqOptions(q)) {
           return false;
         }
-        if (filters.progressFilter === 'revised' && !revisedSet.has(q.id)) {
-          return false;
-        }
-        if (filters.progressFilter === 'unrevised' && revisedSet.has(q.id)) {
-          return false;
-        }
-        if (filters.progressFilter === 'incorrect') {
-          const att = progress.attempts?.[q.id];
-          if (!att || att.isCorrect !== false) return false;
-        }
-        if (filters.progressFilter === 'unattempted') {
-          if (progress.attempts?.[q.id]) return false;
-        }
-        if (filters.progressFilter === 'noted') {
-          if (!progress.notes?.[q.id]?.text?.trim()) return false;
+        const pinnedInView = sessionPinnedIds.has(q.id);
+        if (!pinnedInView) {
+          if (filters.progressFilter === 'bookmarked' && !bookmarkSet.has(q.id)) {
+            return false;
+          }
+          if (filters.progressFilter === 'revised' && !revisedSet.has(q.id)) {
+            return false;
+          }
+          if (filters.progressFilter === 'unrevised' && revisedSet.has(q.id)) {
+            return false;
+          }
+          if (filters.progressFilter === 'incorrect') {
+            const att = progress.attempts?.[q.id];
+            if (!att || att.isCorrect !== false) return false;
+          }
+          if (filters.progressFilter === 'unattempted') {
+            if (progress.attempts?.[q.id]) return false;
+          }
+          if (filters.progressFilter === 'noted') {
+            if (!progress.notes?.[q.id]?.text?.trim()) return false;
+          }
         }
 
         if (clauseKw) {
@@ -464,7 +474,7 @@ export default function PyqExplorer({
         if (yd !== 0) return yd;
         return (Number(a.questionNumber) || 0) - (Number(b.questionNumber) || 0);
       });
-  }, [questions, filters, progress, unitById, sortMode, shuffleSeed]);
+  }, [questions, filters, progress, unitById, sortMode, shuffleSeed, sessionPinnedIds]);
 
   const activeFilterCount = useMemo(() => {
     let count = 0;
@@ -481,6 +491,7 @@ export default function PyqExplorer({
     if (filters.weightages.length > 0) count++;
     if (filters.progressFilter !== 'all') count++;
     if (filters.repeatedOnly) count++;
+    if (filters.mcqsOnly) count++;
     return count;
   }, [filters]);
 
@@ -503,6 +514,9 @@ export default function PyqExplorer({
   );
 
   function updateFilter(key, value) {
+    if (key === 'progressFilter') {
+      setSessionPinnedIds(new Set());
+    }
     setFilters((prev) => {
       const next = { ...prev, [key]: value };
       // Cascade resets: changing parent facet clears invalid child selections
@@ -540,6 +554,7 @@ export default function PyqExplorer({
   }
 
   function resetFilters() {
+    setSessionPinnedIds(new Set());
     setFilters(DEFAULT_FILTERS);
     setVisibleCount(PAGE_SIZE);
   }
@@ -581,7 +596,7 @@ export default function PyqExplorer({
 
   function startMiniMock(size = 15) {
     const mcqPool = filteredQuestions.filter(
-      (q) => Array.isArray(q.options) && q.options.length > 0 && q.keyStatus !== 'deleted_by_appsc'
+      (q) => hasSelectableMcqOptions(q) && q.keyStatus !== 'deleted_by_appsc'
     );
     const chosen = mcqPool.slice(0, size);
     if (chosen.length === 0) return;
@@ -671,13 +686,14 @@ export default function PyqExplorer({
       );
       return;
     }
-    if (!practiceMode) return;
     const official = (q.finalAnswer || '').trim().toUpperCase();
     const isCorrect =
       q.keyStatus === 'deleted_by_appsc' || !official
         ? null
         : chosen === official;
 
+    // Keep just-answered card visible under active filters (e.g. Unattempted / Mistakes) so user can inspect the right answer & explanation
+    setSessionPinnedIds((prev) => new Set(prev).add(q.id));
     onRecordAttempt(q.id, chosen, isCorrect);
     setRevealedIds((prev) => {
       const next = new Set(prev);
@@ -725,6 +741,15 @@ export default function PyqExplorer({
           >
             <AlertCircle size={15} />
             Mistakes ({wrongCount})
+          </button>
+
+          <button
+            type="button"
+            className={`btn ${filters.mcqsOnly ? 'btn-accent' : ''}`}
+            onClick={() => updateFilter('mcqsOnly', !filters.mcqsOnly)}
+            title="Show only 4-option MCQs (hides descriptive Mains prompts and commission answer-key-only items)"
+          >
+            MCQs Only
           </button>
 
           <button
@@ -1332,8 +1357,8 @@ export default function PyqExplorer({
                 {/* Stem */}
                 <p className="q-stem">{q.questionText}</p>
 
-                {/* Options (MCQ) */}
-                {Array.isArray(q.options) && q.options.length > 0 && (
+                {/* Options (MCQ) or Key-Only / Descriptive Notice */}
+                {hasSelectableMcqOptions(q) ? (
                   <div className="options-grid">
                     {q.options.map((opt, idx) => {
                       const letter = getOptionLetter(opt, idx);
@@ -1360,12 +1385,61 @@ export default function PyqExplorer({
                           type="button"
                           className={cls}
                           onClick={() => handleOptionClick(q, opt, idx)}
-                          style={{ cursor: practiceMode || mockState ? 'pointer' : 'default' }}
+                          style={{ cursor: 'pointer' }}
                         >
                           <span>{opt}</span>
                         </button>
                       );
                     })}
+                  </div>
+                ) : (
+                  <div
+                    className="xs muted"
+                    style={{
+                      marginBottom: 10,
+                      padding: '8px 10px',
+                      borderRadius: 8,
+                      background: 'var(--bg-subtle)',
+                      border: '1px dashed var(--border)',
+                      display: 'flex',
+                      flexWrap: 'wrap',
+                      justifyContent: 'space-between',
+                      alignItems: 'center',
+                      gap: 8,
+                    }}
+                  >
+                    <span>
+                      {q.questionType === 'descriptive' || q.keyStatus === 'descriptive_mains'
+                        ? 'Descriptive Mains prompt (no A/B/C/D options) — inspect the Model Answer Framework below.'
+                        : 'Commission Final-Key only question (APPSC published the official answer without A/B/C/D option choices).'}
+                    </span>
+                    {q.finalAnswer && q.keyStatus !== 'deleted_by_appsc' && (
+                      <div style={{ display: 'flex', gap: 6 }}>
+                        <button
+                          type="button"
+                          className={`btn btn-sm ${attempt?.isCorrect === true ? 'btn-primary' : ''}`}
+                          style={attempt?.isCorrect === true ? { background: 'var(--success)', borderColor: 'var(--success)' } : {}}
+                          onClick={() => {
+                            setSessionPinnedIds((prev) => new Set(prev).add(q.id));
+                            onRecordAttempt(q.id, q.finalAnswer, true);
+                            setRevealedIds((prev) => new Set(prev).add(q.id));
+                          }}
+                        >
+                          I Recalled Right ✓
+                        </button>
+                        <button
+                          type="button"
+                          className={`btn btn-sm ${attempt?.isCorrect === false ? 'btn-accent' : ''}`}
+                          onClick={() => {
+                            setSessionPinnedIds((prev) => new Set(prev).add(q.id));
+                            onRecordAttempt(q.id, 'Missed', false);
+                            setRevealedIds((prev) => new Set(prev).add(q.id));
+                          }}
+                        >
+                          Missed It ✗
+                        </button>
+                      </div>
+                    )}
                   </div>
                 )}
 
@@ -1755,7 +1829,7 @@ function QuestionDetailDrawer({
             <p className="q-stem" style={{ fontSize: '1rem' }}>
               {q.questionText}
             </p>
-            {Array.isArray(q.options) && q.options.length > 0 && (
+            {hasSelectableMcqOptions(q) && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
                 {q.options.map((opt, idx) => {
                   const letter = getOptionLetter(opt, idx);
