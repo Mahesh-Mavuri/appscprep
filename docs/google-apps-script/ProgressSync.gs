@@ -212,6 +212,14 @@ function setupAppscDriveLibrary() {
   }
 }
 
+function authorizeDrive() {
+  var props = PropertiesService.getScriptProperties();
+  var folderId = props.getProperty('DRIVE_FOLDER_ID') || '1IpiPVmAK-LeccowG35di8IPGtPpFCWu1';
+  var f = DriveApp.getFolderById(folderId);
+  Logger.log('Authorized Drive folder: ' + f.getName());
+  Logger.log('Authorized Sheet: ' + SpreadsheetApp.getActiveSpreadsheet().getName());
+}
+
 function collectDriveTree_(folder, prefix, depth, files, folders) {
   if (depth > 4 || files.length >= 600) return;
   var fit = folder.getFiles();
@@ -219,21 +227,25 @@ function collectDriveTree_(folder, prefix, depth, files, folders) {
     var f = fit.next();
     var fName = f.getName() || '';
     if (/\.zip$/i.test(fName)) continue;
+    var fId = f.getId();
     files.push({
-      id: f.getId(),
+      id: fId,
       name: fName,
       folderPath: prefix || '/',
-      url: f.getUrl(),
-      mimeType: f.getMimeType(),
-      sizeKb: Math.round(f.getSize() / 1024),
-      updatedAt: f.getLastUpdated().toISOString(),
+      url: 'https://drive.google.com/file/d/' + fId + '/view',
     });
   }
   var sit = folder.getFolders();
   while (sit.hasNext() && files.length < 600) {
     var sub = sit.next();
+    var subId = sub.getId();
     var nextPrefix = prefix ? (prefix + '/' + sub.getName()) : sub.getName();
-    folders.push({ id: sub.getId(), name: sub.getName(), path: nextPrefix, url: sub.getUrl() });
+    folders.push({
+      id: subId,
+      name: sub.getName(),
+      path: nextPrefix,
+      url: 'https://drive.google.com/drive/folders/' + subId,
+    });
     collectDriveTree_(sub, nextPrefix, depth + 1, files, folders);
   }
 }

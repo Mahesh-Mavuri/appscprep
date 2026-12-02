@@ -246,7 +246,7 @@ export async function pullProgressFromSheets({ webAppUrl, syncKey, username }) {
     userKey: (username || 'mahesh').trim().toLowerCase(),
   };
   // JSONP avoids Chrome Fetch cross-origin redirect (script.google.com -> script.googleusercontent.com) CORS failures
-  const data = await jsonpRequest(cleanUrl, params);
+  const data = await jsonpRequest(cleanUrl, params, 60000);
   if (!data?.ok) throw new Error(data?.error || 'Failed to pull progress from Google Sheets');
   return data;
 }
@@ -307,7 +307,7 @@ export async function listDriveReferenceFiles({ webAppUrl, syncKey, folderUrlOrI
     syncKey: syncKey.trim(),
     ...(folderId ? { folderId } : {}),
   };
-  const data = await jsonpRequest(cleanUrl, params);
+  const data = await jsonpRequest(cleanUrl, params, 60000);
   if (!data?.ok) throw new Error(data?.error || 'Could not read Google Drive folder.');
   return data;
 }
