@@ -1,48 +1,82 @@
 # APPSC Prep Vault
 
-Frontend-only, mobile-first APPSC Previous Year Questions (2011–2026 coverage), 2026 Notification Clause-by-Clause Syllabus, Learning Paths, Cross-Exam Overlaps, Authoritative Sources (Government Portals, Textbooks & Free Web/Video Guides), Exam/Subject/Topic Preparedness Tracking, and Encrypted GitHub Pages Deployment.
+Frontend-only, mobile-first APPSC Previous Year Questions (**2011–2026 coverage** across 10 exam years), 2026 Notification Clause-by-Clause Syllabus (`208` units / `884` clauses), Learning Paths & Cross-Exam Overlaps, **3-Tier References Hierarchy (`Exam → Subject → Topic`)**, Authoritative Sources (Government Portals, Standard Textbooks & Free YouTube/NPTEL/SWAYAM Guides), Exam/Prelims-vs-Mains/Subject/Topic Preparedness Tracking, Personal Google Sheets Sync, and Encrypted GitHub Pages Deployment.
 
-## Covered Exams (2026 Notifications + 2011–2026 PYQs)
-1. **APPSC Group-I Services** (`07/2026` — Screening Prelims & Mains Descriptive Papers I–V across 2011–2023+ with Model Answer Frameworks)
-2. **APPSC Group-II Services** (`37/2026` — Screening Prelims & Mains Papers I–II)
-3. **AEE (Electrical) in A.P. R&B Dept** (`27/2026`, Post Code `05` — Electrical Engineering Papers II & III + Common GSMA Paper-I; plus overlapping AE/Electrical Inspector/PL EEE papers; Civil/Mechanical excluded)
-4. **Industrial Promotion Officers (IPO)** (`24/2026` — Applied Science, Engineering & Management + Common GSMA + allied Polytechnic Lecturer papers)
-5. **ASWO / ATWO / BC Welfare Officer** (`26/2026` + BC Welfare track — AP Social History, Indian Constitution & Weaker Sections Protection Acts + Common GSMA)
-6. **Executive Officer Grade-III (Endowments)** (`23/2026` — Hindu Philosophy, Temple Agamas & AP Act 30/1987 + Common GSMA)
+---
 
-## Key Features
-- **Zero-Leak Encrypted Lock Screen**: Unauthenticated visitors only see a minimal passphrase lock screen—no syllabus, questions, sources, or account hints are exposed.
-- **PYQ Explorer & Repeated Question Pills**: 4,366 questions across 2011–2026 with `Repeated ×N` cross-exam pills showing every exam & year a question appeared in, plus structured Model Descriptive Answer Frameworks for Group-I Mains.
-- **Exam → Subject → Topic Learning Paths & Cross-Exam Overlaps**: Priority-ordered study roadmaps highlighting shared GSMA, Constitution, Economy, and technical topics across multiple APPSC exams.
-- **Preparedness Tracker (Exam / Prelims vs Mains / Subject / Topic)**: Toggle completed topics inline from Syllabus or Preparedness views, synced to your personal Google Sheet.
-- **Personal Google Sheets Progress Sync**: Persist attempted answers, bookmarks, notes, and completed topics globally across desktop & mobile using your own Google Apps Script Web App (`docs/google-apps-script/ProgressSync.gs`), stored only in browser `localStorage`.
+## Data & Year Coverage (`4,366` Questions Across `2011–2026`)
+Span: **16 calendar years (`2011–2026`)**, covering **`10` distinct exam years**:
+- `2011`: 134 | `2016`: 115 | `2018`: 1,490 | `2019`: 407 | `2021`: 575 | `2022`: 629 | `2023`: 383 | `2024`: 456 | `2025`: 130 | `2026`: 47
 
-## Security Model (Static Hosting + Encrypted Vault)
-- Zero credentials or unencrypted answers are stored in `dist/` or `public/vault.enc.json`.
-- `scripts/encrypt-vault.mjs` encrypts `data/` into `public/vault.enc.json` using **AES-256-GCM** with a random 256-bit Data Encryption Key wrapped per authorized user via **PBKDF2-SHA256** (250,000 iterations).
-- Decryption runs strictly in-browser via Web Crypto (`crypto.subtle`).
-- Mobile & Desktop PYQ edits commit straight to `data/questions.json` via the GitHub REST API using a browser-local Fine-Grained Personal Access Token (never committed to git).
+1. **APPSC Group-I Services (`07/2026`)** — **1,047** (`2011, 2016, 2018, 2022, 2023` Mains Papers I–V descriptive frameworks + `2018, 2022` Prelims P1–P2)
+2. **AEE Electrical (`27/2026`, Post Code `05` only)** — **925** (`2018` Screening + CBRT P1/P2/P3, `2019` AEI, `2023` PL EEE, `2024` Electrical Inspector, `2025–2026` Common GSMA; zero Civil/Mechanical)
+3. **EO Grade-III Endowments (`23/2026`)** — **772** (`2019` AC Endowments P2–P3, `2021` EO P1–P2 + AC P2–P3, `2026` EO P2 sample)
+4. **ASWO / ATWO / BC Welfare Officer (`26/2026`)** — **688** (`2018` BC Welfare GSMA, `2019` ASWO P2 + P3, `2024` ASWO P1/P2/P3)
+5. **Industrial Promotion Officers (`24/2026`)** — **498** (`2022` IPO P1–P2 + `2023` overlapping PL Physics/Chem/Math/CS)
+6. **APPSC Group-II Services (`37/2026`)** — **436** (`2018` Screening + `2018` Mains P2/P3)
 
-## GitHub Pages + Actions Setup
-Live URL (no custom domain needed): `https://mahesh-mavuri.github.io/appscprep/`
+### Validation Status & Known Unparsed Gaps
+- **Official Key Validation**: `3,712` MCQs come from APPSC official answer key PDFs (`114` IPO 2022 Paper-I items are from an Initial Key PDF), `74` officially cancelled questions carry `deleted_by_appsc`, and `580` Group-I Mains questions include structured Model Answer Frameworks citing Constitutional Articles/Acts/texts. Batch third-party web validation across all MCQs has not yet been executed.
+- **Deferred / Unparsed Archive**: Pre-2011 (`1995–2010`) papers are not yet collected, and some image-scanned/multi-column local PDFs archived in `raw_backup/pdfs/` (e.g., Group-I `2016/2023` Prelims, Group-II `2016/2023`, AEE `2016/2022`, ASWO `2019` P1/P3 remainder, EO `2025/2026` remainder) await OCR/extraction in future updates.
 
-1. Open your GitHub repository **Settings → Secrets and variables → Actions → New repository secret**:
-   - Set **`VAULT_PASSWORD`** (uses username `mahesh` by default, or also set `VAULT_USERNAME`), **OR** set **`VAULT_USERS_JSON`**:
+---
+
+## Portal Sections (7 Views)
+1. **PYQ Explorer**: Filter by Exam, Subject, Year, Stage, Syllabus Unit, Key Status, Cross-Exam Overlaps, and **Repeated Only** (`Repeated ×N` cross-exam pills), plus Quiz/Study toggle & descriptive frameworks.
+2. **Learning Paths**: Priority-ordered **Exam → Subject → Topic** study sequence & High-ROI Cross-Exam Overlap Matrix.
+3. **References (`Exam → Subject → Topic` Hierarchy)**: 3-level drill-down mapping verbatim 2026 syllabus clauses to exact PYQ citations, books, government portals, free videos, and topic-level **Prepared ✓** tracking.
+4. **Syllabus**: Complete verbatim 2026 notification units (`208` units / `884` clauses) with inline references, sample PYQs, and completion toggles.
+5. **Sources**: Curated authoritative portals & textbooks (`16` core packs) with chapter maps, exam recall tips, and direct links.
+6. **Preparedness**: Live progress across Exam, Prelims vs Mains stage breakdown, Subject, and Topic readiness + 16-year PYQ distribution & weightage bars.
+7. **Admin & Sync**: In-app Question Editor (GitHub REST API commits via browser-local PAT) + **Personal Google Sheets Progress Sync**.
+
+---
+
+## Detailed Manual Setup Steps (GitHub Pages + Security + Google Sheets)
+
+### Step 1: Repository Visibility (Required for Free GitHub Pages)
+- On GitHub Free accounts, **GitHub Pages requires a Public repository** (`Settings → General → Danger Zone → Change repository visibility` if currently Private). Note: Your data stays encrypted (`vault.enc.json` uses AES-256-GCM; GitHub Secrets & local browser tokens are never stored in code). *(On GitHub Pro/Team/Enterprise, Private repositories also support Pages.)*
+
+### Step 2: Add Required GitHub Actions Secrets
+1. Open `https://github.com/Mahesh-Mavuri/appscprep/settings/secrets/actions`
+2. Click **New repository secret** and add:
+   - **`VAULT_PASSWORD`**: Choose a strong passphrase you will enter to unlock the web app.
+   - **`VAULT_USERNAME`** *(optional, defaults to `mahesh`)*: e.g. `mahesh`.
+   - *(Alternative)* Set **`VAULT_USERS_JSON`** instead for multiple users:
      ```json
      [
        { "username": "mahesh", "password": "<strong-passphrase>", "role": "admin", "displayName": "Mahesh Mavuri" }
      ]
      ```
-2. Open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
 
-## Personal Google Sheets Sync Setup
-1. Open Google Sheets in your account and create a new spreadsheet (e.g. `APPSC Prep Progress`).
-2. Go to **Extensions → Apps Script**, paste the contents of `docs/google-apps-script/ProgressSync.gs`, and set `API_SECRET` inside Script Properties (`Project Settings → Script properties`).
-3. Click **Deploy → New deployment → Web app**, set **Execute as: Me**, **Who has access: Anyone** (protected by your `API_SECRET`), and copy the `/exec` Web App URL.
-4. Inside the unlocked app, open **Admin & Sync → Personal Google Sheets Sync**, paste your Web App URL + `API_SECRET`, and click **Save & Test Pull**.
+### Step 3: Enable GitHub Pages (GitHub Actions Source)
+1. Open `https://github.com/Mahesh-Mavuri/appscprep/settings/pages`
+2. Under **Build and deployment → Source**, select **GitHub Actions** (NOT "Deploy from a branch").
 
-## Local Scripts
-- `npm run crawl` — Playwright crawl of `portal-psc.ap.gov.in` & `psc.ap.gov.in`
-- `npm run encrypt` — Validate `data/questions.json` & encrypt `data/` into `public/vault.enc.json`
+### Step 4: Re-run the Deployment Workflow
+1. Open `https://github.com/Mahesh-Mavuri/appscprep/actions`
+2. Click the **Encrypt Vault & Deploy APPSC Prep to GitHub Pages** workflow run (which fails until Secrets & Pages Source are configured) and click **Re-run all jobs** (or click **Run workflow → Run workflow** on `main`).
+3. Once green (~1 min), open **`https://mahesh-mavuri.github.io/appscprep/`** and unlock using your `VAULT_USERNAME` + `VAULT_PASSWORD`.
+
+### Step 5: Connect Personal Google Sheets Global Progress Sync
+1. Create a Google Sheet in your Google account (e.g. `APPSC Prep Progress`).
+2. Open **Extensions → Apps Script**, replace the default code with [`docs/google-apps-script/ProgressSync.gs`](docs/google-apps-script/ProgressSync.gs).
+3. Go to **Project Settings (gear icon) → Script properties → Add script property**:
+   - Property: `API_SECRET` | Value: `<any-long-secret-string>`
+4. Click **Deploy → New deployment → Web app**:
+   - **Execute as**: `Me`
+   - **Who has access**: `Anyone` *(all requests still verify your `API_SECRET`)*
+5. Copy the `/exec` Web App URL.
+6. Unlock the web app → open **Admin & Sync → GitHub Repo Sync & PAT → Personal Google Sheets Sync** → paste your Web App URL + `API_SECRET` → click **Save & Test Pull**.
+
+### Step 6 (Optional): Enable Mobile/Desktop Question Editing via GitHub PAT
+1. On GitHub, create a **Fine-Grained Personal Access Token** (`github.com/settings/personal-access-tokens/new`) scoped ONLY to repository `Mahesh-Mavuri/appscprep` with **Repository permissions → Contents: Read and write**.
+2. Paste it under **Admin & Sync → GitHub Repo Sync & PAT** (saved only in your browser `localStorage`).
+
+---
+
+## Local Development Scripts
+- `npm run encrypt` — Merge & validate `data/questions.json`, then encrypt `data/` into `public/vault.enc.json`
 - `npm run build` — Build static Vite bundle (`dist/`)
 - `node scripts/e2e-verify.mjs` — Desktop & Mobile Playwright verification suite
+- `npm run crawl` — Playwright crawl of `portal-psc.ap.gov.in` & `psc.ap.gov.in`

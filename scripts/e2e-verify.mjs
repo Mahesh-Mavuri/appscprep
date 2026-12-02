@@ -53,7 +53,10 @@ async function runViewportChecks(browser, viewport, label) {
   await page.waitForSelector('text=APPSC Prep Vault', { timeout: 15000 });
 
   // 3. Check Question cards & Repeated PYQs filter
-  await page.waitForTimeout(500);
+  await page.waitForFunction(
+    () => /Group-I|AEE Electrical|EO Grade-III/i.test(document.body.textContent || ''),
+    { timeout: 15000 }
+  );
   const textAfterLogin = await page.textContent('body');
   if (!/Group-I|AEE Electrical|EO Grade-III/i.test(textAfterLogin)) {
     throw new Error(`[${label}] Expected exam names not rendered after unlock`);
