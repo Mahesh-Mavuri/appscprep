@@ -213,13 +213,15 @@ function setupAppscDriveLibrary() {
 }
 
 function collectDriveTree_(folder, prefix, depth, files, folders) {
-  if (depth > 3 || files.length >= 350) return;
+  if (depth > 4 || files.length >= 600) return;
   var fit = folder.getFiles();
-  while (fit.hasNext() && files.length < 350) {
+  while (fit.hasNext() && files.length < 600) {
     var f = fit.next();
+    var fName = f.getName() || '';
+    if (/\.zip$/i.test(fName)) continue;
     files.push({
       id: f.getId(),
-      name: f.getName(),
+      name: fName,
       folderPath: prefix || '/',
       url: f.getUrl(),
       mimeType: f.getMimeType(),
@@ -228,7 +230,7 @@ function collectDriveTree_(folder, prefix, depth, files, folders) {
     });
   }
   var sit = folder.getFolders();
-  while (sit.hasNext() && files.length < 350) {
+  while (sit.hasNext() && files.length < 600) {
     var sub = sit.next();
     var nextPrefix = prefix ? (prefix + '/' + sub.getName()) : sub.getName();
     folders.push({ id: sub.getId(), name: sub.getName(), path: nextPrefix, url: sub.getUrl() });

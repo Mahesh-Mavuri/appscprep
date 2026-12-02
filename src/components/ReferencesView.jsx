@@ -1080,7 +1080,8 @@ export default function ReferencesView({
                                 const citRes = resolveReferenceUrls(
                                   matchedSrc || { id: cit.sourceId, title: cit.sourceTitle, url: cit.sourceUrl },
                                   driveConfig,
-                                  cit.sourceUrl
+                                  cit.sourceUrl,
+                                  cit.sourceChapter || ''
                                 );
                                 return citRes.primaryUrl ? (
                                   <a
@@ -1249,9 +1250,10 @@ export default function ReferencesView({
                                     >
                                       {src.chapterLinks.map((cl, cIdx) => {
                                         const cRes = resolveReferenceUrls(
-                                          { id: cl.driveHint || src.id, title: cl.label, url: cl.url },
+                                          { ...src, title: cl.label, localRef: cl.driveHint || src.localRef, url: cl.url },
                                           driveConfig,
-                                          cl.url
+                                          cl.url,
+                                          cl.label
                                         );
                                         if (!cRes.primaryUrl) return null;
                                         return (

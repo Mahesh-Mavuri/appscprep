@@ -208,9 +208,15 @@ export function mergeProgress(local = {}, remote = {}) {
   };
   const mergedDrive = remote.driveConfig || local.driveConfig;
   if (mergedDrive) {
+    const localFiles = Array.isArray(local.driveConfig?.files) ? local.driveConfig.files : [];
+    const remoteFiles = Array.isArray(remote.driveConfig?.files) ? remote.driveConfig.files : [];
+    const localFolders = Array.isArray(local.driveConfig?.folders) ? local.driveConfig.folders : [];
+    const remoteFolders = Array.isArray(remote.driveConfig?.folders) ? remote.driveConfig.folders : [];
     result.driveConfig = {
       ...(local.driveConfig || {}),
       ...(remote.driveConfig || {}),
+      files: remoteFiles.length >= localFiles.length ? remoteFiles : localFiles,
+      folders: remoteFolders.length >= localFolders.length ? remoteFolders : localFolders,
       sourceMappings: {
         ...(local.driveConfig?.sourceMappings || {}),
         ...(remote.driveConfig?.sourceMappings || {}),

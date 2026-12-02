@@ -25,6 +25,7 @@ import SyllabusHubView from './components/SyllabusHubView';
 import TodayRevisionView from './components/TodayRevisionView';
 import { loadUserProgress, saveUserProgress } from './lib/constants';
 import {
+  listDriveReferenceFiles,
   loadDriveConfig,
   loadSheetsConfig,
   mergeProgress,
@@ -108,7 +109,8 @@ export default function App() {
     if (session?.user?.username) {
       const localProg = loadUserProgress(session.user.username);
       setProgress(localProg);
-      setDriveConfig(loadDriveConfig(session.user.username));
+      const localDrive = loadDriveConfig(session.user.username);
+      setDriveConfig(localDrive);
 
       // If personal Google Sheets Sync is configured on this device, pull & merge cross-device state
       const sCfg = loadSheetsConfig(session.user.username);
@@ -119,19 +121,38 @@ export default function App() {
           username: session.user.username,
         })
           .then((res) => {
+            let activeDrive = localDrive;
             if (res.found && res.progress) {
               const merged = mergeProgress(localProg, res.progress);
               saveUserProgress(session.user.username, merged);
               setProgress(merged);
               if (merged.driveConfig) {
-                const nextDrive = { ...loadDriveConfig(session.user.username), ...merged.driveConfig };
-                saveDriveConfig(session.user.username, nextDrive);
-                setDriveConfig(nextDrive);
+                activeDrive = { ...localDrive, ...merged.driveConfig };
+                saveDriveConfig(session.user.username, activeDrive);
+                setDriveConfig(activeDrive);
               }
               saveSheetsConfig(session.user.username, {
                 ...sCfg,
                 lastSyncedAt: new Date().toISOString(),
               });
+            }
+            if (activeDrive?.folderUrl && (!activeDrive.files || activeDrive.files.length === 0)) {
+              listDriveReferenceFiles({
+                webAppUrl: sCfg.webAppUrl,
+                syncKey: sCfg.syncKey,
+                folderUrlOrId: activeDrive.folderUrl,
+              })
+                .then((dRes) => {
+                  const populated = {
+                    ...activeDrive,
+                    folders: dRes.folders || [],
+                    files: dRes.files || [],
+                    lastLoadedAt: new Date().toISOString(),
+                  };
+                  saveDriveConfig(session.user.username, populated);
+                  setDriveConfig(populated);
+                })
+                .catch(() => {});
             }
           })
           .catch(() => {
@@ -630,12 +651,22 @@ export default function App() {
             onReplaceDriveConfig={(nextDrive) => {
               saveDriveConfig(user.username, nextDrive);
               setDriveConfig(nextDrive);
+              const compactFiles = (nextDrive.files || [])
+                .filter((f) => !(f.name || '').toLowerCase().endsWith('.zip'))
+                .map((f) => ({ name: f.name, folderPath: f.folderPath, url: f.url }));
+              const compactFolders = (nextDrive.folders || []).map((fl) => ({
+                name: fl.name,
+                path: fl.path,
+                url: fl.url,
+              }));
               updateProgress((prev) => ({
                 ...prev,
                 driveConfig: {
                   folderUrl: nextDrive.folderUrl || '',
                   driveOnlyMode: Boolean(nextDrive.driveOnlyMode),
                   sourceMappings: nextDrive.sourceMappings || {},
+                  folders: compactFolders,
+                  files: compactFiles,
                   lastLoadedAt: nextDrive.lastLoadedAt || null,
                 },
               }));

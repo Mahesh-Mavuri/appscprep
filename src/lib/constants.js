@@ -195,71 +195,242 @@ export function getQuestionUnitIds(question, includeOverlap = true) {
   return Array.from(set);
 }
 
+const SOURCE_DRIVE_RULES = {
+  src_laxmikanth: {
+    folder: '03_Polity_Bare_Acts',
+    preferred: ['constitution_of_india_official.pdf', 'rti_act_2005_official.pdf', 'keps1'],
+  },
+  src_constitution_bare_act: {
+    folder: '03_Polity_Bare_Acts',
+    preferred: ['constitution_of_india_official.pdf', 'rti_act_2005_official.pdf'],
+  },
+  src_spectrum_modern_india: {
+    folder: '01_NCERT_Books',
+    preferred: ['lehs', 'hess', 'modern'],
+  },
+  src_thapar_ncert_ancient: {
+    folder: '01_NCERT_Books',
+    preferred: ['fees1', 'lehs', 'ancient'],
+  },
+  src_telugu_akademi_ap_history: {
+    folder: '02_AP_History_Culture',
+    preferred: ['ap history.pdf', 'history sem i.pdf', 'ii sem history.pdf', 'iii sem history.pdf'],
+  },
+  src_ncert_scert_social_6_12: {
+    folder: '01_NCERT_Books',
+    preferred: ['kegy1', 'kegy2', 'legy2', 'fees1'],
+  },
+  src_ap_socio_economic_survey: {
+    folder: '04_Economy_Surveys',
+    preferred: ['union_economic_survey_full.pdf', 'keec1', 'leec1'],
+  },
+  src_indian_economy_ramesh: {
+    folder: '04_Economy_Surveys',
+    preferred: ['leec1', 'keec1', 'union_economic_survey_full.pdf'],
+  },
+  src_ignou_indian_society_welfare: {
+    folder: '07_ASWO_Welfare_Acts',
+    preferred: ['indian society notes.pdf'],
+  },
+  src_igov_science_isro_ndma: {
+    folder: '09_Science_ISRO_NDMA',
+    preferred: ['ndma_national_disaster_management_plan_2019.pdf'],
+  },
+  src_pib_current_affairs: {
+    folder: '00_APPSC_Notifications_And_PYQs',
+    preferred: ['gsma', 'group_i', 'group_ii'],
+  },
+  src_rs_aggarwal_aptitude: {
+    folder: '10_Mental_Ability_Ethics',
+    preferred: ['rs agarwal book.pdf', 'kemh1'],
+  },
+  src_nptel_eee_aee: {
+    folder: '05_AEE_Electrical',
+    preferred: ['leph1', 'aee_'],
+  },
+  src_ipo_nptel_management_ncert: {
+    folder: '06_IPO_Management',
+    preferred: ['lebs1', 'lebs2', 'lecs1', 'keph1', 'kech1', 'lech1'],
+  },
+  src_eo_ttd_act30_endowments: {
+    folder: '08_EO_Endowments_Act30',
+    preferred: ['act', 'endowments', 'eo_'],
+  },
+  src_ethics_arc_law: {
+    folder: '10_Mental_Ability_Ethics',
+    preferred: ['g1_2023_mains_p3_polity_ethics.pdf', 'arc'],
+  },
+};
+
+function extractChapterCode(text = '') {
+  const m = String(text).match(/\b(?:ch(?:apter)?\.?\s*|unit\s*[-:#]?\s*)(\d{1,2})\b/i);
+  if (!m) return null;
+  const num = Number(m[1]);
+  if (num < 1 || num > 30) return null;
+  return String(num).padStart(2, '0');
+}
+
+function summarizeChapterHint(chapterHint = '') {
+  const s = String(chapterHint || '').trim();
+  if (!s) return '';
+  return s.length > 44 ? `${s.slice(0, 41)}...` : s;
+}
+
 /**
- * Matches a source item against explicit Drive mapping or synced Google Drive reference files.
+ * Finds the best matching subfolder in `driveConfig.folders` for a source or hint.
  */
-export function findDriveFileForSource(src, driveOrFiles = {}) {
+export function findDriveFolderForSource(src, driveConfig = {}) {
+  const folders = Array.isArray(driveConfig?.folders) ? driveConfig.folders : [];
+  if (folders.length === 0) return null;
+  const rule = src?.id ? SOURCE_DRIVE_RULES[src.id] : null;
+  if (rule?.folder) {
+    const exact = folders.find(
+      (fl) =>
+        (fl.name || '').toLowerCase() === rule.folder.toLowerCase() ||
+        (fl.path || '').toLowerCase().startsWith(rule.folder.toLowerCase())
+    );
+    if (exact) return exact;
+  }
+  const hay = `${src?.id || ''} ${src?.title || ''} ${src?.subject || ''}`.toLowerCase();
+  return (
+    folders.find((fl) => {
+      const words = (fl.name || '')
+        .toLowerCase()
+        .split(/[^a-z0-9]+/)
+        .filter((w) => w.length >= 3);
+      return words.some((w) => hay.includes(w));
+    }) || null
+  );
+}
+
+/**
+ * Matches a source item + optional chapter hint against explicit Drive mapping or synced Drive PDFs.
+ * Skips `.zip` archives so exact `.pdf` chapter/bare-act files are selected instead of containers.
+ */
+export function findDriveFileForSource(src, driveOrFiles = {}, chapterHint = '') {
   const driveFiles = Array.isArray(driveOrFiles) ? driveOrFiles : (driveOrFiles?.files || []);
   const explicitMap = !Array.isArray(driveOrFiles) ? (driveOrFiles?.sourceMappings || {}) : {};
+  const combinedHint = `${src?.id || ''} ${src?.title || ''} ${src?.subject || ''} ${src?.localRef || ''} ${chapterHint || ''}`.toLowerCase();
+  const pdfFiles = Array.isArray(driveFiles)
+    ? driveFiles.filter((f) => !(f.name || '').toLowerCase().endsWith('.zip'))
+    : [];
+
+  if (pdfFiles.length > 0) {
+    const rule = src?.id ? SOURCE_DRIVE_RULES[src.id] : null;
+    const chapTwo = extractChapterCode(`${src?.title || ''} ${chapterHint || ''}`);
+
+    // Direct keyword-to-filename shortcuts for unambiguous high-frequency bare acts / books
+    const directNeedles = [];
+    if (/\brti\b|right to information/i.test(combinedHint)) directNeedles.push('rti_act_2005');
+    if (/constitution|art\.?\s*\d+|fundamental|dpsp|president|governor|parliament/i.test(combinedHint)) {
+      directNeedles.push('constitution_of_india');
+    }
+    if (/ndma|disaster|sendai/i.test(combinedHint)) directNeedles.push('ndma_national_disaster');
+    if (/union economic survey/i.test(combinedHint)) directNeedles.push('union_economic_survey');
+    if (/macroeconom/i.test(combinedHint)) directNeedles.push('leec1');
+    if (/indian economic development/i.test(combinedHint)) directNeedles.push('keec1');
+    if (/physical environment|\bkegy1\b/i.test(combinedHint)) directNeedles.push('kegy1');
+    if (/physical geography|\bkegy2\b/i.test(combinedHint)) directNeedles.push('kegy2');
+    if (/people and economy|\blegy2\b/i.test(combinedHint)) directNeedles.push('legy2');
+    if (/political theory|constitution at work|\bkeps1\b/i.test(combinedHint)) directNeedles.push('keps1');
+    if (/agarwal|aptitude|percentage|ratio|syllogism|permutation/i.test(combinedHint)) {
+      directNeedles.push('rs agarwal book', 'kemh1');
+    }
+    if (/endowment|act 30|ttd|hindu/i.test(combinedHint)) {
+      directNeedles.push('endowments', 'act_30', 'eo_2025_p2', 'eo_2021_p2');
+    }
+    if (rule?.preferred) directNeedles.push(...rule.preferred);
+
+    let best = null;
+    let bestScore = 0;
+
+    for (const f of pdfFiles) {
+      const fName = (f.name || '').toLowerCase();
+      const fPath = `${f.folderPath || ''}/${fName}`.toLowerCase();
+      let score = 0;
+
+      if (rule?.folder && fPath.includes(rule.folder.toLowerCase())) score += 4;
+
+      for (let i = 0; i < directNeedles.length; i++) {
+        const nd = directNeedles[i];
+        if (fName.includes(nd) || fPath.includes(nd)) {
+          score += 8 - Math.min(i, 5);
+        }
+      }
+
+      // Match 2-digit NCERT chapter number inside filename (e.g., leec102.pdf for Ch 2)
+      if (chapTwo && new RegExp(`${chapTwo}\\.pdf$`).test(fName)) {
+        score += 10;
+      }
+
+      const cleanTokens = fPath.replace(/\.[a-z0-9]+$/i, '').split(/[^a-z0-9]+/).filter((w) => w.length >= 3);
+      for (const tok of cleanTokens) {
+        if (combinedHint.includes(tok)) score += 1;
+      }
+
+      if (score > bestScore) {
+        bestScore = score;
+        best = f;
+      }
+    }
+    if (best && bestScore >= 4) return best;
+  }
+
   if (src?.id && explicitMap[src.id]) {
     return { name: src.title || src.id, url: explicitMap[src.id], explicit: true };
   }
-  if (!src || !Array.isArray(driveFiles) || driveFiles.length === 0) return null;
-  const hay = [src.title, src.subject, src.localRef, src.id, ...(src.chapters || [])]
-    .filter(Boolean)
-    .join(' ')
-    .toLowerCase();
-  let best = null;
-  let bestScore = 0;
-  for (const f of driveFiles) {
-    const cleanName = `${f.folderPath || ''} ${f.name || ''}`
-      .toLowerCase()
-      .replace(/\.[a-z0-9]+$/i, '');
-    const words = cleanName.split(/[^a-z0-9]+/).filter((w) => w.length >= 3);
-    let score = 0;
-    for (const w of words) {
-      if (hay.includes(w)) score++;
-    }
-    if (score > bestScore) {
-      bestScore = score;
-      best = f;
-    }
-  }
-  return bestScore >= 1 ? best : null;
+  return null;
 }
 
 /**
  * Resolves display URLs for any Source or PYQ Citation, honoring `driveOnlyMode`
- * so post-mapping every reference link points exclusively to the user's Google Drive.
+ * and linking directly to the exact Drive PDF file (or exact matching subfolder) plus chapter text.
  */
-export function resolveReferenceUrls(src, driveConfig = {}, fallbackExternalUrl = '') {
-  const dFile = findDriveFileForSource(src, driveConfig);
-  const driveUrl = dFile?.url || driveConfig?.folderUrl || '';
+export function resolveReferenceUrls(
+  src,
+  driveConfig = {},
+  fallbackExternalUrl = '',
+  chapterHint = ''
+) {
+  const dFile = findDriveFileForSource(src, driveConfig, chapterHint);
+  const dFolder = !dFile ? findDriveFolderForSource(src, driveConfig) : null;
+  const driveUrl = dFile?.url || dFolder?.url || driveConfig?.folderUrl || '';
   const hasDrive = Boolean(driveUrl);
   const driveOnly = Boolean(driveConfig?.driveOnlyMode && hasDrive);
   const extPrimary = src?.url || fallbackExternalUrl || '';
   const extComp = src?.officialComplementUrl || '';
+  const chapNote = summarizeChapterHint(chapterHint);
 
   if (driveOnly) {
+    let label = 'Open My Drive Folder';
+    if (dFile) {
+      label = `Drive PDF: ${dFile.name}${chapNote ? ` · ${chapNote}` : ''}`;
+    } else if (dFolder) {
+      label = `Drive Folder: ${dFolder.name}${chapNote ? ` · ${chapNote}` : ''}`;
+    } else if (chapNote) {
+      label = `My Drive · ${chapNote}`;
+    }
     return {
       driveOnly: true,
       primaryUrl: driveUrl,
-      primaryLabel: dFile ? `My Drive: ${dFile.name}` : 'Open My Drive Folder',
+      primaryLabel: label,
       isDrivePrimary: true,
       complementUrl: '',
       driveFallbackUrl: '',
       matchedDriveFile: dFile,
+      matchedDriveFolder: dFolder,
     };
   }
 
   return {
     driveOnly: false,
     primaryUrl: extPrimary,
-    primaryLabel: 'Official Portal',
+    primaryLabel: chapNote ? `Official Portal · ${chapNote}` : 'Official Portal',
     isDrivePrimary: false,
     complementUrl: extComp,
     driveFallbackUrl: driveUrl,
     matchedDriveFile: dFile,
+    matchedDriveFolder: dFolder,
   };
 }
 

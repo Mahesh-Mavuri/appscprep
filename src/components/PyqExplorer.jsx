@@ -1420,13 +1420,14 @@ export default function PyqExplorer({
 
                     {(() => {
                       const srcObj = sourceById.get(q.sourceId);
+                      const chapText = q.sourceChapter || srcObj?.chapters?.[0] || '';
                       const cardRef = resolveReferenceUrls(
                         srcObj || { id: q.sourceId, title: q.sourceTitle, url: q.sourceUrl },
                         driveConfig,
-                        q.sourceUrl
+                        q.sourceUrl,
+                        chapText
                       );
                       const bookName = q.sourceTitle || srcObj?.title;
-                      const chapText = q.sourceChapter || srcObj?.chapters?.[0] || '';
                       if (!bookName && !cardRef.primaryUrl) return null;
                       return (
                         <div
@@ -1646,7 +1647,8 @@ function QuestionDetailDrawer({
   const resolvedRef = resolveReferenceUrls(
     source || { id: q.sourceId, title: q.sourceTitle, url: q.sourceUrl },
     driveConfig,
-    q.sourceUrl
+    q.sourceUrl,
+    q.sourceChapter || source?.chapters?.[0] || ''
   );
   const resolvedUrl = resolvedRef.primaryUrl;
 

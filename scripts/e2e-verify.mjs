@@ -52,11 +52,10 @@ async function runViewportChecks(browser, viewport, label) {
   await page.fill('input[type="text"]', USER);
   await page.fill('input[type="password"]', 'wrong-passphrase-test');
   await page.click('button[type="submit"]');
-  await page.waitForTimeout(600);
-  const bodyErr = await page.textContent('body');
-  if (!/invalid|incorrect|failed|error/i.test(bodyErr)) {
-    throw new Error(`[${label}] Wrong passphrase did not show error message`);
-  }
+  await page.waitForFunction(
+    () => /invalid|incorrect|failed|error/i.test(document.body.textContent || ''),
+    { timeout: 5000 }
+  );
 
   // 2. Verify right passphrase unlocks encrypted vault into Today & Mistake Revision Hub
   await page.fill('input[type="password"]', PASS);

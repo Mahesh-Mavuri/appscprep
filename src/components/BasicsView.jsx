@@ -348,9 +348,10 @@ export default function BasicsView({
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 2 }}>
                       {chapterLinks.slice(0, 3).map((cl, idx) => {
                         const cRes = resolveReferenceUrls(
-                          { id: cl.driveHint || mod.sourceId, title: cl.label, url: cl.url },
+                          { ...(src || {}), id: src?.id || mod.sourceId, title: cl.label, localRef: cl.driveHint || src?.localRef, url: cl.url },
                           driveConfig,
-                          cl.url
+                          cl.url,
+                          cl.label
                         );
                         if (!cRes.primaryUrl) return null;
                         return (
