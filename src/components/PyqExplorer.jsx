@@ -35,6 +35,7 @@ import {
   YEAR_MAX,
   YEAR_MIN,
   buildSyllabusIndex,
+  formatQuestionAppearanceTooltip,
   getCanonicalPaperLabel,
   getExamShortName,
   getOptionLetter,
@@ -1255,15 +1256,16 @@ export default function PyqExplorer({
               : progress.attempts?.[q.id];
             const showAnswer = !mockState && (!practiceMode || revealedIds.has(q.id));
             const officialAns = (q.finalAnswer || '').trim().toUpperCase();
+            const appearanceTip = formatQuestionAppearanceTooltip(q);
 
             return (
               <article key={q.id} className="card question-card">
                 {/* Metadata Badges */}
                 <div className="q-meta-row">
-                  <span className="badge badge-primary">
+                  <span className="badge badge-primary" title={appearanceTip} style={{ cursor: 'help' }}>
                     {getExamShortName(q.examId)}
                   </span>
-                  <span className="badge">
+                  <span className="badge" title={appearanceTip} style={{ cursor: 'help' }}>
                     {q.year} &middot; {getCanonicalPaperLabel(q)}
                     {q.questionNumber ? ` #${q.questionNumber}` : ''}
                   </span>
@@ -1302,7 +1304,7 @@ export default function PyqExplorer({
                     </span>
                   )}
                   {isCrossOverlap && (
-                    <span className="badge badge-info">
+                    <span className="badge badge-info" title={appearanceTip} style={{ cursor: 'help' }}>
                       <GitBranch size={11} />
                       Overlap for{' '}
                       {(filters.examIds || []).map((id) => getExamShortName(id)).join(', ')}
@@ -1311,12 +1313,9 @@ export default function PyqExplorer({
                   {(Number(q.repeatedCount) >= 2 || (Array.isArray(q.repeatedAppearances) && q.repeatedAppearances.length >= 2)) && (
                     <span
                       className="badge badge-accent"
-                      title={
-                        Array.isArray(q.repeatedAppearances)
-                          ? `Appeared in: ${q.repeatedAppearances.map((a) => a.label).join(', ')}`
-                          : 'Repeated across multiple APPSC exams'
-                      }
+                      title={appearanceTip}
                       style={{
+                        cursor: 'help',
                         background: 'rgba(217, 119, 6, 0.16)',
                         color: '#b45309',
                         borderColor: 'rgba(217, 119, 6, 0.38)',
@@ -1702,8 +1701,10 @@ function QuestionDetailDrawer({
         <div className="drawer-body">
           {/* Paper & Status */}
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-            <span className="badge badge-primary">{q.stage}</span>
-            {q.paper && <span className="badge">{q.paper}</span>}
+            <span className="badge badge-primary" title={formatQuestionAppearanceTooltip(q)} style={{ cursor: 'help' }}>
+              {q.year ? `${getExamShortName(q.examId)} (${q.year}) · ${q.stage}` : q.stage}
+            </span>
+            {q.paper && <span className="badge" title={formatQuestionAppearanceTooltip(q)} style={{ cursor: 'help' }}>{q.paper}</span>}
             {q.notificationNo && (
               <span className="badge">Notif: {q.notificationNo}</span>
             )}
@@ -1718,7 +1719,9 @@ function QuestionDetailDrawer({
             {Number(q.repeatedCount) >= 2 && (
               <span
                 className="badge"
+                title={formatQuestionAppearanceTooltip(q)}
                 style={{
+                  cursor: 'help',
                   background: 'rgba(217, 119, 6, 0.16)',
                   color: '#b45309',
                   borderColor: 'rgba(217, 119, 6, 0.38)',

@@ -511,6 +511,30 @@ export function matchesExam(question, examIdOrList, includeOverlap = false) {
 }
 
 /**
+ * Builds an explicit multi-exam & exact-year hover tooltip for PYQ metadata/repeat pills.
+ */
+export function formatQuestionAppearanceTooltip(q = {}) {
+  const apps = Array.isArray(q.repeatedAppearances) ? q.repeatedAppearances : [];
+  if (apps.length > 0) {
+    const lines = apps.map((a) => {
+      const name = a.shortName || getExamShortName(a.examId) || a.label || '';
+      const yr = a.year || '';
+      const st = a.stage || '';
+      const pap = a.paper || '';
+      const head = a.label || `${name}${yr ? ` (${yr})` : ''}`;
+      const detail = [st, pap].filter(Boolean).join(' · ');
+      return `• ${head}${detail ? ` — ${detail}` : ''}`;
+    });
+    return `Appeared in ${apps.length} exam${apps.length > 1 ? 's' : ''}/year${apps.length > 1 ? 's' : ''}:\n${lines.join('\n')}`;
+  }
+  const primary = `${getExamShortName(q.examId)} (${q.year || 'N/A'})`;
+  const detail = [q.stage, getCanonicalPaperLabel(q), q.questionNumber ? `Q#${q.questionNumber}` : '']
+    .filter(Boolean)
+    .join(' · ');
+  return `Appeared in: ${primary}${detail ? ` — ${detail}` : ''}${q.notificationNo ? ` [Notif ${q.notificationNo}]` : ''}`;
+}
+
+/**
  * Normalizes option letter (e.g. "A) Text" -> "A") for comparison with `finalAnswer`.
  */
 export function getOptionLetter(optionText, index) {

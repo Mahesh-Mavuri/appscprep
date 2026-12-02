@@ -70,18 +70,26 @@ async function runViewportChecks(browser, viewport, label) {
   }
 
   if (!isMobile) {
-    const overlap = await page.evaluate(() => {
+    const navLayout = await page.evaluate(() => {
       const b = document.querySelector('.brand')?.getBoundingClientRect();
-      const n = document.querySelector('.desktop-nav')?.getBoundingClientRect();
-      if (!b || !n) return null;
+      const navEl = document.querySelector('.desktop-nav');
+      const n = navEl?.getBoundingClientRect();
+      const adminBtn = Array.from(navEl?.querySelectorAll('button') || []).find((btn) =>
+        /Admin & Sync/i.test(btn.textContent || '')
+      );
+      const a = adminBtn?.getBoundingClientRect();
+      if (!b || !n || !navEl) return null;
       return {
         brandRight: Math.round(b.right),
         navLeft: Math.round(n.left),
         overlaps: b.right > n.left + 2,
+        hasAdminBtn: Boolean(adminBtn),
+        adminVisible: Boolean(a && a.width > 0 && a.right <= n.right + 2 && a.right <= window.innerWidth),
+        clippedNav: navEl.scrollWidth > navEl.clientWidth + 2,
       };
     });
-    if (!overlap || overlap.overlaps) {
-      throw new Error(`[${label}] Topbar brand overlaps desktop nav: ${JSON.stringify(overlap)}`);
+    if (!navLayout || navLayout.overlaps || !navLayout.hasAdminBtn || !navLayout.adminVisible || navLayout.clippedNav) {
+      throw new Error(`[${label}] Topbar/Admin nav issue: ${JSON.stringify(navLayout)}`);
     }
   }
 
@@ -107,6 +115,10 @@ async function runViewportChecks(browser, viewport, label) {
     const repTxt = await page.textContent('body');
     if (!/Repeated/i.test(repTxt)) {
       throw new Error(`[${label}] Repeated Only filter did not render repeated badges`);
+    }
+    const repTooltip = await page.locator('.q-meta-row .badge[title*="Appeared in"]').first().getAttribute('title');
+    if (!repTooltip || !/Appeared in [\s\S]*20\d{2}/i.test(repTooltip)) {
+      throw new Error(`[${label}] Pill hover tooltip missing exam/year details: ${repTooltip}`);
     }
     await repBtn.click();
     await page.waitForTimeout(200);

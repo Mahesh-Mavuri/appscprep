@@ -17,12 +17,14 @@ import {
   HelpCircle,
   Layers,
   Play,
+  Repeat,
   RotateCcw,
   Save,
   Sparkles,
   Target,
 } from 'lucide-react';
 import {
+  formatQuestionAppearanceTooltip,
   getCanonicalPaperLabel,
   getExamShortName,
   getOptionLetter,
@@ -208,6 +210,7 @@ export default function TodayRevisionView({
     const official = (q.finalAnswer || '').trim().toUpperCase();
     const srsEntry = srsMap[q.id];
     const hideOptsNow = activeRecallHideOpts && !isRevealed;
+    const appearanceTip = formatQuestionAppearanceTooltip(q);
     return (
       <div
         key={q.id}
@@ -223,11 +226,29 @@ export default function TodayRevisionView({
       >
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: 6 }}>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-            <span className="badge badge-primary">{getExamShortName(q.examId)}</span>
-            <span className="badge">
+            <span className="badge badge-primary" title={appearanceTip} style={{ cursor: 'help' }}>
+              {getExamShortName(q.examId)}
+            </span>
+            <span className="badge" title={appearanceTip} style={{ cursor: 'help' }}>
               {q.year} &middot; {getCanonicalPaperLabel(q)}
             </span>
             {q.subject && <span className="badge badge-info">{q.subject}</span>}
+            {(Number(q.repeatedCount) >= 2 || (Array.isArray(q.repeatedAppearances) && q.repeatedAppearances.length >= 2)) && (
+              <span
+                className="badge"
+                title={appearanceTip}
+                style={{
+                  cursor: 'help',
+                  background: 'rgba(217, 119, 6, 0.16)',
+                  color: '#b45309',
+                  borderColor: 'rgba(217, 119, 6, 0.38)',
+                  fontWeight: 700,
+                }}
+              >
+                <Repeat size={11} />
+                Repeated &times;{q.repeatedCount || q.repeatedAppearances?.length}
+              </span>
+            )}
             {att?.isCorrect === false && (
               <span className="badge badge-warning">Your Attempt: {att.selected} (Wrong)</span>
             )}
