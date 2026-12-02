@@ -9,12 +9,12 @@ import {
   Search,
   Sparkles,
 } from 'lucide-react';
-import { EXAMS, findDriveFileForSource, getExamShortName } from '../lib/constants';
+import { EXAMS, getExamShortName, resolveReferenceUrls } from '../lib/constants';
 
 export default function SourcesView({
   sources,
   questions,
-  driveConfig = { folderUrl: '', files: [] },
+  driveConfig = { folderUrl: '', driveOnlyMode: false, sourceMappings: {}, files: [] },
   focusSourceId,
   onClearFocus,
   onSelectSourceForPyqs,
@@ -342,50 +342,62 @@ export default function SourcesView({
                 }}
               >
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-                  {src.url && (
-                    <a
-                      href={src.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn btn-sm"
-                      style={{ textDecoration: 'none' }}
-                    >
-                      Official Portal
-                      <ExternalLink size={13} />
-                    </a>
-                  )}
-                  {src.officialComplementUrl && (
-                    <a
-                      href={src.officialComplementUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn btn-sm"
-                      style={{ textDecoration: 'none' }}
-                    >
-                      Complement
-                      <ExternalLink size={13} />
-                    </a>
-                  )}
                   {(() => {
-                    const dFile = findDriveFileForSource(src, driveConfig?.files);
-                    const fallbackUrl = dFile?.url || driveConfig?.folderUrl;
-                    if (!fallbackUrl) return null;
+                    const resolved = resolveReferenceUrls(src, driveConfig);
                     return (
-                      <a
-                        href={fallbackUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn btn-sm"
-                        title={dFile ? `Open Google Drive PDF: ${dFile.name}` : 'Open your Google Drive Reference Folder'}
-                        style={{
-                          textDecoration: 'none',
-                          borderColor: 'var(--success)',
-                          color: 'var(--success)',
-                        }}
-                      >
-                        <FolderOpen size={13} />
-                        {dFile ? 'Drive PDF' : 'Drive Backup'}
-                      </a>
+                      <>
+                        {resolved.primaryUrl && (
+                          <a
+                            href={resolved.primaryUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn btn-sm"
+                            style={{
+                              textDecoration: 'none',
+                              ...(resolved.isDrivePrimary
+                                ? { borderColor: 'var(--success)', color: 'var(--success)' }
+                                : {}),
+                            }}
+                          >
+                            {resolved.isDrivePrimary ? <FolderOpen size={13} /> : null}
+                            {resolved.primaryLabel}
+                            <ExternalLink size={13} />
+                          </a>
+                        )}
+                        {resolved.complementUrl && (
+                          <a
+                            href={resolved.complementUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn btn-sm"
+                            style={{ textDecoration: 'none' }}
+                          >
+                            Complement
+                            <ExternalLink size={13} />
+                          </a>
+                        )}
+                        {resolved.driveFallbackUrl && (
+                          <a
+                            href={resolved.driveFallbackUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn btn-sm"
+                            title={
+                              resolved.matchedDriveFile
+                                ? `Open Google Drive PDF: ${resolved.matchedDriveFile.name}`
+                                : 'Open your Google Drive Reference Folder'
+                            }
+                            style={{
+                              textDecoration: 'none',
+                              borderColor: 'var(--success)',
+                              color: 'var(--success)',
+                            }}
+                          >
+                            <FolderOpen size={13} />
+                            {resolved.matchedDriveFile ? 'Drive PDF' : 'Drive Backup'}
+                          </a>
+                        )}
+                      </>
                     );
                   })()}
                 </div>

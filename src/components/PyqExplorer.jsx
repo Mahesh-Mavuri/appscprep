@@ -32,6 +32,7 @@ import {
   getOptionLetter,
   matchesExam,
   matchesUnit,
+  resolveReferenceUrls,
 } from '../lib/constants';
 
 const DEFAULT_FILTERS = {
@@ -58,6 +59,7 @@ export default function PyqExplorer({
   syllabus,
   sources,
   progress,
+  driveConfig = {},
   userRole,
   preset,
   onClearPreset,
@@ -933,6 +935,7 @@ export default function PyqExplorer({
           question={selectedQuestion}
           unit={unitById.get(selectedQuestion.syllabusUnitId)}
           source={sourceById.get(selectedQuestion.sourceId)}
+          driveConfig={driveConfig}
           clauseHighlight={filters.clauseSearch}
           userRole={userRole}
           onClose={() => setSelectedQuestionId(null)}
@@ -962,6 +965,7 @@ function QuestionDetailDrawer({
   question: q,
   unit,
   source,
+  driveConfig = {},
   userRole,
   onClose,
   onJumpToSyllabusUnit,
@@ -971,7 +975,12 @@ function QuestionDetailDrawer({
 }) {
   const keyMeta =
     KEY_STATUS_META[q.keyStatus] || KEY_STATUS_META.verified_final_key;
-  const resolvedUrl = q.sourceUrl || source?.url;
+  const resolvedRef = resolveReferenceUrls(
+    source || { id: q.sourceId, title: q.sourceTitle, url: q.sourceUrl },
+    driveConfig,
+    q.sourceUrl
+  );
+  const resolvedUrl = resolvedRef.primaryUrl;
 
   return (
     <div
@@ -1193,7 +1202,7 @@ function QuestionDetailDrawer({
               </div>
             )}
             {resolvedUrl && (
-              <div style={{ marginTop: 8 }}>
+              <div style={{ marginTop: 8, display: 'flex', flexWrap: 'wrap', gap: 8 }}>
                 <a
                   href={resolvedUrl}
                   target="_blank"
@@ -1201,9 +1210,27 @@ function QuestionDetailDrawer({
                   className="btn btn-sm btn-primary"
                   style={{ textDecoration: 'none' }}
                 >
-                  Open Official Portal / Reference
+                  {resolvedRef.isDrivePrimary
+                    ? resolvedRef.primaryLabel
+                    : 'Open Official Portal / Reference'}
                   <ExternalLink size={13} />
                 </a>
+                {resolvedRef.driveFallbackUrl && (
+                  <a
+                    href={resolvedRef.driveFallbackUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-sm"
+                    style={{
+                      textDecoration: 'none',
+                      borderColor: 'var(--success)',
+                      color: 'var(--success)',
+                    }}
+                  >
+                    {resolvedRef.matchedDriveFile ? 'Drive PDF' : 'Drive Backup'}
+                    <ExternalLink size={13} />
+                  </a>
+                )}
               </div>
             )}
             {q.pdfOrigin && (

@@ -21,6 +21,7 @@ import {
   getQuestionUnitIds,
   getUnitId,
   matchSourcesForUnit,
+  resolveReferenceUrls,
 } from '../lib/constants';
 
 export default function SyllabusView({
@@ -28,6 +29,7 @@ export default function SyllabusView({
   questions,
   sources = [],
   progress = { completedUnits: [], revised: [] },
+  driveConfig = {},
   onToggleUnitCompleted,
   focusTarget,
   onClearFocus,
@@ -311,6 +313,7 @@ export default function SyllabusView({
                 isCompleted={completedSet.has(uid)}
                 onToggleCompleted={() => onToggleUnitCompleted?.(uid)}
                 matchingSources={findSourcesForUnit(unit, 'common_gsma')}
+                driveConfig={driveConfig}
                 highlighted={highlightedUnitId === uid}
                 onSelect={() => onSelectUnitForPyqs('all', uid)}
                 onJumpToSource={onJumpToSource}
@@ -434,6 +437,7 @@ export default function SyllabusView({
                           isCompleted={completedSet.has(uid)}
                           onToggleCompleted={() => onToggleUnitCompleted?.(uid)}
                           matchingSources={findSourcesForUnit(unit, activeExam.id)}
+                          driveConfig={driveConfig}
                           highlighted={highlightedUnitId === uid}
                           onSelect={() => onSelectUnitForPyqs(activeExam.id, uid)}
                           onJumpToSource={onJumpToSource}
@@ -457,6 +461,7 @@ function SyllabusUnitCard({
   isCompleted,
   onToggleCompleted,
   matchingSources,
+  driveConfig = {},
   highlighted,
   onSelect,
   onJumpToSource,
@@ -560,41 +565,44 @@ function SyllabusUnitCard({
           }}
         >
           <span className="xs muted" style={{ fontWeight: 600 }}>Sources:</span>
-          {matchingSources.slice(0, 3).map((src) => (
-            <React.Fragment key={src.id}>
-              <button
-                type="button"
-                className="badge badge-info"
-                style={{ cursor: 'pointer' }}
-                onClick={() => onJumpToSource?.(src.id)}
-              >
-                <BookOpen size={11} />
-                {src.title}
-              </button>
-              {src.url && (
-                <a
-                  href={src.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="xs"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 2 }}
+          {matchingSources.slice(0, 3).map((src) => {
+            const resolved = resolveReferenceUrls(src, driveConfig);
+            return (
+              <React.Fragment key={src.id}>
+                <button
+                  type="button"
+                  className="badge badge-info"
+                  style={{ cursor: 'pointer' }}
+                  onClick={() => onJumpToSource?.(src.id)}
                 >
-                  Portal <ExternalLink size={10} />
-                </a>
-              )}
-              {src.freeLearningResources?.[0]?.url && (
-                <a
-                  href={src.freeLearningResources[0].url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="xs"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 2, color: 'var(--accent)' }}
-                >
-                  <PlayCircle size={11} /> Video
-                </a>
-              )}
-            </React.Fragment>
-          ))}
+                  <BookOpen size={11} />
+                  {src.title}
+                </button>
+                {resolved.primaryUrl && (
+                  <a
+                    href={resolved.primaryUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="xs"
+                    style={{ display: 'inline-flex', alignItems: 'center', gap: 2 }}
+                  >
+                    {resolved.isDrivePrimary ? 'My Drive' : 'Portal'} <ExternalLink size={10} />
+                  </a>
+                )}
+                {!resolved.isDrivePrimary && src.freeLearningResources?.[0]?.url && (
+                  <a
+                    href={src.freeLearningResources[0].url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="xs"
+                    style={{ display: 'inline-flex', alignItems: 'center', gap: 2, color: 'var(--accent)' }}
+                  >
+                    <PlayCircle size={11} /> Video
+                  </a>
+                )}
+              </React.Fragment>
+            );
+          })}
         </div>
       )}
 

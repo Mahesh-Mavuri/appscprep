@@ -163,19 +163,26 @@ export function getQuestionUnitIds(question, includeOverlap = true) {
 }
 
 /**
- * Matches a source item against synced Google Drive reference files by title/subject/localRef.
+ * Matches a source item against explicit Drive mapping or synced Google Drive reference files.
  */
-export function findDriveFileForSource(src, driveFiles = []) {
+export function findDriveFileForSource(src, driveOrFiles = {}) {
+  const driveFiles = Array.isArray(driveOrFiles) ? driveOrFiles : (driveOrFiles?.files || []);
+  const explicitMap = !Array.isArray(driveOrFiles) ? (driveOrFiles?.sourceMappings || {}) : {};
+  if (src?.id && explicitMap[src.id]) {
+    return { name: src.title || src.id, url: explicitMap[src.id], explicit: true };
+  }
   if (!src || !Array.isArray(driveFiles) || driveFiles.length === 0) return null;
-  const hay = [src.title, src.subject, src.localRef, src.id].filter(Boolean).join(' ').toLowerCase();
+  const hay = [src.title, src.subject, src.localRef, src.id, ...(src.chapters || [])]
+    .filter(Boolean)
+    .join(' ')
+    .toLowerCase();
   let best = null;
   let bestScore = 0;
   for (const f of driveFiles) {
-    const words = String(f.name || '')
+    const cleanName = `${f.folderPath || ''} ${f.name || ''}`
       .toLowerCase()
-      .replace(/\.[a-z0-9]+$/i, '')
-      .split(/[^a-z0-9]+/)
-      .filter((w) => w.length >= 3);
+      .replace(/\.[a-z0-9]+$/i, '');
+    const words = cleanName.split(/[^a-z0-9]+/).filter((w) => w.length >= 3);
     let score = 0;
     for (const w of words) {
       if (hay.includes(w)) score++;
@@ -186,6 +193,41 @@ export function findDriveFileForSource(src, driveFiles = []) {
     }
   }
   return bestScore >= 1 ? best : null;
+}
+
+/**
+ * Resolves display URLs for any Source or PYQ Citation, honoring `driveOnlyMode`
+ * so post-mapping every reference link points exclusively to the user's Google Drive.
+ */
+export function resolveReferenceUrls(src, driveConfig = {}, fallbackExternalUrl = '') {
+  const dFile = findDriveFileForSource(src, driveConfig);
+  const driveUrl = dFile?.url || driveConfig?.folderUrl || '';
+  const hasDrive = Boolean(driveUrl);
+  const driveOnly = Boolean(driveConfig?.driveOnlyMode && hasDrive);
+  const extPrimary = src?.url || fallbackExternalUrl || '';
+  const extComp = src?.officialComplementUrl || '';
+
+  if (driveOnly) {
+    return {
+      driveOnly: true,
+      primaryUrl: driveUrl,
+      primaryLabel: dFile ? `My Drive: ${dFile.name}` : 'Open My Drive Folder',
+      isDrivePrimary: true,
+      complementUrl: '',
+      driveFallbackUrl: '',
+      matchedDriveFile: dFile,
+    };
+  }
+
+  return {
+    driveOnly: false,
+    primaryUrl: extPrimary,
+    primaryLabel: 'Official Portal',
+    isDrivePrimary: false,
+    complementUrl: extComp,
+    driveFallbackUrl: driveUrl,
+    matchedDriveFile: dFile,
+  };
 }
 
 /**

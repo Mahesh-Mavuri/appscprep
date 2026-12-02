@@ -60,22 +60,20 @@ function handleRequest_(params, body) {
       return outputResponse_({ ok: false, error: 'Missing Google Drive folderId (or DRIVE_FOLDER_ID Script Property).' }, callback);
     }
     try {
-      var folder = DriveApp.getFolderById(folderId);
-      var it = folder.getFiles();
+      var rootFolder = DriveApp.getFolderById(folderId);
       var files = [];
-      while (it.hasNext()) {
-        var f = it.next();
-        files.push({
-          id: f.getId(),
-          name: f.getName(),
-          url: f.getUrl(),
-          mimeType: f.getMimeType(),
-          sizeKb: Math.round(f.getSize() / 1024),
-          updatedAt: f.getLastUpdated().toISOString(),
-        });
-      }
-      files.sort(function (a, b) { return a.name.localeCompare(b.name); });
-      return outputResponse_({ ok: true, folderName: folder.getName(), files: files }, callback);
+      var folders = [];
+      collectDriveTree_(rootFolder, '', 0, files, folders);
+      files.sort(function (a, b) {
+        return (a.folderPath + '/' + a.name).localeCompare(b.folderPath + '/' + b.name);
+      });
+      return outputResponse_({
+        ok: true,
+        folderName: rootFolder.getName(),
+        folderUrl: rootFolder.getUrl(),
+        folders: folders,
+        files: files,
+      }, callback);
     } catch (err) {
       return outputResponse_({ ok: false, error: 'Drive folder read failed: ' + err.message }, callback);
     }
@@ -153,6 +151,30 @@ function handleRequest_(params, body) {
   }
 
   return outputResponse_({ ok: false, error: 'Unsupported action: ' + action }, callback);
+}
+
+function collectDriveTree_(folder, prefix, depth, files, folders) {
+  if (depth > 3 || files.length >= 350) return;
+  var fit = folder.getFiles();
+  while (fit.hasNext() && files.length < 350) {
+    var f = fit.next();
+    files.push({
+      id: f.getId(),
+      name: f.getName(),
+      folderPath: prefix || '/',
+      url: f.getUrl(),
+      mimeType: f.getMimeType(),
+      sizeKb: Math.round(f.getSize() / 1024),
+      updatedAt: f.getLastUpdated().toISOString(),
+    });
+  }
+  var sit = folder.getFolders();
+  while (sit.hasNext() && files.length < 350) {
+    var sub = sit.next();
+    var nextPrefix = prefix ? (prefix + '/' + sub.getName()) : sub.getName();
+    folders.push({ id: sub.getId(), name: sub.getName(), path: nextPrefix, url: sub.getUrl() });
+    collectDriveTree_(sub, nextPrefix, depth + 1, files, folders);
+  }
 }
 
 function ensureSheet_(ss, name, headers) {

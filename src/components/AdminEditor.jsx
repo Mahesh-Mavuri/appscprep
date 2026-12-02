@@ -114,9 +114,18 @@ export default function AdminEditor({
 
   // Google Drive Reference Backup Folder state
   const [driveUrlInput, setDriveUrlInput] = useState(driveConfig?.folderUrl || '');
+  const [driveOnlyMode, setDriveOnlyMode] = useState(Boolean(driveConfig?.driveOnlyMode));
+  const [sourceMappings, setSourceMappings] = useState(driveConfig?.sourceMappings || {});
+  const [showDriveMapping, setShowDriveMapping] = useState(false);
   const [driveBusy, setDriveBusy] = useState(false);
   const [driveMsg, setDriveMsg] = useState('');
   const [driveErr, setDriveErr] = useState('');
+
+  useEffect(() => {
+    setDriveUrlInput(driveConfig?.folderUrl || '');
+    setDriveOnlyMode(Boolean(driveConfig?.driveOnlyMode));
+    setSourceMappings(driveConfig?.sourceMappings || {});
+  }, [driveConfig]);
 
   // Multi-user Vault Secret Builder state (browser memory only, never committed)
   const [vaultUsersDraft, setVaultUsersDraft] = useState([
@@ -129,17 +138,21 @@ export default function AdminEditor({
     setDriveErr('');
     setDriveMsg('');
     const nextCfg = {
-      ...(driveConfig || { files: [] }),
+      ...(driveConfig || { files: [], folders: [] }),
       folderUrl: driveUrlInput.trim(),
+      driveOnlyMode,
+      sourceMappings,
     };
     onReplaceDriveConfig?.(nextCfg);
 
     if (!scanFiles) {
-      setDriveMsg('Saved Google Drive folder fallback URL for Sources & References!');
+      setDriveMsg(
+        `Saved Google Drive settings${driveOnlyMode ? ' (Drive-Only Mode ON — all references now point exclusively to your Google Drive)' : ''}!`
+      );
       return;
     }
     if (!sheetsCfg.webAppUrl?.trim() || !sheetsCfg.syncKey?.trim()) {
-      setDriveErr('Save your Apps Script Web App URL & SYNC_KEY above first to index individual Drive PDFs automatically.');
+      setDriveErr('Save your Apps Script Web App URL & SYNC_KEY above first to scan your Google Drive subfolders automatically.');
       return;
     }
     setDriveBusy(true);
@@ -150,13 +163,17 @@ export default function AdminEditor({
         folderUrlOrId: driveUrlInput.trim(),
       });
       const updated = {
-        folderUrl: driveUrlInput.trim(),
+        folderUrl: driveUrlInput.trim() || res.folderUrl || '',
+        driveOnlyMode,
+        sourceMappings,
+        folders: res.folders || [],
         files: res.files || [],
         lastLoadedAt: new Date().toISOString(),
       };
       onReplaceDriveConfig?.(updated);
+      setShowDriveMapping(true);
       setDriveMsg(
-        `Indexed ${updated.files.length} file(s) from Drive folder "${res.folderName || 'References'}"! Matching PDFs now appear directly in Sources & References.`
+        `Scanned ${updated.files.length} PDF/file(s) across ${(updated.folders || []).length + 1} folder(s) inside "${res.folderName || 'References'}"! Map or verify any file below.`
       );
     } catch (err) {
       setDriveErr(err.message || 'Could not index Google Drive folder.');
@@ -1225,6 +1242,17 @@ export default function AdminEditor({
               />
             </div>
 
+            <label className="checkbox-row" style={{ marginBottom: 10 }}>
+              <input
+                type="checkbox"
+                checked={driveOnlyMode}
+                onChange={(e) => setDriveOnlyMode(e.target.checked)}
+              />
+              <span>
+                <strong>Drive-Only Mode:</strong> Once mapped, point every link across Sources, References, Syllabus &amp; PYQ Drawer exclusively to my Google Drive PDFs/Folder
+              </span>
+            </label>
+
             {driveErr && (
               <div className="alert alert-danger" style={{ marginBottom: 10 }}>
                 <AlertCircle size={15} />
@@ -1245,7 +1273,7 @@ export default function AdminEditor({
                 onClick={() => handleSaveDriveFolder(false)}
               >
                 <Save size={14} />
-                Save Folder Backup URL
+                Save Drive Settings &amp; Mapping
               </button>
               <button
                 type="button"
@@ -1254,9 +1282,83 @@ export default function AdminEditor({
                 disabled={driveBusy}
               >
                 <RefreshCw size={14} className={driveBusy ? 'spin' : ''} />
-                Scan Drive PDFs via Apps Script ({driveConfig?.files?.length || 0} indexed)
+                Scan Drive Subfolders via Apps Script ({driveConfig?.files?.length || 0} PDFs)
+              </button>
+              <button
+                type="button"
+                className="btn"
+                onClick={() => setShowDriveMapping((s) => !s)}
+              >
+                {showDriveMapping ? 'Hide Per-Source Mapping' : `Customize Source -> Drive Links (${sources.length})`}
               </button>
             </div>
+
+            {showDriveMapping && (
+              <div
+                style={{
+                  marginTop: 14,
+                  paddingTop: 12,
+                  borderTop: '1px solid var(--border)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 8,
+                }}
+              >
+                <div className="xs muted">
+                  Pick a scanned PDF from your Google Drive folder or paste a direct Google Drive file/folder link for each source:
+                </div>
+                {sources.map((src) => (
+                  <div
+                    key={src.id}
+                    style={{
+                      display: 'grid',
+                      gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+                      gap: 8,
+                      alignItems: 'center',
+                      padding: '6px 8px',
+                      borderRadius: 8,
+                      background: 'var(--bg-subtle)',
+                    }}
+                  >
+                    <div className="xs" style={{ fontWeight: 600 }}>
+                      {src.title}
+                      <div className="muted" style={{ fontWeight: 400 }}>{src.subject}</div>
+                    </div>
+                    {Array.isArray(driveConfig?.files) && driveConfig.files.length > 0 && (
+                      <select
+                        className="select"
+                        value={sourceMappings[src.id] || ''}
+                        onChange={(e) =>
+                          setSourceMappings((prev) => ({
+                            ...prev,
+                            [src.id]: e.target.value,
+                          }))
+                        }
+                      >
+                        <option value="">-- Auto-match by filename / Drive Folder --</option>
+                        {driveConfig.files.map((df) => (
+                          <option key={df.id} value={df.url}>
+                            {df.folderPath && df.folderPath !== '/' ? `${df.folderPath}/` : ''}{df.name}
+                          </option>
+                        ))}
+                      </select>
+                    )}
+                    <input
+                      type="url"
+                      className="input mono"
+                      placeholder="https://drive.google.com/file/d/... or folder URL"
+                      value={sourceMappings[src.id] || ''}
+                      onChange={(e) =>
+                        setSourceMappings((prev) => ({
+                          ...prev,
+                          [src.id]: e.target.value,
+                        }))
+                      }
+                    />
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
 
           {/* Multi-User Vault Setup Helper */}

@@ -16,11 +16,11 @@ import {
   Sparkles,
 } from 'lucide-react';
 import {
-  findDriveFileForSource,
   getPaperUnits,
   getQuestionUnitIds,
   getUnitId,
   matchSourcesForUnit,
+  resolveReferenceUrls,
 } from '../lib/constants';
 
 /**
@@ -841,11 +841,17 @@ export default function ReferencesView({
                                 gap: 6,
                               }}
                             >
-                              {topic.citations.map((cit, idx) =>
-                                cit.sourceUrl ? (
+                              {topic.citations.map((cit, idx) => {
+                                const matchedSrc = sources.find((s) => s.id === cit.sourceId);
+                                const citRes = resolveReferenceUrls(
+                                  matchedSrc || { id: cit.sourceId, title: cit.sourceTitle, url: cit.sourceUrl },
+                                  driveConfig,
+                                  cit.sourceUrl
+                                );
+                                return citRes.primaryUrl ? (
                                   <a
                                     key={idx}
-                                    href={cit.sourceUrl}
+                                    href={citRes.primaryUrl}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="btn btn-sm"
@@ -853,6 +859,9 @@ export default function ReferencesView({
                                       textDecoration: 'none',
                                       fontSize: '0.76rem',
                                       padding: '4px 9px',
+                                      ...(citRes.isDrivePrimary
+                                        ? { borderColor: 'var(--success)', color: 'var(--success)' }
+                                        : {}),
                                     }}
                                   >
                                     <BookOpen size={12} />
@@ -860,7 +869,7 @@ export default function ReferencesView({
                                     {cit.sourceChapter
                                       ? ` — ${cit.sourceChapter}`
                                       : ''}{' '}
-                                    ({cit.count})
+                                    ({cit.count}){citRes.isDrivePrimary ? ' · My Drive' : ''}
                                     <ExternalLink size={11} />
                                   </a>
                                 ) : (
@@ -871,8 +880,8 @@ export default function ReferencesView({
                                       : ''}{' '}
                                     ({cit.count})
                                   </span>
-                                )
-                              )}
+                                );
+                              })}
                             </div>
                           </div>
                         )}
@@ -926,60 +935,70 @@ export default function ReferencesView({
                                       gap: 6,
                                     }}
                                   >
-                                    {src.url && (
-                                      <a
-                                        href={src.url}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="btn btn-sm"
-                                        style={{
-                                          textDecoration: 'none',
-                                          fontSize: '0.73rem',
-                                          padding: '3px 8px',
-                                        }}
-                                      >
-                                        Official Portal
-                                        <ExternalLink size={11} />
-                                      </a>
-                                    )}
-                                    {src.officialComplementUrl && (
-                                      <a
-                                        href={src.officialComplementUrl}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="btn btn-sm"
-                                        style={{
-                                          textDecoration: 'none',
-                                          fontSize: '0.73rem',
-                                          padding: '3px 8px',
-                                        }}
-                                      >
-                                        Complement
-                                        <ExternalLink size={11} />
-                                      </a>
-                                    )}
                                     {(() => {
-                                      const dFile = findDriveFileForSource(src, driveConfig?.files);
-                                      const fallbackUrl = dFile?.url || driveConfig?.folderUrl;
-                                      if (!fallbackUrl) return null;
+                                      const resolved = resolveReferenceUrls(src, driveConfig);
                                       return (
-                                        <a
-                                          href={fallbackUrl}
-                                          target="_blank"
-                                          rel="noopener noreferrer"
-                                          className="btn btn-sm"
-                                          title={dFile ? `Open Google Drive PDF: ${dFile.name}` : 'Open your Google Drive Reference Folder'}
-                                          style={{
-                                            textDecoration: 'none',
-                                            fontSize: '0.73rem',
-                                            padding: '3px 8px',
-                                            borderColor: 'var(--success)',
-                                            color: 'var(--success)',
-                                          }}
-                                        >
-                                          <FolderOpen size={11} />
-                                          {dFile ? 'Drive PDF' : 'Drive Backup'}
-                                        </a>
+                                        <>
+                                          {resolved.primaryUrl && (
+                                            <a
+                                              href={resolved.primaryUrl}
+                                              target="_blank"
+                                              rel="noopener noreferrer"
+                                              className="btn btn-sm"
+                                              style={{
+                                                textDecoration: 'none',
+                                                fontSize: '0.73rem',
+                                                padding: '3px 8px',
+                                                ...(resolved.isDrivePrimary
+                                                  ? { borderColor: 'var(--success)', color: 'var(--success)' }
+                                                  : {}),
+                                              }}
+                                            >
+                                              {resolved.isDrivePrimary ? <FolderOpen size={11} /> : null}
+                                              {resolved.primaryLabel}
+                                              <ExternalLink size={11} />
+                                            </a>
+                                          )}
+                                          {resolved.complementUrl && (
+                                            <a
+                                              href={resolved.complementUrl}
+                                              target="_blank"
+                                              rel="noopener noreferrer"
+                                              className="btn btn-sm"
+                                              style={{
+                                                textDecoration: 'none',
+                                                fontSize: '0.73rem',
+                                                padding: '3px 8px',
+                                              }}
+                                            >
+                                              Complement
+                                              <ExternalLink size={11} />
+                                            </a>
+                                          )}
+                                          {resolved.driveFallbackUrl && (
+                                            <a
+                                              href={resolved.driveFallbackUrl}
+                                              target="_blank"
+                                              rel="noopener noreferrer"
+                                              className="btn btn-sm"
+                                              title={
+                                                resolved.matchedDriveFile
+                                                  ? `Open Google Drive PDF: ${resolved.matchedDriveFile.name}`
+                                                  : 'Open your Google Drive Reference Folder'
+                                              }
+                                              style={{
+                                                textDecoration: 'none',
+                                                fontSize: '0.73rem',
+                                                padding: '3px 8px',
+                                                borderColor: 'var(--success)',
+                                                color: 'var(--success)',
+                                              }}
+                                            >
+                                              <FolderOpen size={11} />
+                                              {resolved.matchedDriveFile ? 'Drive PDF' : 'Drive Backup'}
+                                            </a>
+                                          )}
+                                        </>
                                       );
                                     })()}
                                   </div>

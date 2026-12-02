@@ -132,8 +132,8 @@ async function runViewportChecks(browser, viewport, label) {
   await page.locator('button:visible:has-text("GitHub Repo Sync")').first().click();
   await page.waitForTimeout(400);
   const adminTxt = await page.textContent('body');
-  if (!/GitHub/i.test(adminTxt) || !/Google Sheets/i.test(adminTxt) || !/Google Drive Reference Folder/i.test(adminTxt) || !/VAULT_USERS_JSON/i.test(adminTxt)) {
-    throw new Error(`[${label}] Admin GitHub, Google Sheets, Google Drive, or Multi-User Vault panel not visible`);
+  if (!/GitHub/i.test(adminTxt) || !/Google Sheets/i.test(adminTxt) || !/Google Drive Reference Folder/i.test(adminTxt) || !/Drive-Only Mode/i.test(adminTxt) || !/VAULT_USERS_JSON/i.test(adminTxt)) {
+    throw new Error(`[${label}] Admin GitHub, Google Sheets, Google Drive-Only, or Multi-User Vault panel not visible`);
   }
 
   if (pageErrors.length > 0) {

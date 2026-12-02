@@ -99,6 +99,11 @@ export default function App() {
               const merged = mergeProgress(localProg, res.progress);
               saveUserProgress(session.user.username, merged);
               setProgress(merged);
+              if (merged.driveConfig) {
+                const nextDrive = { ...loadDriveConfig(session.user.username), ...merged.driveConfig };
+                saveDriveConfig(session.user.username, nextDrive);
+                setDriveConfig(nextDrive);
+              }
               saveSheetsConfig(session.user.username, {
                 ...sCfg,
                 lastSyncedAt: new Date().toISOString(),
@@ -366,6 +371,7 @@ export default function App() {
             syllabus={syllabus}
             sources={sources}
             progress={progress}
+            driveConfig={driveConfig}
             userRole={user.role}
             preset={explorerPreset}
             onClearPreset={() => setExplorerPreset(null)}
@@ -448,6 +454,7 @@ export default function App() {
             questions={questions}
             sources={sources}
             progress={progress}
+            driveConfig={driveConfig}
             onToggleUnitCompleted={handleToggleUnitCompleted}
             focusTarget={syllabusFocus}
             onClearFocus={() => setSyllabusFocus(null)}
@@ -522,6 +529,15 @@ export default function App() {
             onReplaceDriveConfig={(nextDrive) => {
               saveDriveConfig(user.username, nextDrive);
               setDriveConfig(nextDrive);
+              updateProgress((prev) => ({
+                ...prev,
+                driveConfig: {
+                  folderUrl: nextDrive.folderUrl || '',
+                  driveOnlyMode: Boolean(nextDrive.driveOnlyMode),
+                  sourceMappings: nextDrive.sourceMappings || {},
+                  lastLoadedAt: nextDrive.lastLoadedAt || null,
+                },
+              }));
             }}
             onReplaceProgress={(merged) => {
               saveUserProgress(user.username, merged);

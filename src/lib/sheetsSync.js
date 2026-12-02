@@ -31,7 +31,14 @@ export function saveSheetsConfig(username, cfg) {
 }
 
 export function loadDriveConfig(username) {
-  const empty = { folderUrl: '', files: [], lastLoadedAt: null };
+  const empty = {
+    folderUrl: '',
+    driveOnlyMode: false,
+    sourceMappings: {},
+    folders: [],
+    files: [],
+    lastLoadedAt: null,
+  };
   if (!username) return empty;
   try {
     const raw = localStorage.getItem(`${DRIVE_CFG_KEY_PREFIX}${username.trim().toLowerCase()}`);
@@ -159,7 +166,19 @@ export function mergeProgress(local = {}, remote = {}) {
     }
   }
 
-  return { bookmarks, revised, completedUnits, attempts };
+  const result = { bookmarks, revised, completedUnits, attempts };
+  const mergedDrive = remote.driveConfig || local.driveConfig;
+  if (mergedDrive) {
+    result.driveConfig = {
+      ...(local.driveConfig || {}),
+      ...(remote.driveConfig || {}),
+      sourceMappings: {
+        ...(local.driveConfig?.sourceMappings || {}),
+        ...(remote.driveConfig?.sourceMappings || {}),
+      },
+    };
+  }
+  return result;
 }
 
 export async function pullProgressFromSheets({ webAppUrl, syncKey, username }) {
