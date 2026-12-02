@@ -91,6 +91,32 @@ async function runViewportChecks(browser, viewport, label) {
   await page.locator('button:visible:has-text("All Stages")').first().click();
   await page.waitForTimeout(200);
 
+  // 3c. Verify Group-I Prelims Shuffle Papers & Guided Prev/Next Question Flow
+  await page.locator('.tabs-scroll button:visible:has-text("Group-I")').first().click();
+  await page.locator('button:visible:has-text("Prelims / Screening / Paper-I")').first().click();
+  await page.waitForTimeout(250);
+  await page.locator('button:visible:has-text("Shuffle Papers")').first().click();
+  await page.waitForTimeout(200);
+  await page.locator('button:visible:has-text("Start Q-by-Q Flow (Q1)")').first().click();
+  await page.waitForSelector('.drawer-panel', { timeout: 5000 });
+  const q1Txt = await page.textContent('.drawer-panel');
+  if (!/Q 1 \//i.test(q1Txt)) {
+    throw new Error(`[${label}] Guided flow drawer did not start at Q 1`);
+  }
+  await page.locator('.drawer-panel button:visible:has-text("Next")').last().click();
+  await page.waitForTimeout(200);
+  const q2Txt = await page.textContent('.drawer-panel');
+  if (!/Q 2 \//i.test(q2Txt)) {
+    throw new Error(`[${label}] Guided flow Next button did not advance to Q 2`);
+  }
+  await page.locator('.drawer-panel button:visible:has-text("Previous")').first().click();
+  await page.waitForTimeout(200);
+  await page.locator('.drawer-panel button[aria-label="Close details"]').click();
+  await page.waitForTimeout(200);
+  await page.locator('.tabs-scroll button:visible:has-text("All Exams")').first().click();
+  await page.locator('button:visible:has-text("All Stages")').first().click();
+  await page.waitForTimeout(200);
+
   // 4. Test Learning Paths view (Exam -> Subject -> Topic roadmap + Overlap)
   await page.locator(`button:visible:has-text("${isMobile ? 'Paths' : 'Learning Paths'}")`).first().click();
   await page.waitForTimeout(400);

@@ -6,6 +6,8 @@ import {
   BookOpen,
   CheckCircle2,
   ChevronDown,
+  ChevronLeft,
+  ChevronRight,
   ChevronUp,
   Edit3,
   ExternalLink,
@@ -15,9 +17,11 @@ import {
   Filter,
   GitBranch,
   Layers,
+  Play,
   Repeat,
   RotateCcw,
   Search,
+  Shuffle,
   Sparkles,
   X,
 } from 'lucide-react';
@@ -111,6 +115,8 @@ export default function PyqExplorer({
   const [filters, setFilters] = useState(DEFAULT_FILTERS);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [practiceMode, setPracticeMode] = useState(false);
+  const [sortMode, setSortMode] = useState('subject_topic'); // subject_topic | shuffle | newest
+  const [shuffleSeed, setShuffleSeed] = useState(1);
   const [revealedIds, setRevealedIds] = useState(() => new Set());
   const [selectedQuestionId, setSelectedQuestionId] = useState(null);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
@@ -397,6 +403,28 @@ export default function PyqExplorer({
         return true;
       })
       .sort((a, b) => {
+        if (sortMode === 'shuffle') {
+          const hash = (id) => {
+            let h = shuffleSeed * 2654435761;
+            const s = String(id || '');
+            for (let i = 0; i < s.length; i++) {
+              h = Math.imul(h ^ s.charCodeAt(i), 1597334677);
+            }
+            return h >>> 0;
+          };
+          return hash(a.id) - hash(b.id);
+        }
+        if (sortMode === 'subject_topic') {
+          const subCmp = (a.subject || '').localeCompare(b.subject || '');
+          if (subCmp !== 0) return subCmp;
+          const topCmp = (a.topic || a.syllabusUnitTitle || '').localeCompare(
+            b.topic || b.syllabusUnitTitle || ''
+          );
+          if (topCmp !== 0) return topCmp;
+          const yd = (Number(b.year) || 0) - (Number(a.year) || 0);
+          if (yd !== 0) return yd;
+          return (Number(a.questionNumber) || 0) - (Number(b.questionNumber) || 0);
+        }
         if (filters.examIds.length > 0) {
           const aDirect = filters.examIds.includes(a.examId) ? 0 : 1;
           const bDirect = filters.examIds.includes(b.examId) ? 0 : 1;
@@ -406,7 +434,7 @@ export default function PyqExplorer({
         if (yd !== 0) return yd;
         return (Number(a.questionNumber) || 0) - (Number(b.questionNumber) || 0);
       });
-  }, [questions, filters, progress, unitById]);
+  }, [questions, filters, progress, unitById, sortMode, shuffleSeed]);
 
   const activeFilterCount = useMemo(() => {
     let count = 0;
@@ -431,9 +459,17 @@ export default function PyqExplorer({
     [filteredQuestions, visibleCount]
   );
 
+  const selectedIndex = useMemo(() => {
+    if (!selectedQuestionId) return -1;
+    return filteredQuestions.findIndex((q) => q.id === selectedQuestionId);
+  }, [filteredQuestions, selectedQuestionId]);
+
   const selectedQuestion = useMemo(
-    () => questions.find((q) => q.id === selectedQuestionId) || null,
-    [questions, selectedQuestionId]
+    () =>
+      selectedIndex >= 0
+        ? filteredQuestions[selectedIndex]
+        : questions.find((q) => q.id === selectedQuestionId) || null,
+    [filteredQuestions, selectedIndex, questions, selectedQuestionId]
   );
 
   function updateFilter(key, value) {
@@ -620,34 +656,85 @@ export default function PyqExplorer({
           })}
         </div>
 
-        {/* Prelims / Screening vs Mains / Core Segregation Pills */}
+        {/* Prelims / Screening vs Mains / Core Segregation + Flow Order Controls */}
         <div
           style={{
             display: 'flex',
             flexWrap: 'wrap',
             alignItems: 'center',
-            gap: 6,
+            justifyContent: 'space-between',
+            gap: 8,
             marginBottom: 10,
           }}
         >
-          <span className="xs muted" style={{ fontWeight: 700, marginRight: 2 }}>
-            Stage Tier:
-          </span>
-          {[
-            { id: 'all', label: `All Stages (${stageBucketCounts.all})` },
-            { id: 'prelims', label: `Prelims / Screening / Paper-I (${stageBucketCounts.prelims})` },
-            { id: 'mains', label: `Mains / Core Papers II–V (${stageBucketCounts.mains})` },
-          ].map((b) => (
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 6 }}>
+            <span className="xs muted" style={{ fontWeight: 700, marginRight: 2 }}>
+              Stage Tier:
+            </span>
+            {[
+              { id: 'all', label: `All Stages (${stageBucketCounts.all})` },
+              { id: 'prelims', label: `Prelims / Screening / Paper-I (${stageBucketCounts.prelims})` },
+              { id: 'mains', label: `Mains / Core Papers II–V (${stageBucketCounts.mains})` },
+            ].map((b) => (
+              <button
+                key={b.id}
+                type="button"
+                className={`btn btn-sm ${filters.stageBucket === b.id ? 'btn-primary' : ''}`}
+                style={{ fontSize: '0.76rem', padding: '4px 10px' }}
+                onClick={() => updateFilter('stageBucket', b.id)}
+              >
+                {b.label}
+              </button>
+            ))}
+          </div>
+
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 6 }}>
+            <span className="xs muted" style={{ fontWeight: 700 }}>
+              Order:
+            </span>
             <button
-              key={b.id}
               type="button"
-              className={`btn btn-sm ${filters.stageBucket === b.id ? 'btn-primary' : ''}`}
-              style={{ fontSize: '0.76rem', padding: '4px 10px' }}
-              onClick={() => updateFilter('stageBucket', b.id)}
+              className={`btn btn-sm ${sortMode === 'subject_topic' ? 'btn-primary' : ''}`}
+              style={{ fontSize: '0.75rem', padding: '4px 9px' }}
+              onClick={() => setSortMode('subject_topic')}
+              title="Group consecutively by Subject and Topic so you cover one topic at a time"
             >
-              {b.label}
+              Subject &rarr; Topic
             </button>
-          ))}
+            <button
+              type="button"
+              className={`btn btn-sm ${sortMode === 'shuffle' ? 'btn-primary' : ''}`}
+              style={{ fontSize: '0.75rem', padding: '4px 9px' }}
+              onClick={() => {
+                setSortMode('shuffle');
+                setShuffleSeed((s) => s + 1);
+              }}
+              title="Shuffle questions across multiple Prelims papers & years"
+            >
+              <Shuffle size={12} />
+              {sortMode === 'shuffle' ? 'Reshuffle Papers' : 'Shuffle Papers'}
+            </button>
+            <button
+              type="button"
+              className={`btn btn-sm ${sortMode === 'newest' ? 'btn-primary' : ''}`}
+              style={{ fontSize: '0.75rem', padding: '4px 9px' }}
+              onClick={() => setSortMode('newest')}
+            >
+              Newest Year
+            </button>
+            {filteredQuestions.length > 0 && (
+              <button
+                type="button"
+                className="btn btn-sm btn-accent"
+                style={{ fontSize: '0.75rem', padding: '4px 10px' }}
+                onClick={() => setSelectedQuestionId(filteredQuestions[0].id)}
+                title="Open Question-by-Question Guided Study Flow (with Prev / Next)"
+              >
+                <Play size={12} />
+                Start Q-by-Q Flow (Q1)
+              </button>
+            )}
+          </div>
         </div>
 
         {filters.examIds.length > 0 && (
@@ -1104,16 +1191,39 @@ export default function PyqExplorer({
         </div>
       )}
 
-      {/* Question Detail Drawer */}
+      {/* Question Detail Drawer (Guided Prev / Next Flow) */}
       {selectedQuestion && (
         <QuestionDetailDrawer
           question={selectedQuestion}
+          currentIndex={selectedIndex}
+          totalCount={filteredQuestions.length}
+          isRevised={revisedSet.has(selectedQuestion.id)}
+          isBookmarked={bookmarkSet.has(selectedQuestion.id)}
           unit={unitById.get(selectedQuestion.syllabusUnitId)}
           source={sourceById.get(selectedQuestion.sourceId)}
           driveConfig={driveConfig}
           clauseHighlight={filters.clauseSearch}
           userRole={userRole}
           onClose={() => setSelectedQuestionId(null)}
+          onPrev={() => {
+            if (selectedIndex > 0) {
+              setSelectedQuestionId(filteredQuestions[selectedIndex - 1].id);
+            }
+          }}
+          onNext={() => {
+            if (selectedIndex >= 0 && selectedIndex + 1 < filteredQuestions.length) {
+              setSelectedQuestionId(filteredQuestions[selectedIndex + 1].id);
+            }
+          }}
+          onMarkRevisedAndNext={() => {
+            if (!revisedSet.has(selectedQuestion.id)) {
+              onToggleRevised(selectedQuestion.id);
+            }
+            if (selectedIndex >= 0 && selectedIndex + 1 < filteredQuestions.length) {
+              setSelectedQuestionId(filteredQuestions[selectedIndex + 1].id);
+            }
+          }}
+          onToggleBookmark={() => onToggleBookmark(selectedQuestion.id)}
           onJumpToSyllabusUnit={(examId, unitId) => {
             setSelectedQuestionId(null);
             onJumpToSyllabusUnit(examId, unitId);
@@ -1138,16 +1248,36 @@ export default function PyqExplorer({
 
 function QuestionDetailDrawer({
   question: q,
+  currentIndex = -1,
+  totalCount = 0,
+  isRevised = false,
+  isBookmarked = false,
   unit,
   source,
   driveConfig = {},
   userRole,
   onClose,
+  onPrev,
+  onNext,
+  onMarkRevisedAndNext,
+  onToggleBookmark,
   onJumpToSyllabusUnit,
   onJumpToSource,
   onFilterByUnit,
   onEditQuestion,
 }) {
+  useEffect(() => {
+    function handleKey(e) {
+      const tag = (e.target?.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+      if (e.key === 'ArrowLeft' && currentIndex > 0) onPrev?.();
+      else if (e.key === 'ArrowRight' && currentIndex >= 0 && currentIndex + 1 < totalCount) onNext?.();
+      else if (e.key === 'Escape') onClose?.();
+    }
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, [currentIndex, totalCount, onPrev, onNext, onClose]);
+
   const keyMeta =
     KEY_STATUS_META[q.keyStatus] || KEY_STATUS_META.verified_final_key;
   const resolvedRef = resolveReferenceUrls(
@@ -1167,9 +1297,14 @@ function QuestionDetailDrawer({
       <div className="drawer-panel" role="dialog" aria-modal="true">
         <div className="drawer-header">
           <div style={{ minWidth: 0 }}>
-            <div className="xs muted mono">{q.id}</div>
+            <div className="xs muted mono">
+              {currentIndex >= 0 ? `Q ${currentIndex + 1} / ${totalCount} · ` : ''}
+              {q.subject || 'General'}
+              {q.topic ? ` → ${q.topic}` : ''}
+            </div>
             <div style={{ fontWeight: 700, fontSize: '0.98rem' }}>
-              {q.examName || getExamShortName(q.examId)} &middot; {q.year}
+              {q.examName || getExamShortName(q.examId)} &middot; {q.year} &middot;{' '}
+              <span className="xs mono muted">{q.id}</span>
             </div>
           </div>
           <div style={{ display: 'flex', gap: 6 }}>
@@ -1457,6 +1592,69 @@ function QuestionDetailDrawer({
               )}
             </div>
           )}
+        </div>
+
+        {/* Sticky Guided Flow Prev / Next Footer */}
+        <div
+          style={{
+            padding: '10px 16px',
+            borderTop: '1px solid var(--border)',
+            background: 'var(--bg-elevated)',
+            display: 'flex',
+            flexWrap: 'wrap',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            gap: 8,
+          }}
+        >
+          <button
+            type="button"
+            className="btn btn-sm"
+            disabled={currentIndex <= 0}
+            onClick={onPrev}
+            title="Previous question (Left Arrow)"
+          >
+            <ChevronLeft size={15} />
+            Previous
+          </button>
+
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+            <button
+              type="button"
+              className={`btn btn-sm ${isBookmarked ? 'btn-accent' : ''}`}
+              onClick={onToggleBookmark}
+            >
+              <Bookmark size={14} fill={isBookmarked ? 'currentColor' : 'none'} />
+              {isBookmarked ? 'Bookmarked' : 'Bookmark'}
+            </button>
+
+            <button
+              type="button"
+              className="btn btn-sm btn-primary"
+              onClick={onMarkRevisedAndNext}
+              style={{ background: 'var(--success)', borderColor: 'var(--success)' }}
+            >
+              <CheckCircle2 size={14} />
+              {currentIndex + 1 < totalCount
+                ? isRevised
+                  ? 'Revised · Next'
+                  : 'Mark Revised & Next'
+                : isRevised
+                ? 'Revised ✓'
+                : 'Mark Revised'}
+            </button>
+          </div>
+
+          <button
+            type="button"
+            className="btn btn-sm btn-primary"
+            disabled={currentIndex < 0 || currentIndex + 1 >= totalCount}
+            onClick={onNext}
+            title="Next question (Right Arrow)"
+          >
+            Next
+            <ChevronRight size={15} />
+          </button>
         </div>
       </div>
     </div>
