@@ -1,0 +1,68 @@
+name: Encrypt Vault & Deploy APPSC Prep to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Merge & validate dataset
+        run: node scripts/merge-and-validate.mjs
+
+      - name: Encrypt study vault (AES-256-GCM + PBKDF2)
+        env:
+          VAULT_USERS_JSON: ${{ secrets.VAULT_USERS_JSON }}
+          VAULT_USERNAME: ${{ secrets.VAULT_USERNAME }}
+          VAULT_PASSWORD: ${{ secrets.VAULT_PASSWORD }}
+        run: |
+          if [ -z "$VAULT_USERS_JSON" ] && [ -z "$VAULT_PASSWORD" ]; then
+            echo "::error::Set VAULT_USERS_JSON or VAULT_PASSWORD in GitHub Repository Secrets before deploying."
+            exit 1
+          fi
+          node scripts/encrypt-vault.mjs
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./dist"
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

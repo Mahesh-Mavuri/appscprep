@@ -1,0 +1,902 @@
+[
+  {
+    "qNo": 1,
+    "stem": "Electric Circuits : Active and passive network elements – dependent and independent sources – response of passive elements to arbitrary excitations – e nergy stored in inductance and capacitance – Kirchoff’s loss – formation of mesh and Nodel Integro differential equations – their solutions by classical and Laplace transformation methods – Transient and steady state response of RL, RC elements to impulse, step, ramp and sinusoidal inputs – single phase AC circuits – methods of solutions – poly phase circuits – analysis of balanced and unbalanced circuits – measurements of three phase power. 1. The charge entering a certain element is shown in figure. Find the current at t = 6 ms",
+    "finalAnswerText": "0 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 2,
+    "stem": "Find R ab in the given figure",
+    "finalAnswerText": "11 Ω",
+    "isDeleted": false
+  },
+  {
+    "qNo": 3,
+    "stem": "Three light bulbs are connected to a 9 V battery as shown in Figure. What is the total current supplied by the battery",
+    "finalAnswerText": "5A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 4,
+    "stem": "An initially uncharged 1-mF capacitor has the current shown in Figure across it. Calculate the voltage across it at t = 2 m s",
+    "finalAnswerText": "100 mV",
+    "isDeleted": false
+  },
+  {
+    "qNo": 5,
+    "stem": "When the total charge in a capacitor is doubled, the energy stored:",
+    "finalAnswerText": "Is quadrupled",
+    "isDeleted": false
+  },
+  {
+    "qNo": 6,
+    "stem": "Find L eq that may be used to represent the inductive network 5 8",
+    "finalAnswerText": "L",
+    "isDeleted": false
+  },
+  {
+    "qNo": 7,
+    "stem": "What are the values of v 0 and i in the given circuit 48 V and – 8 A",
+    "finalAnswerText": "Electrical Engineering Question Paper-II",
+    "isDeleted": false
+  },
+  {
+    "qNo": 8,
+    "stem": "Use mesh analysis to find the current in the given circuit",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 9,
+    "stem": "Find current i 0 in figure gain the given i s",
+    "finalAnswerText": "- 0.3",
+    "isDeleted": false
+  },
+  {
+    "qNo": 10,
+    "stem": "A load is connected to a network. At the terminals to which the load is connected, R th 10 and V th 40 V . The maximum possible power supplied to the load is:",
+    "finalAnswerText": "40 W",
+    "isDeleted": false
+  },
+  {
+    "qNo": 11,
+    "stem": "The switch in the figure has been in position A for a long time. At t = 0, switch moves to B. find the time constant of the circuit in",
+    "finalAnswerText": "2 sec",
+    "isDeleted": false
+  },
+  {
+    "qNo": 12,
+    "stem": "The inductor current just before t = 0 is",
+    "finalAnswerText": "4 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 13,
+    "stem": "Find v 0 ( t ) if i (0) 2 A and v ( t ) 0 in the given circuit _ - 16t _ 2 e u ( t )",
+    "finalAnswerText": "t",
+    "isDeleted": false
+  },
+  {
+    "qNo": 14,
+    "stem": "Find i L (0 ) in the given circuit",
+    "finalAnswerText": "– 6 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 15,
+    "stem": "If R = 40 Ω, L = 4 H and C = 1 / 4 F. what type of natural response will the series RLC circuit has",
+    "finalAnswerText": "Over damped",
+    "isDeleted": false
+  },
+  {
+    "qNo": 16,
+    "stem": "What is the phase angle between i 1 = - 4sin(377 t + 25 0 ) and i 2 = 5cos(377 t - 40 0 )",
+    "finalAnswerText": "155 0",
+    "isDeleted": false
+  },
+  {
+    "qNo": 17,
+    "stem": "A series RC circuit has V R 12 V and V C 5 V. The magnitude of supply voltage will be",
+    "finalAnswerText": "13 V",
+    "isDeleted": false
+  },
+  {
+    "qNo": 18,
+    "stem": "What value of will cause the forced response v 0 in the given figure to be zero?",
+    "finalAnswerText": "100 rad/s",
+    "isDeleted": false
+  },
+  {
+    "qNo": 19,
+    "stem": "In the circuit of Fig. , the magnitudes of V L and V C are twice that of V R . The inductance of the coil is",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 20,
+    "stem": "What is the RMS value of the current waveform shown in Fig. if the current passes through the 2 Ω resistor?",
+    "finalAnswerText": "8.165 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 21,
+    "stem": "If in an acb phase sequence, V an = 100< - 20 0 , then V cn is 100 < - 140",
+    "finalAnswerText": "0",
+    "isDeleted": false
+  },
+  {
+    "qNo": 22,
+    "stem": "A three-phase motor can be regarded as a balanced Y-load. A three phase motor draws 5.6 kW when the line voltage is 220 V and the line current is 18.2 A. what is the power factor of the motor?",
+    "finalAnswerText": "0.8075",
+    "isDeleted": false
+  },
+  {
+    "qNo": 23,
+    "stem": "The Rms value of the line voltage is 208 V. what is the average power delivered to load",
+    "finalAnswerText": "1.02 kW",
+    "isDeleted": false
+  },
+  {
+    "qNo": 24,
+    "stem": "A balanced delta-connected load is supplied by a 60-Hz three-phase source with a line voltage of 240 V. Each load phase draws 6 kW at a lagging power factor of 0.8. What is the value of capacitance needed to be connected in parallel with each load phase to minimize the current from the source",
+    "finalAnswerText": "207.2 μF",
+    "isDeleted": false
+  },
+  {
+    "qNo": 25,
+    "stem": "Two wattmeter method produces wattmeter readings P 1 1560 W and P 2 2100 W when connected to a delta- connected load. If the line voltage is 220 V, what is the per-phase average power?",
+    "finalAnswerText": "1220 W",
+    "isDeleted": false
+  },
+  {
+    "qNo": 26,
+    "stem": "The total current I = I 1 + I 2 in a circuit is measured as I 1 = 150 ± 1 A, I 2 = 250 ± 2 A, where the limits of error are given as standard deviations. I is measured as",
+    "finalAnswerText": "(400 ± 2.24) A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 27,
+    "stem": "The material of wires used for making resistance standards is usually",
+    "finalAnswerText": "Manganin",
+    "isDeleted": false
+  },
+  {
+    "qNo": 28,
+    "stem": "If the damping in an d’Arsonval galvanometer is only due to electromagnetic effects, the resistance required for critical damping is",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 29,
+    "stem": "A moving coil instrument gives a full scale deflection of 10 mA when the potential difference across its terminals is 100 mV. What is the shunt resistance for a full scale deflection corresponding to 100 A",
+    "finalAnswerText": "0.001 Ω",
+    "isDeleted": false
+  },
+  {
+    "qNo": 30,
+    "stem": "Three moving iron type voltmeters are connected as shown below. Voltmeter readings are V, V 1 and V 2 as indicated. The correct relation among the voltmeter readings is",
+    "finalAnswerText": "V = V 2 - V 1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 31,
+    "stem": "A capacitor is connected across a portion of a resistance of the multiplier in order to make the presser coil circuit non- inductive. The value of this resistance is ‘r’ while the total resistance and inductance of pressure circuit are respectively R p and L. Then the capacitance C is",
+    "finalAnswerText": "0.41 L/r 2",
+    "isDeleted": false
+  },
+  {
+    "qNo": 32,
+    "stem": "The bridge circuit shown in the figure below is used for the measurement of an unknown element Z X . The bridge circuit is best suited when Z X is a",
+    "finalAnswerText": "Low Q inductor",
+    "isDeleted": false
+  },
+  {
+    "qNo": 33,
+    "stem": "The equations under balance conditions for a bridge are : R R 2 3 R and L 1 R 2 R 3 C 4 where R 1 and L 1 are respectively unknown resistance and inductance. 1 R 4 In order to achieve converging balance",
+    "finalAnswerText": "R 4 and C 4 should be chosen as variables",
+    "isDeleted": false
+  },
+  {
+    "qNo": 34,
+    "stem": "The power flowing in a 3-phase, 3 wire balanced load system is measured by two wattmeter method. The reading of wattmeter A is 7500 W and of wattmeter B is -1500 W. what is the power factor of the system",
+    "finalAnswerText": "0.358",
+    "isDeleted": false
+  },
+  {
+    "qNo": 35,
+    "stem": "The braking torque provided by a permanent magnet in a single phase energy meter is proportional to the",
+    "finalAnswerText": "All of the above",
+    "isDeleted": false
+  },
+  {
+    "qNo": 36,
+    "stem": "Damping which is used in the electrodynamometer type wattmeter is",
+    "finalAnswerText": "Air friction damping",
+    "isDeleted": false
+  },
+  {
+    "qNo": 37,
+    "stem": "The deflection of an electron beam on a CRT screen is 10 mm. suppose the pre-accelerating anode voltage is halved and the potential between deflecting plates is doubled, the deflection of the electron beam will be",
+    "finalAnswerText": "40 mm",
+    "isDeleted": false
+  },
+  {
+    "qNo": 38,
+    "stem": "The bandwidth of a CRO is from 0-20 MHz. The fastest rise time a sine wave can have to be accurately reproduced by the instrument is",
+    "finalAnswerText": "17.5 ns",
+    "isDeleted": false
+  },
+  {
+    "qNo": 39,
+    "stem": "Murray loop test is performed on a faulty cable 300 m long. At balance, the resistance connected to the faulty core was set at 15 Ω and the resistance of the resistor connected to the sound core was 45 Ω . What is the distance of the fault point from the test end in metres",
+    "finalAnswerText": "150",
+    "isDeleted": false
+  },
+  {
+    "qNo": 40,
+    "stem": "Loop tests work on the principle of",
+    "finalAnswerText": "Wheatstone bridge",
+    "isDeleted": false
+  },
+  {
+    "qNo": 41,
+    "stem": "One Foot-Candle is equivalent to",
+    "finalAnswerText": "10.76 lux",
+    "isDeleted": false
+  },
+  {
+    "qNo": 42,
+    "stem": "A 60 W lamp given a luminous flux of 1500 lumen. Its efficiency is",
+    "finalAnswerText": "25 lumen/watt",
+    "isDeleted": false
+  },
+  {
+    "qNo": 43,
+    "stem": "The distances of the screen from the lamp under test and standard lamp when adjusted are 1.6 m and 0.9 m respectively. If the standard lamp be of 80 CP, then what is the CP of the lamp under test",
+    "finalAnswerText": "252.84 CP",
+    "isDeleted": false
+  },
+  {
+    "qNo": 44,
+    "stem": "The illumination at a surface due to a source of light placed at a distance ‘d’ from the surface varies as 1",
+    "finalAnswerText": "d 2",
+    "isDeleted": false
+  },
+  {
+    "qNo": 45,
+    "stem": "The illumination at various points on a horizontal surface illuminated by the same source varies as",
+    "finalAnswerText": "Cos3 Ѳ",
+    "isDeleted": false
+  },
+  {
+    "qNo": 46,
+    "stem": "The flux emitted by a lamp in all directions is 1000 lumens. Then what is its MSCP",
+    "finalAnswerText": "79.61",
+    "isDeleted": false
+  },
+  {
+    "qNo": 47,
+    "stem": "A lamp of 500 W having a MSCP of 1250 is suspended 2.7 metres above the working plane. Then what is the lamp efficiency",
+    "finalAnswerText": "31.42 lumens/watt",
+    "isDeleted": false
+  },
+  {
+    "qNo": 48,
+    "stem": "The illumination at a point on a working plane directly below the lamp is to be 100 lumens/ m 2 . The lamp gives 256 CP, uniformly below the horizontal plane. Then what is the height at which the lamp is suspended in metres",
+    "finalAnswerText": "1.6",
+    "isDeleted": false
+  },
+  {
+    "qNo": 49,
+    "stem": "A small assembly shop 16 m long, 10 m wide and 3 m up to trusses is to be illuminated to level of 200 lux. The utilization and maintenance factors are 0.74 and 0.8 respectively. Calculate the number of lamps required to illuminate the whole area if the lumen output of the lamp selected is 3000 lumens",
+    "finalAnswerText": "18",
+    "isDeleted": false
+  },
+  {
+    "qNo": 50,
+    "stem": "Carbon arc lamps are commonly used in",
+    "finalAnswerText": "Cinema projectors",
+    "isDeleted": false
+  },
+  {
+    "qNo": 51,
+    "stem": "The illumination is directly proportional to the cosine of the angle made by the normal to the illuminated surface with the direction of the incident flux. Above statement is associated with",
+    "finalAnswerText": "Lambert's cosine law",
+    "isDeleted": false
+  },
+  {
+    "qNo": 52,
+    "stem": "Which of the following application does not require ultraviolet lamps?",
+    "finalAnswerText": "Car lightning",
+    "isDeleted": false
+  },
+  {
+    "qNo": 53,
+    "stem": "The lumens emitted from a 100 W incandescent lamp will not increase if",
+    "finalAnswerText": "The diameter of the glass shell is increased",
+    "isDeleted": false
+  },
+  {
+    "qNo": 54,
+    "stem": "Which of the following will need the highest level of illumination?",
+    "finalAnswerText": "Proof reading",
+    "isDeleted": false
+  },
+  {
+    "qNo": 55,
+    "stem": "The illumination level required for important traffic routes carrying fast traffic is about",
+    "finalAnswerText": "30 lux",
+    "isDeleted": false
+  },
+  {
+    "qNo": 56,
+    "stem": "In a DC machine, which one of the following statements is true? Lap winding is suitable for higher currents & lower voltages whereas wave winding is suitable for lower",
+    "finalAnswerText": "currents & higher voltages.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 57,
+    "stem": "The armature of a DC generator has a 2-layer lap-winding housed in 72 slots with six conductors per slot. What is the minimum number of commutator bars required for the armature?",
+    "finalAnswerText": "72",
+    "isDeleted": false
+  },
+  {
+    "qNo": 58,
+    "stem": "A four-pole generator, having wave-wound armature winding has 51 slots, each slot containing 20 conductors. What will be the voltage generated in the machine when driven at 1500 rpm assuming the flux per pole to be 7.0 mWb?",
+    "finalAnswerText": "178.5 V",
+    "isDeleted": false
+  },
+  {
+    "qNo": 59,
+    "stem": "A separately excited generator, when running at 1000 rpm supplied 200 A at 125 V. what will be the load current when speed drops to 800 rpm. If I f is unchanged? Given that the armature resistance is 0.04 ohm and brush drop is 2 V.",
+    "finalAnswerText": "159.4 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 60,
+    "stem": "A DC shunt generator builds up to a voltage of 220 V at no load while running at its rated speed. If the speed of the generator is raised by 25% keeping the circuit conditions unaltered, then the voltage to which the machine would build up will",
+    "finalAnswerText": "Increase to 1.25 times 220 V",
+    "isDeleted": false
+  },
+  {
+    "qNo": 61,
+    "stem": "For the voltage build of a self-excited D.C. generator, which of the following is not an essential condition?",
+    "finalAnswerText": "Armature speed must be very high",
+    "isDeleted": false
+  },
+  {
+    "qNo": 62,
+    "stem": "A DC shunt generator having a shunt field of 50 Ω was generating normally at 1000 rpm. The critical resistance of this machine was 80 Ω. Due to some reason, the speed of the prime-mover became such that the generator just failed to generate. The speed at that time must have been 625 rpm",
+    "finalAnswerText": ".",
+    "isDeleted": false
+  },
+  {
+    "qNo": 63,
+    "stem": "A short-shunt cumulatively-compounded DC generator builds up a voltage of 220 V at no load at rated speed. If it is operated as a differentially compounded generator, other things remaining the same, it would build up",
+    "finalAnswerText": "220 V",
+    "isDeleted": false
+  },
+  {
+    "qNo": 64,
+    "stem": "A separately-excited DC generator feeds a DC shunt motor. If the load torque on the motor is halved approximately",
+    "finalAnswerText": "Armature current of both motor and generator are halved",
+    "isDeleted": false
+  },
+  {
+    "qNo": 65,
+    "stem": "A 4-pole generator has a wave-wound armature with 722 conductors, and it delivers 100 A on full-load. If the brush lead is 8 , then what is the demagnetising ampere turns per pole",
+    "finalAnswerText": "802",
+    "isDeleted": false
+  },
+  {
+    "qNo": 66,
+    "stem": "A 400 V, 1000 A, lap-wound DC machine has 10 poles and 860 armature conductors. How many number of conductors are required in the pole face to give full compensation if the pole face covers 70% of pole span",
+    "finalAnswerText": "3010",
+    "isDeleted": false
+  },
+  {
+    "qNo": 67,
+    "stem": "The armature of a certain dynamo runs at 800 rpm. The commutator consists of 123 segments and the thickness of each brush is such that the brush spans three segments. What is the time during which the coil of an armature remains short- circuited in milli seconds",
+    "finalAnswerText": "1.83",
+    "isDeleted": false
+  },
+  {
+    "qNo": 68,
+    "stem": "A 240 V DC series motor takes 40 A when giving its rated output at 1500 rpm. Its resistance is 0.3 Ω. The value of resistance which must be added to obtain rated torque at 1000 rpm is",
+    "finalAnswerText": "1.9 Ω",
+    "isDeleted": false
+  },
+  {
+    "qNo": 69,
+    "stem": "A 240 V DC shunt motor with an armature resistance of 0.5 Ω has a full-load current of 40 A. what is the ratio of stalling torque to the full load torque when a resistance of 1 Ω is connected in series with the armature",
+    "finalAnswerText": "4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 70,
+    "stem": "A DC series motor takes 40 A at 220 V and runs at 800 rpm. If the armature and field resistances are 0.2 Ω and 0.1 Ω respectively. Then what is the torque developed in the armature",
+    "finalAnswerText": "99.3 N-m",
+    "isDeleted": false
+  },
+  {
+    "qNo": 71,
+    "stem": "A DC motor develops a torque of 200 N-m at 25 rps. At 20 rps it will develop a torque of ____________ N-m",
+    "finalAnswerText": "Both 200and250",
+    "isDeleted": false
+  },
+  {
+    "qNo": 72,
+    "stem": "Match List I (DC motor) with List II (characteristics) and select the correct answer using the codes given below the lists: List I List II A . C u m u l a t i v e l y c o m p o u n d e d m o t o r 1 . F a i r l y c o n s t a n t s p e e d B . Differentially Compounded motor 2. It may start in reverse direction C . S e r i e s m o t o r 3 . D e f i n i t e n o l o a d s p e e d D . S h u n t m o t o r 4 . N e v e r s t a r t e d w i t h o u t l o a d Codes: A B C D",
+    "finalAnswerText": "3 2 4 1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 73,
+    "stem": "Consider the following statements : To control the speed of a DC shunt motor above the base speed over a reasonably wide range, the motor must 1. Have the compensating winding 2. Have interpole winding 3. Be started using 3-point starter 4. Be started using 4-point starter Of these statements",
+    "finalAnswerText": "1, 2 and 4 are correct",
+    "isDeleted": false
+  },
+  {
+    "qNo": 74,
+    "stem": "The series-parallel system of speed control of series motors widely used in traction work gives a speed range about",
+    "finalAnswerText": "1 : 4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 75,
+    "stem": "A Dc shunt motor is started at no load and its rated speed is noted as 1000 rpm during winter. After 5 hours of continuous no-load running, its speed would",
+    "finalAnswerText": "Become somewhat more than 1000 rpm",
+    "isDeleted": false
+  },
+  {
+    "qNo": 76,
+    "stem": "The lower limit of speed in a Ward-Leonard method of speed control is governed by 1. Losses in both the machines 2. Residual magnetism of the generator 3. Armature circuit resistance of both the machines 4. Speed of the generator-prime mover From these, the correct answer is",
+    "finalAnswerText": "2 only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 77,
+    "stem": "Consider the following statements regarding the speed control of DC motors: 1. War-Leonard method is suitable for constant-torque drives 2. War-Leonard method is suitable for constant-power drives 3. Field control method facilitates speed control below base speed 4. Armature-resistance control method is more efficient than Ward-Leonard method 5. Field-control method is suitable for constant-torque drives 6. Armature-resistance control method is suitable for constant-torque drives From these, the correct answer is",
+    "finalAnswerText": "1, 2, 6",
+    "isDeleted": false
+  },
+  {
+    "qNo": 78,
+    "stem": "If the field circuit of DC shunt motor, equipped with 3-point starter, gets interrupted accidentally, while running normally, then the",
+    "finalAnswerText": "Starter arm will fly back to the off position",
+    "isDeleted": false
+  },
+  {
+    "qNo": 79,
+    "stem": "In Swinburne’s method of testing Dc machines, the shunt machine is run as a",
+    "finalAnswerText": "Motor at no load at rated speed and rated voltage",
+    "isDeleted": false
+  },
+  {
+    "qNo": 80,
+    "stem": "In Field’s test on two series machines 1. Generator field current I fg is more than motor field current I fm 2. I fg = I fm 3. Armature voltage of generator V tg is more than armature voltage of motor V tm 4. V tg < V tm From these, the correct statements are",
+    "finalAnswerText": "2, 4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 81,
+    "stem": "Two transformers A and B, having identical ratings, are to be designed with flux densities of 1.2 T and 1.4 T respectively. The weight of transformer A per kVA would be",
+    "finalAnswerText": "More than that of transformer B",
+    "isDeleted": false
+  },
+  {
+    "qNo": 82,
+    "stem": "For understanding the behaviour of a transformer, the following laws may be called for 1. Lenz’s law 2. Newton’s second law 3. Faraday’s law of electromagnetic induction 4. Ohm’s law 5. Fleming’s right-hand rule 6. Right-hand grip rule From these, the correct answer is",
+    "finalAnswerText": "1, 3, 4, 6",
+    "isDeleted": false
+  },
+  {
+    "qNo": 83,
+    "stem": "A 3 : 1 transformer has impedance of (1 + j 5) Ω on the L.V side and (9 + j 45) Ω on the H.V side. The total equivalent impedance at the H.V terminals is",
+    "finalAnswerText": "18 + j 90 Ω",
+    "isDeleted": false
+  },
+  {
+    "qNo": 84,
+    "stem": "A 50 Hz transformer having equal hysteresis and eddy-current losses at rated excitation is operated at 45 Hz at 90% of rated voltage compared to rated operating point, the core loss under this condition",
+    "finalAnswerText": "Reduces by 14.5%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 85,
+    "stem": "A 2200/200 V transformer draws a no-load primary current of 0.6 A and absorbs 400 Watts. Then what are the iron loss and magnetising currents 0.182 A and 0.572 A",
+    "finalAnswerText": ".",
+    "isDeleted": false
+  },
+  {
+    "qNo": 86,
+    "stem": "In a transformer, eddy current loss is 100 watts which is half of the total core loss. If both the thickness of laminations and frequency are increased by 10%, the new core loss would be",
+    "finalAnswerText": "256.41 W",
+    "isDeleted": false
+  },
+  {
+    "qNo": 87,
+    "stem": "While performing the open-circuit (O.C.) and short-circuit (S.C.) tests on a transformer to determine its parameters, the status of the low-voltage (L.V.) and high-voltage (H.V.) windings will be such that",
+    "finalAnswerText": "In O.C., H.V. is open and in S.C., L.V. is shorted",
+    "isDeleted": false
+  },
+  {
+    "qNo": 88,
+    "stem": "The iron loss in a 100 KVA transformer is 1 kW and full-load copper loss is 2 kW. The maximum efficiency occurs at a load of",
+    "finalAnswerText": "70.7 KVA",
+    "isDeleted": false
+  },
+  {
+    "qNo": 89,
+    "stem": "The voltage regulation of a transformer depends on its 1. Equivalent reactance 2. Equivalent resistance 3. Load power factor 4. Transformer size 5. Load current From these, the correct answer is",
+    "finalAnswerText": "1, 2, 3, 5",
+    "isDeleted": false
+  },
+  {
+    "qNo": 90,
+    "stem": "The voltage regulation of a transformer at full-load and 0.8 pf lagging is 2.5%. The voltage regulation at full load 0.8 pf leading will be",
+    "finalAnswerText": "-0.9%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 91,
+    "stem": "Short-circuit test on a single-phase transformer gave the following data: 30 V at 50 Hz, 20 A, pf = 0.2 lag. If s.c. test is performed on 30 V, 25 Hz, then short-circuit current",
+    "finalAnswerText": "Increases at a pf > 0.2",
+    "isDeleted": false
+  },
+  {
+    "qNo": 92,
+    "stem": "Consider a 20 KVA, 2200/220 V, 50 Hz transformer. The O.C. and S.C. test results are as follows: O.C. test: 220 V, 4.2 A, 148 W (L.V. side) S.C. test: 86 V, 10.5 A, 360 W (H.V. side) What is the p.f. on short-circuit?",
+    "finalAnswerText": "0.4 lag",
+    "isDeleted": false
+  },
+  {
+    "qNo": 93,
+    "stem": "Two 1-phase transformers with equal turns ratio have impedances of (0.5 + j 3) Ω and (0.6 + j 10) Ω with respect to the secondary. If they operate in parallel, how will they share a load of 100 kW at 0.8 pf lagging?",
+    "finalAnswerText": "78.2 kW, 21.8 kW",
+    "isDeleted": false
+  },
+  {
+    "qNo": 94,
+    "stem": "A single-phase transformer has a rating of 15 kVA, 600 V/120 V. It is reconnected as an autotransformer to supply at 720 V from a 600 V primary source. The maximum load it can supply is",
+    "finalAnswerText": "90 kVA",
+    "isDeleted": false
+  },
+  {
+    "qNo": 95,
+    "stem": "A three-phase star-delta transformer has primary to secondary turns ratio per phase of 5. For a primary line current of 10 A, the secondary line current would be",
+    "finalAnswerText": "86.6 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 96,
+    "stem": "If Φ m is the maximum value of flux due to any one phase, then resultant flux in 2-phase and 3-phase AC machines would respectively be given by",
+    "finalAnswerText": "Φ m and 1.5 Φ m ; both rotating",
+    "isDeleted": false
+  },
+  {
+    "qNo": 97,
+    "stem": "The stator mmf wave in a 3-phase, 4-pole, 50 Hz IM is found to have fundamental, 5 th and 7 th harmonic component waves. The rotating fields due to by these harmonics rotate respectively at",
+    "finalAnswerText": "1500 rpm, -300 rpm, 214.3 rpm",
+    "isDeleted": false
+  },
+  {
+    "qNo": 98,
+    "stem": "A 4-pole, 50 Hz single phase induction motor has a slip of 5 %. The speed of the motor will be",
+    "finalAnswerText": "1425 rpm",
+    "isDeleted": false
+  },
+  {
+    "qNo": 99,
+    "stem": "Torque developed by a three-phase, 400 V, induction motor is 100 N-m. If the applied voltage is reduced to 200 V, the developed torque will be",
+    "finalAnswerText": "25 N-m",
+    "isDeleted": false
+  },
+  {
+    "qNo": 100,
+    "stem": "A 3-phase induction motor runs at a slip of 3.2% at normal voltage. For the same load torque, if the supply voltage reduces to 80% of normal voltage, the motor would operate with a slip of",
+    "finalAnswerText": "5%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 101,
+    "stem": "A 3-phase, 50 Hz, SCIM develops an electrical torque of 50 N-m at a slip of 0.10. if synchronous speed of IM is 100 rad/s, then electrical damping constant is",
+    "finalAnswerText": "5",
+    "isDeleted": false
+  },
+  {
+    "qNo": 102,
+    "stem": "A 3-phase WRIM develops rated torque at a slip of 0.05 with slip-rings short circuited. If the rotor circuit resistance is increased to four times by inserting external resistance in the rotor circuit, then at rated load torque, the slip would be",
+    "finalAnswerText": "0.20",
+    "isDeleted": false
+  },
+  {
+    "qNo": 103,
+    "stem": "In a 3-phase IM, if P g represents the air-gap power, then Rotor ohmic loss Mechanical power developed",
+    "finalAnswerText": "s P g ( 1 — s ) P g",
+    "isDeleted": false
+  },
+  {
+    "qNo": 104,
+    "stem": "The rotor impedance of a slip-ring induction motor is (0.1+j 0.6) Ω/ph. The resistance/ph. to be inserted into rotor to get maximum torque at starting should be",
+    "finalAnswerText": "0.5 Ω",
+    "isDeleted": false
+  },
+  {
+    "qNo": 105,
+    "stem": "For a 3-phase, 50 Hz, SCIM, rotor leakage reactance at stand-still is twice of its resistance. The frequency of the supply at which maximum torque is obtained at starting is",
+    "finalAnswerText": "25 Hz",
+    "isDeleted": false
+  },
+  {
+    "qNo": 106,
+    "stem": "A 6-pole, 3-phase induction motor develops the maximum torque at 1000 rpm when operated from a 60 Hz supply. Rotor resistance per phase is 1.2 Ω. Neglecting stator impedance, the speed at which it will develop maximum torque when operated from 50 Hz supply is",
+    "finalAnswerText": "800 rpm",
+    "isDeleted": false
+  },
+  {
+    "qNo": 107,
+    "stem": "A 3-phase pole-changing IM has 72 slots with two independent double-layer windings. One winding has 3 coils/phase/pole and the other has 4 coils/phase/pole. The two respective operating speeds would be in the ratio of",
+    "finalAnswerText": "3 : 4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 108,
+    "stem": "From the speed control of a polyphase SCIM, if frequency of operation is decreased with 1. Constant supply voltage V 1 , starting torque T e.st decreases 2. Constant supply voltage V 1 , starting torque T e.st increases V 3. 1 f 1 V 4. 1 f 1 constant, T e.st decreases constant, T e.st increases From these, the correct answer is",
+    "finalAnswerText": "2, 4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 109,
+    "stem": "Match the following : Type of motor Characteristic/application 1. 3-phase squirrel-cage IM A. High starting torque 2. 3-phase slip-ring IM B. Wide speed control 3. 3-phase double-cage IM C. Controllable starting torque 4. Static Kramer drive D. Low-starting torque Codes: A B C D",
+    "finalAnswerText": "3 4 2 1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 110,
+    "stem": "A 3-phase SCIM takes a line current of 100 A when started by direct switching. If an auto-transformer with 50% tapping is used, the motor-line current and the supply-line current would respectively be",
+    "finalAnswerText": "50 A, 25 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 111,
+    "stem": "Match List I (Parts of a turbo generator used in Thermal power plants) with List II (materials from which these parts are made) and select the correct answer using the codes given below the lists : List I List II A. Stator core 1. Copper B. Rotor core 2. Copper alloy C. Stator windings 3. Silicon steel D. Slip-rings 4. Mild steel 5. Aluminium Codes: A B C D",
+    "finalAnswerText": "3 4 1 2",
+    "isDeleted": false
+  },
+  {
+    "qNo": 112,
+    "stem": "In 48 slot, 4-pole, 3-phase alternator, the coil-span is 10. Its distribution and pitch factors are respectively",
+    "finalAnswerText": "0.9577, 0.966",
+    "isDeleted": false
+  },
+  {
+    "qNo": 113,
+    "stem": "The armature of a single-phase alternator is completely wound with T single-turn coils distributed uniformly. The induced voltage in each turn is 2 V (rms). The emf of the whole winding is",
+    "finalAnswerText": "1.273 T volts",
+    "isDeleted": false
+  },
+  {
+    "qNo": 114,
+    "stem": "A single-phase, 2000 V alternator has armature resistance and reactance of 0.8 Ω and 4.94 Ω respectively. The voltage regulation of the alternator at 100 A load at 0.8 leading power factor is",
+    "finalAnswerText": "-8.9%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 115,
+    "stem": "Match List I (methods of full-load regulation of 25 MVA alternator at 0.8 P.f lagging) with List II (% regulation) and select the correct answer using the codes given below the lists : List I List II A. Emf method 1. 13% B. Mmf method 2. 18% C. Zpf method 3. 32% Codes: A B C",
+    "finalAnswerText": "3 1 2",
+    "isDeleted": false
+  },
+  {
+    "qNo": 116,
+    "stem": "SCR for a synchronous machine is the reciprocal of A. X d in Ω B. X d in p.u C. X s in Ω D. X s in p.u From above, the correct answer is",
+    "finalAnswerText": "B, D",
+    "isDeleted": false
+  },
+  {
+    "qNo": 117,
+    "stem": "X d , X d ’ and X d ’’ are steady state d- axis synchronous reactance, transient d- axis reactance and sub-transient d-axis reactance of a synchronous machine respectively. Which of the following statement is true? X d > X d ’ > X d",
+    "finalAnswerText": "’’",
+    "isDeleted": false
+  },
+  {
+    "qNo": 118,
+    "stem": "An alternator of frequency 50.2 Hz is to be synchronized with an infinite bus of frequency 50 Hz by means of three- dark-lamp method. The lamp-flicker per minute will be",
+    "finalAnswerText": "12",
+    "isDeleted": false
+  },
+  {
+    "qNo": 119,
+    "stem": "In a synchronous machine connected to an infinite bus, if rotor speed N r departs from synchronous speed N s , then A. Induction motor (IM) torque is developed if N r > N s B. IM torque is developed if N r < N s C. Induction generator (IG) torque is developed if N r > N s D. IG torque is developed if N r < N s From these, the correct answer is",
+    "finalAnswerText": "B, C",
+    "isDeleted": false
+  },
+  {
+    "qNo": 120,
+    "stem": "In a synchronous machine, synchronized with infinite bus, the resultant air-gap flux wave (AG) coincides with the field- pole (FP) axis at no load. As a generator, sudden increment in the shaft power input would cause",
+    "finalAnswerText": "AG axis to fall behind the FP axis",
+    "isDeleted": false
+  },
+  {
+    "qNo": 121,
+    "stem": "Two identical alternators are running in parallel and carry equal loads. If excitation of one alternator is increased without changing its steam supply, then",
+    "finalAnswerText": "It will keep supplying almost the same load",
+    "isDeleted": false
+  },
+  {
+    "qNo": 122,
+    "stem": "Two Alternators A and B running in parallel supply power to a resistive load. For the same terminal voltage and steam inputs, if excitation of alternator A is increased, then i. A delivers reactive power at a leading pf ii. A delivers reactive power at a lagging pf iii. B absorbs reactive power at a leading pf iv. B absorbs reactive power at a lagging pf From these, the correct answer is",
+    "finalAnswerText": "ii, iii",
+    "isDeleted": false
+  },
+  {
+    "qNo": 123,
+    "stem": "Two alternators, with excitation voltages E f1 and E f2 are in parallel at no-load. If E f1 is increased with no change in prime mover input, then A. Circulating current I c is set up which magnetizes alternator 1 B. I c is setup which de-magnetizes alternator 1 C. I c is setup which magnetizes alternator 2 D. I c is setup but it produces no magnetizing effect From these, the correct answer is",
+    "finalAnswerText": "B, C",
+    "isDeleted": false
+  },
+  {
+    "qNo": 124,
+    "stem": "A salient-pole alternator has X d 1.2 , X q 1.0 and r a 0 . If this alternator delivers rated kVA at unity power factor and at rated voltage, its load angle is 45",
+    "finalAnswerText": "o",
+    "isDeleted": false
+  },
+  {
+    "qNo": 125,
+    "stem": "A salient-pole alternator develops a maximum power of 1.5 p.u under steady state conditions. The amplitude of power developed under transient conditions and the corresponding load angle are",
+    "finalAnswerText": "3 . 8 , δ > 9 0 0",
+    "isDeleted": false
+  },
+  {
+    "qNo": 126,
+    "stem": "A cylindrical-rotor synchronous motor, connected to an infinite bus, is working with a load angle of 30 o . If load on the synchronous motor is doubled, excitation remaining constant, then load angle would be",
+    "finalAnswerText": "90 o",
+    "isDeleted": false
+  },
+  {
+    "qNo": 127,
+    "stem": "A cylindrical-rotor synchronous motor, with negligible armature resistance, operates at 1) Unity p.f. if E f cos V t 2) Lagging p.f. if E f cos V t 3) Lagging p.f. if E f cos V t 4) Zero p.f. leading if E f > V t 5) Zero p.f. lagging if E f > V t From these, the correct answer is",
+    "finalAnswerText": "1, 3, 4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 128,
+    "stem": "A synchronous motor, fed from infinite bus, is delivering half full-load. If an increase in field current causes an increase in the armature current, then the motor will Deliver reactive power to the bus and absorb active power from the",
+    "finalAnswerText": "bus",
+    "isDeleted": false
+  },
+  {
+    "qNo": 129,
+    "stem": "A 3-phase synchronous motor is operating at a load angle of 20 and with excitation voltage equal to applied voltage. The synchronous reactance drop in terms of excitation voltage will be",
+    "finalAnswerText": "34.73%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 130,
+    "stem": "Under the conditions of maximum load on a cylindrical-rotor synchronous motor, the reactive power input to the motor is 3 V t 2",
+    "finalAnswerText": "X s",
+    "isDeleted": false
+  },
+  {
+    "qNo": 131,
+    "stem": "In a synchronous motor running with fixed excitation, when the load is increased three times, its torque angle becomes approximately",
+    "finalAnswerText": "Thrice",
+    "isDeleted": false
+  },
+  {
+    "qNo": 132,
+    "stem": "A synchronous motor operating at rated voltage draws 1.0 pu current at 1.0 power factor. The machine parameters are: synchronous reactance 1.0 pu; armature resistance, negligible. Apart from supplying this rated power, if the motor has to supply an additional leading reactive power of 0.8 pu, then the field current has to be increased by",
+    "finalAnswerText": "46%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 133,
+    "stem": "The synchronous motor is not inherently self-starting because",
+    "finalAnswerText": "The force required to accelerate the rotor to the synchronous speed in an instant is absent",
+    "isDeleted": false
+  },
+  {
+    "qNo": 134,
+    "stem": "Which the following method is used to start a synchronous motor?",
+    "finalAnswerText": "Damper winding in conjunction with star-delta starter",
+    "isDeleted": false
+  },
+  {
+    "qNo": 135,
+    "stem": "A salient-pole synchronous motor runs under steady-state conditions at no load with armature current i a . If the field circuit gets open-circuited, then",
+    "finalAnswerText": "it continues to run at the same speed and i a increases",
+    "isDeleted": false
+  },
+  {
+    "qNo": 136,
+    "stem": "The plot of armature current verses excitation is known as V curves for synchronous generator. Identify the correct combination of load.",
+    "finalAnswerText": "A – full load, B – half load, C – no load",
+    "isDeleted": false
+  },
+  {
+    "qNo": 137,
+    "stem": "A synchronous motor operates at 0.8 p.f lagging. If the field current of the motor is continuously increased : 1. The p.f decreases upto a certain value of field current and thereafter it increases 2. The armature current increases upto a certain value of field current and thereafter it decreases 3. The power factor increases upto a certain value of field current and thereafter it decreases 4. The armature current decreases upto a certain value of field current and thereafter it increases From these, the correct answer is",
+    "finalAnswerText": "3, 4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 138,
+    "stem": "A salient-pole synchronous motor is running with normal excitation. If the excitation is reduced to zero",
+    "finalAnswerText": "It becomes a reluctance motor",
+    "isDeleted": false
+  },
+  {
+    "qNo": 139,
+    "stem": "A 3-phase over excited synchronous motor is installed near a 3-phase induction motor (IM) with a view to improve the power factor. With this installation",
+    "finalAnswerText": "IM pf and its current does not change, pf of the combination improves",
+    "isDeleted": false
+  },
+  {
+    "qNo": 140,
+    "stem": "An industrial plant has a load of 1500 kVA at an average power factor of 0.6 lagging. Neglecting all losses, the kVA input to a synchronous condenser for an overall power factor of unity will be",
+    "finalAnswerText": "1200 kVA",
+    "isDeleted": false
+  },
+  {
+    "qNo": 141,
+    "stem": "A 1-phase, 50 Hz sub-synchronous motor has 2 stator poles and 10 rotor poles. It will run at a speed of",
+    "finalAnswerText": "600 rpm",
+    "isDeleted": false
+  },
+  {
+    "qNo": 142,
+    "stem": "In a 1-phase induction motor, according to the double-revolving field theory, A. Forward mmf F f and backward mmf F b are equal at standstill B. F f and F b are equal at all rotor speeds C. Forward flux f and backward flux b are equal at all rotor speeds D. f and b are equal at standstill From above, the correct is",
+    "finalAnswerText": "A, B, D",
+    "isDeleted": false
+  },
+  {
+    "qNo": 143,
+    "stem": "A single-phase, 6-pole, 50 Hz induction motor has rotor resistance of 19 ohms and rotor self-reactance of 20 ohms. In addition to zero speed, the motor torque would be zero at a speed of",
+    "finalAnswerText": "1000 rpm",
+    "isDeleted": false
+  },
+  {
+    "qNo": 144,
+    "stem": "In a 1-phase induction motor, torque developed is proportional to 2",
+    "finalAnswerText": "V 1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 145,
+    "stem": "In various types of split-phase induction motors, the starting torques produced are in the following descending order :",
+    "finalAnswerText": "Capacitor-split, resistor-split, shaded-pole",
+    "isDeleted": false
+  },
+  {
+    "qNo": 146,
+    "stem": "The starting torque of a capacitor-start induction-run motor is directly related to the angle between its two winding currents by the relation",
+    "finalAnswerText": "sin α",
+    "isDeleted": false
+  },
+  {
+    "qNo": 147,
+    "stem": "Split-phase motors are designed to have a) Low resistance and high leakage reactance for main winding b) Low resistance and high leakage reactance for auxiliary winding c) High resistance and low leakage reactance for main winding d) High resistance and low leakage reactance for auxiliary winding From above, the correct is",
+    "finalAnswerText": "A, D",
+    "isDeleted": false
+  },
+  {
+    "qNo": 148,
+    "stem": "A 6-pole, 50 Hz, 1-phase induction motor runs at a speed of 9000 rpm. The frequency/frequencies of current in the cage rotor will be",
+    "finalAnswerText": "5 Hz, 95 Hz",
+    "isDeleted": false
+  },
+  {
+    "qNo": 149,
+    "stem": "Which one of the following capacitor-start split-phase induction motors will have the largest value of capacitance?",
+    "finalAnswerText": "560 W, 1140 rpm",
+    "isDeleted": false
+  },
+  {
+    "qNo": 150,
+    "stem": "Match List I (Types of single-phase motors) with List II (Types of appliances) List I List II 1. Permanent magnet type A. Rocket 2. Shaded-pole B. Refrigerator compressor 3. Universal C. Sewing machine 4. Capacitor-start, Capacitor-run IM D. Photocopying machine Codes: A B C D",
+    "finalAnswerText": "1 4 3 2",
+    "isDeleted": false
+  }
+]

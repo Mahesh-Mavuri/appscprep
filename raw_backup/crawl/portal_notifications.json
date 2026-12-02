@@ -1,0 +1,51 @@
+{
+  "target": {
+    "text": "Notifications",
+    "url": "https://portal-psc.ap.gov.in/HomePages/Notifications.aspx"
+  },
+  "count": 7,
+  "links": [
+    {
+      "text": "Commission Meetings",
+      "url": "https://psc.ap.gov.in/Documents/MISCELLANEOUS/645.pdf",
+      "isPdf": true,
+      "row": ""
+    },
+    {
+      "text": "Secretary and Other Higher Officials",
+      "url": "https://psc.ap.gov.in/Documents/PresentCommission/Secretaryandotherhigherofficials_16102025.pdf",
+      "isPdf": true,
+      "row": ""
+    },
+    {
+      "text": "FAQ's",
+      "url": "https://psc.ap.gov.in/Documents/General%20faq.pdf",
+      "isPdf": true,
+      "row": ""
+    },
+    {
+      "text": "Direct Recruitment OTPR User Manual",
+      "url": "https://psc.ap.gov.in/UserManuals/DirectRecruitmentOTPRUserManual.pdf",
+      "isPdf": true,
+      "row": ""
+    },
+    {
+      "text": "Departmental OTPR User Manual",
+      "url": "https://psc.ap.gov.in/UserManuals/DeptOTPRUserManual.pdf",
+      "isPdf": true,
+      "row": ""
+    },
+    {
+      "text": "Others OTPR User Manual",
+      "url": "https://psc.ap.gov.in/UserManuals/OthersOTPRUserManual.pdf",
+      "isPdf": true,
+      "row": ""
+    },
+    {
+      "text": "Fee Payment User Manual",
+      "url": "https://psc.ap.gov.in/UserManuals/UserManualforApplicationSubmissionandFeePaymentProcess.pdf",
+      "isPdf": true,
+      "row": ""
+    }
+  ]
+}

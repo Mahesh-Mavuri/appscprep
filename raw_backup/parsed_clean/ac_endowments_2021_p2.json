@@ -1,0 +1,5102 @@
+[
+  {
+    "qNo": 1,
+    "qId": "827788451",
+    "page": 2,
+    "stem": "When are two people said to be related to each other by uterine blood?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881801",
+        "text": "When they are descentants from a common ancestor but by different husbands.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881802",
+        "text": "When they are descentants from a common ancestor by the same wife.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881803",
+        "text": "When they are descentants from a common ancestor by the same wife and by half blood.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881804",
+        "text": "When they are descentants from a common ancestor but by different wives.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "When they are descentants from a common ancestor but by different husbands."
+  },
+  {
+    "qNo": 2,
+    "qId": "827788452",
+    "page": 3,
+    "stem": "What does ‘related’ mean under the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881805",
+        "text": "One related by illegitimate kinship",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881806",
+        "text": "One related by legitimate kinship",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881807",
+        "text": "One who is entitled to succeed the property",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881808",
+        "text": "One who is related to each other by full blood",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "One related by legitimate kinship"
+  },
+  {
+    "qNo": 3,
+    "qId": "827788453",
+    "page": 3,
+    "stem": "Which of the following is NOT a valid requisite for adoption under Section 6 of the Hindu Adoptions and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881809",
+        "text": "The person giving in adoption has the capacity to do so",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881810",
+        "text": "The person adopted is capable of being taken in adoption",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881811",
+        "text": "The person who is a minor shall have the right for adoption",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881812",
+        "text": "The person adopting has the capacity, and also the right, to take in adoption",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The person who is a minor shall have the right for adoption"
+  },
+  {
+    "qNo": 4,
+    "qId": "827788454",
+    "page": 3,
+    "stem": "With reference to Section 7 of the Hindu Minority and Guardianship Act, 1956, the natural guardianship of an adopted son who is a minor passes, on _______ to the adoptive father and after him to the adoptive mother.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881813",
+        "text": "heirship",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881814",
+        "text": "de facto guardian",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881815",
+        "text": "guardianship",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881816",
+        "text": "adoption",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "adoption"
+  },
+  {
+    "qNo": 5,
+    "qId": "827788455",
+    "page": 4,
+    "stem": "When does a son becomes coparcener in Dayabhaga school?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881817",
+        "text": "After the death of his father",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881818",
+        "text": "After the death of his grandfather",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881819",
+        "text": "After the death of his grand parents",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881820",
+        "text": "After the death of the eldest member in his family",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "After the death of his father"
+  },
+  {
+    "qNo": 6,
+    "qId": "827788456",
+    "page": 4,
+    "stem": "Who has the last right to receive the property of a Hindu male dying intestate under Section 8 of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881821",
+        "text": "Upon the heirs, being the relatives specified in class I of the Schedule.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881822",
+        "text": "If there is no agnate, then upon the cognates of the deceased.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881823",
+        "text": "If there is no heir of any of the two classes, then upon the agnates of the deceased.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881824",
+        "text": "If there is no heir of class I, then upon the heirs, being the relatives specified in class II of the Schedule.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "If there is no agnate, then upon the cognates of the deceased."
+  },
+  {
+    "qNo": 7,
+    "qId": "827788457",
+    "page": 5,
+    "stem": "Which of the following is excluded from the definition of ‘dowry’ under Dowry Prohibition Act, 1961?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881825",
+        "text": "The Indian Christian Marriage Act, 1872",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881826",
+        "text": "The Parsi Marriage and Divorce Act, 1936",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881827",
+        "text": "Dower or Mahr in case of a person covered under Muslim Personal Law",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881828",
+        "text": "Dissolution of Muslim Marriages Act, 1939",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Dower or Mahr in case of a person covered under Muslim Personal Law"
+  },
+  {
+    "qNo": 8,
+    "qId": "827788458",
+    "page": 5,
+    "stem": "Who are the main authorities of Mithila School in Hindu Law?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881829",
+        "text": "Vivada Chintamani and the Vivada Ratnakara",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881830",
+        "text": "Vyavahara Mayukha",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881831",
+        "text": "Viramitrodaya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881832",
+        "text": "Nirnaya–Sindhu",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Vivada Chintamani and the Vivada Ratnakara"
+  },
+  {
+    "qNo": 9,
+    "qId": "827788459",
+    "page": 5,
+    "stem": "Mitakshara is _______ school whereas the Dayabhaga is a Reformist School.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881833",
+        "text": "an ancient",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881834",
+        "text": "an orthodox",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881835",
+        "text": "an ancestral",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881836",
+        "text": "a progressive",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "an orthodox"
+  },
+  {
+    "qNo": 10,
+    "qId": "827788460",
+    "page": 6,
+    "stem": "What is called as ‘whatever received by a women during her lifetime’?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881837",
+        "text": "Gift",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881838",
+        "text": "Dowry",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881839",
+        "text": "Streedhan",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881840",
+        "text": "Bridal possession",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Streedhan"
+  },
+  {
+    "qNo": 11,
+    "qId": "827788461",
+    "page": 6,
+    "stem": "Under the provision of The Hindu Marriage Act, 1955, two persons are said to be “_______” of each other if one is a lineal ascendant of the other within the limits of sapinda relationship, or if they have a common lineal ascendant who is within the limits of sapinda relationship with reference to each of them.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881841",
+        "text": "Related",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881842",
+        "text": "Related by Half blood",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881843",
+        "text": "Legal heir",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881844",
+        "text": "Sapindas",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Sapindas"
+  },
+  {
+    "qNo": 12,
+    "qId": "827788462",
+    "page": 7,
+    "stem": "What kind of endowment model limits the spending of endowment assets by a specific period of time or after a specific event is held?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881845",
+        "text": "Term endowment",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881846",
+        "text": "Restricted endowment",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881847",
+        "text": "An unrestricted endowment",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881848",
+        "text": "A quasi endowment",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Term endowment"
+  },
+  {
+    "qNo": 13,
+    "qId": "827788463",
+    "page": 7,
+    "stem": "Who is a minor under the Hindu Minority and Guardianship Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881849",
+        "text": "A person who has not completed the age of fourteen years",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881850",
+        "text": "A person who has not completed the age of eighteen years",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881851",
+        "text": "A person who has not completed the age of twenty one years",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881852",
+        "text": "A person who has not completed the age of nineteen years",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A person who has not completed the age of eighteen years"
+  },
+  {
+    "qNo": 14,
+    "qId": "827788464",
+    "page": 7,
+    "stem": "With reference to Section 3(b)(i) of the Hindu Adoptions and Maintenance Act, 1956, what does maintenance exclude?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881853",
+        "text": "Food",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881854",
+        "text": "Medical treatment",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881855",
+        "text": "Conveyance",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881856",
+        "text": "Residence",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Conveyance"
+  },
+  {
+    "qNo": 15,
+    "qId": "827788465",
+    "page": 8,
+    "stem": "Which sub-school under the Mitakshara School exists in the South of India?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881857",
+        "text": "Mithila School of thought",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881858",
+        "text": "Banaras School of thought",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881859",
+        "text": "Maharashtra School",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881860",
+        "text": "Dravidian School of thought",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Dravidian School of thought"
+  },
+  {
+    "qNo": 16,
+    "qId": "827788466",
+    "page": 8,
+    "stem": "What is the validity of the agreement made for giving or taking of dowry under Section 5 of the Dowry Prohibition Act, 1961?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881861",
+        "text": "Agreement shall be voidable",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881862",
+        "text": "Agreement shall be void",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881863",
+        "text": "Agreement shall be voidable at the option of both the parties",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881864",
+        "text": "Agreement shall be invalid",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Agreement shall be void"
+  },
+  {
+    "qNo": 17,
+    "qId": "827788467",
+    "page": 9,
+    "stem": "What is migration under school of Hindu law?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881865",
+        "text": "When a Parsi family migrates from one state to another",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881866",
+        "text": "When a Muslim family migrates from one state to another",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881867",
+        "text": "When a Hindu family migrates from one state to another",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881868",
+        "text": "When a Christian family migrates from one state to another",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "When a Hindu family migrates from one state to another"
+  },
+  {
+    "qNo": 18,
+    "qId": "827788468",
+    "page": 9,
+    "stem": "Which of the following is NOT one of the main Smritis?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881869",
+        "text": "The codes of Manu",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881870",
+        "text": "Yajnavalkya",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881871",
+        "text": "Narada",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881872",
+        "text": "Kiyas",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Kiyas"
+  },
+  {
+    "qNo": 19,
+    "qId": "827788469",
+    "page": 9,
+    "stem": "What does NOT form the essentials of a valid endowment in Hindu law?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881873",
+        "text": "The topic must not be particular.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881874",
+        "text": "The devotion must be finished.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881875",
+        "text": "The article must be unequivocal.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881876",
+        "text": "The pioneer must have the ability to make the enrichment.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The topic must not be particular."
+  },
+  {
+    "qNo": 20,
+    "qId": "827788470",
+    "page": 10,
+    "stem": "What does ‘smriti’ mean?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881877",
+        "text": "Veda",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881878",
+        "text": "Remember",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881879",
+        "text": "Poetry",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881880",
+        "text": "Customs",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Remember"
+  },
+  {
+    "qNo": 21,
+    "qId": "827788471",
+    "page": 10,
+    "stem": "In which school of Hindu law can a wife NOT demand partition?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881881",
+        "text": "Maharashtra law school",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881882",
+        "text": "Dayabhaga",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881883",
+        "text": "Mitakshara",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881884",
+        "text": "Punjab law school",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Mitakshara"
+  },
+  {
+    "qNo": 22,
+    "qId": "827788472",
+    "page": 10,
+    "stem": "In accordance with traditional source of Hindu Law, how many vedas does Srutis consist of?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881885",
+        "text": "2 vedas",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881886",
+        "text": "3 vedas",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881887",
+        "text": "1 veda",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881888",
+        "text": "4 vedas",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "4 vedas"
+  },
+  {
+    "qNo": 23,
+    "qId": "827788473",
+    "page": 11,
+    "stem": "With reference to Section 13 of the Hindu Adoptions and Maintenance Act, 1956, an adoption does not deprive the adoptive father or mother of the power to dispose of his or her property by transfer _____ or by will.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881889",
+        "text": "inter vivos",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881890",
+        "text": "testamentary",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881891",
+        "text": "trust",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881892",
+        "text": "succession",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "inter vivos"
+  },
+  {
+    "qNo": 24,
+    "qId": "827788474",
+    "page": 11,
+    "stem": "What does ‘agnate’ mean under the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881893",
+        "text": "One person is said to be an ‘agnate’ of another if the two are related by blood or adoption wholly through females.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881894",
+        "text": "One person is said to be an ‘agnate’of another if the two are related by blood or adoption wholly through males.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881895",
+        "text": "One person is said to be an ‘agnate’ of another if the two are not related by blood or adoption wholly through males.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881896",
+        "text": "One person is said to be an ‘agnate’ of another if the two are related by blood or adoption wholly through males or females.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "One person is said to be an ‘agnate’of another if the two are related by blood or adoption wholly through males."
+  },
+  {
+    "qNo": 25,
+    "qId": "827788475",
+    "page": 12,
+    "stem": "What is the meaning of ‘maintenance pendente lite’ under the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881897",
+        "text": "A sum of money paid at the conclusion of the proceedings of the Court.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881898",
+        "text": "A sum of money paid at the commencement of proceedings of the Court.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881899",
+        "text": "A sum of money paid during the proceedings of the Court.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881900",
+        "text": "A sum of money paid after six months of the proceedings in the Court.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A sum of money paid during the proceedings of the Court."
+  },
+  {
+    "qNo": 26,
+    "qId": "827788476",
+    "page": 12,
+    "stem": "What kind of source is commentary and digest in Hindu Law?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881901",
+        "text": "Modern source",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881902",
+        "text": "Ancient source",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881903",
+        "text": "Approved source",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881904",
+        "text": "Traditional source",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Ancient source"
+  },
+  {
+    "qNo": 27,
+    "qId": "827788477",
+    "page": 12,
+    "stem": "What is excluded from the definition of ‘Dependents’ under Section 21 of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881905",
+        "text": "Married illegitimate daughter",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881906",
+        "text": "His or her father",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881907",
+        "text": "His or her mother",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881908",
+        "text": "His or her minor illegitimate son, so long as he remains a minor",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Married illegitimate daughter"
+  },
+  {
+    "qNo": 28,
+    "qId": "827788478",
+    "page": 13,
+    "stem": "Who is incompetent to act as a guardian of the property of any minor under Section 10 of the Hindu Minority and Guardianship Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881909",
+        "text": "Step father",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881910",
+        "text": "Minor",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881911",
+        "text": "Step mother",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881912",
+        "text": "Person with a unsound mind",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Minor"
+  },
+  {
+    "qNo": 29,
+    "qId": "827788479",
+    "page": 13,
+    "stem": "What is the meaning of testamentary succession under the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881913",
+        "text": "A person who has died with a conditional will.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881914",
+        "text": "A person who has died without a will.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881915",
+        "text": "A person who has died with a will.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881916",
+        "text": "A person who has died after transferring all the assets and liabilities in favour of biological children.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A person who has died with a will."
+  },
+  {
+    "qNo": 30,
+    "qId": "827788480",
+    "page": 14,
+    "stem": "What does Joint Hindu Family consist of?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881917",
+        "text": "Common ancestor and all his lineal male descendants upon any generation together with the wife or wives (or widows) and unmarried daughters of the common ancestor and of the lineal male descendants.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881918",
+        "text": "Common ancestor and all his lineal female descendants upon any generation together with the husbands and unmarried daughters of the common ancestor and of the lineal female descendants.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881919",
+        "text": "Common ancestor and all his lineal male descendants upon any generation together with the wife or wives (or widows) and unmarried daughters of the common ancestor and of the lineal female descendants.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881920",
+        "text": "Lineal male descendants upon any generation together with the wife or wives (or widows) and unmarried daughters.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Common ancestor and all his lineal male descendants upon any generation together with the wife or wives (or widows) and unmarried daughters of the common ancestor and of the lineal male descendants."
+  },
+  {
+    "qNo": 31,
+    "qId": "827788481",
+    "page": 14,
+    "stem": "Which relation is NOT considered as ‘degrees of Prohibited Relationship’ under the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881921",
+        "text": "If one is a lineal ascendant of the other.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881922",
+        "text": "If one was not the wife of the brother or of the father's or mother's brother or of the grandfather's or grandmother's brother or the other.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881923",
+        "text": "If the two are brother and sister, uncle and niece, aunt and nephew, or children of brother and sister or of two brothers or of two sisters.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881924",
+        "text": "If one was the wife or husband of a lineal ascendant or descendant of the other.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "If one was not the wife of the brother or of the father's or mother's brother or of the grandfather's or grandmother's brother or the other."
+  },
+  {
+    "qNo": 32,
+    "qId": "827788482",
+    "page": 15,
+    "stem": "What does ‘cognate’ mean under the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881925",
+        "text": "One person is said to be a ‘cognate’ of another if the two are not related by blood or adoption but not wholly through males.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881926",
+        "text": "One person is said to be a ‘cognate’ of another if the two are related by blood or adoption but not wholly through females.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881927",
+        "text": "One person is said to be a ‘cognate’ of another if the two are related by blood or adoption but wholly through males.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881928",
+        "text": "One person is said to be a ‘cognate’ of another if the two are related by blood or adoption but not wholly through males.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "One person is said to be a ‘cognate’ of another if the two are related by blood or adoption but not wholly through males."
+  },
+  {
+    "qNo": 33,
+    "qId": "827788483",
+    "page": 15,
+    "stem": "In which States is Mitakshara School NOT existent?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881929",
+        "text": "West Bengal and Assam",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881930",
+        "text": "Assam and Odisha",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881931",
+        "text": "Himachal Pradesh and Uttarakand",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881932",
+        "text": "Punjab and Haryana",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "West Bengal and Assam"
+  },
+  {
+    "qNo": 34,
+    "qId": "827788484",
+    "page": 15,
+    "stem": "Who can be a ‘Karta’ in a Joint Hindu Family?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881933",
+        "text": "The junior most male member of the family",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881934",
+        "text": "The senior most male member of the family",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881935",
+        "text": "The senior most female member of the family",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881936",
+        "text": "The senior most coparcenar of the Family",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The senior most male member of the family"
+  },
+  {
+    "qNo": 35,
+    "qId": "827788485",
+    "page": 16,
+    "stem": "What is the meaning of ‘intestate’ under the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881937",
+        "text": "A person who has died with a conditional will.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881938",
+        "text": "A person who has died with a will.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881939",
+        "text": "A person who has died without a will.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881940",
+        "text": "A person who has died after transferring all the assets and liabilities in favour of illegimitate child.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A person who has died without a will."
+  },
+  {
+    "qNo": 36,
+    "qId": "827788486",
+    "page": 16,
+    "stem": "Who is excluded in the definition of ‘guardian’ stated under the Hindu Minority and Guardianship Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881941",
+        "text": "A natural guardian",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881942",
+        "text": "A guardian appointed or declared by a court",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881943",
+        "text": "A guardian appointed by the will of the minor’s father or mother",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881944",
+        "text": "A guardian declared by the grand parents of a child",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A guardian declared by the grand parents of a child"
+  },
+  {
+    "qNo": 37,
+    "qId": "827788487",
+    "page": 17,
+    "stem": "How many rules are provided for distribution of property among heirs in Class I under Section 10 of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881945",
+        "text": "Four",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881946",
+        "text": "Three",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881947",
+        "text": "Two",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881948",
+        "text": "One",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Four"
+  },
+  {
+    "qNo": 38,
+    "qId": "827788488",
+    "page": 17,
+    "stem": "What is ‘antecedent debt’ in Hindu Law?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881949",
+        "text": "The debt created after the death of a debtor.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881950",
+        "text": "The debt prior in time and fact.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881951",
+        "text": "The debt existed prior to the death of Karta.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881952",
+        "text": "The debt was created by the male members of the family.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The debt prior in time and fact."
+  },
+  {
+    "qNo": 39,
+    "qId": "827788489",
+    "page": 17,
+    "stem": "What does ‘Gift’ mean?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881953",
+        "text": "It means transferring property where interest is transferred from one living person to another, with consideration.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881954",
+        "text": "It means transferring property where interest is transferred from one living person to another, with a condition.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881955",
+        "text": "It means transferring property where interest is transferred from one living person to another, without any consideration.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881956",
+        "text": "It means transferring property where interest is transferred from one living person to another, without any condition.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "It means transferring property where interest is transferred from one living person to another, without any consideration."
+  },
+  {
+    "qNo": 40,
+    "qId": "827788490",
+    "page": 18,
+    "stem": "Define ‘heir’ under the Hindu Succession Act, 1956.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881957",
+        "text": "It means a person is deemed to die intestate in respect of property of which he or she has not made a testamentary disposition capable of taking effect.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881958",
+        "text": "It means any person, male or female, who is entitled to succeed to the property by testamentary disposition.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881959",
+        "text": "It means if the two persons are related by blood or adoption wholly through males.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881960",
+        "text": "It means any person, male or female, who is entitled to succeed to the property of an intestate.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "It means any person, male or female, who is entitled to succeed to the property of an intestate."
+  },
+  {
+    "qNo": 41,
+    "qId": "827788491",
+    "page": 18,
+    "stem": "In how many classes are heirs divided under the Schedule of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881961",
+        "text": "Two",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881962",
+        "text": "Five",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881963",
+        "text": "Three",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881964",
+        "text": "Four",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Two"
+  },
+  {
+    "qNo": 42,
+    "qId": "827788492",
+    "page": 19,
+    "stem": "What does ‘partition’ mean in Hindu Law?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881965",
+        "text": "Commencing a new venture",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881966",
+        "text": "Bringing the joint status to an end",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881967",
+        "text": "Creating two separate things",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881968",
+        "text": "Creating an identical stuff",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Bringing the joint status to an end"
+  },
+  {
+    "qNo": 43,
+    "qId": "827788493",
+    "page": 19,
+    "stem": "After the death of a Karta how can a junior male member be made a Karta of the family?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881969",
+        "text": "By an agreement with coparceners with senior most family members.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881970",
+        "text": "By an agreement with male coparceners only.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881971",
+        "text": "By an agreement with coparceners.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881972",
+        "text": "By an agreement with female coparceners only.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "By an agreement with coparceners."
+  },
+  {
+    "qNo": 44,
+    "qId": "827788494",
+    "page": 19,
+    "stem": "What is the right of a widow in a property under Dayabhaga School?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881973",
+        "text": "The widow has a right to become Karta.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881974",
+        "text": "The widow has a right of maintenance.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881975",
+        "text": "The widow of the deceased coparcener cannot enforce partition.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881976",
+        "text": "The widow becomes a coparcener with her husband's brother and can demand partition.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The widow becomes a coparcener with her husband's brother and can demand partition."
+  },
+  {
+    "qNo": 45,
+    "qId": "827788495",
+    "page": 20,
+    "stem": "On which religion, does The Hindu Marriage Act is applicable?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881977",
+        "text": "Hindu, Buddhist, Jaina or Sikh by religion",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881978",
+        "text": "Muslim, Christian, Parsi or Jew",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881979",
+        "text": "Hindus only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881980",
+        "text": "Hindu, Muslim and Jaina",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Hindu, Buddhist, Jaina or Sikh by religion"
+  },
+  {
+    "qNo": 46,
+    "qId": "827788496",
+    "page": 20,
+    "stem": "With reference to Section 7 of the Hindu Minority and Guardianship Act, 1956, _____ of an adopted son who is a minor passes, on adoption, to the adoptive father and after him to the adoptive mother.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881981",
+        "text": "guardian appointed by will",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881982",
+        "text": "the natural guardianship",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881983",
+        "text": "guardian appointed or declared by the court",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881984",
+        "text": "testamentary guardians",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "the natural guardianship"
+  },
+  {
+    "qNo": 47,
+    "qId": "827788497",
+    "page": 21,
+    "stem": "______ means the system of law applicable to persons who, if the Hindu Succession Act, 1956, had not been passed, would have been governed by the Madras Aliyasantana Act, 1949, or by the customary Aliyasantana law with respect to the matters for which provision is made in the Hindu Succession Act, 1956.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881985",
+        "text": "Custom",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881986",
+        "text": "Marumakkattayam law",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881987",
+        "text": "Aliyasantana law",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881988",
+        "text": "Nambudri",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Aliyasantana law"
+  },
+  {
+    "qNo": 48,
+    "qId": "827788498",
+    "page": 21,
+    "stem": "Who is the natural guardian of a married girl under the Hindu Minority and Guardianship Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881989",
+        "text": "Mother",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881990",
+        "text": "Brother",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881991",
+        "text": "Father",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881992",
+        "text": "Husband",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Husband"
+  },
+  {
+    "qNo": 49,
+    "qId": "827788499",
+    "page": 21,
+    "stem": "Which legal heir is NOT covered under Class I Schedule of the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881993",
+        "text": "Father",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881994",
+        "text": "Son",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881995",
+        "text": "Widow",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881996",
+        "text": "Mother",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Father"
+  },
+  {
+    "qNo": 50,
+    "qId": "827788500",
+    "page": 22,
+    "stem": "How many rules are prescribed for the order of succession among agnates or cognates under Section 12 of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881997",
+        "text": "Two",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881998",
+        "text": "Three",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881999",
+        "text": "Five",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882000",
+        "text": "Six",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Three"
+  },
+  {
+    "qNo": 51,
+    "qId": "827788501",
+    "page": 22,
+    "stem": "Which provision under the Domestic Violence Act, 2005 provides for women right to her Streedhan where she is a victim of domestic violence by directly applying to Magistrate?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882001",
+        "text": "Section 14",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882002",
+        "text": "Section 15",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882003",
+        "text": "Section 12",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882004",
+        "text": "Section 18",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Section 18"
+  },
+  {
+    "qNo": 52,
+    "qId": "827788502",
+    "page": 23,
+    "stem": "Which doctrine restricts any party to proceed against a son, grandson or great grandson for the recovery of any debt due from his father, grandfather or great grand-father under Section 6(4) of the Hindu Succession Act, 2005?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882005",
+        "text": "Doctrine of escheat",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882006",
+        "text": "Doctrine for the acquisition of the right by birth",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882007",
+        "text": "Doctrine of survivorship",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882008",
+        "text": "Doctrine of pious obligation",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Doctrine of pious obligation"
+  },
+  {
+    "qNo": 53,
+    "qId": "827788503",
+    "page": 23,
+    "stem": "What does Section 13B of the Hindu Marriage Act, 1955, state?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882009",
+        "text": "Divorce by mutual consent",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882010",
+        "text": "Void marriages",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882011",
+        "text": "Voidable marriages",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882012",
+        "text": "Alternate relief in divorce proceedings",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Divorce by mutual consent"
+  },
+  {
+    "qNo": 54,
+    "qId": "827788504",
+    "page": 23,
+    "stem": "Who is not entitled to deal with or dispose off the property of a Hindu minor under section 11 of The Hindu Minority and Guardianship Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882013",
+        "text": "Natural Guardian",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882014",
+        "text": "Defacto guardian",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882015",
+        "text": "Guardian appointed by the court",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882016",
+        "text": "Guardian appointed through will of a minor",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Defacto guardian"
+  },
+  {
+    "qNo": 55,
+    "qId": "827788505",
+    "page": 24,
+    "stem": "What does the doctrine of ‘factum valet quod fieri non debuit’ mean?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882017",
+        "text": "What ought not to be done becomes invalid when done.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882018",
+        "text": "What ought to be done becomes valid when done.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882019",
+        "text": "What ought not to be done becomes valid when done.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882020",
+        "text": "What ought not to be done becomes void when done.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "What ought not to be done becomes valid when done."
+  },
+  {
+    "qNo": 56,
+    "qId": "827788506",
+    "page": 24,
+    "stem": "With reference to Section 20 of the Hindu Succession Act, 1956; a child who was in _______ at the time of the death of an intestate and who is subsequently born alive shall have the same right to inherit to the intestate as if he or she had been born before the death of the intestate, and the inheritance shall be deemed to vest in such a case with effect from the date of the death of the intestate.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882021",
+        "text": "relation",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882022",
+        "text": "half blood relation",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882023",
+        "text": "blood relation",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882024",
+        "text": "the womb",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "the womb"
+  },
+  {
+    "qNo": 57,
+    "qId": "827788507",
+    "page": 25,
+    "stem": "Who has the authority to appoint Dowry Prohibition Officers under Section 8B of the Dowry Prohibition Act, 1961?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882025",
+        "text": "The State Government",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882026",
+        "text": "The Central Government",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882027",
+        "text": "The Judicial Magistrate",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882028",
+        "text": "The Metropolitian Magistrate",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The State Government"
+  },
+  {
+    "qNo": 58,
+    "qId": "827788508",
+    "page": 25,
+    "stem": "For which of the following is the natural guardian of a minor required to obtain previous permission of the court under Section 8(2) of the Hindu Minority and Guardianship Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882029",
+        "text": "For the marriage of a minor",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882030",
+        "text": "To mortgage or charge, or transfer by sale, gift, exchange or otherwise, any part of the immovable property of the minor",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882031",
+        "text": "To enter into a contract with a consideration",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882032",
+        "text": "To collect or deposit money on behalf of a minor",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "To mortgage or charge, or transfer by sale, gift, exchange or otherwise, any part of the immovable property of the minor"
+  },
+  {
+    "qNo": 59,
+    "qId": "827788509",
+    "page": 25,
+    "stem": "What is the minimum age required for a bride and a groom for soleminising the Hindu Marriage under Section 5 of the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882033",
+        "text": "21 years for a bride and 24 years for a groom",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882034",
+        "text": "18 years for a bride and a groom",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882035",
+        "text": "21 years for groom and 18 years for a bride",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882036",
+        "text": "21 years for a bride and a groom",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "21 years for groom and 18 years for a bride"
+  },
+  {
+    "qNo": 60,
+    "qId": "827788510",
+    "page": 26,
+    "stem": "Who is NOT included in the Class II heirs under the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882037",
+        "text": "Brother",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882038",
+        "text": "Sister",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882039",
+        "text": "Father’s mother",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882040",
+        "text": "Widow of a predeceased son",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Widow of a predeceased son"
+  },
+  {
+    "qNo": 61,
+    "qId": "827788511",
+    "page": 26,
+    "stem": "When is an adopted child prohibited to renounce his status and return to his or her birth family under Section 15 of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882041",
+        "text": "After valid adoption",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882042",
+        "text": "After invalid adoption",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882043",
+        "text": "After shifting of adopted child into a new house",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882044",
+        "text": "After sending adoption application to the adoption centre",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "After valid adoption"
+  },
+  {
+    "qNo": 62,
+    "qId": "827788512",
+    "page": 26,
+    "stem": "Which is Rule 2 for the distribution of intestate property among heirs in Class I of the Schedule under Section 10 of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882045",
+        "text": "The heirs in the branch of each pre-deceased son or each pre-deceased daughter of the intestate shall take between them one share.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882046",
+        "text": "The surviving sons and daughters and the mother of the intestate shall each take one share.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882047",
+        "text": "The intestate's widow, or if there are more widows than one, all the widows together, shall take one share.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882048",
+        "text": "Among the heirs in the branch of the pre-deceased daughter shall be so made that the surviving sons and daughters get equal portions.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The surviving sons and daughters and the mother of the intestate shall each take one share."
+  },
+  {
+    "qNo": 63,
+    "qId": "827788513",
+    "page": 27,
+    "stem": "What happens to the right of a testamentary guardian on the marriage of a minor girl as prescribed under Section 9(6) of the Hindu Minority and Guardianship Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882049",
+        "text": "Prior permission of the Court shall be required",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882050",
+        "text": "Prior consent of the mother shall be required",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882051",
+        "text": "It will cease on her marriage",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882052",
+        "text": "Shall continue to remain her testamentary guardian till her majority age",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "It will cease on her marriage"
+  },
+  {
+    "qNo": 64,
+    "qId": "827788514",
+    "page": 27,
+    "stem": "Whose property shall be divided equally among heirs in class II of the Schedule stated under Section 11 of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882053",
+        "text": "A Hindu female",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882054",
+        "text": "A Hindu male",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882055",
+        "text": "A person who has died with a will",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882056",
+        "text": "Intestate",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Intestate"
+  },
+  {
+    "qNo": 65,
+    "qId": "827788515",
+    "page": 28,
+    "stem": "Who has the discretion to determine the amount of maintenance to be awarded to the applicant under Section 23(1) of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882057",
+        "text": "Court",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882058",
+        "text": "Counselor appointed by the Court",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882059",
+        "text": "Both the parties with mutual consent",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882060",
+        "text": "Guardian appointed by the Court",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Court"
+  },
+  {
+    "qNo": 66,
+    "qId": "827788516",
+    "page": 28,
+    "stem": "No Court inferior to that of a ______ Magistrate or a ______ Magistrate of Class I shall try any offence under Section 7 of Dowry Prohibition Act, 1961.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882061",
+        "text": "Additional Chief Judicial; Metropolitian",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882062",
+        "text": "Metropolitan; Judicial",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882063",
+        "text": "Additional Chief Judicial; Chief Judicial",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882064",
+        "text": "Sub-Divisional Judicial; Chief Judicial",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Metropolitan; Judicial"
+  },
+  {
+    "qNo": 67,
+    "qId": "827788517",
+    "page": 29,
+    "stem": "Under which provision of The Hindu Marriage Act, 1955, a father or mother can apply for the custody of children?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882065",
+        "text": "Section 23",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882066",
+        "text": "Section 28",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882067",
+        "text": "Section 26",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882068",
+        "text": "Section 28A",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Section 26"
+  },
+  {
+    "qNo": 68,
+    "qId": "827788518",
+    "page": 29,
+    "stem": "What happens to the property if a person dies intestate without any heirs, under Section 29 of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882069",
+        "text": "Police will auction such property",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882070",
+        "text": "Government trust shall take such property",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882071",
+        "text": "Any non-profit organisation shall take such property",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882072",
+        "text": "Government shall take such property",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Government shall take such property"
+  },
+  {
+    "qNo": 69,
+    "qId": "827788519",
+    "page": 29,
+    "stem": "In which Amendment Act, in a Joint Hindu family governed by the Mitakshara law will the daughter of a coparcener by birth become a coparcener in her own right in the same manner as the son?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882073",
+        "text": "The Hindu Succession (Amendment) Act, 2005",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882074",
+        "text": "Indian Succession Act, 1925",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882075",
+        "text": "The Hindu Succession Act, 1956",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882076",
+        "text": "Special Marriage Act, 1954",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The Hindu Succession (Amendment) Act, 2005"
+  },
+  {
+    "qNo": 70,
+    "qId": "827788520",
+    "page": 30,
+    "stem": "Who is entitled to claim a maintenance from a Hindu male or female as long as they are minor, under Section 20(2) of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882077",
+        "text": "A legitimate child only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882078",
+        "text": "A legitimate or illegitimate child",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882079",
+        "text": "Heirs of the father",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882080",
+        "text": "Siblings",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A legitimate or illegitimate child"
+  },
+  {
+    "qNo": 71,
+    "qId": "827788521",
+    "page": 30,
+    "stem": "With reference to Section 20 (2) of the Hindu Marriage Act, 1955, the statements contained in every petition under this Act shall be verified by the petitioner or some other competent person in the manner required by law for the verification of plaints, and may, at the hearing, be referred to as ______.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882081",
+        "text": "primary evidence",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882082",
+        "text": "affidavit",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882083",
+        "text": "evidence",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882084",
+        "text": "report",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "evidence"
+  },
+  {
+    "qNo": 72,
+    "qId": "827788522",
+    "page": 31,
+    "stem": "On whom does the burden of proof lie under Section 8A of the Dowry Prohibition Act, 1961?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882085",
+        "text": "Witness produced by the applicant",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882086",
+        "text": "Parents of the victim",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882087",
+        "text": "The victim from whom the dowry is taken",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882088",
+        "text": "The person prosecuted for taking or demanding any dowry",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The person prosecuted for taking or demanding any dowry"
+  },
+  {
+    "qNo": 73,
+    "qId": "827788523",
+    "page": 31,
+    "stem": "With reference to Section 16 of the Hindu Adoption and Maintenance Act, 1956, whenever any document registered under any law for the time being in force is produced before any court purporting to record an adoption made and is signed by the person giving and the person taking the child in adoption, the court shall presume that the adoption has been made in compliance with the provisions of this Act unless and until it is _______.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882089",
+        "text": "disproved",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882090",
+        "text": "challenged",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882091",
+        "text": "approved",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882092",
+        "text": "sufficiently stamped",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "disproved"
+  },
+  {
+    "qNo": 74,
+    "qId": "827788524",
+    "page": 31,
+    "stem": "Under which Provision of the Hindu Succession Act, 1956, can a Hindu dispose off his or her property by making a will?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882093",
+        "text": "Section 31",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882094",
+        "text": "Section 30",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882095",
+        "text": "Section 28",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882096",
+        "text": "Section 29",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 30"
+  },
+  {
+    "qNo": 75,
+    "qId": "827788525",
+    "page": 32,
+    "stem": "Six months waiting period in divorce by mutual consent is NOT mandatory. This was held in _______.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882097",
+        "text": "Nikhil Kumar vs Rupali Kumar, 1 (2016) 13 SCC 383",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882098",
+        "text": "Romesh Chander vs Savitri (1995) 2 SCC 7",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882099",
+        "text": "Amardeep Singh vs Harveen Kaur, AIR 2017 SC 4417",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882100",
+        "text": "Durga Prasanna Tripathy vs Arundhati Tripathy (2005) 7 SCC 353",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Amardeep Singh vs Harveen Kaur, AIR 2017 SC 4417"
+  },
+  {
+    "qNo": 76,
+    "qId": "827788526",
+    "page": 32,
+    "stem": "With reference to Section 8 of the Hindu Minority and Guardianship Act, 1956, the natural guardian of a Hindu minor has power, subject to the provisions of this Section, to do all acts which are necessary or reasonable and proper for the benefit of the minor or for the realisation, protection or benefit of the minor's estate; but, the guardian can in no case bind the minor by _______.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882101",
+        "text": "a debt taken by his ancestors",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882102",
+        "text": "a debt taken by his father",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882103",
+        "text": "different rights and duties",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882104",
+        "text": "a personal covenant",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "a personal covenant"
+  },
+  {
+    "qNo": 77,
+    "qId": "827788527",
+    "page": 33,
+    "stem": "With reference to Section 22(2) of the Hindu Adoption and Maintenance Act, 1956, where a dependant has not obtained, by testamentary or intestate succession, any share in the estate of a Hindu dying after the commencement of this Act, the dependant shall be entitled, subject to the provisions of this Act, to maintenance from those who take the ______.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882105",
+        "text": "estate",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882106",
+        "text": "Possession or charge of the property",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882107",
+        "text": "management and control of the property",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882108",
+        "text": "claim",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "estate"
+  },
+  {
+    "qNo": 78,
+    "qId": "827788528",
+    "page": 33,
+    "stem": "Which recent judgment held that “Stridhan cannot be retained by family of husband on annulment of marriage”?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882109",
+        "text": "Vinod kumar sethi and others v. State of Punjab and Another, 1982 SCC OnLine P & H 96",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882110",
+        "text": "Pratibha Rani v. Suraj Kumar and Another, (1985) 2 SCC 370",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882111",
+        "text": "Ganesh Prasad Hegde and Others vs. Surekha Shetty, 2022 LiveLaw(Kar) 208",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882112",
+        "text": "Karishma khosla v. State of Delhi, 2016 SCC OnLine Del. 5639",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Ganesh Prasad Hegde and Others vs. Surekha Shetty, 2022 LiveLaw(Kar) 208"
+  },
+  {
+    "qNo": 79,
+    "qId": "827788529",
+    "page": 34,
+    "stem": "Who has the power to make rules under Section 9 of the Dowry Prohibition Act, 1961?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882113",
+        "text": "Metropolitan Magistrate or a Judicial Magistrate",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882114",
+        "text": "Advisory Board",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882115",
+        "text": "The State Government",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882116",
+        "text": "The Central Government",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The Central Government"
+  },
+  {
+    "qNo": 80,
+    "qId": "827788530",
+    "page": 34,
+    "stem": "In which case, guardian is not to be appointed for the minor under section 12 of The Hindu Minority and Guardianship Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882117",
+        "text": "Where there is a natural guardian",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882118",
+        "text": "Where a minor has an undivided interest in joint family property and property is under the management of an adult member of the family",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882119",
+        "text": "Where the Court has appointed a legal guardian for the minor",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882120",
+        "text": "Where there is a guardian appointed as per the Will",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Where a minor has an undivided interest in joint family property and property is under the management of an adult member of the family"
+  },
+  {
+    "qNo": 81,
+    "qId": "827788531",
+    "page": 34,
+    "stem": "Who is liable to maintain a widow after the death of her husband under Section 19 of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882121",
+        "text": "Daughter",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882122",
+        "text": "Son",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882123",
+        "text": "Father-in-law",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882124",
+        "text": "Mother-in-law",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Father-in-law"
+  },
+  {
+    "qNo": 82,
+    "qId": "827788532",
+    "page": 35,
+    "stem": "Which book or register is maintained for facilitating the proof of a Hindu marriage under Section 8 of the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882125",
+        "text": "Hindu Marriage Fee Register",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882126",
+        "text": "Hindu Marriage Inspection Register",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882127",
+        "text": "Hindu Marriage Book",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882128",
+        "text": "Hindu Marriage Register",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Hindu Marriage Register"
+  },
+  {
+    "qNo": 83,
+    "qId": "827788533",
+    "page": 35,
+    "stem": "Who CANNOT claim any maintenance under Section 24 of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882129",
+        "text": "If he or she ceases to be a Hindu.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882130",
+        "text": "If he or she ceases to do household chores.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882131",
+        "text": "If he or she deserts his/her spouse.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882132",
+        "text": "If he or she commits any non-bailable offence.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "If he or she ceases to be a Hindu."
+  },
+  {
+    "qNo": 84,
+    "qId": "827788534",
+    "page": 35,
+    "stem": "With reference to Section 8(4) of the Hindu Marriage Act, 1955, the Hindu Marriage Register shall at all reasonable times be open for inspection, and shall be admissible as evidence of the statements therein contained and certified extracts therefrom shall, on application, be given by the Registrar on payment to him of a _______.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882133",
+        "text": "reasonable fee",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882134",
+        "text": "prescribed fee",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882135",
+        "text": "fixed sum of money",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882136",
+        "text": "registration fee",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "prescribed fee"
+  },
+  {
+    "qNo": 85,
+    "qId": "827788535",
+    "page": 36,
+    "stem": "Which Provision discusses the devolution of interest in coparcenary property under the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882137",
+        "text": "Section 5",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882138",
+        "text": "Section 10",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882139",
+        "text": "Section 6",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882140",
+        "text": "Section 9",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Section 6"
+  },
+  {
+    "qNo": 86,
+    "qId": "827788536",
+    "page": 36,
+    "stem": "In which year of Republic India was the Dowry Prohibition Act, 1961 enacted?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882141",
+        "text": "10 th year",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882142",
+        "text": "8 th year",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882143",
+        "text": "11 th year",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882144",
+        "text": "12 th year",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "12 th year"
+  },
+  {
+    "qNo": 87,
+    "qId": "827788537",
+    "page": 37,
+    "stem": "When was the Hindu Minority and Guardianship Act, 1956, published in the Official Gazette of India?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882145",
+        "text": "25 August 1956",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882146",
+        "text": "28 November 1956",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882147",
+        "text": "21 December 1956",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882148",
+        "text": "17 June 1956",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "25 August 1956"
+  },
+  {
+    "qNo": 88,
+    "qId": "827788538",
+    "page": 37,
+    "stem": "Under which Provision of Dowry Prohibition Act, 1961, is any person prohibited to advertise or publish any consideration for marriage?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882149",
+        "text": "Section 7",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882150",
+        "text": "Section 4A",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882151",
+        "text": "Section 4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882152",
+        "text": "Section 8A",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 4A"
+  },
+  {
+    "qNo": 89,
+    "qId": "827788539",
+    "page": 37,
+    "stem": "Under which Provision of the Hindu Marriage Act, 1955, can an applicant apply for permanent alimony and maintenance?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882153",
+        "text": "Section 26",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882154",
+        "text": "Section 24",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882155",
+        "text": "Section 25",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882156",
+        "text": "Section 28A",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Section 25"
+  },
+  {
+    "qNo": 90,
+    "qId": "827788540",
+    "page": 38,
+    "stem": "Who is capable to give the child in adoption, under Section 9 of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882157",
+        "text": "Father of the child only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882158",
+        "text": "Mother of the child only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882159",
+        "text": "Father or legal guardian appointed by will or court",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882160",
+        "text": "Father or mother or the guardian",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Father or mother or the guardian"
+  },
+  {
+    "qNo": 91,
+    "qId": "827788541",
+    "page": 38,
+    "stem": "What does Section 10 under the Hindu Marriage Act, 1955, state?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882161",
+        "text": "Judicial separation",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882162",
+        "text": "Void marriage",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882163",
+        "text": "Voidable marriage",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882164",
+        "text": "Ceremonies of a Hindu marriage",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Judicial separation"
+  },
+  {
+    "qNo": 92,
+    "qId": "827788542",
+    "page": 39,
+    "stem": "What happens when a child is adopted simultaneously by two or more persons under Section 11(v) of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882165",
+        "text": "Such adoption shall be void",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882166",
+        "text": "Such adoption shall be invalid",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882167",
+        "text": "Such adoption shall be voidable till the child attains majority",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882168",
+        "text": "Such adoption shall not be registered",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Such adoption shall be void"
+  },
+  {
+    "qNo": 93,
+    "qId": "827788543",
+    "page": 39,
+    "stem": "What does the expression ‘psychopathic disorder’ in Explanation (b) under Section 13(1)(iii) of the Hindu Marriage Act, 1955, mean?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882169",
+        "text": "Schizophrenia",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882170",
+        "text": "Disability of internal organs",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882171",
+        "text": "A persistent disorder or disability of the mind",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882172",
+        "text": "Disability of external organs",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A persistent disorder or disability of the mind"
+  },
+  {
+    "qNo": 94,
+    "qId": "827788544",
+    "page": 39,
+    "stem": "Who will maintain the list of presents that were given to bride at the time of marriage under the Dowry Prohibition (Maintenance of lists of Presents to the Bride and Bridegroom) Rules, 1985?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882173",
+        "text": "Groom’s family",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882174",
+        "text": "Groom’s mother",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882175",
+        "text": "The groom",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882176",
+        "text": "The bride",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The bride"
+  },
+  {
+    "qNo": 95,
+    "qId": "827788545",
+    "page": 40,
+    "stem": "Which Provision of law states the devolution of interest in the property of a tarwad, tavazhi or illom?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882177",
+        "text": "Section 7 of the Hindu Succession (Amendment) Act, 2005",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882178",
+        "text": "Section 7 of the Hindu Succession Act, 1956",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882179",
+        "text": "Section 8 of the Hindu Adoption and Maintenance Act, 1956",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882180",
+        "text": "Section 9 of the Hindu Minority and Guardianship Act, 1956",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 7 of the Hindu Succession Act, 1956"
+  },
+  {
+    "qNo": 96,
+    "qId": "827788546",
+    "page": 40,
+    "stem": "Who will have the right to receive the property inherited by a Hindu female from her husband or father-in law in the absence of any son or daughter of the deceased under Section 15(2) of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882181",
+        "text": "The heirs of the mother-in law",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882182",
+        "text": "The heirs of the father",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882183",
+        "text": "The heirs of the father-in law",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882184",
+        "text": "The heirs of the husband",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The heirs of the husband"
+  },
+  {
+    "qNo": 97,
+    "qId": "827788547",
+    "page": 41,
+    "stem": "Within how many months of marriage is dowry required to be transferred to the wife or heirs under Section 6 (1) of Dowry Prohibition Act, 1961?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882185",
+        "text": "3 months",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882186",
+        "text": "2 months",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882187",
+        "text": "6 months",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882188",
+        "text": "1 month",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "3 months"
+  },
+  {
+    "qNo": 98,
+    "qId": "827788548",
+    "page": 41,
+    "stem": "What does ‘court’ mean under the Hindu Adoptions and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882189",
+        "text": "City Civil Court or a Sessions Court within the local limits of whose jurisdiction the child to be adopted ordinarily resides.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882190",
+        "text": "City Civil Court or a District Court within the local limits of whose jurisdiction the child to be adopted ordinarily resides.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882191",
+        "text": "District Court within the local limits.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882192",
+        "text": "High Court or a Supreme Court.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "City Civil Court or a District Court within the local limits of whose jurisdiction the child to be adopted ordinarily resides."
+  },
+  {
+    "qNo": 99,
+    "qId": "827788549",
+    "page": 41,
+    "stem": "What is the limitation period for filing a divorce petition from the date of marriage under Section 14 of the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882193",
+        "text": "7 years",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882194",
+        "text": "3 years",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882195",
+        "text": "1 year",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882196",
+        "text": "5 years",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "1 year"
+  },
+  {
+    "qNo": 100,
+    "qId": "827788550",
+    "page": 42,
+    "stem": "When can the amount of maintenance be altered whether it is fixed by a decree of Court or by an agreement under Section 25 of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882197",
+        "text": "If there is some urgency in the matter.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882198",
+        "text": "If there is a fraud committed by either party",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882199",
+        "text": "If there is an application filed by the applicants in the Court.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882200",
+        "text": "If there is a material change in the circumstances justifying such alteration.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "If there is a material change in the circumstances justifying such alteration."
+  },
+  {
+    "qNo": 101,
+    "qId": "827788551",
+    "page": 42,
+    "stem": "How shall the degrees of ascent and descent be computed under Section 13(2) of the Hindu Marriage Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882201",
+        "text": "One-third of each",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882202",
+        "text": "Uniformly",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882203",
+        "text": "Exclusive of intestate",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882204",
+        "text": "Inclusive of intestate",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Inclusive of intestate"
+  },
+  {
+    "qNo": 102,
+    "qId": "827788552",
+    "page": 43,
+    "stem": "With reference to Section 14(4) of the Hindu Adoption and Maintenance Act, 1956, where a window or an unmarried woman adopts a child, any husband whom she marries subsequently shall be deemed to be the _______ of the adopted child.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882205",
+        "text": "step father",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882206",
+        "text": "adoptive father",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882207",
+        "text": "illegitimate father",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882208",
+        "text": "natural guardian",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "step father"
+  },
+  {
+    "qNo": 103,
+    "qId": "827788553",
+    "page": 43,
+    "stem": "In which jurisdiction shall all decrees and orders made by the Court be exercised under Section 28A of the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882209",
+        "text": "Appellate Civil Jurisdiction",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882210",
+        "text": "Original Civil Jurisdiction",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882211",
+        "text": "Original Criminal Jurisdiction",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882212",
+        "text": "Appellate Criminal Jurisdiction",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Original Civil Jurisdiction"
+  },
+  {
+    "qNo": 104,
+    "qId": "827788554",
+    "page": 43,
+    "stem": "How many members are required for the advisory board appointed for the purpose of advising and assisting the Dowry Prohibition Officers under Section 8B (4) of the Dowry Prohibition Act, 1961?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882213",
+        "text": "Seven social welfare workers",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882214",
+        "text": "Three social welfare workers",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882215",
+        "text": "Five social welfare workers",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882216",
+        "text": "Nine social welfare workers",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Five social welfare workers"
+  },
+  {
+    "qNo": 105,
+    "qId": "827788555",
+    "page": 44,
+    "stem": "On which of the following grounds is a Hindu wife NOT entitled to live separately from her husband without forfeiting her claim to maintenance under Section 18(2) of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882217",
+        "text": "If her husband has any other wife living.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882218",
+        "text": "If her husband keeps a concubine in the same house in which his wife is living or habitually resides with a concubine elsewhere.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882219",
+        "text": "If her husband has ceased to be a Hindu by conversion to another religion.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882220",
+        "text": "If her husband is not guilty of desertion.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "If her husband is not guilty of desertion."
+  },
+  {
+    "qNo": 106,
+    "qId": "827788556",
+    "page": 44,
+    "stem": "Where can an aggrieved party apply for the restitution of conjugal rights under Section 9 of the Hindu Marriage Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882221",
+        "text": "Metropolitian Magistrate",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882222",
+        "text": "District Court",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882223",
+        "text": "Judicial Magistrate",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882224",
+        "text": "High Court",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "District Court"
+  },
+  {
+    "qNo": 107,
+    "qId": "827788557",
+    "page": 45,
+    "stem": "Which of the following factors is considered before determining the amount of maintenance to be awarded to a dependent under Section 23(3) of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882225",
+        "text": "The position and status of the parties.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882226",
+        "text": "If the claimant is living separately, whether the claimant is justified in doing so.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882227",
+        "text": "The reasonable wants of the wife and children.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882228",
+        "text": "The reasonable wants of the dependent.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The reasonable wants of the dependent."
+  },
+  {
+    "qNo": 108,
+    "qId": "827788558",
+    "page": 45,
+    "stem": "Which Provision shall be applicable for the alternate relief in divorce proceedings under the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882229",
+        "text": "Section 13A",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882230",
+        "text": "Section 13B",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882231",
+        "text": "Section 10",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882232",
+        "text": "Section 15",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Section 13A"
+  },
+  {
+    "qNo": 109,
+    "qId": "827788559",
+    "page": 45,
+    "stem": "What shall be the maximum age limit for holding the office of a Judge of a Family Court under Section 4(5) of the Family Courts Act, 1984?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882233",
+        "text": "58 years",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882234",
+        "text": "62 years",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882235",
+        "text": "60 years",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882236",
+        "text": "57 years",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "62 years"
+  },
+  {
+    "qNo": 110,
+    "qId": "827788560",
+    "page": 46,
+    "stem": "Under Section 6(1) of the Family Courts Act, 1984, the State Government shall, in consultation with the _________, determine the number and categories of counsellors, officers and other employees required to assist a Family Court in the discharge of its functions.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882237",
+        "text": "Additional Principal Judge",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882238",
+        "text": "Central Government",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882239",
+        "text": "Supreme Court",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882240",
+        "text": "High Court",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "High Court"
+  },
+  {
+    "qNo": 111,
+    "qId": "827788561",
+    "page": 46,
+    "stem": "What is the minimum population for the establishment of Family Court under the Family Courts Act, 1984?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882241",
+        "text": "Exceeds 5 million",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882242",
+        "text": "Exceeds 1 million",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882243",
+        "text": "Exceeds 10 million",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882244",
+        "text": "Exceeds 7 million",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Exceeds 1 million"
+  },
+  {
+    "qNo": 112,
+    "qId": "827788562",
+    "page": 47,
+    "stem": "What is the Provision for the punishment of bigamy as per Section 17 of the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882245",
+        "text": "Sections 494 and 495 of the Indian Penal Code",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882246",
+        "text": "Sections 493 and 495 of the Indian Penal Code",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882247",
+        "text": "Sections 493 and 494 of the Indian Penal Code",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882248",
+        "text": "Sections 498 and 498A of the Indian Penal Code",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Sections 494 and 495 of the Indian Penal Code"
+  },
+  {
+    "qNo": 113,
+    "qId": "827788563",
+    "page": 47,
+    "stem": "What is the duty of a Family Court under Section 9 of the Family Courts Act, 1984?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882249",
+        "text": "To enforce the decree or order",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882250",
+        "text": "To make efforts for settlement",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882251",
+        "text": "To make sure to summon both the parties",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882252",
+        "text": "To ensure that the parties pay the court fees",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "To make efforts for settlement"
+  },
+  {
+    "qNo": 114,
+    "qId": "827788564",
+    "page": 47,
+    "stem": "Who gets third preference in the property of a female Hindu dying intestate under Section 15 of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882253",
+        "text": "Heirs of the husband",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882254",
+        "text": "Heirs of the father",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882255",
+        "text": "Mother and father",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882256",
+        "text": "Heirs of the mother",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Mother and father"
+  },
+  {
+    "qNo": 115,
+    "qId": "827788565",
+    "page": 48,
+    "stem": "Which of the following factors is considered before determining the amount of maintenance to be awarded to a wife, children or aged parents under Section 23(2) of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882257",
+        "text": "The number of persons entitled to maintenance under the Hindu Adoption and Maintenance Act, 1956.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882258",
+        "text": "The degree of relationship between the two.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882259",
+        "text": "The provision, if any, made under a will of the deceased in respect of the dependent.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882260",
+        "text": "The past relations between the dependent and the deceased.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The number of persons entitled to maintenance under the Hindu Adoption and Maintenance Act, 1956."
+  },
+  {
+    "qNo": 116,
+    "qId": "827788566",
+    "page": 48,
+    "stem": "Which court has the jurisdiction under the Family Courts Act, 1984, to entertain a suit or proceeding between the parties to a marriage with respect to the property of the parties or of either of them?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882261",
+        "text": "High Court",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882262",
+        "text": "Family Court",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882263",
+        "text": "District Court",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882264",
+        "text": "Subordinate Civil Court",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Family Court"
+  },
+  {
+    "qNo": 117,
+    "qId": "827788567",
+    "page": 49,
+    "stem": "What can be the consequence if a husband after solemnising the marriage commits sodomy, under the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882265",
+        "text": "A wife may present petition for the dissolution of marriage by a decree of divorce.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882266",
+        "text": "A wife may present a maintenance suit against the husband.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882267",
+        "text": "A wife may file a First Investigation Report.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882268",
+        "text": "A wife may present a petition for the custody of a child.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A wife may present petition for the dissolution of marriage by a decree of divorce."
+  },
+  {
+    "qNo": 118,
+    "qId": "827788568",
+    "page": 49,
+    "stem": "How are the proceedings to be held in a Family Court under Section 11 of the Family Courts Act, 1984?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882269",
+        "text": "Physical presence",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882270",
+        "text": "In camera",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882271",
+        "text": "Virtual hearing",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882272",
+        "text": "Before the Principal Judge",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "In camera"
+  },
+  {
+    "qNo": 119,
+    "qId": "827788569",
+    "page": 49,
+    "stem": "When can a divorced person marry again under Section 15 of the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882273",
+        "text": "When the appeal has been filed against the divorce decree.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882274",
+        "text": "When the divorce decree has been delivered to both the parties at their respective address.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882275",
+        "text": "Either there is no right of appeal against the decree or, if there is such a right of appeal, the time for appealing has expired without an appeal having been presented, or an appeal has been presented but has been dismissed.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882276",
+        "text": "When the custody of children has been concluded.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Either there is no right of appeal against the decree or, if there is such a right of appeal, the time for appealing has expired without an appeal having been presented, or an appeal has been presented but has been dismissed."
+  },
+  {
+    "qNo": 120,
+    "qId": "827788570",
+    "page": 50,
+    "stem": "Which of the following has priority over the claims of the dependents for maintenance under Section 26 of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882277",
+        "text": "Debts contracted or payable by the deceased",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882278",
+        "text": "Parents",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882279",
+        "text": "Legal heirs",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882280",
+        "text": "Taxes accrued on the deceased",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Debts contracted or payable by the deceased"
+  },
+  {
+    "qNo": 121,
+    "qId": "827788571",
+    "page": 50,
+    "stem": "With reference to Section 28 of the Hindu Succession Act, 1956, no person shall be disqualified from succeeding to any property on the ground of any _______, defect or deformity, or save as provided in this Act, on any other ground whatsoever.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882281",
+        "text": "murder",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882282",
+        "text": "disease",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882283",
+        "text": "illegal activity",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882284",
+        "text": "theft",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "disease"
+  },
+  {
+    "qNo": 122,
+    "qId": "827788572",
+    "page": 51,
+    "stem": "Who is entitled to receive the property of a woman who dies without any children under Section 6(3) of the Dowry Prohibition Act, 1961?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882285",
+        "text": "Property to be transferred to her father.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882286",
+        "text": "Property to be transferred to her husband.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882287",
+        "text": "Property to be transferred to her parents.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882288",
+        "text": "Property to be transferred to her brother.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Property to be transferred to her parents."
+  },
+  {
+    "qNo": 123,
+    "qId": "827788573",
+    "page": 51,
+    "stem": "What presumption is taken in the case of two people who die in an uncertain circumstance, however, either of one survived the other affecting the succession to property under Section 21 of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882289",
+        "text": "Younger survived the elder",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882290",
+        "text": "Elder survived the younger",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882291",
+        "text": "Both shall have equal right in the property",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882292",
+        "text": "It shall be decided by the court of law",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Younger survived the elder"
+  },
+  {
+    "qNo": 124,
+    "qId": "827788574",
+    "page": 51,
+    "stem": "What kind of different Hindu religions are covered under the Hindu Minority and Guardianship Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882293",
+        "text": "Kshatriyas only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882294",
+        "text": "Minority Hindus only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882295",
+        "text": "Brahmo Samaj only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882296",
+        "text": "Virashaiva, a Lingayat or a follower of the Brahmo, Prarthana or Arya Samaj",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Virashaiva, a Lingayat or a follower of the Brahmo, Prarthana or Arya Samaj"
+  },
+  {
+    "qNo": 125,
+    "qId": "827788575",
+    "page": 52,
+    "stem": "Judgment of a Family Court shall contain a concise statement of the case, the point for determination, the decision thereon and the _______ for such decision.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882297",
+        "text": "reasons",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882298",
+        "text": "rationale",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882299",
+        "text": "contentions",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882300",
+        "text": "execution",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "reasons"
+  },
+  {
+    "qNo": 126,
+    "qId": "827788576",
+    "page": 52,
+    "stem": "Who will sign the oral evidence recorded in the memorandum of substance in any suit or proceedings of a Family Court under Section 15 of the Family Courts Act, 1984?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882301",
+        "text": "Petitioner and the witness",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882302",
+        "text": "Respondent and the witness",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882303",
+        "text": "Witness and the judge",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882304",
+        "text": "Petitioner and the judge",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Witness and the judge"
+  },
+  {
+    "qNo": 127,
+    "qId": "827788577",
+    "page": 53,
+    "stem": "What should be the minimum age difference between a male adopting a female under Section 11(iii) of the Hindu Adoption and Maintenance Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882305",
+        "text": "21 years",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882306",
+        "text": "18 years",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882307",
+        "text": "14 years",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882308",
+        "text": "25 years",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "21 years"
+  },
+  {
+    "qNo": 128,
+    "qId": "827788578",
+    "page": 53,
+    "stem": "What is the limitation period for filing an appeal from decree or order under Section 28 of the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882309",
+        "text": "60 days",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882310",
+        "text": "90 days",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882311",
+        "text": "120 days",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882312",
+        "text": "30 days",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "90 days"
+  },
+  {
+    "qNo": 129,
+    "qId": "827788579",
+    "page": 53,
+    "stem": "How will the property be distributed among two or more heirs who succeed together, of an intestate, under Section 19 of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882313",
+        "text": "Joint tenants",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882314",
+        "text": "Equally",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882315",
+        "text": "Tenants in common and not as joint tenants",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882316",
+        "text": "Depends upon the distribution among classes of heirs",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Tenants in common and not as joint tenants"
+  },
+  {
+    "qNo": 130,
+    "qId": "827788580",
+    "page": 54,
+    "stem": "With reference to Section 14 of the Family Courts Act, 1984, a Family Court may receive as evidence any report, statement, documents, information or matter that may, in its opinion, assist it to deal effectually with a dispute, whether or not the same would be otherwise relevant or admissible under the _______.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882317",
+        "text": "Indian Evidence Act, 1872",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882318",
+        "text": "Civil Procedure Code, 1908",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882319",
+        "text": "Criminal Procedure Code, 1973",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882320",
+        "text": "Hindu Marriage Act, 1955",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Indian Evidence Act, 1872"
+  },
+  {
+    "qNo": 131,
+    "qId": "827788581",
+    "page": 54,
+    "stem": "Which Provision of the Hindu Marriage Act, 1955, provides for decree in proceedings?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882321",
+        "text": "Section 23A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882322",
+        "text": "Section 18",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882323",
+        "text": "Section 22",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882324",
+        "text": "Section 23",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Section 23"
+  },
+  {
+    "qNo": 132,
+    "qId": "827788582",
+    "page": 55,
+    "stem": "Which Provision of the Family Courts Act, 1984, provides for the execution of decrees and orders?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882325",
+        "text": "Section 18",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882326",
+        "text": "Section 16",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882327",
+        "text": "Section 19",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882328",
+        "text": "Section 17",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Section 18"
+  },
+  {
+    "qNo": 133,
+    "qId": "827788583",
+    "page": 55,
+    "stem": "How is the evidence of a formal character in any suit or proceedings submitted before a Family Court under the Family Courts Act, 1984?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882329",
+        "text": "By producing a witness",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882330",
+        "text": "By giving a written submission",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882331",
+        "text": "By giving an affidavit",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882332",
+        "text": "By giving written arguments",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "By giving an affidavit"
+  },
+  {
+    "qNo": 134,
+    "qId": "827788584",
+    "page": 55,
+    "stem": "What is the limitation period to dispose of the application for maintenance pendent elite and expenses of proceedings under Section 24 of the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882333",
+        "text": "Within 90 days from the date of service of notice",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882334",
+        "text": "Within 30 days from the date of service of notice",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882335",
+        "text": "Within 120 days from the date of service of notice",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882336",
+        "text": "Within 60 days from the date of service of notice",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Within 60 days from the date of service of notice"
+  },
+  {
+    "qNo": 135,
+    "qId": "827788585",
+    "page": 56,
+    "stem": "With reference to Section 18 of the Hindu Succession Act, 1956, heirs related to an intestate by full blood shall be preferred to heirs related by ________, if the nature of the relationship is the same in every other respect.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882337",
+        "text": "half blood",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882338",
+        "text": "uterine blood",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882339",
+        "text": "testamentary succession",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882340",
+        "text": "adoption",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "half blood"
+  },
+  {
+    "qNo": 136,
+    "qId": "827788586",
+    "page": 56,
+    "stem": "Within how many years of marriage will a husband and his relatives be held responsible and liable for the dowry death of his wife under Section 304B of the Indian Penal Code?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882341",
+        "text": "5 years",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882342",
+        "text": "7 years",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882343",
+        "text": "9 years",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882344",
+        "text": "3 years",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "7 years"
+  },
+  {
+    "qNo": 137,
+    "qId": "827788587",
+    "page": 57,
+    "stem": "Who has the jurisdiction to entertain the application with regard to guardianship of the person of the minor under Section 9 (1) of the Guardians and Wards Act, 1890?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882345",
+        "text": "Sessions Court",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882346",
+        "text": "Metropolitian Magistrate",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882347",
+        "text": "Subordinate Civil Court",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882348",
+        "text": "District Court",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "District Court"
+  },
+  {
+    "qNo": 138,
+    "qId": "827788588",
+    "page": 57,
+    "stem": "With reference to Section 13 of the Guardians and Wards Act, 1890, on the day fixed for the hearing of the application, or as soon afterwards as may be, the Court shall hear such evidence as may be ______ in support of or in opposition to the application.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882349",
+        "text": "presented",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882350",
+        "text": "produced",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882351",
+        "text": "adduced",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882352",
+        "text": "submitted",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "adduced"
+  },
+  {
+    "qNo": 139,
+    "qId": "827788589",
+    "page": 57,
+    "stem": "What is the duty of a guardian of minor’s property under Section 27 of the Guardians and Wards Act, 1890?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882353",
+        "text": "To sale, transfer or lease the property",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882354",
+        "text": "To mortgage or create third party rights on the property",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882355",
+        "text": "To collect all the rents and charges in his own account",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882356",
+        "text": "To do all acts which are reasonable and proper for the realisation, protection or benefit of the property",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "To do all acts which are reasonable and proper for the realisation, protection or benefit of the property"
+  },
+  {
+    "qNo": 140,
+    "qId": "827788590",
+    "page": 58,
+    "stem": "What is the kind of relationship a guardian needs to maintain with a ward as per Section 20 of the Guardians and Wards Act, 1890?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882357",
+        "text": "Fiduciary",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882358",
+        "text": "Just and fair",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882359",
+        "text": "Profit making",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882360",
+        "text": "As may be directed by the Court",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Fiduciary"
+  },
+  {
+    "qNo": 141,
+    "qId": "827788591",
+    "page": 58,
+    "stem": "What is the kind of ownership of any property possessed by a Hindu female under Section 14 of the Hindu Succession Act, 1956?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882361",
+        "text": "Limited ownership",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882362",
+        "text": "Full ownership",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882363",
+        "text": "Remaining ownership after dividing share for Hindu males",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882364",
+        "text": "Remaining ownership after dividing share for Hindu mother and father",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Full ownership"
+  },
+  {
+    "qNo": 142,
+    "qId": "827788592",
+    "page": 59,
+    "stem": "What is the limitation period for concluding the trial of the petition from the date of service of notice on the respondent under Section 21B (2) of the Hindu Marriage Act, 1955?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882365",
+        "text": "1 month",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882366",
+        "text": "3 months",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882367",
+        "text": "6 months",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882368",
+        "text": "12 months",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "6 months"
+  },
+  {
+    "qNo": 143,
+    "qId": "827788593",
+    "page": 59,
+    "stem": "Under which Provision of the Guardians and Wards Act, 1890, can the Court discharge a guardian due to a sufficient reason approving such application?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882369",
+        "text": "Section 41",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882370",
+        "text": "Section 36",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882371",
+        "text": "Section 46",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882372",
+        "text": "Section 40",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Section 40"
+  },
+  {
+    "qNo": 144,
+    "qId": "827788594",
+    "page": 59,
+    "stem": "When does the Court have the power to by order, define, restrict or extend powers of guardian of property appointed or declared by the Court with respect to the property of the ward under Section 32 of the Guardians and Wards Act, 1890?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882373",
+        "text": "Where a guardian of the property of a ward is not the Collector",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882374",
+        "text": "Where the Court thinks fit",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882375",
+        "text": "Where the Court wishes to appoint a new guardian",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882376",
+        "text": "Where the Court feels that the Collector has ill intentions",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Where a guardian of the property of a ward is not the Collector"
+  },
+  {
+    "qNo": 145,
+    "qId": "827788595",
+    "page": 60,
+    "stem": "What is the limitation period under the Family Courts Act, 1984, for filing an appeal from the date of judgment or order of a Family Court?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882377",
+        "text": "90 days",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882378",
+        "text": "45 days",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882379",
+        "text": "30 days",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882380",
+        "text": "60 days",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "30 days"
+  },
+  {
+    "qNo": 146,
+    "qId": "827788596",
+    "page": 60,
+    "stem": "With reference to Section 23 of the Guardians and Wards Act, 1890, a Collector appointed or declared by the Court to be guardian of the person or property, or both, of a minor shall, in all matters connected with the guardianship of his ward, be subject to the control of the _______ or of such authority as that Government, by notification in the Official Gazette, appointed in this behalf.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882381",
+        "text": "Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882382",
+        "text": "District Court",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882383",
+        "text": "Central Government",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882384",
+        "text": "State Government",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "State Government"
+  },
+  {
+    "qNo": 147,
+    "qId": "827788597",
+    "page": 61,
+    "stem": "What happens to the transfer of immovable property made by the guardian in contravention of Sections 28 and 29 of the Guardians and Wards Act, 1890?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882385",
+        "text": "Voidable at the instance of any other person affected thereby",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277882386",
+        "text": "Void",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882387",
+        "text": "Invalid",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882388",
+        "text": "Illegal",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Voidable at the instance of any other person affected thereby"
+  },
+  {
+    "qNo": 148,
+    "qId": "827788598",
+    "page": 61,
+    "stem": "Under which Provision of the Guardians and Wards Act, 1890, can the Court appoint a person to audit the accounts for a minor’s property?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882389",
+        "text": "Section 34",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882390",
+        "text": "Section 34A",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277882391",
+        "text": "Section 38",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882392",
+        "text": "Section 35",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 34A"
+  },
+  {
+    "qNo": 149,
+    "qId": "827788599",
+    "page": 61,
+    "stem": "With reference to Section 38 of the Guardians and Wards Act, 1890, on the death of one of two or more joint guardians, the guardianship continues to the survivor or survivors until a _______ is made by the Court.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882393",
+        "text": "next hearing",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882394",
+        "text": "further decision",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882395",
+        "text": "further appointment",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277882396",
+        "text": "new submission",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "further appointment"
+  },
+  {
+    "qNo": 150,
+    "qId": "827788600",
+    "page": 62,
+    "stem": "What is the penalty for removal of ward from jurisdiction under Section 44 of the Guardians and Wards Act, 1890?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277882397",
+        "text": "Fine not exceeding five thousand rupees, or to imprisonment in the civil jail for a term which may extend to six months.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277882398",
+        "text": "Fine not exceeding ten thousand rupees, or to imprisonment in the civil jail for a term which may extend to three months.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277882399",
+        "text": "Fine not exceeding twenty five thousand rupees, or to imprisonment in the civil jail for a term which may extend to nine months.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277882400",
+        "text": "Fine not exceeding one thousand rupees, or to imprisonment in the civil jail for a term which may extend to six months.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Fine not exceeding one thousand rupees, or to imprisonment in the civil jail for a term which may extend to six months."
+  }
+]

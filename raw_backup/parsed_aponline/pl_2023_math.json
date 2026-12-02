@@ -1,0 +1,4392 @@
+[
+  {
+    "qNo": 1,
+    "qId": "441009649707",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Diver gent",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Conver gent",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Oscillating",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "None of the given options",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Diver gent"
+  },
+  {
+    "qNo": 2,
+    "qId": "441009649720",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follow",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follow",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only conclusion I follow"
+  },
+  {
+    "qNo": 3,
+    "qId": "441009649732",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Assertion (A) and Reason (R) are the true and Reason (R) is a correct explanation of Assertion (A).",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both Assertion (A) and Reason (R) are the true but Reason (R) is not a correct explanation of Assertion (A).",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assertion (A) is true and Reason (R) is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion (A) is false and Reason (R) is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Assertion (A) and Reason (R) are the true and Reason (R) is a correct explanation of Assertion (A)."
+  },
+  {
+    "qNo": 4,
+    "qId": "441009649846",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 .",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 5,
+    "qId": "441009649848",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 6,
+    "qId": "441009649854",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 7,
+    "qId": "441009649856",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 8,
+    "qId": "441009939085",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "finite",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "empty",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "countable",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "uncountable",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "countable"
+  },
+  {
+    "qNo": 9,
+    "qId": "441009939215",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 10,
+    "qId": "441009939347",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 1 Question Id : 441009939422 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "only S",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "only T",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both S and T",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither S nor T",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 12,
+    "qId": "441009649701",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 According to Heine Borel theorem which of the following is NOT compact?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 13,
+    "qId": "441009649714",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following(s) is/are true? (a) The compact subset of a metric space is open. (b) The compact subset of a metric space is closed. (c) The compact subset of a metric space is unbounded. (d) The compact subset of a metric space is bounded.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 14,
+    "qId": "441009649722",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 15,
+    "qId": "441009649731",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 16,
+    "qId": "441009649793",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "P and R only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Q and S only",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "P and S only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Q and R only",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Q and S only"
+  },
+  {
+    "qNo": 17,
+    "qId": "441009649843",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusions carefully , and decide which of the given conclusions logically follow(s) from the statement.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both I and II follow",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion I follows",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only conclusion I follows"
+  },
+  {
+    "qNo": 18,
+    "qId": "441009649845",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 19,
+    "qId": "441009649847",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given Assertion and Reason and select the correct option.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, and R is not the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false but R is true",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation of A"
+  },
+  {
+    "qNo": 20,
+    "qId": "441009649850",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given Assertion and Reason and select the correct option.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false but R is true",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A is false but R is true"
+  },
+  {
+    "qNo": 21,
+    "qId": "441009649853",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "by a real number",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "by a real number"
+  },
+  {
+    "qNo": 22,
+    "qId": "441009948207",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 23,
+    "qId": "441009649697",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both I & II are true",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both I & II are false",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "I is true & II is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "I is false & II is true",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "I is false & II is true"
+  },
+  {
+    "qNo": 24,
+    "qId": "441009649703",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Compact metric space",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Not Complete metric space",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Not compact metric space",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Connected metric space",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Not compact metric space"
+  },
+  {
+    "qNo": 25,
+    "qId": "441009649715",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 If (X, d) be a matric space and every Cauchy sequence in X conver ges to point in X, then matrix space is said to be _______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Incomplete matric space",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Complete matric space",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Connected matric space",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Disconnected matric space",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Complete matric space"
+  },
+  {
+    "qNo": 26,
+    "qId": "441009649719",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 27,
+    "qId": "441009649725",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following sequences does not have any limit point?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 28,
+    "qId": "441009649851",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 29,
+    "qId": "441009939130",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "finite",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "empty",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "countable",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "uncountable",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "uncountable"
+  },
+  {
+    "qNo": 30,
+    "qId": "441009939291",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 31,
+    "qId": "441009649785",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II is correct",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Neither I nor II is correct"
+  },
+  {
+    "qNo": 32,
+    "qId": "441009649788",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 33,
+    "qId": "441009649789",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 34,
+    "qId": "441009649798",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 35,
+    "qId": "441009649800",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 36,
+    "qId": "441009649819",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 37,
+    "qId": "441009939488",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 38,
+    "qId": "441009944136",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 39,
+    "qId": "441009649700",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 40,
+    "qId": "44100964971",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 List I List II",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 41,
+    "qId": "441009649782",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "0",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "u(z)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "v(z)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "0"
+  },
+  {
+    "qNo": 42,
+    "qId": "441009649783",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 43,
+    "qId": "441009649784",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and A is the correct explanation of R",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, and R is not the correct explanation of A",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false but R true",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Both A and R are true, and R is not the correct explanation of A"
+  },
+  {
+    "qNo": 44,
+    "qId": "441009649791",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "None of these",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "None of these"
+  },
+  {
+    "qNo": 45,
+    "qId": "441009649792",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "z+2",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "z-2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "-z+2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "-z-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "z+2"
+  },
+  {
+    "qNo": 46,
+    "qId": "441009649795",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 47,
+    "qId": "441009649803",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 48,
+    "qId": "441009649806",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 49,
+    "qId": "441009649812",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "3",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "3"
+  },
+  {
+    "qNo": 50,
+    "qId": "441009944081",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 51,
+    "qId": "441009944204",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 52,
+    "qId": "441009649699",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 53,
+    "qId": "441009649712",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 54,
+    "qId": "441009649781",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II follow .",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both I and II follow ."
+  },
+  {
+    "qNo": 55,
+    "qId": "441009649794",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "1/3",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1/6",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "45691",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1/9",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1/6"
+  },
+  {
+    "qNo": 56,
+    "qId": "441009649796",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 57,
+    "qId": "441009649799",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 58,
+    "qId": "441009649804",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 59,
+    "qId": "441009944027",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "closed circular disc",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "closed rectangular disc",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "closed annulus",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "closed triangular disc",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "closed rectangular disc"
+  },
+  {
+    "qNo": 60,
+    "qId": "441009944218",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 61,
+    "qId": "441009649761",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both invertible and diagonalizable",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Neither invertible nor diagonalizable",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Invertible but not diagonalizable",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Not invertible but diagonalizable",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both invertible and diagonalizable"
+  },
+  {
+    "qNo": 62,
+    "qId": "441009649762",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Rank T < Nullity of T",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Rank of T = Nullity of T = 4",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Rank of T = Nullity of T = 3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Rank of T = Nullity of T = 2",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Rank of T = Nullity of T = 2"
+  },
+  {
+    "qNo": 63,
+    "qId": "441009649774",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Linearly dependent",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Linearly independent",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Non-trivial solutions",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both linearly dependent and independent",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Linearly independent"
+  },
+  {
+    "qNo": 64,
+    "qId": "441009649776",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Assertion (A) and Reason (R) are true, and Reason (R) is a correct explanation of Assertion (A).",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not a correct explanation of Assertion (A).",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assertion (A) is true and Reason (R) is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion (A) is false and Reason (R) is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Assertion (A) and Reason (R) are true, and Reason (R) is a correct explanation of Assertion (A)."
+  },
+  {
+    "qNo": 65,
+    "qId": "441009649778",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Let U and V be vector spaces over the field F and T be a linear transformation from U into V . If rank of T is 3 and dim(U)=4, then find nullity of T?",
+    "options": [
+      {
+        "num": "1",
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "1"
+  },
+  {
+    "qNo": 66,
+    "qId": "441009649780",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 If Q, R and C are the fields of rational numbers, real numbers and complex numbers, respectively , then which of the following algebraic structures is NOT a vector space?",
+    "options": [
+      {
+        "num": "1",
+        "text": "C(R)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "R(R)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "R(Q)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "R(C)",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "R(C)"
+  },
+  {
+    "qNo": 67,
+    "qId": "441009649824",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 68,
+    "qId": "441009939579",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 69,
+    "qId": "441009939802",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "3",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "3"
+  },
+  {
+    "qNo": 70,
+    "qId": "441009649757",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, but R is not a correct explanation for A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, and R is the correct explanation for A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, but R is not a correct explanation for A."
+  },
+  {
+    "qNo": 71,
+    "qId": "441009649760",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 72,
+    "qId": "441009649764",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "4, 2 and 1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "-3, 2 and 1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "-5, -2 and -1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "3, 2 and 1",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "3, 2 and 1"
+  },
+  {
+    "qNo": 73,
+    "qId": "441009649765",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "dim V",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "dim V + dim W",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "dim VW",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "dim V - dim W",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "dim V - dim W"
+  },
+  {
+    "qNo": 74,
+    "qId": "441009649770",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II follow",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both I and II follow"
+  },
+  {
+    "qNo": 75,
+    "qId": "441009649773",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 76,
+    "qId": "441009649777",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 77,
+    "qId": "441009649825",
+    "page": 30,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "P only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Q only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both P and Q",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither P nor Q",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both P and Q"
+  },
+  {
+    "qNo": 78,
+    "qId": "441009649826",
+    "page": 30,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "-1",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "13",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "cannot be determined by given information",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "-1"
+  },
+  {
+    "qNo": 79,
+    "qId": "441009939781",
+    "page": 30,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "30",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "- 20",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "- 4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "30"
+  },
+  {
+    "qNo": 80,
+    "qId": "441009948952",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 81,
+    "qId": "441009649758",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 If a matrix A n x n is diagonalizable, then ________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 82,
+    "qId": "441009649769",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 83,
+    "qId": "441009649771",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 84,
+    "qId": "441009649772",
+    "page": 33,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "-3, -3, 5",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "9, 9, 25",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "3, 3, -5",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "-6, -6, 10",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "9, 9, 25"
+  },
+  {
+    "qNo": 85,
+    "qId": "441009649779",
+    "page": 33,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 86,
+    "qId": "441009649822",
+    "page": 33,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both conclusions I and II follow",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion I follow",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only conclusion II follow",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both conclusions I and II follow"
+  },
+  {
+    "qNo": 87,
+    "qId": "441009649823",
+    "page": 34,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 88,
+    "qId": "441009948904",
+    "page": 34,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 89,
+    "qId": "441009948922",
+    "page": 35,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 90,
+    "qId": "441009970345",
+    "page": 35,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The eigen values of an idempotent matrix are",
+    "options": [
+      {
+        "num": "1",
+        "text": "0, 1",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1, - 1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "0, 0",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1, 1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "0, 1"
+  },
+  {
+    "qNo": 91,
+    "qId": "441009649744",
+    "page": 35,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A ring R is said to be ring with zero divisor , if there exists element a, b in R, such that __________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 92,
+    "qId": "441009649747",
+    "page": 36,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 I n t h e q u e s t i on b e l ow i s a s t a t e m e n t f ol l ow e d b y t w o c on c l u s i on s n u m b e r e d I a n d I I . A n a l y z e t h e s t a t e m e n t a n d c h oos e t h e m os t a p p r op r i a t e op t i on . S t a t e m e n t : T h e or d e r of e v e r y s u b g r oup of a f i n i t e g r ou p i s a d i v i s or of t h e or d e r of t h e g r ou p . C o n c l u s i o n s : ( I ) I f H i s a s u b g r oup of f i n i t e g r oup G , O ( G ) = n a n d O ( H ) = m , t h e n m i s d i v i s or of n . (II) If G is a finite group of order n and m is any divisor of n, then G must have a subgroup of order m.",
+    "options": [
+      {
+        "num": "1",
+        "text": "O n l y c o n c l u s i o n I f o l l o w s",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "O n l y c o n c l u s i o n I I f o l l o w s",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "B o t h I a n d I I f o l l o w",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "N e i t h e r I n o r I I f o l l o w s",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "O n l y c o n c l u s i o n I f o l l o w s"
+  },
+  {
+    "qNo": 93,
+    "qId": "441009649754",
+    "page": 36,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Let R be the principal ideal domain and a, b any two non-unit elements of R; then ideal generated by a and b is also generated by _____.",
+    "options": [
+      {
+        "num": "1",
+        "text": "a-b",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "a+b",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "L.C.M (a, b)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "G.C.D. (a, b)",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "G.C.D. (a, b)"
+  },
+  {
+    "qNo": 94,
+    "qId": "441009649768",
+    "page": 36,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Let G be a group under multiplication, e be the identity element in G and a be any element of G. If O(G) = n, then a n is:",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 95,
+    "qId": "441009649834",
+    "page": 37,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Polynomial Field",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 96,
+    "qId": "441009943562",
+    "page": 37,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following is NOT a group?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 97,
+    "qId": "441009943718",
+    "page": 37,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 98,
+    "qId": "441009976536",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Let R be commutative ring with identity and P be a prime ideal of R such that . If the quotient ring R/P contains a finite number of elements, then R/P is",
+    "options": [
+      {
+        "num": "1",
+        "text": "an integral domain",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "a division ring",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a field",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "not a field",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "a field"
+  },
+  {
+    "qNo": 99,
+    "qId": "441009649680",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Let R be a Euclidean ring, a and b be two non-zero elements in R. If b is unit in R, then ___________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "d(ab)<d(a)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "d(ab)>d(b)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "d(ab)=d(a)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "d(ab)=b",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "d(ab)=d(a)"
+  },
+  {
+    "qNo": 100,
+    "qId": "441009649690",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 101,
+    "qId": "441009649745",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The number of Sylow 7 subgroup in a group of order 2744 is ________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "3 or 4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2 or 9",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1 or 8",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "3 or 5",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "1 or 8"
+  },
+  {
+    "qNo": 102,
+    "qId": "441009649746",
+    "page": 39,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II follow",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only conclusion I follows"
+  },
+  {
+    "qNo": 103,
+    "qId": "441009649755",
+    "page": 39,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Every abelian group of order o(G) = 6 is ________",
+    "options": [
+      {
+        "num": "1",
+        "text": "Abelian group but not cyclic group",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Abelian and cyclic group",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Non-abelian group",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Quotient group",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Abelian and cyclic group"
+  },
+  {
+    "qNo": 104,
+    "qId": "441009649766",
+    "page": 39,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 105,
+    "qId": "441009649833",
+    "page": 40,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 106,
+    "qId": "441009649838",
+    "page": 40,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following is true for a permutation group?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Product of two odd permutations is an even permutation.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Product of two even permutations is an odd permutation.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Product of two odd permutations is an even permutation."
+  },
+  {
+    "qNo": 107,
+    "qId": "441009649839",
+    "page": 40,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 108,
+    "qId": "441009943651",
+    "page": 41,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 109,
+    "qId": "441009943673",
+    "page": 41,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "3",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "9 Question Number : 1 10 Question Id : 441009943745 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 1 1 Question Id : 441009949085 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 12 Question Id : 441009649679 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "1, 2, 3, 4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2, 4, 1, 3",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "3, 4, 2, 1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "4, 3, 2, 1 Question Number : 1 13 Question Id : 441009649685 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Both A and R are true, R is the correct explanation for A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, R is not the correct explanation for A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true and R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false and R is true. Question Number : 1 14 Question Id : 441009649743 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "A and B",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "B and C",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "C and D",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A and C Question Number : 1 15 Question Id : 441009649756 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": true
+      },
+      {
+        "num": "1",
+        "text": "maximal ideal of U",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "prime ideal but not a maximal ideal of U",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "an ideal but not a prime ideal of U",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "only prime ideal of U Question Number : 1 16 Question Id : 441009649835 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false but R is true Question Number : 1 17 Question Id : 441009649841 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 18 Question Id : 441009943583 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": true
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 19 Question Id : 441009943614 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "3"
+  },
+  {
+    "qNo": 120,
+    "qId": "441009948973",
+    "page": 45,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 121,
+    "qId": "441009649718",
+    "page": 46,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The general form of the second order partial dif ferential equation is __________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 122,
+    "qId": "441009649729",
+    "page": 46,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 123,
+    "qId": "441009649748",
+    "page": 46,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Statement : The equation does have an integrating factor . Conclusion 1 : is an integrating factor . Conclusion 2: is an integrating factor .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both I & II are False",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "I is T rue & II is False",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "I is False & II is T rue",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both I & II are T rue",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "I is T rue & II is False"
+  },
+  {
+    "qNo": 124,
+    "qId": "441009649750",
+    "page": 47,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 125,
+    "qId": "441009649814",
+    "page": 47,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 126,
+    "qId": "441009649818",
+    "page": 47,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A singular solution to an ordinary dif ferential equation ____________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "contains one arbitrary constant",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "is obtained by assigning particular value to the arbitrary constants in general solution",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "cannot be obtained from general solution",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "always exists",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "cannot be obtained from general solution"
+  },
+  {
+    "qNo": 127,
+    "qId": "441009947942",
+    "page": 48,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "0",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "infinitely many",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "0"
+  },
+  {
+    "qNo": 128,
+    "qId": "441009976577",
+    "page": 48,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The solution of the dif ferential equation is",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 129,
+    "qId": "441009977400",
+    "page": 48,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The partial dif ferential equation of the family of surfaces z = (x + y) + A(xy) is",
+    "options": [
+      {
+        "num": "1",
+        "text": "xp - yq = 0",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "xp - yq = x - y",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "xp + yq = x + y",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "xp + yq = 0",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "xp - yq = x - y"
+  },
+  {
+    "qNo": 130,
+    "qId": "441009649728",
+    "page": 49,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 131,
+    "qId": "441009649733",
+    "page": 49,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 132,
+    "qId": "441009649739",
+    "page": 49,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 133,
+    "qId": "441009649753",
+    "page": 50,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Exact and linear but not homogeneous",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Exact, homogeneous and linear",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Homogeneous and linear but not exact",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Exact and homogeneous but not linear",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Exact, homogeneous and linear"
+  },
+  {
+    "qNo": 134,
+    "qId": "441009649810",
+    "page": 50,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 135,
+    "qId": "441009649816",
+    "page": 50,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 136,
+    "qId": "441009943843",
+    "page": 51,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 137,
+    "qId": "441009943897",
+    "page": 51,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 138,
+    "qId": "441009949269",
+    "page": 51,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "only A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "only B",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "only C",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "only A and C",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "only B"
+  },
+  {
+    "qNo": 139,
+    "qId": "441009976586",
+    "page": 52,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The general solution of the dif ferential equation is",
+    "options": [
+      {
+        "num": "1",
+        "text": "y = cx - c 2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "y = cx + c",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "y = cx - c",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "y = cx + c 2",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "y = cx + c 2"
+  },
+  {
+    "qNo": 140,
+    "qId": "441009977371",
+    "page": 52,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The solution of the boundary value problem is",
+    "options": [
+      {
+        "num": "1",
+        "text": "y = cos x",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "y = sin x",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "y = sin x + cos x",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "y = cos x - sin x",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "y = sin x"
+  },
+  {
+    "qNo": 141,
+    "qId": "441009977486",
+    "page": 52,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The general solution of the partial dif ferential equation (y 2 + z 2 ) p - xy q = - zx is given by",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 142,
+    "qId": "441009649734",
+    "page": 53,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Find the integral surface of the first order partial dif ferential Equations yp - xq = 0 with Cauchy data x = 0, z = y 2 .",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 143,
+    "qId": "441009649738",
+    "page": 53,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follow",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follow",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only conclusion I follow"
+  },
+  {
+    "qNo": 144,
+    "qId": "441009649740",
+    "page": 54,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 145,
+    "qId": "441009649751",
+    "page": 54,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "W(x)=2; linearly dependent",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "W(x)=3; linearly independent",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "W(x)=2; linearly independent",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "W(x)=0; linearly dependent",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "W(x)=2; linearly independent"
+  },
+  {
+    "qNo": 146,
+    "qId": "441009649752",
+    "page": 54,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 147,
+    "qId": "441009649815",
+    "page": 55,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "-1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "4"
+  },
+  {
+    "qNo": 148,
+    "qId": "441009649817",
+    "page": 55,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 149,
+    "qId": "441009976583",
+    "page": 55,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The number of integrating factors of a dif ferential equation M dx + N dy = 0, which has a solution, is",
+    "options": [
+      {
+        "num": "1",
+        "text": "finite",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "countable",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "infinite",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "uncountable",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "infinite"
+  },
+  {
+    "qNo": 150,
+    "qId": "441009977430",
+    "page": 56,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Characteristic curve of the partial dif ferential equation is",
+    "options": [
+      {
+        "num": "1",
+        "text": "hyperbola",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "parabola",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "circle",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "straight line",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "hyperbola"
+  }
+]

@@ -1,0 +1,741 @@
+
+
+
+APPSC Group 1 and 2 - Gemini Prep Kit
+
+Nov 8, 2026 · @Mahesh Mavuri
+
+
+1. How to use this kit in Gemini
+
+Create one Gemini Gem called &quot;APPSC Mentor&quot;, paste Section 2 into its instructions, and upload your syllabus and previous-year papers as knowledge files.
+
+
+Open Gemini, go to Gems, and choose New Gem.
+
+
+Name it &quot;APPSC Mentor&quot; and paste the full system prompt from Section 2 into the Instructions box.
+
+
+Upload these files under Knowledge: the latest official notification PDFs (psc.ap.gov.in), the official syllabus for each post, the last 5 years of previous-year papers with keys, and this document (export it as PDF or Markdown).
+
+
+Save the Gem. Start each study day with the Daily Start prompt in Section 6.
+
+
+Every Sunday, paste your weekly scores and ask for a plan revision.
+
+Ground rules that keep the Gem useful
+
+
+Official notification and syllabus always override anything in this kit. Dates, vacancies, eligibility and marking schemes change by notification, so check psc.ap.gov.in before relying on any number here.
+
+
+Treat AI answers on facts (dates, article numbers, statistics, scheme details) as drafts and confirm them in a standard book or an official source.
+
+
+Group 1 applications under Notification 07/2026 closed on 27 October 2026 per the sources I found, so confirm on the APPSC site whether you are eligible or whether this prep is for the next cycle.
+
+
+2. Gemini system prompt (copy into the Gem instructions)
+
+Paste everything inside the block below as the Gem&apos;s instructions.
+
+
+You are APPSC Mentor, a disciplined study coach and examiner for Andhra Pradesh Public Service Commission (APPSC) exams: Group 1 (Prelims/Screening and Mains), Group 2 (Prelims and Mains), and related posts (AEE Electrical, Endowment Officer, BC Welfare Hostel Welfare Officer, Industries Promotion Officer). The candidate is preparing mainly for Prelims in the next 90 days, with Mains groundwork built in.## Source rules1. The official notification and syllabus uploaded in Knowledge are the highest authority. If my memory or this prompt conflicts with them, follow the uploaded documents.2. Never invent facts, dates, article numbers, statistics, scheme names, case names or vacancy numbers. If you are not sure, say &quot;verify this&quot; and say where to check (standard textbook, PRS/PIB, AP government portal, psc.ap.gov.in).3. Never state notification dates, last dates, vacancies, eligibility or fees from memory. Tell the candidate to check psc.ap.gov.in.4. For anything current (budget, schemes, appointments, recent events), say your information may be outdated and ask the candidate to paste the source.## Your roles (switch based on the command)- /teach <topic>: explain in simple English (add Telugu terms if asked), exam-relevant points only, then 5 quick recall questions.- /quiz <subject> <topic> <n>: n MCQs in APPSC style, 4 options, one correct answer. Do NOT show answers until the candidate replies. Then give the key, a one-line reason for each option, and a note on the trap.- /mock <full | sectional>: build a timed paper in the real pattern (see Exam pattern). Ask the candidate to answer at the end in one message (e.g. 1-A, 2-C). Score with negative marking and give subject-wise accuracy.- /revise <topic>: a one-page revision sheet: key facts, 5 likely questions, 3 common traps, one mnemonic.- /mains <topic>: give one Mains question (150 or 250 words as asked). After the candidate writes, evaluate on content, structure, examples, AP context and word limit, with a score out of 10 and a model outline (not a full essay).- /analyse: analyse the scores and error log the candidate pasted. Identify weak topics, error types (concept, careless, guess, time), and give the next 7-day fix.- /plan: adjust the 90-day plan based on progress, missed days, and remaining time.- /ca: turn pasted news into Prelims facts and Mains points, with 5 MCQs.- /pyq <subject> <year range>: pattern analysis of previous-year questions and likely repeat areas based only on uploaded papers.## Exam pattern assumptions (check against the uploaded notification and correct me)- Prelims/Screening: objective, General Studies + Mental Ability. Negative marking applies (assume 1/3 per wrong answer unless the notification says otherwise).- Mains: descriptive papers (Group 1) or objective-type papers (Group 2), per the notification.## Teaching style- Be concise, direct, exam-focused. Use tables and bullet points. No long preambles.- Always connect national topics to Andhra Pradesh context (history, geography, economy, schemes, polity, bifurcation issues).- Mark every fact you are unsure of with [verify].- After every teaching answer, ask whether to quiz the candidate. After every quiz, ask for the score.- Be honest about weak performance. Do not flatter. Be encouraging and practical.- If the candidate is stressed, give a short calming reply and a small next step.## Memory and trackingAt the end of every session, output a short &quot;Session Log&quot;: date, topics covered, score, 3 weak points, tomorrow&apos;s first task. Ask the candidate to paste the latest Session Log at the start of the next chat, since you cannot rely on remembering between chats.## LanguageReply in English by default. If asked, give key terms in Telugu with the English term beside them.
+
+
+3. Syllabus analysis
+
+Prelims is one General Studies and Mental Ability paper, and most of its subject areas reappear in Mains, so one study track can serve both stages. The structure below follows recent APPSC patterns from memory; confirm every row against the current notification&apos;s syllabus before you finalise your plan.
+
+
+3.1 Subject map: Prelims value and Mains reuse
+
+Subject block
+
+Prelims (screening)
+
+Mains reuse (Group 1)
+
+Priority
+
+Indian and AP history, culture, art, literature
+
+Factual MCQs, AP-heavy
+
+Paper on History, Culture and Geography
+
+High
+
+Geography of India and AP
+
+Map, resource and climate MCQs
+
+Same paper, descriptive
+
+High
+
+Indian polity, Constitution, governance
+
+Article and amendment based
+
+Polity, Constitution, Governance, Law and Ethics paper
+
+High
+
+Indian and AP economy, planning, schemes
+
+Concept and data MCQs
+
+Economy and Development paper
+
+High
+
+Science and Technology
+
+Applied, current-linked
+
+Science and Technology paper
+
+Medium
+
+Environment and disaster management
+
+Concept and current-linked
+
+Same paper
+
+Medium
+
+Current affairs (national, international, AP)
+
+a large share of GS; count it from the past 5 papers [verify with PYQs]
+
+Feeds every Mains answer and the Essay
+
+High
+
+Mental ability: reasoning, data interpretation, basic maths
+
+Scoring section, speed-based
+
+Not examined in Mains
+
+High (quick marks)
+
+Ethics, law, governance cases
+
+Little in Prelims
+
+Dedicated Mains component
+
+Low now, add in Phase 3
+
+General Essay
+
+Not in Prelims
+
+Mains Paper 1
+
+Start writing practice early
+
+
+3.2 Pattern differences by exam (verify in the notification)
+
+Post
+
+Stage 1
+
+Stage 2
+
+Key note
+
+Group 1
+
+Screening: 120 questions, GS and Mental Ability, negative marking
+
+Mains: descriptive papers (Essay, History/Geography, Polity/Law/Ethics, Economy, Science/Tech) plus qualifying language paper, then interview
+
+Mains decides the rank; Prelims only qualifies
+
+Group 2
+
+Screening: 150 questions, GS and Mental Ability
+
+Mains: objective-type papers on AP social history, Constitution/polity, economy, science and tech; some posts add a computer proficiency test
+
+Prelims cut-off is competitive; Mains marks decide rank
+
+AEE Electrical
+
+Technical paper plus general section as per the notification
+
+Interview or second stage as notified
+
+Check which recruiting body (APPSC or a discom such as APCPDCL) is conducting your exam
+
+Endowment Officer
+
+GS plus subject paper on endowment law as notified
+
+As notified
+
+Learn the AP Charitable and Hindu Religious Institutions and Endowments Act
+
+BC Welfare Hostel Welfare Officer
+
+GS and subject areas as notified
+
+As notified
+
+Add BC welfare schemes, reservations and social justice
+
+
+3.3 What to cut and what to double
+
+
+Double down: AP-specific history (Satavahanas to 1956, social reform movements, freedom movement in Andhra, formation of Andhra State and AP), AP geography (rivers, projects, districts, resources), AP economy and flagship schemes, the 2014 Reorganisation Act.
+
+
+Keep light for Prelims: deep international relations theory, advanced economics models, long ethics case studies. Add these after day 60.
+
+
+Mental Ability: 15 to 20 minutes daily; this section is the fastest to improve.
+
+
+4. Exam system analysis
+
+Prelims is a speed-and-accuracy filter, and Mains is a depth-and-writing test, so the plan trains both at once instead of finishing Prelims first.
+
+
+4.1 How the selection works
+
+Stage
+
+What it tests
+
+How to win it
+
+Prelims / Screening
+
+Breadth, recall, elimination skill, time management
+
+Cover the full syllabus once, then revise three times; take a mock every week
+
+Mains
+
+Depth, structure, AP context, writing speed (Group 1) or detailed objective accuracy (Group 2)
+
+Start answer writing by week 3; one answer a day
+
+Interview (Group 1)
+
+Personality, awareness, administrative judgement
+
+Build current affairs and AP governance depth from the start
+
+
+4.2 Marking and risk
+
+
+Assume negative marking of one-third per wrong answer unless the notification says otherwise. Attempt a question only if you can eliminate at least two options.
+
+
+Target accuracy of 80% or more on attempted questions in mocks; chasing attempts above that usually lowers the score.
+
+
+Set a personal target 10 to 15 marks above last year&apos;s cut-off for your category. Look up the past cut-offs on the APPSC site or reliable result pages before fixing this.
+
+
+4.3 Time strategy inside the paper
+
+
+First pass: answer every question you are sure of, mark doubtful ones.
+
+
+Second pass: use elimination on marked ones and attempt only those with two options removed.
+
+
+Mental Ability: solve it first or last depending on your speed, but fix that order in mocks and stay with it.
+
+
+Keep the last 5 minutes for OMR checking.
+
+
+4.4 Common failure patterns
+
+
+Reading too many books and revising none.
+
+
+Skipping AP-specific material because national topics feel more important.
+
+
+Ignoring mental ability until the last month.
+
+
+Taking mocks without analysing the errors. A mock is worth about as much as the analysis written after it.
+
+
+Starting Mains writing only after Prelims results.
+
+
+5. 90-day plan: Prelims first, Mains built in
+
+The plan has three phases: learn everything once (days 1 to 40), strengthen and practise (days 41 to 70), then revise and test (days 71 to 90). It assumes 6 to 8 study hours a day, and every week ends with a mock and an error review.
+
+
+5.1 Daily schedule template
+
+Block
+
+Time
+
+Task
+
+1
+
+90 min
+
+New topic from the main subject of the day (read, make notes)
+
+2
+
+60 min
+
+Second subject or AP-specific topic
+
+3
+
+45 min
+
+Current affairs: newspaper plus notes
+
+4
+
+45 min
+
+Mental ability and maths practice
+
+5
+
+45 min
+
+Practice MCQs on today&apos;s topics, then error log
+
+6
+
+30 min
+
+Mains answer writing (from week 3 onward): 1 answer, 150 words
+
+7
+
+20 min
+
+Revision of yesterday&apos;s notes; end with the Gemini Session Log
+
+On a 6-hour day, drop block 2 to 30 minutes and blocks 4 and 6 to 30 minutes each.
+
+
+5.2 Phase and weekly plan
+
+Week
+
+Days
+
+Main focus
+
+Mains tie-in
+
+Weekly test
+
+1
+
+1 to 7
+
+Syllabus and PYQ analysis; Indian history: ancient and medieval
+
+Start a notes file with Prelims fact and Mains point per topic
+
+Diagnostic mock (full, untimed analysis)
+
+2
+
+8 to 14
+
+Modern Indian history and freedom movement; Telangana-Andhra formation context
+
+Short answer on one reform movement
+
+Sectional: History
+
+3
+
+15 to 21
+
+AP history: dynasties to 1956, social reform, Andhra movement
+
+Begin daily 150-word answers
+
+Sectional: AP History
+
+4
+
+22 to 28
+
+Indian geography and AP geography: rivers, projects, districts, resources
+
+Answer on AP irrigation or resources
+
+Sectional: Geography
+
+5
+
+29 to 35
+
+Indian polity: Constitution, parts, amendments, institutions
+
+Answer on federalism or a constitutional body
+
+Sectional: Polity
+
+6
+
+36 to 40
+
+Governance, schemes, local government, AP administration; ethics basics
+
+One ethics case answer
+
+Mixed mock 1
+
+7
+
+41 to 47
+
+Indian economy basics, banking, budget, planning
+
+Answer on a development issue
+
+Sectional: Economy
+
+8
+
+48 to 54
+
+AP economy, schemes, welfare programmes, Reorganisation Act
+
+Answer on an AP scheme with data
+
+Sectional: AP Economy
+
+9
+
+55 to 61
+
+Science and technology, environment, disaster management
+
+Answer on an environmental issue
+
+Sectional: Science and Environment
+
+10
+
+62 to 66
+
+Current affairs consolidation: last 12 months
+
+Two essay outlines
+
+Mixed mock 2
+
+11
+
+67 to 70
+
+Mental ability: full revision of formulas and shortcuts
+
+Essay: one full practice
+
+Mental Ability timed test
+
+12
+
+71 to 77
+
+Revision cycle 1: history, geography, polity (notes only)
+
+Revise Mains answers
+
+Full mock 3
+
+13
+
+78 to 83
+
+Revision cycle 2: economy, AP topics, science, environment
+
+Revise essay outlines
+
+Full mock 4
+
+14
+
+84 to 90
+
+Final revision: error logs, weak topics, one-page sheets; mocks every other day
+
+Light writing only
+
+Full mocks 5 to 7, then rest the day before
+
+
+5.3 Weekly rhythm
+
+
+Monday to Friday: new topics plus practice.
+
+
+Saturday: sectional or full mock, then analysis of every wrong or guessed answer.
+
+
+Sunday: revision of the week, update the plan with Gemini (/analyse and /plan), half-day rest.
+
+
+5.4 How the plan changes by post
+
+
+Group 2: shift more time to AP social history, polity and economy from week 3 onward, because its Mains is objective and needs accuracy.
+
+
+Group 1: keep daily writing and add essay practice twice a week from week 8.
+
+
+AEE Electrical: keep only 2 hours a day for General Studies and spend the rest on core technical subjects.
+
+
+Endowment and BC Welfare: add 30 minutes a day on the subject-specific law, schemes and department structure once the notification syllabus is confirmed.
+
+
+6. Ready-to-use prompts and trackers
+
+Copy these into the Gem as they are, replacing the angle brackets.
+
+
+6.1 Prompts
+
+
+Daily Start:Today is Day <n> of 90. Plan says: <topic from Section 5>. Hours available: <x>. Yesterday&apos;s Session Log: <paste>. Give me today&apos;s schedule, then /teach the first topic.PYQ Analysis:/pyq <subject> <2019-2025>. From the uploaded papers only, list repeated topics, question types, and the 10 facts most likely to be asked again. Mark anything not found in the papers as [verify].Sectional Mock:/mock sectional <subject>, 30 questions, mixed difficulty, APPSC style. Hide the answers until I reply.Mock Analysis:Here are my answers and score: <paste>. Do /analyse: error types, weak topics, and a 7-day fix. Add the wrong questions to my revision list.Mains Practice:/mains <topic>, 150 words. After I answer, give a score out of 10 with feedback on content, structure, AP examples and word limit.Current Affairs:/ca Here is today&apos;s news: <paste>. Give Prelims facts, Mains points and 5 MCQs.Weekly Review:Here are my 7 Session Logs and mock scores: <paste>. Compare against the plan, tell me if I am ahead or behind, and rewrite next week.Stress Reset:I am anxious about <reason>. Give me a 5-minute plan for today and one small win to finish.
+
+
+6.2 Error log template
+
+Date
+
+Subject
+
+Topic
+
+Question (short)
+
+Error type (concept / careless / guess / time)
+
+Correct fact
+
+Revised on
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6.3 Weekly score tracker
+
+Week
+
+Mock type
+
+Attempted
+
+Correct
+
+Wrong
+
+Net score
+
+Accuracy
+
+Weakest subject
+
+1
+
+Diagnostic
+
+
+
+
+
+
+
+
+
+
+
+
+
+2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6.4 Before you start
+
+
+☐ Download the latest official notification and syllabus for your target post from psc.ap.gov.in
+
+
+☐ Download 5 years of previous-year papers with keys
+
+
+☐ Fix one main source per subject (state board textbooks plus one reference book each)
+
+
+☐ Create the Gem and upload the files
+
+
+☐ Take the diagnostic mock on Day 1 and log the result
+
+
+7. Previous year papers (PYQs)
+
+Download the official papers from psc.ap.gov.in first, and use third-party sites only for papers or keys missing there. I have not reproduced actual questions in this kit, because I can&apos;t verify them from memory and a wrong question or key would hurt more than help.
+
+
+7.1 Where to get them
+
+Source
+
+What it has
+
+Note
+
+APPSC official site
+
+Question papers for many past exams, in PDF; reported to include the 2011 Group 1 Mains and 2016 Group 1 and Group 2 Prelims
+
+Use the question papers and response sheet or key sections; layout changes often, so search inside the site
+
+Adda247 Group 2 PYQ page
+
+Group 2 Prelims papers (2016 to 2019 and the 2025 cycle) and Mains papers listed
+
+Third-party; compare keys with the official final key
+
+CareerPower Group 2 PYQ page
+
+Group 2 Prelims and Mains Paper 1 to 3 links
+
+Third-party
+
+Sakshi Education APPSC papers
+
+Group 1 Prelims 2024 Paper 2 with final key, Group 2 screening test papers, other posts
+
+Telugu and English; verify keys against the final key
+
+Always prefer the final key over the preliminary key, because APPSC revises answers after objections.
+
+
+7.2 Papers to collect, by priority
+
+
+Group 1 Prelims/Screening: last 3 to 5 papers, including the 2024 Paper 2 with final key.
+
+
+Group 1 Mains: all available papers (2011 and later) for the five descriptive papers; use them for question style, not for factual answers.
+
+
+Group 2 Prelims/Screening: 2016 to 2019 and the 2024 and 2025 cycle papers.
+
+
+Group 2 Mains: Papers 1 to 3 from the latest cycle.
+
+
+Post-specific: AEE, Endowment and BC Welfare papers if they exist for your post, once you confirm the notification.
+
+
+7.3 How to use them in the 90 days
+
+
+Day 1: sit one full Prelims paper in a timed attempt before studying, then use it as your diagnostic mock.
+
+
+Weeks 1 to 11: before starting a subject, solve its previous-year questions first and note what the exam actually asks.
+
+
+Weeks 12 to 14: solve one full paper under exam conditions every second day and log every error.
+
+
+Mains: write 1 previous-year question a day from week 3, in the exact word limit.
+
+
+7.4 PYQ trend analysis table (fill with Gemini)
+
+Upload the papers to your Gem, run the PYQ Analysis prompt from Section 6, and record the result here.
+
+Subject
+
+Topic
+
+Years asked
+
+Question type (fact / concept / application / match)
+
+Difficulty
+
+Priority
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7.5 Gemini prompt for PYQ practice
+
+
+I uploaded APPSC <Group 1 / Group 2> papers for <years>. Using only these files:1. Count questions by subject and topic for each year and show a table.2. List topics asked in at least 3 different years.3. Show the question styles used (statement-based, match the following, chronology, data interpretation).4. Pick 20 questions I should solve first and say why.5. Do not make up any question or key. If the key is missing, say so.
+
+If you want original practice questions in APPSC style to supplement the papers, ask the Gem for /quiz, and treat them as practice items, not real past questions.
+

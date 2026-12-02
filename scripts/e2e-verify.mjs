@@ -1,0 +1,160 @@
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+
+const URL = process.env.APP_URL || 'http://127.0.0.1:4173/';
+const USER = process.env.VAULT_USERNAME || 'mahesh';
+const PASS = process.env.VAULT_PASSWORD;
+
+if (!PASS) {
+  console.error('Set VAULT_PASSWORD env var for E2E test');
+  process.exit(1);
+}
+
+async function launchBrowser() {
+  for (const channel of ['chrome', 'msedge', undefined]) {
+    try {
+      return await chromium.launch({ headless: true, ...(channel ? { channel } : {}) });
+    } catch {}
+  }
+  throw new Error('Browser launch failed');
+}
+
+async function runViewportChecks(browser, viewport, label) {
+  const isMobile = viewport.width < 768;
+  const ctx = await browser.newContext({ viewport });
+  const page = await ctx.newPage();
+  const consoleErrors = [];
+  const pageErrors = [];
+  page.on('console', (m) => { if (m.type() === 'error') consoleErrors.push(m.text()); });
+  page.on('pageerror', (e) => pageErrors.push(e.message));
+
+  await page.goto(URL, { waitUntil: 'networkidle' });
+  await page.waitForSelector('form', { timeout: 15000 });
+
+  // 0. Minimal exposure before login (no leaked syllabus/question/username hints)
+  const lockedBody = await page.textContent('body');
+  if (/Soil Mechanics|Alternators|Circuit Breakers|Mahesh-Mavuri|vault@appsc/i.test(lockedBody)) {
+    throw new Error(`[${label}] Pre-login screen leaked protected content or hint!`);
+  }
+
+  // 1. Verify wrong passphrase is rejected
+  await page.fill('input[type="text"]', USER);
+  await page.fill('input[type="password"]', 'wrong-passphrase-test');
+  await page.click('button[type="submit"]');
+  await page.waitForTimeout(600);
+  const bodyErr = await page.textContent('body');
+  if (!/invalid|incorrect|failed|error/i.test(bodyErr)) {
+    throw new Error(`[${label}] Wrong passphrase did not show error message`);
+  }
+
+  // 2. Verify right passphrase unlocks encrypted vault
+  await page.fill('input[type="password"]', PASS);
+  await page.click('button[type="submit"]');
+  await page.waitForSelector('text=APPSC Prep Vault', { timeout: 15000 });
+
+  // 3. Check Question cards & Repeated PYQs filter
+  await page.waitForTimeout(500);
+  const textAfterLogin = await page.textContent('body');
+  if (!/Group-I|AEE Electrical|EO Grade-III/i.test(textAfterLogin)) {
+    throw new Error(`[${label}] Expected exam names not rendered after unlock`);
+  }
+  const repBtn = page.locator('button:has-text("Repeated Only")').first();
+  if (await repBtn.isVisible()) {
+    await repBtn.click();
+    await page.waitForTimeout(300);
+    const repTxt = await page.textContent('body');
+    if (!/Repeated/i.test(repTxt)) {
+      throw new Error(`[${label}] Repeated Only filter did not render repeated badges`);
+    }
+    await repBtn.click();
+    await page.waitForTimeout(200);
+  }
+
+  // 4. Test Learning Paths view (Exam -> Subject -> Topic roadmap + Overlap)
+  await page.locator(`button:visible:has-text("${isMobile ? 'Paths' : 'Learning Paths'}")`).first().click();
+  await page.waitForTimeout(400);
+  const pathsTxt = await page.textContent('body');
+  if (!/Learning Path|Cross-Exam Overlap|Roadmap/i.test(pathsTxt)) {
+    throw new Error(`[${label}] Learning Paths view did not render roadmap/overlaps`);
+  }
+
+  // 4b. Test Portal-Level References Hierarchy (Exam -> Subject -> Topic + Topic Progress Toggle)
+  await page.locator(`button:visible:has-text("${isMobile ? 'Refs' : 'References'}")`).first().click();
+  await page.waitForTimeout(400);
+  const refsTxt = await page.textContent('body');
+  if (!/Level 1/i.test(refsTxt) || !/Level 2/i.test(refsTxt) || !/Mark Topic Prepared/i.test(refsTxt)) {
+    throw new Error(`[${label}] References 3-tier hierarchy or topic tracker not rendered`);
+  }
+  await page.locator('button:visible:has-text("Mark Topic Prepared")').first().click();
+  await page.waitForTimeout(250);
+  const refsAfterToggle = await page.textContent('body');
+  if (!/Prepared ✓/i.test(refsAfterToggle)) {
+    throw new Error(`[${label}] References Topic Prepared toggle did not update`);
+  }
+  await page.locator('button:visible:has-text("Prepared ✓")').first().click();
+  await page.waitForTimeout(200);
+
+  // 5. Test Detailed Syllabus view shows verbatim granular clauses (no Civil leakage)
+  await page.locator('button:visible:has-text("Syllabus")').first().click();
+  await page.waitForTimeout(400);
+  await page.locator('button:visible:has-text("AEE Electrical")').first().click();
+  await page.waitForTimeout(300);
+  const aeeSyl = await page.textContent('body');
+  if (!/Alternators|Circuit Breakers|Electric Circuits/i.test(aeeSyl)) {
+    throw new Error(`[${label}] AEE Electrical detailed syllabus not visible`);
+  }
+  if (/Soil Mechanics and Foundation/i.test(aeeSyl)) {
+    throw new Error(`[${label}] AEE view should NOT contain Civil Engineering Soil Mechanics!`);
+  }
+
+  // 6. Test Sources & Chapters view (Authoritative Portals + Free Resources)
+  await page.locator('button:visible:has-text("Sources")').first().click();
+  await page.waitForTimeout(400);
+  const srcText = await page.textContent('body');
+  if (!/NPTEL|NCERT|India Code|Endowments/i.test(srcText)) {
+    throw new Error(`[${label}] Authoritative gov/institution sources missing`);
+  }
+
+  // 7. Test Preparedness & Weightage Tracker view
+  await page.locator(`button:visible:has-text("${isMobile ? 'Progress' : 'Preparedness'}")`).first().click();
+  await page.waitForTimeout(400);
+  const prepTxt = await page.textContent('body');
+  if (!/Preparedness|Prelims|Mains|Topic/i.test(prepTxt)) {
+    throw new Error(`[${label}] Preparedness tracker view not rendered`);
+  }
+
+  // 8. Test Admin Editor & Personal Sync panels (GitHub + Google Sheets)
+  await page.locator(`button:visible:has-text("${isMobile ? 'Admin' : 'Admin & Sync'}")`).first().click();
+  await page.waitForTimeout(300);
+  await page.locator('button:visible:has-text("GitHub Repo Sync")').first().click();
+  await page.waitForTimeout(400);
+  const adminTxt = await page.textContent('body');
+  if (!/GitHub/i.test(adminTxt) || !/Google Sheets/i.test(adminTxt)) {
+    throw new Error(`[${label}] Admin GitHub or Google Sheets Sync panel not visible`);
+  }
+
+  if (pageErrors.length > 0) {
+    throw new Error(`[${label}] Uncaught page errors: ${pageErrors.join('; ')}`);
+  }
+  if (consoleErrors.length > 0) {
+    throw new Error(`[${label}] Console errors: ${consoleErrors.join('; ')}`);
+  }
+
+  console.log(`[PASS] ${label} viewport (${viewport.width}x${viewport.height}) — zero-leak lock, unlock, repeated PYQs, learning paths, syllabus, sources, preparedness, admin & sync all verified!`);
+  await ctx.close();
+}
+
+async function main() {
+  const browser = await launchBrowser();
+  try {
+    await runViewportChecks(browser, { width: 1280, height: 800 }, 'Desktop');
+    await runViewportChecks(browser, { width: 390, height: 844 }, 'Mobile');
+  } finally {
+    await browser.close();
+  }
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

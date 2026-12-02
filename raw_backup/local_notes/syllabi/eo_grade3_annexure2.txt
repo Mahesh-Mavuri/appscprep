@@ -1,0 +1,160 @@
+--- PAGE 16 ---
+16
+ANNEXURE – II
+SCHEME AND SYLLABUS TO THE POST OF
+EXECUTIVE OFFICER GRADE-III IN A.P.ENDOWMENTS SUBORDINATE SERVICE
+SCHEME OF THE EXAMINATION
+(Annexure-V of G.O.Ms.No.201, Finance (HR-I Plg, & Policy) Dept., Dt:
+21/12/2017)
+WRITTEN EXAMINATION (OBJECTIVE TYPE) - DEGREE STANDARD
+PAPER Subject
+No. of
+Questions
+Duration
+Minutes
+Maximum
+Marks
+PAPER-I
+General Studies & Mental
+Ability
+150 150 150
+PAPER-II
+Hindu Philosophy &
+Temple System
+150 150 150
+TOTAL 300
+NEGATIVE MARKS : As per G.O.Ms. No.235, Finance (HR-I, Plg & Policy)
+Dept.,Dt.06/12/2016, for each wrong answer will be penalized with 1/3rd of
+the marks prescribed for the question.
+SYLLABUS
+PAPER – I
+GENERAL STUDIES AND MENTAL ABILITY
+01 Major Current Events and Issues pertaining to International, National and State of
+Andhra Pradesh.
+02. General Science and its applications to the day to day life Contemporary
+developments in Science & Technology and Information Technology.
+03. History of India – emphasis will be on broad general understanding of the subject
+in its social, economic, cultural and political aspects with a focus on AP and Indian
+National Movement.
+04. Geography of India with focus on Andhra Pradesh.
+05. Indian polity and Governance: constitutional issues, public policy, reforms and e-
+Governance initiatives.
+06. Indian Economy and planning
+07. Sustainable Development and Environmental Protection
+08. Disaster management: vulnerability profile, prevention and mitigation strategies,
+Application of Remote Sensing and GIS in the assessment of Disaster
+09. Logical reasoning, analytical ability and logical interpretation.
+10. Data Analysis: Tabulation of data Visual representation of data Basic data analysis
+(Summary Statistics such as mean, median, mode and variance) and Interpretation.
+
+--- PAGE 17 ---
+17
+PAPER-II
+HINDU PHILOSOPHY & TEMPLE SYSTEM
+01. Ramayanam Basic Knowledge about different characters in Ramayanam –
+Various parts (Kandaas) of Ramayanam – Dynasties mentioned in
+Ramayanam. Basic Knowledge about various places mentioned in
+Ramayanam.
+02. Mahabharatham Basic Knowledge about different characters in Mahabharatham
+– Various parts (Parvaas) of Mahabharatham – Dynasties mentioned in
+Mahabharatham. Basic Knowledge about various places mentioned in
+Mahabharatham.
+03. Bhagavatham Basic Knowledge about different characters in Bhagavatham –
+Various parts (Skandams) of Bhagavatham – Basic Knowledge about various
+places mentioned in Bhagavatham.
+04. Hindu Puranams Basic knowledge in various Hindu Puranams – Basic
+Knowledge about various places mentioned in Puranams.
+05. Temple Agamas - Different Agamas in Hindu Sastraas:
+I) Vaishnavam : a) Vaikhanasam, b) Pancharathram, c) Chattada
+Srivaishnavam,
+II) Saivam : a) Smardham, b) Adi Saiva, c) Veera Saiva, d) Jangama, e)
+Kapalika etc.,
+III) Mother Goddesses: Sakteyam.
+06. Hindu Festivals that will be celebrated in different parts of India. Classical fine
+Arts of Indian origin.
+07. Vedic Culture: Yagnas & Yagams in Vedic Culture – Vedas – Upavedas –
+Upanishads – Dharmas in different stages of life.
+08. Different Philosophies & Cults in Hindu Religion and Gurus who Professed
+Different Philosophies & Cults In The History Of Hindu Religion: Alwars
+(Vaishnavait Gurus); Nayanars(Saivait Gurus); Sankarachrya (Advaitha);
+Ramanujacharya(Visishtadvaitha); Madhwacharya (Dvaithadvaitham); Basava
+(Veera Saiva).
+09. Family structure in Hindu Society – Adoption – Succession.
+10. Sources of Income for Temples and Charitable Institutions. Allocation of funds
+of Endowment Institutions for different purposes. (Section 57 of Endowments
+Act, 30/87).
+11. Duties of Executive Officers of Endowment Institutions (Section 29 of
+Endowments Act, 30/87).
+12. Basic knowledge on Land Records – Law relating to Endowments Lands, [ROR
+Act (Record of Rights in Land and Pattadar Pass Book Act) & Sections 75 to 86
+of Endowments Act 30/87)].
+*****
+
+--- PAGE 18 ---
+18
+SCHEME & SYLLABUS OF THE COMPUTER PROFICIENCY TEST (CPT)
+Scheme for Computer Proficiency Test
+(As per G.O.Ms.No.26, G.A. (Ser.B) Dept., dt: 24.02.2023)
+Scheme of the examination (Practical Type)
+Test
+Duration
+(Minutes)
+Maximum
+Marks
+Minimum Qualifying Marks
+SC/ST/PBD B.C’s O.C’s
+Proficiency in Office
+Automation with
+usage of Computers
+and Associated
+Software.
+60 100 30 35 40
+Syllabus for Computer Proficiency Test
+PART-A
+1. INTRODUCTION TO COMPUTERS: Introduction to Computers - Components
+and their classification - Peripheral devices and their purpose. Input Devices -
+Keyboard, Mouse, Scanner, Lighten, Touch screens, Joystick, Micro phone,
+Scanner, Digital camera, Bar code reader, Biometric sensor. Output Devices:
+Display devices, Printers, Monitor, Speaker, Plotter, Secondary Storage
+Devices – Feature- Driven Development (FDD), Magnetic tape, Universal Serial
+Bus(USB), Pen Drives, Disks - The Role of input Processing / output
+processing devices - Computing Concepts - Data - Information – Random -
+Access Memory (RAM) – Read-Only Memory(R O M) - Control Unit - Memory
+Unit – Arithmetic Logic Unit(ALU).
+2. COMPUTER SOFTWARE TYPES: System Software, Application Software,
+Embedded software, Proprietary Software, Open source software (their
+purpose and characteristics only).
+3. OPERATING SYSTEM: Purpose of operating system, Single User and Multi
+User Operating Systems with Examples.
+4. WINDOWS OPERATING SYSTEM: Interfacing Graphical User Interface (GUI),
+Differences between Character User Interface (CUI) and Graphical User
+Interface(GUI) - working With Files and Folders - More About Files - Running
+An Application Through the File Manager - Running an Application Through
+the Program Manager - Setting up of Printer, Webcam, Scanner and other
+peripheral devices.
+5. LINUX/MAC OS (only basic concepts): Introduction to Linux - Features and
+advantages of Linux, File handling commands, directory handling commands
+- User Management - File permissions Macintosh Apple Computer (MAC) OS -
+Introduction - Advantages of Macintosh Apple Computer (MAC) OS. Basics
+commands
+6. INTERNET CONCEPTS (only basic concepts): Minimum Hardware and
+Software Requirements for a system to use internet, Communication
+Protocols and Facilities - Various browsers - What is Internet Protocol (IP)
+Address - Steps required in connecting system to network - Uploading and
+Downloading Files from Internet
+7. ELECTRONIC MAIL (only basic concepts): Sending and receiving mails,
+Basic E-Mail Functions, Using your word processor for E-mail, Finding E-Mail
+Address, Mailing Lists and lists Servers.
+8. WORLD WIDE WEB (only basic concepts): WWW advantages of the Web -
+how to navigate with the Web - Web Searching.
+PART – B
+1. OFFICE SUITE : MS OFFICE or any open source office like Libre Office
+/Apache Open Office Neo office for Windows/Linux/Macintosh Apple
+Computer (MAC)OS.
+2. GETTING STARTED WITH OFFICE: Introduction to Office Software- Starting
+and Exiting the Office Applications - Introducing the Office Shortcut Bar -
+Customizing Office Shortcut Bar.
+3. FILE OPERATIONS IN THE OFFICE: Common Office Tools and Techniques -
+Opening An Application - Creating Files - Entering And Editing Text - Saving
+Files - Opening Files - Closing a File - Exiting The Application - Managing
+Your files With the Office Applications.

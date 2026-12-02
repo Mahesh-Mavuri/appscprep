@@ -1,0 +1,4558 @@
+[
+  {
+    "qNo": 1,
+    "qId": "630680171977",
+    "page": 1,
+    "stem": "Who has been called Devarshi in ‘Ramayana’? ' ' ? 3/27/23, 11:39 AM 2/71",
+    "options": [
+      {
+        "num": "1",
+        "text": "V almiki",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "V ishwamitra",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Narada",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "V ashishtha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Narada",
+    "isDeleted": false
+  },
+  {
+    "qNo": 2,
+    "qId": "630680171978",
+    "page": 2,
+    "stem": "How many branches of ancient knowledge (Vidya) are there? ( ) ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "7",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "11",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "14",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "14",
+    "isDeleted": false
+  },
+  {
+    "qNo": 3,
+    "qId": "630680171979",
+    "page": 2,
+    "stem": "Which ‘guna’ is predominant in Vishnu? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Sattva",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Rajas",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Tamas",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Sattva with Tamas",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Sattva",
+    "isDeleted": false
+  },
+  {
+    "qNo": 4,
+    "qId": "630680171980",
+    "page": 3,
+    "stem": "Who is called ‘the fifth Veda’? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Ramayana",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Upanishadas",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Agamas",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Puranas",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Puranas",
+    "isDeleted": false
+  },
+  {
+    "qNo": 5,
+    "qId": "630680171981",
+    "page": 3,
+    "stem": "The Mimamsa Sutras were written by: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "V edavyasa",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Gauthama",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Kapila",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Jaimini",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Jaimini",
+    "isDeleted": false
+  },
+  {
+    "qNo": 6,
+    "qId": "630680171982",
+    "page": 4,
+    "stem": "Classification of the institutions in the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act, 1987 is based on which of the following? , 1987 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Annual income",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Daily income",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Monthly income",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "T otal number of Archakas",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Annual income",
+    "isDeleted": false
+  },
+  {
+    "qNo": 7,
+    "qId": "630680171983",
+    "page": 4,
+    "stem": "‘Vinayaka chavaithi’ is celebrated in which Telugu month? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Chaitra",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Ashwin",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Bhadrapada",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Magha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Bhadrapada",
+    "isDeleted": false
+  },
+  {
+    "qNo": 8,
+    "qId": "630680171984",
+    "page": 5,
+    "stem": "The first chapter (Parva) of ‘Mahabharata’ is: ' ' ( ) :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Sabha Parva",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Adi Parva",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Shanti Parva",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Aswamedha Parva",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Adi Parva",
+    "isDeleted": false
+  },
+  {
+    "qNo": 9,
+    "qId": "630680171985",
+    "page": 5,
+    "stem": "V inayaka Pooja is done with how many types of leaves? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "11",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "21",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "28",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "21",
+    "isDeleted": false
+  },
+  {
+    "qNo": 10,
+    "qId": "630680171986",
+    "page": 5,
+    "stem": "As per Hindu mythology, the total number of Shakti Peetha is: , :",
+    "options": [
+      {
+        "num": "1",
+        "text": "36",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "40",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "48",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "51",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "51",
+    "isDeleted": false
+  },
+  {
+    "qNo": 11,
+    "qId": "630680171987",
+    "page": 6,
+    "stem": "Durga Sapthashathi is mentioned in which Purana? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Markandeya Purana",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Devi Purana",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Bhagavatha Purana",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Skanda Purana",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Markandeya Purana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 12,
+    "qId": "630680171988",
+    "page": 6,
+    "stem": "What was the name of King Dasharatha's father? 3/27/23, 11:39 AM 7/71 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Raghu",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Nabhaga",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Dilipa",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Aja",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Aja",
+    "isDeleted": false
+  },
+  {
+    "qNo": 13,
+    "qId": "630680171989",
+    "page": 7,
+    "stem": "In 1987, the Andhra Pradesh government constituted the _______ to review and suggest measures for better management of institutions and endowments. 1987 , _______ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Fazlali Commission",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Dhar Commission",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Justice Shri Challa Kondaiah Commission",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Reddy Commission",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Justice Shri Challa Kondaiah Commission",
+    "isDeleted": false
+  },
+  {
+    "qNo": 14,
+    "qId": "630680171990",
+    "page": 7,
+    "stem": "V edas are also known as: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Ihihasa",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Purana",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Shruthi",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Smrithi",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Shruthi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 15,
+    "qId": "630680171991",
+    "page": 8,
+    "stem": "Which Alwar is also known as Godadevi? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Nammalwar",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Andal",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Perialwar",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Poigai Alwar",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Andal",
+    "isDeleted": false
+  },
+  {
+    "qNo": 16,
+    "qId": "630680171992",
+    "page": 8,
+    "stem": "What was the name of city where the Pandavas spent their incognito period? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Ekachakra Nagari",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Hastinapur",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Panchalnagar",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V iratanagar",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "V iratanagar",
+    "isDeleted": false
+  },
+  {
+    "qNo": 17,
+    "qId": "630680171993",
+    "page": 9,
+    "stem": "According to the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act, 1987, the Common Good Fund shall vest in a committee constituted by the________________. , 1987 , ________________ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Assistant commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Executive of ficer",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Chairman",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Government",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Government",
+    "isDeleted": false
+  },
+  {
+    "qNo": 18,
+    "qId": "630680171994",
+    "page": 9,
+    "stem": "Prabhasa T irth is described in which Purana? ?",
+    "options": [],
+    "correctOption": null,
+    "correctText": "DELETED / IGNORED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 19,
+    "qId": "630680171995",
+    "page": 10,
+    "stem": "0.33 Surplus amounts, if any remains after repaying the amounts specified in Sub-section 3 Section 69 of the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987, shall be transferred to: 1987 69 - 3 , :",
+    "options": [
+      {
+        "num": "1",
+        "text": "common good fund",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "public fund",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Mathadhipathi",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "trustees",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "common good fund",
+    "isDeleted": false
+  },
+  {
+    "qNo": 20,
+    "qId": "630680171996",
+    "page": 10,
+    "stem": "0.33 Which of the following states celebrates New Year’s day on Deepavali festival? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Bihar",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Gujarat",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Punjab",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Kerala",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Gujarat",
+    "isDeleted": false
+  },
+  {
+    "qNo": 21,
+    "qId": "630680171997",
+    "page": 11,
+    "stem": "0.33 How many Purusharthas of life were propounded by Manu? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T wo",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Three",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Four",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Five",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Four",
+    "isDeleted": false
+  },
+  {
+    "qNo": 22,
+    "qId": "630680171998",
+    "page": 11,
+    "stem": "0.33 On the advice of sage Agastya, at which place did Rama start living by building an ashram? , ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Prayaga",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Kishkindha",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Panchavati",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Anjanadri",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Panchavati",
+    "isDeleted": false
+  },
+  {
+    "qNo": 23,
+    "qId": "630680171999",
+    "page": 12,
+    "stem": "Rigveda is divided into ten: _________ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Anuvakas",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Mandalas",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Suktas",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Adhyayas",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Mandalas",
+    "isDeleted": false
+  },
+  {
+    "qNo": 24,
+    "qId": "630680172000",
+    "page": 12,
+    "stem": "Which day is celebrated as Akshaya Tritiya? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Phalguna T ritiya",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Jyeshtha T ritiya",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Chaitra T ritiya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V aisakha Tritiya",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "V aisakha Tritiya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 25,
+    "qId": "630680172001",
+    "page": 13,
+    "stem": "The authority competent to file a case of encroachment under Section 85 of the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act-1987 is: -1987 85 :",
+    "options": [
+      {
+        "num": "1",
+        "text": "the executive of ficer",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "the deputy commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "the board of trustees",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "the government",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "the deputy commissioner",
+    "isDeleted": false
+  },
+  {
+    "qNo": 26,
+    "qId": "630680172002",
+    "page": 13,
+    "stem": "What was the name of the younger brother of King Janak? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Kushdhvaja",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "V iradhvaja",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Sudhanva",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Saumitra",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Kushdhvaja",
+    "isDeleted": false
+  },
+  {
+    "qNo": 27,
+    "qId": "630680172003",
+    "page": 14,
+    "stem": "In which state is ‘Vaishakhi’ or 'Baishaki' celebrated prominently? ' ' ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Uttarakhand",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Himachal Pradesh",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Punjab",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Rajasthan",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Punjab",
+    "isDeleted": false
+  },
+  {
+    "qNo": 28,
+    "qId": "630680172004",
+    "page": 14,
+    "stem": "Who must represent the Tirumala Tirupathi Devasthanams in the suits and other legal proceedings? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Executive Of ficer",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Deputy Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assistant Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Mathadhipati",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Executive Of ficer",
+    "isDeleted": false
+  },
+  {
+    "qNo": 29,
+    "qId": "630680172005",
+    "page": 15,
+    "stem": "The book that describes the words, tunes and connections used in V edas is called: , :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Shika",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Pratishakhya",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Mantra",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V idhi",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Pratishakhya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 30,
+    "qId": "630680172006",
+    "page": 15,
+    "stem": "The religious festival ‘Thai Poosam’ is celebrated in which Indian State? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T amil Nadu",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Karnataka",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Kerala",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "T elangana",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "T amil Nadu",
+    "isDeleted": false
+  },
+  {
+    "qNo": 31,
+    "qId": "630680172007",
+    "page": 15,
+    "stem": "The lands belonging to the Institutions or Endowments situated in scheduled areas can be purchased by which of the following authorities? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "District Collector",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Executive Of ficer",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Government",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Chairman",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Government",
+    "isDeleted": false
+  },
+  {
+    "qNo": 32,
+    "qId": "630680172008",
+    "page": 16,
+    "stem": "Which philosophy is followed by followers of Chattada Sri Vaishnava community? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Philosophy of Ramanujacharya",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Philosophy of Shankaracharya",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Philosophy of Nimbarkacharya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Philosophy of V allabhacharya",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Philosophy of Ramanujacharya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 33,
+    "qId": "630680172009",
+    "page": 16,
+    "stem": "The authority competent to determine cultivating tenant as a landless poor person defined under Section 82 3/27/23, 11:39 AM 17/71 of the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987 is: 1987 82 :",
+    "options": [
+      {
+        "num": "1",
+        "text": "the Regional Joint Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "the Assistant Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "the Chairman and Member of TTD TTD",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "the Executive Of ficer",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "the Assistant Commissioner",
+    "isDeleted": false
+  },
+  {
+    "qNo": 34,
+    "qId": "630680172010",
+    "page": 17,
+    "stem": "‘Taittiriya Brahmana’ is related to which Veda? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Rigveda",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Shukla Yajurveda",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Krishna Y ajurveda",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Samaveda",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Krishna Y ajurveda",
+    "isDeleted": false
+  },
+  {
+    "qNo": 35,
+    "qId": "630680172011",
+    "page": 17,
+    "stem": "Who said “Rama is dharma incarnate” (Rāmō vigrahavān dharmaḥ)? 3/27/23, 11:39 AM 18/71 \" \" ( ) ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Hanuman",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Sugriva",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Ravana",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Maricha",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Maricha",
+    "isDeleted": false
+  },
+  {
+    "qNo": 36,
+    "qId": "630680172012",
+    "page": 18,
+    "stem": "Which festival is also celebrated as ‘Madanotsavam’? ‘ ’ ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Holi",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Ugadi",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Navaratri",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Sankranti",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Holi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 37,
+    "qId": "630680172013",
+    "page": 18,
+    "stem": "Who is the competent authority for preparing the code of conduct for the trustee, Archakas and other of fice holders? , ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "The Board of T rustees",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The Endowment T ribunal",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Mathadhipathi",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The Commissioner",
+    "isDeleted": false
+  },
+  {
+    "qNo": 38,
+    "qId": "630680172014",
+    "page": 19,
+    "stem": "Who was the priest of the Pandavas? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "V edavyasa",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Drona",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Dhoumya",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "V ishwamitra",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Dhoumya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 39,
+    "qId": "630680172015",
+    "page": 19,
+    "stem": "Which Upanishad describes the ‘Viswajit’ Yajna performed by Sage Uddalaka? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Isavasyopanishad",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Mundakopanishad",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "T aittiriyopanishad",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Kathopanishad",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Kathopanishad",
+    "isDeleted": false
+  },
+  {
+    "qNo": 40,
+    "qId": "630680172016",
+    "page": 20,
+    "stem": "How many system of treatment are explained by Ayurveda? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "8",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "10",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "8",
+    "isDeleted": false
+  },
+  {
+    "qNo": 41,
+    "qId": "630680172017",
+    "page": 20,
+    "stem": "Who was the founder of Vishishthadvaita philosophy? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Shankaracharya",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Ramanujacharya",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "V allabhacharya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Nimbarkacharya",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Ramanujacharya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 42,
+    "qId": "630680172018",
+    "page": 21,
+    "stem": "Who is known as Gangeya in ‘Mahabharata’? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Krishna",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Arjuna",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Karna",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Bhishma",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Bhishma",
+    "isDeleted": false
+  },
+  {
+    "qNo": 43,
+    "qId": "630680172019",
+    "page": 21,
+    "stem": "The marriage of Shakuntala and Dushyantha is a classic example of which kind of marriage? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Daiva V ivaha",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Gandharva V ivaha",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Arsha V ivaha",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Brahma V ivaha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Gandharva V ivaha",
+    "isDeleted": false
+  },
+  {
+    "qNo": 44,
+    "qId": "630680172020",
+    "page": 22,
+    "stem": "‘Kanuma’ is the third day of Makar Sankranti. It is celebrated as a thanksgiving to: ' ' . :",
+    "options": [
+      {
+        "num": "1",
+        "text": "kings and queens",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "gods and goddesses",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Brahmanas and Purohitas",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "cattle and birds",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "cattle and birds",
+    "isDeleted": false
+  },
+  {
+    "qNo": 45,
+    "qId": "630680172021",
+    "page": 22,
+    "stem": "Which philosophy was propagated by Basaveswara? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Advaita philosophy",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Chaitanya philosophy",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V eera Shaivam philosophy",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Dvaita philosophy",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "V eera Shaivam philosophy",
+    "isDeleted": false
+  },
+  {
+    "qNo": 46,
+    "qId": "630680172022",
+    "page": 22,
+    "stem": "Cancellation of leases of Agricultural lands U/s 82 of the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987 was upheld in which of the following cases? 1987 U/s 82 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Pappu V enkat Rao vs. Commissioner of Endowments vs.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "AS Narayana Deekshithulu vs. State of Andhra Pradesh AS vs.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Sri V allabharayeshwara Swamy Temple vs. Bellamkonda Subramanya Sarma and another vs.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "State of AP and Others vs. Nallamalli Ramireddy and Others AP vs.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "State of AP and Others vs. Nallamalli Ramireddy and Others AP vs.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 47,
+    "qId": "630680172023",
+    "page": 23,
+    "stem": "A yodhya was situated on the banks of which river? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Pampa",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Sarayu",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Ganga",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "T amasa",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Sarayu",
+    "isDeleted": false
+  },
+  {
+    "qNo": 48,
+    "qId": "630680172024",
+    "page": 23,
+    "stem": "The Revenue Divisional Officer, either suo-moto or an application of the Trustee, EO or the Commissioner, 3/27/23, 11:39 AM 24/71 etc., resume which of the following lands? , , EO ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Inam land",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Personal land",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Public land",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Cultivation land",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Inam land",
+    "isDeleted": false
+  },
+  {
+    "qNo": 49,
+    "qId": "630680172025",
+    "page": 24,
+    "stem": "In which area did the Pandavas seek shelter after escaping from the lacquer house (Lākṣāg ̥ rha)? ( ) ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Maghadha",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Ekachakrapura",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Kausambhi",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Indraprastha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Ekachakrapura",
+    "isDeleted": false
+  },
+  {
+    "qNo": 50,
+    "qId": "630680172026",
+    "page": 24,
+    "stem": "Shachi is the wife of which god? 3/27/23, 11:39 AM 25/71 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Brahma",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Agni",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Surya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Indra",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Indra",
+    "isDeleted": false
+  },
+  {
+    "qNo": 51,
+    "qId": "630680172027",
+    "page": 25,
+    "stem": "What was the name of Drona's brother-in-law? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Shalya",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Kripacharya",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Drupada",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V idura",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Kripacharya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 52,
+    "qId": "630680172028",
+    "page": 25,
+    "stem": "An Executive Officer appointed under the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987 to TTD shall be: TTD 1987 :",
+    "options": [
+      {
+        "num": "1",
+        "text": "the chief administrative officer",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "a member",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a chairman",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "a commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "the chief administrative officer",
+    "isDeleted": false
+  },
+  {
+    "qNo": 53,
+    "qId": "630680172029",
+    "page": 26,
+    "stem": "‘Archaka’ EXCLUDES: ' ' :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Pujari",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Panda",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Executive Officer",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Archakatvam Mirandar",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Executive Officer",
+    "isDeleted": false
+  },
+  {
+    "qNo": 54,
+    "qId": "630680172030",
+    "page": 26,
+    "stem": "Section 29 of the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987 makes provision for the _____________? 1987 29 _____________ ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "punishment of office holders and servants",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "power of commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "removal of Mathadhipathi",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "appointment executive officer",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "appointment executive officer",
+    "isDeleted": false
+  },
+  {
+    "qNo": 55,
+    "qId": "630680172031",
+    "page": 27,
+    "stem": "Duryodhana appointed Karna as the king of which kingdom? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Kurushetra",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Anga Pradesh",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "V idarbh Pradesh",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Indraprastha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Anga Pradesh",
+    "isDeleted": false
+  },
+  {
+    "qNo": 56,
+    "qId": "630680172032",
+    "page": 27,
+    "stem": "Who wrote the ‘Bhamati’ commentary on Shankar Bhashya? ‘ ’ ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Sureshwaracharya",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Kumarila Bhatt",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Padmapada",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V achaspati Mishra",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "V achaspati Mishra",
+    "isDeleted": false
+  },
+  {
+    "qNo": 57,
+    "qId": "630680172033",
+    "page": 28,
+    "stem": "The anthology of the biographies of the Nayanars is called: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Periya Puranam",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Basava Puranam",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Linga Puranam",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Shaiva Puranam",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Periya Puranam",
+    "isDeleted": false
+  },
+  {
+    "qNo": 58,
+    "qId": "630680172034",
+    "page": 28,
+    "stem": "In the ‘Ramayana’, in which Kanda does Sampati describe his past account to monkeys? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Sundarkanda",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Aranyakanda",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Kishkindakanda",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Lankakanda",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Kishkindakanda",
+    "isDeleted": false
+  },
+  {
+    "qNo": 59,
+    "qId": "630680172035",
+    "page": 29,
+    "stem": "Which chapter of the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987 deals with Budget, Accounts and Audit? 1987 , ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Chapter V V",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Chapter VII VII",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Chapter IX IX",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Chapter X X",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Chapter VII VII",
+    "isDeleted": false
+  },
+  {
+    "qNo": 60,
+    "qId": "630680172036",
+    "page": 29,
+    "stem": "In which kingdom did Narakasura kidnap and detain 16,000 princesses? 16,000 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Kamarupa",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Dwarka",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V idarbha",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Maghadha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Kamarupa",
+    "isDeleted": false
+  },
+  {
+    "qNo": 61,
+    "qId": "630680172037",
+    "page": 30,
+    "stem": "In the most famous T irumala temple, worship is done according to which tradition? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Pancharatra tradition",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Vaikhanasa tradition",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Shaiva tradition",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Shakta tradition",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Vaikhanasa tradition",
+    "isDeleted": false
+  },
+  {
+    "qNo": 62,
+    "qId": "630680172038",
+    "page": 30,
+    "stem": "How many ‘Ashramas’ are there in Hindu tradition? ‘ ’ ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "5",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 63,
+    "qId": "630680172039",
+    "page": 30,
+    "stem": "3/27/23, 11:39 AM 31/71 In which of the following tirtha did Lord Krishna leave his mortal body? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Haridwar",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Prayaga T irtha",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Prabhasa T irtha",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A vanthika Tirtha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Prabhasa T irtha",
+    "isDeleted": false
+  },
+  {
+    "qNo": 64,
+    "qId": "630680172040",
+    "page": 31,
+    "stem": "The type of marriage in which one man marries one woman is called: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "monogamy",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "polygyny",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "polyandry",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "hyper gamy",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "monogamy",
+    "isDeleted": false
+  },
+  {
+    "qNo": 65,
+    "qId": "630680172041",
+    "page": 31,
+    "stem": "Shankaracharya’s guru was: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Govinda Bhagavatpada",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Gaudapada",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Upavarsha",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Patanjali",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Govinda Bhagavatpada",
+    "isDeleted": false
+  },
+  {
+    "qNo": 66,
+    "qId": "630680172042",
+    "page": 32,
+    "stem": "Nara and Narayana appeared in Kuru and Yadu Dynasty as: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Bhima and Balarama",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Arjuna and Krishna",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Manu and Shatrupa",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Duryodhana and Dushashana",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Arjuna and Krishna",
+    "isDeleted": false
+  },
+  {
+    "qNo": 67,
+    "qId": "630680172043",
+    "page": 32,
+    "stem": "Any person who is entitled to succeed to the property of an intestate under the Hindu Succession Act 1956 is called: 1956 :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Full blood",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Marumakkattayam Law",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Heir",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Nambudri Law",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Heir",
+    "isDeleted": false
+  },
+  {
+    "qNo": 68,
+    "qId": "630680172044",
+    "page": 33,
+    "stem": "Bhagavathama is a/an: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Mahapurana",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Upapurana",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Mahakavya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Ithihasa",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Mahapurana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 69,
+    "qId": "630680172045",
+    "page": 33,
+    "stem": "Which place did Maharaj Parikshit give Kali to reside? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T emple",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Y ajna",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "T irtha",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Gambling",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Gambling",
+    "isDeleted": false
+  },
+  {
+    "qNo": 70,
+    "qId": "630680172046",
+    "page": 34,
+    "stem": "‘Dharmika Parishad’ may suo-moto or on an application remove which of the following? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "District Collector",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Mathadhipathi",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Executive Officer",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Mathadhipathi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 71,
+    "qId": "630680172047",
+    "page": 34,
+    "stem": "‘Ṛtvik’ of Sama Veda is called: ' ' :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Adhvaryu",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Brahma",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Udgata",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Hota",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Udgata",
+    "isDeleted": false
+  },
+  {
+    "qNo": 72,
+    "qId": "630680172048",
+    "page": 35,
+    "stem": "V aikhanasa and Pancharatra are the traditions of which Aagam? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Shaiva Agamas",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "V aishnava Agamas",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Shakta Agama",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Ganapatya Agama",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "V aishnava Agamas",
+    "isDeleted": false
+  },
+  {
+    "qNo": 73,
+    "qId": "630680172049",
+    "page": 35,
+    "stem": "0.33 The mind-born Sons of Brahma were: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Manu-Shatarupa -",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Indra-Shachi -",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V ashishtha-Arundhathi -",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V asudeva-Yashoda -",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Manu-Shatarupa -",
+    "isDeleted": false
+  },
+  {
+    "qNo": 74,
+    "qId": "630680172050",
+    "page": 35,
+    "stem": "Abolition of shares in Hundi and other Rusums are mentioned in ____________ of the Andhra Pradesh Charitable and Hindu Religious Institutions And Endowments Act 1987 . 1987 ____________ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Section 140 140",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Section 142 142",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Section 145 145",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Section 144 144",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Section 144 144",
+    "isDeleted": false
+  },
+  {
+    "qNo": 75,
+    "qId": "630680172051",
+    "page": 36,
+    "stem": "Tirumala Tirupati Devasthanams (TTD) was established in which year? (TTD) ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1932",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1947",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1952",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1956",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1932",
+    "isDeleted": false
+  },
+  {
+    "qNo": 76,
+    "qId": "630680172052",
+    "page": 36,
+    "stem": "Which sage performed the ‘Putreshti Yaga’ of Dasaratha? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "V ishwamitra",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "V ashishtha",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V almiki",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Rushyasrunga",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Rushyasrunga",
+    "isDeleted": false
+  },
+  {
+    "qNo": 78,
+    "qId": "630680172054",
+    "page": 37,
+    "stem": "How many questions are there in Vaikhanasa Kalpasutra? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "18",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "32",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "40",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "48",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "32",
+    "isDeleted": false
+  },
+  {
+    "qNo": 79,
+    "qId": "630680172055",
+    "page": 38,
+    "stem": "The Bhagavata Purana belongs to whom among the following? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "V ishnu",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Shiva",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Brahma",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Indra",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "V ishnu",
+    "isDeleted": false
+  },
+  {
+    "qNo": 80,
+    "qId": "630680172056",
+    "page": 38,
+    "stem": "Resumption of Inam Lands is mentioned in _________ of the Andhra Pradesh Charitable and Hindu Religious Institutions And Endowments Act 1987. 1987 _________ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Section 77 77",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Section 80 80",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Section 81 81",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Section 79 79",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Section 77 77",
+    "isDeleted": false
+  },
+  {
+    "qNo": 81,
+    "qId": "630680172057",
+    "page": 39,
+    "stem": "After whose death did Duryodhana make Karna his army chief? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Bhishma",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Shalya",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Dronacharya",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Kripacharya",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Dronacharya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 82,
+    "qId": "630680172058",
+    "page": 39,
+    "stem": "Ubhaya Bharati was the wife of: _________ :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Padmapada",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "V achaspati Mishra",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Kumarila Bhatt",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Mandan Mishra",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Mandan Mishra",
+    "isDeleted": false
+  },
+  {
+    "qNo": 83,
+    "qId": "630680172059",
+    "page": 40,
+    "stem": "In which ‘Parva’ of Mahabharata did Krishna preach the Bhagavad Gita to Arjuna? ‘ ’ ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Drona Parva",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Bhishma Parva",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Ashram Parva",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Souptika Parva",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Bhishma Parva",
+    "isDeleted": false
+  },
+  {
+    "qNo": 84,
+    "qId": "630680172060",
+    "page": 40,
+    "stem": "As per the Andhra Pradesh Charitable and Hindu Religious Institutions And Endowments Endowments Act 1987, the salary of the Executive Officer working in a charitable and religious institution shall be paid from which of the following funds? 1987 , ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Section 69 Fund 69",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Common Good Fund",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Surplus Funds",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Employees W elfare Fund",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Section 69 Fund 69",
+    "isDeleted": false
+  },
+  {
+    "qNo": 85,
+    "qId": "630680172061",
+    "page": 41,
+    "stem": "Extraordinary powers under Section 110 of the Andhra Pradesh Charitable and Hindu Religious Institutions And Endowments Act 1987 are initiated by: 1987 1 10 :",
+    "options": [
+      {
+        "num": "1",
+        "text": "the government",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "the executive of ficer",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "the commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "the district collector",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "the executive of ficer",
+    "isDeleted": false
+  },
+  {
+    "qNo": 86,
+    "qId": "630680172062",
+    "page": 41,
+    "stem": "Which of the following Prajapati intentionally did not invite Shiva and Sati to the Brihaspatistava Y ajna? , , ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Brahma",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Manu",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Daksha",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Indra",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Daksha",
+    "isDeleted": false
+  },
+  {
+    "qNo": 87,
+    "qId": "630680172063",
+    "page": 42,
+    "stem": "Mahadev fought with Arjuna while under the disguise of ____________. ____________ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Indra",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Kirata",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Gandharva",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Y aksha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Kirata",
+    "isDeleted": false
+  },
+  {
+    "qNo": 88,
+    "qId": "630680172064",
+    "page": 42,
+    "stem": "According to Ramanujacharya, the Supreme Lord incarnates himself in how many forms? , ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "5",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "11",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "12",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "5",
+    "isDeleted": false
+  },
+  {
+    "qNo": 89,
+    "qId": "630680172065",
+    "page": 43,
+    "stem": "The Dowry Prohibition Act was passed in the year ___________. ___________ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "1954",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1961",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1654",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1952",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1961",
+    "isDeleted": false
+  },
+  {
+    "qNo": 90,
+    "qId": "630680172066",
+    "page": 43,
+    "stem": "An employee of any Institution or Endowment can be authorised to exercise the powers and perform the functions and discharge the duties of the Executive Officer under _________________ of the Andhra Pradesh Charitable and Hindu Religious Institutions And Endowments Act 1987. 1987 __________________ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Section 16 16",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Section 26 26",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Section 29 29",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Section 33 33",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Section 29 29",
+    "isDeleted": false
+  },
+  {
+    "qNo": 91,
+    "qId": "630680172067",
+    "page": 44,
+    "stem": "Among the six Prajapatis, the ____ Prajapati, born by the thought of Lord Brahma, is famous as Pulastya. , ____ .",
+    "options": [],
+    "correctOption": null,
+    "correctText": "DELETED / IGNORED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 92,
+    "qId": "630680172068",
+    "page": 44,
+    "stem": "Who among the following deities is NOT the main part of Panchayatana worship? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "V ishnu",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A yyappa",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Surya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Bhairava",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A yyappa",
+    "isDeleted": false
+  },
+  {
+    "qNo": 93,
+    "qId": "630680172069",
+    "page": 45,
+    "stem": "Identify the option that arranges the parts of the Vedas in the proper sequence. .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Samhita, Upanishads, Brahmana, Aranyaka , , ,",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Upanishads, Samhita, Aranyaka, Brahmana , , ,",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Upanishads, Brahmana, Samhita, Aranyaka , , ,",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Samhita, Brahmana, Aranyaka, Upanishads , , ,",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Samhita, Brahmana, Aranyaka, Upanishads , , ,",
+    "isDeleted": false
+  },
+  {
+    "qNo": 94,
+    "qId": "630680172070",
+    "page": 45,
+    "stem": "Who gave his thumb as ‘Gurudakshina’ to Dronacharya? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Arjuna",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Karna",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Ekalavya",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Duryodhana",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Ekalavya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 95,
+    "qId": "630680172071",
+    "page": 45,
+    "stem": "In which Purana ten characteristics of Puranas are mentioned? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Agni Purana",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "V ishnu Purana",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Bhagavata Purana",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Garuda Purana",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Bhagavata Purana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 96,
+    "qId": "630680172072",
+    "page": 46,
+    "stem": "_______ is the commentary written by Ramanujacharya on Brahma Sutras. _______ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Adhyasa Bhashya",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Shri Bhashya",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Shariraka Bhashya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Parijatha Bhashya",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Shri Bhashya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 97,
+    "qId": "630680172073",
+    "page": 46,
+    "stem": "“Dharmika Parishad” is constituted under the following provisions of the Andhra Pradesh Charitable and 3/27/23, 11:39 AM 47/71 Hindu Religious Institutions and Endowments Act 1987: \" \" 1987 ________ :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Section 65 65",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Section 79 79",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Section 149 149",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Section 152 152",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Section 152 152",
+    "isDeleted": false
+  },
+  {
+    "qNo": 98,
+    "qId": "630680172074",
+    "page": 47,
+    "stem": "At which of the following places did Sage Shuka narrate the stories of Bhagavata? ?",
+    "options": [],
+    "correctOption": null,
+    "correctText": "DELETED / IGNORED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 99,
+    "qId": "630680172075",
+    "page": 47,
+    "stem": "Which of the following Section of the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987 deals with the appointment of the Board of T rustees? 1987 , ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Section 10 10",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Section 15 15",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Section 12 12",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Section 9 9",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 15 15",
+    "isDeleted": false
+  },
+  {
+    "qNo": 100,
+    "qId": "630680172076",
+    "page": 48,
+    "stem": "Who stole the sacrificial horse released by King Sagara? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Indra",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "V ishnu",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Ravana",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Bhagirath",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Indra",
+    "isDeleted": false
+  },
+  {
+    "qNo": 101,
+    "qId": "630680172077",
+    "page": 48,
+    "stem": "3/27/23, 11:39 AM 49/71 Who narrated ‘Vishnu Sahasranama Stotra’ to Yudhishthira? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Suta",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Shaunaka",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V aishmpayana",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Bhishma",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Bhishma",
+    "isDeleted": false
+  },
+  {
+    "qNo": 102,
+    "qId": "630680172078",
+    "page": 49,
+    "stem": "T o which of the following philosophies does the ‘Pratyabhijna Shastra’ belong? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Kashmir Shavism",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "V aishnavism",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Buddhism",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Jainism",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Kashmir Shavism",
+    "isDeleted": false
+  },
+  {
+    "qNo": 103,
+    "qId": "630680172079",
+    "page": 49,
+    "stem": "‘Sangita Ratnakara’ is authored by: ' ' :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Jagannatha",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Appaya Dikshita",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Sharang Deva",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Jayadeva",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Sharang Deva",
+    "isDeleted": false
+  },
+  {
+    "qNo": 104,
+    "qId": "630680172080",
+    "page": 50,
+    "stem": "The early version of the Mahabharata was: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Jaya Samhita",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "V ijaya Samhita",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Bharata Samhita",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Mahakavya Samhita",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Jaya Samhita",
+    "isDeleted": false
+  },
+  {
+    "qNo": 105,
+    "qId": "630680172081",
+    "page": 50,
+    "stem": "According to Bhagavata Purana, the husband of Diti was: , :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Marichi",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Angirasa",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Pulasthya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Kashyapa",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Kashyapa",
+    "isDeleted": false
+  },
+  {
+    "qNo": 106,
+    "qId": "630680172082",
+    "page": 51,
+    "stem": "Who made the Pancharatra Agama popular? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Nimbarkacharya",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Ramanujacharya",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Madhvacharya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Shankaracharya",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Ramanujacharya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 107,
+    "qId": "630680172083",
+    "page": 51,
+    "stem": "Central Adoption Resource Authority (CARA) is a statutory body of which ministry? (CARA) ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Ministry of Education",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Ministry of Home Affairs",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Ministry of Human Resource Development",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Ministry of Women & Child Development",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Ministry of Women & Child Development",
+    "isDeleted": false
+  },
+  {
+    "qNo": 108,
+    "qId": "630680172084",
+    "page": 52,
+    "stem": "Who built the ‘House of Lac’ (Lākṣāgṛha)? ‘ ' ( ) ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Duryodhana",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Purochana",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Barbarika",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V ayu",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Purochana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 109,
+    "qId": "630680172085",
+    "page": 52,
+    "stem": "According to Madhva Philosophy, there are _____ types of Jivatman. ‘ ’ , _____ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "three",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "five",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "seven",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "eight",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "three",
+    "isDeleted": false
+  },
+  {
+    "qNo": 110,
+    "qId": "630680172086",
+    "page": 53,
+    "stem": "Which ancient text describers the 64 arts in detail? 64 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Samaveda",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Manu Smriti",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Kamasutra",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Arthashastrta",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Kamasutra",
+    "isDeleted": false
+  },
+  {
+    "qNo": 111,
+    "qId": "630680172087",
+    "page": 53,
+    "stem": "What was the name of the Conch of Arjuna? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Panchajanya",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Sughosha",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Anantha",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Devadatta",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Devadatta",
+    "isDeleted": false
+  },
+  {
+    "qNo": 112,
+    "qId": "630680172088",
+    "page": 53,
+    "stem": "‘Religious charity’ means: ' ' :",
+    "options": [
+      {
+        "num": "1",
+        "text": "public charity that is associated with Hindu festival",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "public charity that is associated with all festivals",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "property and religious offerings whether in cash or kind",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "a person whether known as mathadhipati, mohant or dharmakarta ,",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "public charity that is associated with Hindu festival",
+    "isDeleted": false
+  },
+  {
+    "qNo": 113,
+    "qId": "630680172089",
+    "page": 54,
+    "stem": "In the Mahabharata, Drupada belongs to which dynasty? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Haihaya dynasty",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Kuru dynasty",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Panchala dynasty",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Chedi dynasty",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Panchala dynasty",
+    "isDeleted": false
+  },
+  {
+    "qNo": 114,
+    "qId": "630680172090",
+    "page": 54,
+    "stem": "The Chairman of Andhra Pradesh Dharmika Parishad is: : 3/27/23, 11:39 AM 55/71",
+    "options": [
+      {
+        "num": "1",
+        "text": "a retired senior officer of the government",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "the executive officer",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "the commissioner of endowments",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "the minister for endowments",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "the minister for endowments",
+    "isDeleted": false
+  },
+  {
+    "qNo": 115,
+    "qId": "630680172091",
+    "page": 55,
+    "stem": "‘Ghumar’ is a folk dance of which state? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Gujarat",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Rajasthan",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Punjab",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Madhya Pradesh",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Rajasthan",
+    "isDeleted": false
+  },
+  {
+    "qNo": 116,
+    "qId": "630680172092",
+    "page": 55,
+    "stem": "Who wrote ‘Nirukta’ – the Vedic dictionary? ' ' - ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "V edavyasa",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Panini",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Patanjali",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Y aska",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Y aska",
+    "isDeleted": false
+  },
+  {
+    "qNo": 117,
+    "qId": "630680172093",
+    "page": 56,
+    "stem": "The Hindu Adoption and Maintenance Act was passed in which year? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1955",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1956",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1965",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1971",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1956",
+    "isDeleted": false
+  },
+  {
+    "qNo": 118,
+    "qId": "630680172094",
+    "page": 56,
+    "stem": "V eerashaivism is a sect of which tradition? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "V aishnavism",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Pancharatra",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V aikhanasa",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Shaivism",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Shaivism",
+    "isDeleted": false
+  },
+  {
+    "qNo": 119,
+    "qId": "630680172095",
+    "page": 57,
+    "stem": "The popular Chaya Someshvara Swamy Alayam temple is located in: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Kerala",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T elangana",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Karnataka",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "T amil Nadu",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "T elangana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 120,
+    "qId": "630680172096",
+    "page": 57,
+    "stem": "Who shall keep regular accounts of all receipts and disbursements of accounts and audit according to the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987? 1987 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The Chairman",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The Executive Officer",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The Mathadhipati",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The Commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The Executive Officer",
+    "isDeleted": false
+  },
+  {
+    "qNo": 121,
+    "qId": "630680172097",
+    "page": 58,
+    "stem": "Name of the sage, who recited Aditya’s heart hymn (Āditya h ̥ rdayastōtra) to Rama? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Agastya",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "V ishwamitra",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Matanga Rishi",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V ashishtha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Agastya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 122,
+    "qId": "630680172098",
+    "page": 58,
+    "stem": "The prohibition of purchase of immovable property in certain cases is mentioned in which of the following Sections of the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987? 1987 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Section 80 80",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Section 79 79",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Section 85 85",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Section 77 77",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 79 79",
+    "isDeleted": false
+  },
+  {
+    "qNo": 123,
+    "qId": "630680172099",
+    "page": 59,
+    "stem": "Who is known as Deva Guru (teacher of the gods)? ( ) ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Brihaspathi",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Brahma",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V ashishtha",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Dadhichi",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Brihaspathi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 124,
+    "qId": "630680172100",
+    "page": 59,
+    "stem": "Which of the following mountains acted as a churning rod during the Sea Churning (Samudra Manthana)? ( ) ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Mainaka",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Rishyamuka",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V indhya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Mandar",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Mandar",
+    "isDeleted": false
+  },
+  {
+    "qNo": 125,
+    "qId": "630680172101",
+    "page": 59,
+    "stem": "The ‘Shatapatha Brahmana’ is a part of which Veda? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Samaveda",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Krishna Y ajurveda",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Shukla Y ajurveda",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Rigveda",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Shukla Y ajurveda",
+    "isDeleted": false
+  },
+  {
+    "qNo": 126,
+    "qId": "630680172102",
+    "page": 60,
+    "stem": "In Kapalika Saivam, the word ‘Kapala’ means: , ' ' :",
+    "options": [
+      {
+        "num": "1",
+        "text": "face",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "hand",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "chest",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "skull",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "skull",
+    "isDeleted": false
+  },
+  {
+    "qNo": 127,
+    "qId": "630680172103",
+    "page": 60,
+    "stem": "Which of the following is the vehicle of Lord Shiva? 3/27/23, 11:39 AM 61/71 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Nandiswara",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Garuda ( )",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Lion",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Peacock",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Nandiswara",
+    "isDeleted": false
+  },
+  {
+    "qNo": 128,
+    "qId": "630680172104",
+    "page": 61,
+    "stem": "The ‘Saptapadi’ ritual is performed in which ceremony? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Upanayana",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Marriage",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Annaprashana",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Punsavana",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Marriage",
+    "isDeleted": false
+  },
+  {
+    "qNo": 129,
+    "qId": "630680172105",
+    "page": 61,
+    "stem": "V ishwamitra was also called: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Raghava",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Manava",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Gadheya",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Saurya",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Gadheya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 130,
+    "qId": "630680172106",
+    "page": 62,
+    "stem": "Who wrote ‘Mahabharata Tatparya Nirnaya’? ‘ ’ ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Shankaracharya",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Nimbarkacharya",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Ramanujacharya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Madhvacharya",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Madhvacharya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 131,
+    "qId": "630680172107",
+    "page": 62,
+    "stem": "How many letters does the Gayatri Mantra contain? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "24",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "32",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "40",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "24",
+    "isDeleted": false
+  },
+  {
+    "qNo": 132,
+    "qId": "630680172108",
+    "page": 63,
+    "stem": "Who is having the jurisdiction by either suo motu or upon a complaint made by the trustee, has reason to believe that any person has encroached upon any land etc. belonging to the institution or endowment? , ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The District Collector",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The Executive Officer",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The Trustees of the Board",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The Assistant Commissioner",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The Assistant Commissioner",
+    "isDeleted": false
+  },
+  {
+    "qNo": 133,
+    "qId": "630680172109",
+    "page": 63,
+    "stem": "Solar dynasty (Surya Vansha) was founded by: ( ) :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Kuru",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Pururavas",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Ikshvaku",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Raghu",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Ikshvaku",
+    "isDeleted": false
+  },
+  {
+    "qNo": 134,
+    "qId": "630680172110",
+    "page": 64,
+    "stem": "Chandogyopanishad is a part of which Veda? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Rigveda",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Samaveda",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Y ajurveda",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Atharvaveda",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Samaveda",
+    "isDeleted": false
+  },
+  {
+    "qNo": 135,
+    "qId": "630680172111",
+    "page": 64,
+    "stem": "In which Purana is Kapila, the expounder of Samkhya Philosophy, mentioned as an incarnation of Vishnu? , ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "V ishnu Purana",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Naada Purana",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Kurma Purana",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Bhagavata Purana",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Bhagavata Purana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 136,
+    "qId": "630680172112",
+    "page": 65,
+    "stem": "Which of the following is the feminine form of Vishnu helping Devatas to retain their immortality? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Lakshami",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Padma",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Mohini",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Aditi",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Mohini",
+    "isDeleted": false
+  },
+  {
+    "qNo": 137,
+    "qId": "630680172113",
+    "page": 65,
+    "stem": "The Hindu Marriage Act was passed in which year? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1947",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1971",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1954",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1955",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "1955",
+    "isDeleted": false
+  },
+  {
+    "qNo": 138,
+    "qId": "630680172114",
+    "page": 65,
+    "stem": "‘Chairman of the Endowment Tribunal’ means: ‘ ’ :",
+    "options": [
+      {
+        "num": "1",
+        "text": "Minister of Endowments",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Endowment Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Deputy Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Judicial officer not below the rank of District Judge",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Judicial officer not below the rank of District Judge",
+    "isDeleted": false
+  },
+  {
+    "qNo": 139,
+    "qId": "630680172115",
+    "page": 66,
+    "stem": "How many traditional forms are there of Hindu marriage? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "8",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "12",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "8",
+    "isDeleted": false
+  },
+  {
+    "qNo": 140,
+    "qId": "630680172116",
+    "page": 66,
+    "stem": "Maghadha is situated in which place of modern India? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Bihar",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Rajasthan",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Himachal Pradesh",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Delhi",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Bihar",
+    "isDeleted": false
+  },
+  {
+    "qNo": 141,
+    "qId": "630680172117",
+    "page": 67,
+    "stem": "Which god is the architect of gods and the founder of Sthapatya V eda? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Agni",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "V aruna",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Brahma",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V ishwakarma",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "V ishwakarma",
+    "isDeleted": false
+  },
+  {
+    "qNo": 142,
+    "qId": "630680172118",
+    "page": 67,
+    "stem": "Under Section 29 of the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987, who among the following persons is/are appointed? 1987 29 , ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The Chairman of TTD",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The Deputy Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The Executive Officer",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Administrative Staff",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The Executive Officer",
+    "isDeleted": false
+  },
+  {
+    "qNo": 143,
+    "qId": "630680172119",
+    "page": 68,
+    "stem": "Which purana deals with the episode of Nachiketa’s visit to Yama Loka to seek Brahmavidya? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "V ishnu Purana",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Narada Purana",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V araha Purana",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Linga Purana",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "V araha Purana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 144,
+    "qId": "630680172120",
+    "page": 68,
+    "stem": "Samhita means: :",
+    "options": [
+      {
+        "num": "1",
+        "text": "prosody",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "compilation of mantras",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "poetic composition",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "commentary on Upanishads",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "compilation of mantras",
+    "isDeleted": false
+  },
+  {
+    "qNo": 145,
+    "qId": "630680172121",
+    "page": 69,
+    "stem": "Which Mandala in Rigveda is called ‘Pavamana’ Mandala? ' ' ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "7th 7",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "9th 9",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1st 1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "10th 10",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "9th 9",
+    "isDeleted": false
+  },
+  {
+    "qNo": 146,
+    "qId": "630680172122",
+    "page": 69,
+    "stem": "A concurrent audit shall take place when the income exceeds ____________ according to the Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act 1987? 1987 ____________ ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "₹25 lakhs ₹25",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "₹10 lakhs ₹10",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "₹8 lakhs ₹8",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "₹5 lakhs ₹5",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "₹25 lakhs ₹25",
+    "isDeleted": false
+  },
+  {
+    "qNo": 147,
+    "qId": "630680172123",
+    "page": 70,
+    "stem": "Who were the Rakshasa leaders in Janasthana? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Maricha-Subahu -",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Sunda-Upasunda -",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Shumbha-Nishumbha -",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Khara-Dooshana -",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Khara-Dooshana -",
+    "isDeleted": false
+  },
+  {
+    "qNo": 148,
+    "qId": "630680172124",
+    "page": 70,
+    "stem": "Any person aggrieved by an order of the Revenue Divisional Officer may appeal to the _______. _______ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Executive Officer",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Governor",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "District Collector",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Chairman",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "District Collector",
+    "isDeleted": false
+  },
+  {
+    "qNo": 149,
+    "qId": "630680172125",
+    "page": 71,
+    "stem": "How many incarnations of Vishnu appeared in Satya Yuga from his Dasavatara? ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "12",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 150,
+    "qId": "630680172126",
+    "page": 71,
+    "stem": "The third Ashram system is called ________. ________ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Brahmacharya",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Sanyasa",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V anaprastha",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Grihastha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "V anaprastha",
+    "isDeleted": false
+  }
+]

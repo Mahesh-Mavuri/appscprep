@@ -1,0 +1,4022 @@
+[
+  {
+    "qNo": 1,
+    "qId": "441009148002",
+    "page": 1,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Six people, M, N, O, P , Q and R, are sitting in a row , facing north. Q sits second from the right end of the line. Only three people sit between Q and N. R is the immediate neighbour of P and Q. O is not Q's immediate neighbour . Who sits at the extreme right end of the line?",
+    "options": [
+      {
+        "num": "1",
+        "text": "N",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "O",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "P",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "M",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "M"
+  },
+  {
+    "qNo": 2,
+    "qId": "441009147984",
+    "page": 2,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Each of P , Q, R, W , X, Y and Z was born in a dif ferent month viz. January , March, May , July , August, November and December of the same year starting from January and ending in December . P was born in a month having only 30 days. Y was born immediately after R. Only two people were born between P and Y . Q was born after W but before X. Z was born before Y . How many people were born before Q?",
+    "options": [
+      {
+        "num": "1",
+        "text": "One",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T wo",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Three",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Four",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Four"
+  },
+  {
+    "qNo": 3,
+    "qId": "441009148019",
+    "page": 2,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Read the given statements and conclusions carefully . Y ou have to take the given statements to be true even if they seem to be at variance from commonly known facts. Y ou have to decide which conclusion/s logically follow/s from the given statements. Statements: All lights are fans. All fans are geysers. Some fans are bulbs. Conclusions (I) : Some geysers are bulbs. Conclusions (II) : Some lights are bulbs.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both follow",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither follows",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only I follows"
+  },
+  {
+    "qNo": 4,
+    "qId": "441009148023",
+    "page": 2,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In a certain code language, A + B means ‘A is the daughter of B’ A – B means ‘A is the brother of B’ A x B means ‘A is the wife of B’ A ÷ B means ‘A is the father of B’ Based on the above, how is J related to N if ‘J x K – L ÷ M + N’?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Husband's Brother's W ife",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Husband's Brother's Daughter",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Brother's W ife",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Brother's Daughter",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Husband's Brother's W ife"
+  },
+  {
+    "qNo": 5,
+    "qId": "441009147980",
+    "page": 3,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In this question, a statement is followed by two conclusions, numbered I and II. Find out which conclusion is/are true based on the given statement. Statement : P < Q ≤ R = S ≤ T ≥ X Conclusion: I . P = T II. X < Q",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only I is true",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only II is true",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II are true",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II is true",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Neither I nor II is true"
+  },
+  {
+    "qNo": 6,
+    "qId": "441009147968",
+    "page": 3,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 P , Q, X, Y and Z have dif ferent heights. Q is taller than X but shorter than P . X is taller than Y . Z is taller than Y . More than two people are taller than Z. How many people are taller than Y?",
+    "options": [
+      {
+        "num": "1",
+        "text": "One",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T wo",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Three",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Four",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Four"
+  },
+  {
+    "qNo": 7,
+    "qId": "441009148004",
+    "page": 3,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In a certain code, 'dogs are loyal' is coded as 'gs er ly', 'loyal friends dogs' is coded as 'ly nd gs', 'are they loyal' is coded as 'er gs ma'. What is the code for 'dogs'? (Note: All the codes are two letter coded only .)",
+    "options": [
+      {
+        "num": "1",
+        "text": "gs",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "nd",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "ly",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "ma",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "ly"
+  },
+  {
+    "qNo": 8,
+    "qId": "441009147964",
+    "page": 4,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Refer to the following number and symbol series and answer the question that follows. Counting to be done from left to right only . All numbers are single-digit numbers. (Left) $ + % 8 4 1 * 2 & £ 5 7 6 @ 3 Ω 9 # (Right) How many such numbers are there each of which is immediately preceded by another number and also immediately followed by a number?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "2"
+  },
+  {
+    "qNo": 9,
+    "qId": "441009147973",
+    "page": 4,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Refer to the given letter , symbol series and answer the question that follows. Counting to be done from left to right only . (Left) X D $ £ K @ € © A G $ * S O * Q $ M * £ G I (Right) How many such symbol are there, each of which is immediately preceded by a letter and also immediately followed by a symbol?",
+    "options": [
+      {
+        "num": "1",
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "6",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "4"
+  },
+  {
+    "qNo": 10,
+    "qId": "441009148039",
+    "page": 5,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 What should come in place of the question mark (?) in the given series based on the English alphabetical order? KMR LNS MOT NPU ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "OQV",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "OQU",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "OR V",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "ORU",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "OQV"
+  },
+  {
+    "qNo": 12,
+    "qId": "441009147988",
+    "page": 5,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Select the pair that follows the same pattern as the one followed by the two set of pairs given below . Both pairs follow the same pattern. WJE : YGG IOM : KLO",
+    "options": [
+      {
+        "num": "1",
+        "text": "JJI : LGL",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "TPO : VMR",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "NJN : PGO",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "JJT : LGV",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "JJT : LGV"
+  },
+  {
+    "qNo": 13,
+    "qId": "441009147994",
+    "page": 6,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Based on the English alphabetical order , three of the following four letter -clusters are alike in a certain way and thus form a group. Which letter -cluster DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter -cluster .)",
+    "options": [
+      {
+        "num": "1",
+        "text": "L TM",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "JRL",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "HPJ",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "FNH",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "L TM"
+  },
+  {
+    "qNo": 14,
+    "qId": "441009147995",
+    "page": 6,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Based on the English alphabetical order , three of the following four letter -cluster pairs are alike in a certain way and thus form a group. Which is the letter -cluster pair that DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter -cluster .)",
+    "options": [
+      {
+        "num": "1",
+        "text": "PI-LM",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "NG-JL",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "RK-NP",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "TM-PR",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "PI-LM"
+  },
+  {
+    "qNo": 15,
+    "qId": "441009147958",
+    "page": 6,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 W h a t s h o u l d c o m e i n p l a c e o f ‘ ? ’ i n t h e g i v e n s e r i e s ? 3 0 5 2 5 1 2 0 1 1 5 5 1 1 3 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "81",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "75",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "69",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "63",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "75"
+  },
+  {
+    "qNo": 16,
+    "qId": "441009161469",
+    "page": 7,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Where was the 2024 W orld Chess Championship held?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Chennai, India",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Moscow , Russia",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Dubai, UAE",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Singapore",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Singapore"
+  },
+  {
+    "qNo": 17,
+    "qId": "441009161461",
+    "page": 7,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the individuals with the positions they are holding, as of January 2025. Person Position A. Kristalina Geor gieva 1. Managing Director and Chairperson of the International Monetary Fund (IMF) B. Ajay Banga 2. President of the W orld Bank Group C. Bør ge Brende 3. President and CEO of the W orld Economic Forum",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-A, 2-B, 3-C",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "2-A, 1-B, 3-C",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1-A, 3-B, 2-C",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "3-A, 2-B, 1-C",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1-A, 2-B, 3-C"
+  },
+  {
+    "qNo": 18,
+    "qId": "441009161462",
+    "page": 7,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the Nobel Prize winners - 2024 with their countries. Name Country 1. David Baker A. USA 2. Demis Hassabis B. United Kingdom 3. Han Kang C. South Korea",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-A, 2-B, 3-C",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "2-A, 1-B, 3-C",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1-A, 3-B, 2-C",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "3-A, 2-B, 1-C",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1-A, 2-B, 3-C"
+  },
+  {
+    "qNo": 19,
+    "qId": "441009161463",
+    "page": 8,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the Nobel Prize categories with their respective winners for 2024. Name Categories 1. Geof frey Hinton A. The Nobel Prize in Physiology or Medicine 2024 2. Demis Hassabis B. The Nobel Prize in Chemistry 2024 3. V ictor Ambros C. The Nobel Prize in Physics 2024",
+    "options": [
+      {
+        "num": "1",
+        "text": "3-A, 2-B, 1-C",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1-A, 2-B, 3-C",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "3-A, 1-B, 2-C",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2-A, 3-B, 1-C",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "3-A, 2-B, 1-C"
+  },
+  {
+    "qNo": 20,
+    "qId": "441009161488",
+    "page": 8,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which ministry launched Phase III of the capacity-building initiatives to boost digital governance under the Digital India vision in September 2024?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Ministry of Finance",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Ministry of Communications",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Ministry of Electronics and Information T echnology",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Ministry of Education",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Ministry of Electronics and Information T echnology"
+  },
+  {
+    "qNo": 21,
+    "qId": "441009161487",
+    "page": 8,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 SpaDeX mission of ISRO is a cost-ef fective technology demonstrator mission for the demonstration of which of the following using two small spacecrafts that were launched by PSL V?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Mars rover technology",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Space docking technology",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Asteroid deflection technology",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Lunar exploration technology",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Space docking technology"
+  },
+  {
+    "qNo": 22,
+    "qId": "441009161476",
+    "page": 9,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following is/are components of the PM Electric Drive Revolution in Innovative V ehicle Enhancement (PM E-DRIVE) Scheme 2024 as of January 2025? A) Demand incentives for e-2W , e-3W , e-ambulances, e-trucks, and emer ging EV categories. B) Grants for the establishment of an electric vehicle manufacturing plant in the private sector . C) Creation of a network of char ging stations and upgradation of testing agencies. D) Creation of tax rebates for individuals purchasing electric vehicles.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A and C only",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "C and D only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "B only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A, B and C only",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A and C only"
+  },
+  {
+    "qNo": 23,
+    "qId": "441009161481",
+    "page": 9,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 What is the monthly stipend under the Pujari Granthi Samman Y ojana, announced by Arvind Kejriwal in December 2024 for Hindu and Sikh priests?",
+    "options": [
+      {
+        "num": "1",
+        "text": "₹10,000",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "₹12,000",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "₹15,000",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "₹18,000",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "₹18,000"
+  },
+  {
+    "qNo": 24,
+    "qId": "441009161483",
+    "page": 9,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Who has been appointed as the chairperson of the newly constituted Standing Committee of the Inter -State Council in November 2024?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Rajnath Singh",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Amit Shah",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Nitin Gadkari",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Arun Jaitley",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Amit Shah"
+  },
+  {
+    "qNo": 25,
+    "qId": "441009161473",
+    "page": 10,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Who was appointed as the 26th Chief Election Commissioner (CEC) of India in February 2025?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Rajiv Kumar",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Sukhbir Singh Sandhu",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Gyanesh Kumar",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "V ivek Joshi",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Gyanesh Kumar"
+  },
+  {
+    "qNo": 26,
+    "qId": "441009161845",
+    "page": 10,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 What is the primary purpose of the 164 Shakti teams constituted by the Andhra Pradesh Police?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T raf fic regulation and road safety",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Cybercrime investigation",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Prevention of crimes against women and children",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Monitoring economic of fenses",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Prevention of crimes against women and children"
+  },
+  {
+    "qNo": 27,
+    "qId": "441009161841",
+    "page": 10,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the winners of ISHA Foundation awards ((in July 2024) from Andhra Pradesh with their respective districts for cultivating various paddy varieties through natural farming. Farmers Districts (A). Y Bapatla Rao (i) Guntur (B). Ranjith Kumar (ii). Krishna (C). G Ramu (iii). W est Godavari (D). B Dur ga Rao (iv). Srikakulam",
+    "options": [
+      {
+        "num": "1",
+        "text": "A – i, B – ii, C – iii, D – iv",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A – ii, B – iii, C – i, D – iv",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A – iii, B – iv , C – ii, D – i",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A – iv , B – ii, C – i, D – iii",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A – i, B – ii, C – iii, D – iv"
+  },
+  {
+    "qNo": 28,
+    "qId": "441009161851",
+    "page": 11,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which mobile application, aimed at enhancing women's safety , was announced by Andhra Pradesh’ s State Home Minister V angalapudi Anitha during International W omen’ s Day celebrations in V izianagaram district?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Raksha",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Shakti",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Suraksha",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Nirbhaya",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Shakti"
+  },
+  {
+    "qNo": 29,
+    "qId": "441009161848",
+    "page": 11,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Who among the following was honoured with the Global Indian A ward 2024?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Sadhguru",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Baba Ramdev",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Anna Hazare",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Narendra Modi",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Sadhguru"
+  },
+  {
+    "qNo": 30,
+    "qId": "441009161839",
+    "page": 11,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 As per the given table, match the names of concerned departments with their duties & r esponsibilities in case of a heat wave in the state as per Andhra Pradesh Heat W ave Action Plan 2024 of Andhra Pradesh State Disaster Management Authority (APSDMA). Department Duties & Responsibilities (A). Rural Development Department (i) Wide circulation of Heat wave alerts throu (B). Animal Husbandry Department (ii) Encourage employers to shift outdoor wor (C). Labour & Employment Department (iii) Reschedule of working hours to avoid inte (D). I & PR Department (iv) Display posters and distribute pamphlets",
+    "options": [
+      {
+        "num": "1",
+        "text": "A – i, B – iii, C – ii, D – iv",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A – ii, B – iii, C – iv , D – i",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A – iii, B – iv , C – ii, D – i",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A – iv , B – iii, C – ii, D – i",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A – iii, B – iv , C – ii, D – i"
+  },
+  {
+    "qNo": 31,
+    "qId": "4410091",
+    "page": 12,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about technology and air pollution are correct? 1. T echnological advancements have contributed to increased air pollution due to higher levels of travel and transportation. 2. The primary pollutants released from transportation include ozone, lead, nitrogen oxides, and carbon monoxide. 3. Burning fossil fuels for transportation has minimal impact on human health.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1 and 2 are correct",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only 2 and 3 are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only 1 and 3 are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1, 2, and 3 are correct",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only 1 and 2 are correct"
+  },
+  {
+    "qNo": 35,
+    "qId": "441009161499",
+    "page": 13,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following type of carbohydrate is present in starch?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Monosaccharides",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Oligosaccharides",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Polysaccharides",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Disaccharides",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Polysaccharides"
+  },
+  {
+    "qNo": 36,
+    "qId": "441009161500",
+    "page": 14,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In the context of human physiology , match the blood components with their respective names. Blood components: 1. Erythrocytes 2. Leukocytes 3. Thrombocytes Names: A. White blood cells B. Platelets C. Red blood cells",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-A, 2-B, 3-C",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1-C, 2-A, 3-B",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1-B, 2-C, 3-A",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-A, 2-C, 3-B",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1-C, 2-A, 3-B"
+  },
+  {
+    "qNo": 37,
+    "qId": "441009161506",
+    "page": 14,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Of the following bacteria, ________ causes pneumonia.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Streptococcus thermophilus",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Haemophilus influenzae",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Lactobacillus spp",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Escherichia coli",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Haemophilus influenzae"
+  },
+  {
+    "qNo": 38,
+    "qId": "441009161493",
+    "page": 14,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 If a conservative force is acting on an object, which of the following quantities remains unchanged or conserved for the object?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T otal kinetic ener gy",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T otal potential ener gy",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "T otal mechanical ener gy",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "T otal linear momentum",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "T otal mechanical ener gy"
+  },
+  {
+    "qNo": 39,
+    "qId": "441009161492",
+    "page": 15,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 What is dark matter primarily made of, according to current scientific understanding?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Baryonic particles",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Neutrinos",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "WIMPs (weakly interacting massive particles)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Electromagnetic radiation",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "WIMPs (weakly interacting massive particles)"
+  },
+  {
+    "qNo": 40,
+    "qId": "441009161495",
+    "page": 15,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 What is the role of Barium Nitrate (Ba(NO₃)₂) in fireworks and fountains?",
+    "options": [
+      {
+        "num": "1",
+        "text": "It acts as a fuel for combustion.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "It produces a blue color in the flames.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "It is an oxidizer that produces a green color in the flames.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "It produces a red color in the flames.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "It is an oxidizer that produces a green color in the flames."
+  },
+  {
+    "qNo": 41,
+    "qId": "441009161868",
+    "page": 15,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which temple, renowned for its intricate carvings and temple complex consisting of three shrines dedicated to Lord Shiva, Lord V ishnu, and Lord V eerabhadra, is an example of V ijayanagara architecture?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Jagannath T emple",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Kedarnath T emple",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Lepakshi T emple",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Somnath T emple",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Lepakshi T emple"
+  },
+  {
+    "qNo": 42,
+    "qId": "441009161874",
+    "page": 16,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The T elangana Peasant Armed Struggle of ficially concluded in which year?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1948",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1950",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1951",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "1953",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "1951"
+  },
+  {
+    "qNo": 43,
+    "qId": "441009161867",
+    "page": 16,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The Rudreswara T emple (Ramappa T emple), built in 1213 AD by was constructed under the rule of which Indian empire?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Chola Empire",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "V ijayanagara Empire",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Kakatiya Empire",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Hoysala Empire",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Kakatiya Empire"
+  },
+  {
+    "qNo": 44,
+    "qId": "441009161869",
+    "page": 16,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The Andhra Pradesh State Reor ganization Act, which resulted in the formation of T elangana as a separate state, came into ef fect in which year?",
+    "options": [
+      {
+        "num": "1",
+        "text": "2013",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2014",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "2015",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2016",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "2014"
+  },
+  {
+    "qNo": 45,
+    "qId": "441009161870",
+    "page": 16,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which political group led the Srikakulam Uprising (or the Srikakulam Revolt) of 1967?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Indian National Congress",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Communist Party of India (Marxist)",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "T elugu Desam Party",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Janta Dal",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Communist Party of India (Marxist)"
+  },
+  {
+    "qNo": 46,
+    "qId": "441009161642",
+    "page": 17,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which dynasty emer ged in the region of Gujarat and Saurashtra during the Post-Gupta period?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Maitraka",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Pallava",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Chalukya",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Rashtrakuta",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Maitraka"
+  },
+  {
+    "qNo": 47,
+    "qId": "441009161639",
+    "page": 17,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which Indo-Greek ruler is credited with the introduction of Hellenistic culture and issued coins depicting Indian deities?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Menander I",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Demetrius",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Antialcidas",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Agathocles",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Menander I"
+  },
+  {
+    "qNo": 48,
+    "qId": "441009161640",
+    "page": 17,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following dynasties succeeded the Mauryan Empire in the Deccan region?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Shungas",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Satavahanas",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Kushanas",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Guptas",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Satavahanas"
+  },
+  {
+    "qNo": 49,
+    "qId": "441009161637",
+    "page": 18,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The Gandhara school of art, known for its Greco-Buddhist style, flourished during the reign of which dynasty?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Mauryas",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Shakas",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Kushanas",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Satavahanas",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Kushanas"
+  },
+  {
+    "qNo": 50,
+    "qId": "441009161638",
+    "page": 18,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following is a South Indian dynasty that was known for its extensive maritime trade and connections with Southeast Asia?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Cholas",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Ahom",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Khasi",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Jayantiya",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Cholas"
+  },
+  {
+    "qNo": 51,
+    "qId": "441009161619",
+    "page": 18,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the Dynasties with Their Key Contributions Dynasties Key Contributions A. T omaras 1. Delhi became an important commercial center B. Khalji Dynasty 2. Introduced market control measures and taxation reforms C. T ughluq Dynasty 3. Expansion of the Sultanate to southern India D. Sayyid Dynasty 4. Established by Khizr Khan",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-1, B-3, C-2, D-4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-1, B-2, C-3, D-4",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-2, C-1, D-4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-1, B-2, C-4, D-3",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A-1, B-2, C-3, D-4"
+  },
+  {
+    "qNo": 52,
+    "qId": "441009161620",
+    "page": 19,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements regarding key personalities of Modern Indian History: 1. Dadabhai Naoroji is known as the \"Grand Old Man of India\" and authored the book Poverty and Un-British Rule in India. 2. Bal Gangadhar T ilak was famously called the \"Lokmanya\" and popularized the slogan \"Swaraj is my birthright, and I shall have it.\" 3. Mahatma Gandhi led the Dandi March in 1930 to protest the British salt tax. 4. Subhas Chandra Bose founded the Forward Bloc and led the Indian National Army (INA) with the slogan \"Jai Hind.\" Which of the statements given above are correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1 and 2 only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1, 3, and 4 only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2, 3, and 4 only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1, 2, 3, and 4",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "1, 2, 3, and 4"
+  },
+  {
+    "qNo": 53,
+    "qId": "44100916161",
+    "page": 19,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the contributions or achievements of each personality in Column A with the correct description in Column B. Key Personalities of Modern Indian History Column A Column B A. Mahatma Gandhi 1. Non-Cooperation Movement B. Jawaharlal Nehru 2. First Prime Minister of India C. Subhas Chandra Bose 3. Indian National Army D. Bal Gangadhar T ilak 4. \"Swaraj is my birthright\"",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-1, B-2, C-3, D-4",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-4, C-1, D-3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-2, C-4, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-4, B-3, C-2, D-1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-1, B-2, C-3, D-4"
+  },
+  {
+    "qNo": 54,
+    "qId": "441009161612",
+    "page": 20,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match Key Groups and Institutions of Modern Indian History with their years of establishment. Column A Column B A. Indian National Congress 1. 1885 B. All India Muslim League 2. 1906 C. Hindustan Socialist Republican Association (HSRA) 3. 1928 D. Brahmo Samaj 4. 1828",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-1, B-2, C-3, D-4",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-3, C-4, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-1, C-2, D-4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-4, B-3, C-1, D-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-1, B-2, C-3, D-4"
+  },
+  {
+    "qNo": 55,
+    "qId": "441009161623",
+    "page": 20,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements about the Mughal Empire (AD 1526 – AD 1857): 1. The Mughal Empire was established by Babur after his victory at the First Battle of Panipat in 1526. 2. Akbar introduced the Mansabdari system to or ganize the administration and the army . 3. Aurangzeb was known for his patronage of arts and architecture, especially building the T aj Mahal. 4. The decline of the Mughal Empire began after the death of Aurangzeb in 1707. Which of the statements given above are correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1 and 2 only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1, 2, and 4 only",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1, 3, and 4 only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2, 3, and 4 only",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1, 2, and 4 only"
+  },
+  {
+    "qNo": 56,
+    "qId": "441009161628",
+    "page": 20,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Who was the first woman to serve as the Prime Minister of India, known for her leadership during the Indo-Pakistani W ar of 1971?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Indira Gandhi",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Sarojini Naidu",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Pratibha Patil",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Sonia Gandhi",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Indira Gandhi"
+  },
+  {
+    "qNo": 57,
+    "qId": "441009161629",
+    "page": 21,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which Indian leader was instrumental in the economic liberalization of India in 1991 and later served as the Prime Minister from 2004 to 2014?",
+    "options": [
+      {
+        "num": "1",
+        "text": "P . V . Narasimha Rao",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Manmohan Singh",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Atal Bihari V ajpayee",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Lal Bahadur Shastri",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Manmohan Singh"
+  },
+  {
+    "qNo": 58,
+    "qId": "441009161627",
+    "page": 21,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which socio-religious reform movement was founded by Swami Dayananda Saraswati in 1875, emphasizing a return to the teachings of the V edas?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Brahmo Samaj",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Arya Samaj",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Prarthana Samaj",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Ramakrishna Mission",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Arya Samaj"
+  },
+  {
+    "qNo": 59,
+    "qId": "441009161630",
+    "page": 21,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Who is known as the 'Iron Man of India' for his role in uniting the princely states into the Indian Union?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Jawaharlal Nehru",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Subhas Chandra Bose",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Sardar V allabhbhai Patel",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Bhagat Singh",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Sardar V allabhbhai Patel"
+  },
+  {
+    "qNo": 60,
+    "qId": "441009161626",
+    "page": 22,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Who among the following was a prominent leader of the Y oung Bengal Movement, which aimed at promoting radical ideas and social reforms in early 19th century Bengal?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Henry Louis V ivian Derozio",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Raja Ram Mohan Roy",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Debendranath T agore",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Keshab Chandra Sen",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Henry Louis V ivian Derozio"
+  },
+  {
+    "qNo": 61,
+    "qId": "441009161602",
+    "page": 22,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Where does the Pennar River rise, and into which body of water does it eventually drain?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Nandidur g range; Arabian Sea",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "W estern Ghats; Bay of Bengal",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Chenna Kasava hill in the Nandidur g range; Bay of Bengal",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Eastern Ghats; Arabian Sea",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Chenna Kasava hill in the Nandidur g range; Bay of Bengal"
+  },
+  {
+    "qNo": 62,
+    "qId": "441009161605",
+    "page": 22,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of these channels separates the Andaman Islands and Nicobar Islands from each other in the Bay of Bengal?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Eight Degree Channel",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Nine Degree Channel",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "T en Degree Channel",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Eleven Degree Channel",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "T en Degree Channel"
+  },
+  {
+    "qNo": 63,
+    "qId": "441009161588",
+    "page": 22,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the waterfalls of India with their respective locations and select the correct answer from the codes. W aterfall Location (State) A. Nohkalikai Falls (i) Meghalaya B. Kunchikal Falls (ii) Karnataka C. Dudhsagar W aterfalls (iii) Goa D. Barehipani Falls (iv) Odisha",
+    "options": [
+      {
+        "num": "1",
+        "text": "A – i, B – ii, C – iii, D – iv",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A – iii, B – iv , C – ii, D – i",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A – i, B – iv , C – ii, D – iii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A – ii, B – iv , C – i, D – iii",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A – i, B – ii, C – iii, D – iv"
+  },
+  {
+    "qNo": 64,
+    "qId": "441009161589",
+    "page": 23,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the given mangrove forests of India with their respective state location and select the correct answer from the codes. Name of Mangrove Forest State A. Sundarbans (i) W est Bengal B. Pichavaram Mangroves (ii) Odisha C. Bhitarkanika Mangroves (iii) Andamans D. Baratang Mangroves (iv) T amil Nadu",
+    "options": [
+      {
+        "num": "1",
+        "text": "A – i, B – ii, C – iii, D – iv",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A – ii, B – iv , C – iii, D – i",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A – i, B – iv , C – ii, D – iii",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A – ii, B – iii, C – i, D – iv",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A – i, B – iv , C – ii, D – iii"
+  },
+  {
+    "qNo": 65,
+    "qId": "441009161591",
+    "page": 23,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about the physical features of ‘Lakshadweep’ are correct? A. It is India’ s smallest Union T erritory . B. It is a group of 36 islands. C. It has an area of 32 sq km. D. It has 10 inhabited islands.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A and B only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "B , C and D only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A, B and C only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A, B, C and D",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A, B, C and D"
+  },
+  {
+    "qNo": 66,
+    "qId": "441009161592",
+    "page": 24,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about ‘W ular Lake’ are correct? A. It is the third-lar gest freshwater lake in Asia. B. It is situated on the foothills of Haramuk Mountain. C. The main source of water for the lake is the Jhelum River . D. It features a small island at its center , known as 'W u-Lank'.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A and B only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "B and C only",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A, B and D only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A, B, C and D",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "B and C only"
+  },
+  {
+    "qNo": 67,
+    "qId": "441009161599",
+    "page": 24,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Among all the States and Union territories, which of the following was the most urbanized state/UT in India in 2024?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Chandigarh",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Goa",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Kerala",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "National Capital T erritory of Delhi",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "National Capital T erritory of Delhi"
+  },
+  {
+    "qNo": 68,
+    "qId": "441009161581",
+    "page": 24,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 As per the given table, match the avatars of Lord V ishnu in the sequence they are believed to appear as per Hindu beliefs. A vatar Sequence (A) Matsya (The Fish) (i) First (B) Kurma (The T ortoise) (ii) Second (C) V araha (The Boar) (iii) Third (D) Narasimha (The Man-Lion) (iv) Fourth",
+    "options": [
+      {
+        "num": "1",
+        "text": "A – i, B – ii, C – iii, D – iv",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A – ii, B – i, C – iv , D – iii",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A – i, B – iv , C – ii, D – iii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A – ii, B – iv , C – iii, D – i",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A – i, B – ii, C – iii, D – iv"
+  },
+  {
+    "qNo": 69,
+    "qId": "441009161583",
+    "page": 25,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the rivers with the neighboring countries of India to which they flow , and select the correct answer from the given codes. River Country A. Malwathu Oya (i) Sri Lanka B. Mekong (ii) Myanmar C. Bheri (iii) Afghanistan D. Helmand (iv) Nepal",
+    "options": [
+      {
+        "num": "1",
+        "text": "A – i, B – iv , C – iii, D – ii",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A – ii, B – iii, C – iv , D – i",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A – ii, B – i, C – iv , D – iii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A – i, B – ii, C – iv , D – iii",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A – i, B – ii, C – iv , D – iii"
+  },
+  {
+    "qNo": 70,
+    "qId": "441009161587",
+    "page": 25,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the states with their respective rankings based on the population of children aged 0-6 years in 201 1, as per the 201 1 Census data. State Ranking (A) Madhya Pradesh (i) First (B) Bihar (ii) Second (C) Maharashtra (iii) Third (D) Uttar Pradesh (iv) Fourth",
+    "options": [
+      {
+        "num": "1",
+        "text": "A – i, B – iii, C – ii, D – iv",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A – ii, B – iii, C – iv , D – i",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A – i, B – ii, C – iii, D – iv",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A – iv , B – ii, C – iii, D – i",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A – iv , B – ii, C – iii, D – i"
+  },
+  {
+    "qNo": 71,
+    "qId": "441009161580",
+    "page": 26,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 As per the given table, match the given events related to Gautama Buddha with the places at which they took place. Event Place (A) Birth of Gautama Buddha (i) Kushinagar (B) Gautama Buddha attained enlightenment (ii) Bodh Gaya (C) Gautama Buddha preached his first sermon on Dharmachakraparavartana or the Wheel of Law (iii) Lumbini (D) Gautama Buddha gave his last sermon and attained Mahaparinirvana (iv) Sarnath",
+    "options": [
+      {
+        "num": "1",
+        "text": "A – ii, B – iv , C – iii, D – i",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A – i, B – iv , C – ii, D – iii",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A – i, B – iii, C – ii, D – iv",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A – iii, B – ii, C – iv , D – i",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A – iii, B – ii, C – iv , D – i"
+  },
+  {
+    "qNo": 72,
+    "qId": "441009161593",
+    "page": 26,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements: 1. India is the seventh-lar gest country in the world as per the area. 2. India was the first country in the world to have launched a National Programme for Family Planning in 1952 Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1 only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2 only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both 1 and 2",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither 1 nor 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both 1 and 2"
+  },
+  {
+    "qNo": 73,
+    "qId": "441009161863",
+    "page": 26,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following is NOT an Agro-Climatic Zone of Andhra Pradesh?",
+    "options": [
+      {
+        "num": "1",
+        "text": "North Coastal Zone",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Eastern Zone",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Krishna Zone",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Southern Zone",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Eastern Zone"
+  },
+  {
+    "qNo": 74,
+    "qId": "441009161854",
+    "page": 27,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Laterite soils typically develop in Andhra Pradesh with which of the following conditions?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Low temperature and low rainfall",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "High temperature and high rainfall",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Moderate temperature and moderate rainfall",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "High temperature and low rainfall",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "High temperature and high rainfall"
+  },
+  {
+    "qNo": 75,
+    "qId": "441009161866",
+    "page": 27,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following was the highest produced mineral (in terms of quantity) in Andhra Pradesh during 2023-24?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Gold Ore",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Limestone",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Iron Ore",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V ermiculite",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Limestone"
+  },
+  {
+    "qNo": 76,
+    "qId": "441009161862",
+    "page": 27,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The Krishna-Godavari Basin region of Andhra Pradesh, known for petroleum production, is classified as which type of geological basin?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Intermontane basin",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Rift valley basin",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Peri-cratonic passive mar gin basin",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Foreland basin",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Peri-cratonic passive mar gin basin"
+  },
+  {
+    "qNo": 77,
+    "qId": "441009161858",
+    "page": 28,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Dr . Narla T ata Rao power station, located at V ijayawada, is a _____________________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Thermal Power Station",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Hydel Power Station",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "W ind Power Station",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Solar Power Station",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Thermal Power Station"
+  },
+  {
+    "qNo": 78,
+    "qId": "441009161856",
+    "page": 28,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In September 2021, which of the following companies announced the completion of its acquisition of Gangavaram Port in the V isakhapatnam district of Andhra Pradesh for a total of Rs. 6,200 crore?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Hindustan Shipyard",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Adani Group",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Cochin Shipyard",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Mediterranean Shipping Company",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Adani Group"
+  },
+  {
+    "qNo": 79,
+    "qId": "441009161859",
+    "page": 28,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The Kakinada Deep W ater Port, commissioned by the Government of Andhra Pradesh in 1997, was taken over by the Kakinada Seaports for operations in which year?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1999",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "2003",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2008",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2010",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1999"
+  },
+  {
+    "qNo": 80,
+    "qId": "441009161855",
+    "page": 29,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which region in Andhra Pradesh is actively associated with the production of petroleum?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Araku V alley",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Krishna-Godavari Basin",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Rayalaseema Plateau",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Nallamala Hills",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Krishna-Godavari Basin"
+  },
+  {
+    "qNo": 81,
+    "qId": "441009161882",
+    "page": 29,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In which Sustainable Development Goal (SDG) did Andhra Pradesh secure the No.1 rank in the SDG Index 2020-21?",
+    "options": [
+      {
+        "num": "1",
+        "text": "SDG-6 (Clean W ater and Sanitation)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "SDG-7 (Af fordable and Clean Ener gy)",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "SDG-13 (Climate Action)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "SDG-15 (Life on Land)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "SDG-7 (Af fordable and Clean Ener gy)"
+  },
+  {
+    "qNo": 82,
+    "qId": "441009161890",
+    "page": 29,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which scientist's theory on overpopulation ar gues that the human population is too lar ge and that this can lead to severe consequences?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Charles Darwin",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Thomas Malthus",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Paul Ehrlich",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Albert Einstein",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Thomas Malthus"
+  },
+  {
+    "qNo": 83,
+    "qId": "441009161891",
+    "page": 29,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Why is atmospheric nitrogen (78% of air) not directly usable by plants?",
+    "options": [
+      {
+        "num": "1",
+        "text": "It is toxic to plants in its natural form",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "It is not in a digestible form for plants",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "It is only available in the upper atmosphere",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Plants do not require nitrogen for growth",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "It is not in a digestible form for plants"
+  },
+  {
+    "qNo": 84,
+    "qId": "441009161878",
+    "page": 30,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 According to the United Nations, around what percentage of the global population is projected to live in urban areas by 2050, posing significant challenges for achieving sustainable cities and communities (SDG 1 1)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "51%",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "57%",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "68%",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "72%",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "68%"
+  },
+  {
+    "qNo": 85,
+    "qId": "441009161879",
+    "page": 30,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 According to the United Nations Sustainable Development Goals Report 2022, approximately what percentage of the global population still lacks access to electricity?",
+    "options": [
+      {
+        "num": "1",
+        "text": "5%",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "9%",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "13%",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "16%",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "9%"
+  },
+  {
+    "qNo": 86,
+    "qId": "441009161889",
+    "page": 30,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which or ganization is responsible for publishing the Sustainable Development Goal (SDG) India Index?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Ministry of Environment, Forest and Climate Change",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "NITI Aayog",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "United Nations Development Programme (UNDP)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "W orld Economic Forum",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "NITI Aayog"
+  },
+  {
+    "qNo": 87,
+    "qId": "441009161892",
+    "page": 31,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The environment plays a crucial role in protecting living or ganisms by providing natural barriers. Which of the following helps protect or ganisms from harmful radiation?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The ozone layer",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Atmospheric pressure",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The water cycle",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Soil fertility",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The ozone layer"
+  },
+  {
+    "qNo": 88,
+    "qId": "441009161875",
+    "page": 31,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Read the following statements and choose the correct option : Assertion (A): Overconsumption of natural resources is a major factor contributing to the environmental crisis. Reason (R): The rapid depletion of resources leads to the loss of habitats, increased pollution, and climate change.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "(A) is true, but (R) is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "(A) is false, but (R) is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+  },
+  {
+    "qNo": 89,
+    "qId": "441009161880",
+    "page": 31,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 What was the rank of Andhra Pradesh in the 2020-21 SDG India Index for af fordable and clean ener gy?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1st",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "3rd",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "5th",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "7th",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1st"
+  },
+  {
+    "qNo": 90,
+    "qId": "441009161883",
+    "page": 32,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 According to the Johannesbur g Plan of Implementation (JPOI) adopted at the 2002 W orld Summit on Sustainable Development (WSSD), member states were committed to beginning the implementation of National Sustainable Development Strategies by which year?",
+    "options": [
+      {
+        "num": "1",
+        "text": "2000",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2002",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2005",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "2010",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "2005"
+  },
+  {
+    "qNo": 91,
+    "qId": "44100998521",
+    "page": 32,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the following Directive Principles of State Policy (List-1) with their respective Articles (List-2) as per the Indian Constitution: D i r e c t i v e P r i n c i p l e s o f S t a t e P o l i c y ( L i s t - 1 ) : A. Promotes the educational and economic interests of weaker sections. B. T o raise the level of nutrition, the standard of living of people, and the improvement of public health. C. This article emphasizes the or ganization of village panchayats and promotes their empowerment as institutions of local self-government. A r t i c l e s ( L i s t - 2 ) : 1. Article 46 2. Article 47 3. Article 40",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-1, B-2, C-3",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-3, C-1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-1, C-2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-1, B-3, C-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-1, B-2, C-3"
+  },
+  {
+    "qNo": 92,
+    "qId": "44100998533",
+    "page": 32,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the following Directive Principles of State Policy (List-1) with their respective Articles (List-2) as per the Indian Constitution: D i r e c t i v e P r i n c i p l e s o f S t a t e P o l i c y ( L i s t - 1 ) : A. DPSP emphasizes the promotion of gender equality and the empowerment of women. B. T o prohibit the slaughter of cows, calves, and other milch and draught cattle and to improve their breeds. C. T o prohibit the consumption of intoxicating drinks and drugs which are injurious to health. A r t i c l e s ( L i s t - 2 ) : 1. Article 47 2. Article 48 3. Article 39",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-3, B-2, C-1",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-1, C-3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-1, B-3, C-2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-3, B-1, C-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-3, B-2, C-1"
+  },
+  {
+    "qNo": 93,
+    "qId": "44100998632",
+    "page": 33,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements regarding the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA), 2005: 1. The Act provides a legal guarantee of 100 days of wage employment in a financial year to adult members of rural households willing to do unskilled manual work. 2. The Act is applicable only in selected states notified by the Central Government. Which of the above statements is/are correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only 2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both 1 and 2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither 1 nor 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only 1"
+  },
+  {
+    "qNo": 94,
+    "qId": "44100998634",
+    "page": 34,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements regarding the Right to Education (R TE) Act, 2009: 1. The Act guarantees free and compulsory education for children aged 6 to 14 years. 2. The Act was enacted under Article 21A of the Indian Constitution. Which of the above statements is/are correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only 2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both 1 and 2",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither 1 nor 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both 1 and 2"
+  },
+  {
+    "qNo": 95,
+    "qId": "44100998647",
+    "page": 34,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements regarding NITI Aayog: 1. NITI Aayog was established in 2015 to replace the Planning Commission of India. 2. It is a constitutional body responsible for formulating India's Five-Y ear Plans. Which of the above statements is/are correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only 2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both 1 and 2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither 1 nor 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only 1"
+  },
+  {
+    "qNo": 96,
+    "qId": "44100998665",
+    "page": 34,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements about the the Government of India's One Stop Centre (OSC) Scheme: 1. The One Stop Centres (OSC) provide facilities such as police assistance, medical aid, legal and psychological counselling, and temporary shelter to women facing violence. 2. The scheme is implemented by the Ministry of Defence under the Nirbhaya Fund. Which of the above statements is/are correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only 2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both 1 and 2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither 1 nor 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only 1"
+  },
+  {
+    "qNo": 97,
+    "qId": "44100998894",
+    "page": 35,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Who appoints the Chairman of the Lokayukta in a state?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The President of India",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The Chief Minister",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The Governor",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "The Chief Justice of India",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The Governor"
+  },
+  {
+    "qNo": 98,
+    "qId": "44100998622",
+    "page": 35,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements regarding Om Prakash Mathur: 1. He is the current Governor of Sikkim. (As of March 2025) 2. He was previously a member of Rajya Sabha from Rajasthan. Which of the above statements is/are correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only 2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both 1 and 2",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither 1 nor 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both 1 and 2"
+  },
+  {
+    "qNo": 99,
+    "qId": "44100998695",
+    "page": 36,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In which year was the National Highways Authority of India (NHAI) of ficially established?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1988",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1991",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1995",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2000",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1988"
+  },
+  {
+    "qNo": 100,
+    "qId": "44100998700",
+    "page": 36,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In which year was the Right to Information (R TI) Act enacted in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "2002",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2005",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "2008",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2010",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "2005"
+  },
+  {
+    "qNo": 101,
+    "qId": "44100998914",
+    "page": 36,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Under the T enth Schedule of Indian constitution, a legislator will not be disqualified for defection if at least what fraction of the members of a party decide to mer ge with another party?",
+    "options": [
+      {
+        "num": "1",
+        "text": "One-third",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T wo-thirds",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Half",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Three-fourths",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "T wo-thirds"
+  },
+  {
+    "qNo": 102,
+    "qId": "44100998921",
+    "page": 36,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The Anti-Defection Law applies to which of the following in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Members of Parliament (MPs)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Members of State Legislative Assemblies (MLAs)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both MPs and MLAs",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Only Members of the Rajya Sabha",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both MPs and MLAs"
+  },
+  {
+    "qNo": 103,
+    "qId": "44100998929",
+    "page": 37,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 What was the key issue in Manipur that prompted the visit of Justice B R Gavai and other Supreme Court judges in March 2025?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Environmental concerns",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Economic crisis",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Ethnic violence",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Electoral disputes",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Ethnic violence"
+  },
+  {
+    "qNo": 104,
+    "qId": "44100998566",
+    "page": 37,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the following Governors of Indian States (List-1) with their respective States (List-2) as of March 2025: Governors (List-1): A. Shri Arif Mohammed Khan B. Shri Ramen Deka C. Shri P .S. Sreedharan Pillai States (List-2): 1. Bihar 2. Chhattisgarh 3. Goa",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-1, B-2, C-3",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-3, C-1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-1, C-2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-1, B-3, C-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-1, B-2, C-3"
+  },
+  {
+    "qNo": 105,
+    "qId": "44100998584",
+    "page": 38,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match the following Governer of the Indian State (List-1) with their respective States (List-2) as of March 2025. Governer of the Indian State (List-1) A. Shri Acharya Dev V rat B. Shri Bandaru Dattatraya C. Shri Shiv Pratap Shukla States (List -2) 1. Gujarat 2. Himachal Pradesh 3. Haryana",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-1, B-2, C-3",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-3, C-1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-1, C-2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-1, B-3, C-2",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A-1, B-3, C-2"
+  },
+  {
+    "qNo": 106,
+    "qId": "44100998710",
+    "page": 38,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In which year was the Rashtriya V igyan Puraskar (R VP) first introduced in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "2020",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2022",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2024",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "2025",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "2024"
+  },
+  {
+    "qNo": 107,
+    "qId": "44100998718",
+    "page": 39,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 For how many years can a recruit serve in the Armed Forces under the AGNIP A TH scheme?",
+    "options": [
+      {
+        "num": "1",
+        "text": "2 years",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "4 years",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "6 years",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "10 years",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "4 years"
+  },
+  {
+    "qNo": 108,
+    "qId": "44100998867",
+    "page": 39,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In which year was the Lokpal and Lokayuktas Bill passed in the Lok Sabha?",
+    "options": [
+      {
+        "num": "1",
+        "text": "201 1",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "2012",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2013",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2014",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "201 1"
+  },
+  {
+    "qNo": 109,
+    "qId": "44100998871",
+    "page": 39,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which civil society movement played a crucial role in pressuring the government to pass the Lokpal and Lokayuktas Bill?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Bharat Swabhiman Movement",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "India Against Corruption",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Right to Information Campaign",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Jan Dhan Andolan",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "India Against Corruption"
+  },
+  {
+    "qNo": 120,
+    "qId": "441009161531",
+    "page": 43,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the Assertion and Reason statements carefully and select the most appropriate option. Assertion (A): The primary objective of India's second Five-Y ear Plan was to achieve rapid industrialization. Reason (R): Industrialization was seen as a means to transform India into a self-suf ficient, modern economy capable of providing employment and improving living standards.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation for A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation for A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation for A."
+  },
+  {
+    "qNo": 121,
+    "qId": "441009161554",
+    "page": 43,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 How did import substitution industrialization (ISI) impact India's trade policies initially?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Focused on reducing import dependency",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Led to open trade policies",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Encouraged foreign direct investment",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Resulted in significant trade liberalization",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Focused on reducing import dependency"
+  },
+  {
+    "qNo": 122,
+    "qId": "441009161539",
+    "page": 43,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 How can inclusive growth be achieved despite the challenges of underutilized and unskilled manpower in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "By focusing solely on urban areas for development",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "By implementing comprehensive educational reforms and vocational training programs",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "By increasing import tarif fs to protect domestic jobs",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "By reducing government expenditure on social programs",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "By implementing comprehensive educational reforms and vocational training programs"
+  },
+  {
+    "qNo": 123,
+    "qId": "441009161558",
+    "page": 44,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 How did the economic policies of pre-independence India contribute to its economic challenges post-independence?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Encouraged technological advancement",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Promoted self-suf ficiency in food production",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Focused on extracting natural resources for export",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Fostered a balanced regional development",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Focused on extracting natural resources for export"
+  },
+  {
+    "qNo": 124,
+    "qId": "441009161566",
+    "page": 44,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which component is NOT part of the Human Development Index?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Life expectancy",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Education level",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Per capita income",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Military expenditure",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Military expenditure"
+  },
+  {
+    "qNo": 125,
+    "qId": "441009161568",
+    "page": 44,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The Government of India has launched several initiatives to boost economic growth and innovation. Which of the following initiatives is specifically designed to enhance the manufacturing sector by integrating India into the global supply chain, and is built on the four pillars of New Processes, New Infrastructure, New Sectors, and New Mindset?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Start-up India",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Make in India",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Digital India",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Skill India",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Make in India"
+  },
+  {
+    "qNo": 126,
+    "qId": "441009161538",
+    "page": 45,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the Assertion and Reason statements carefully and select the most appropriate option. Assertion (A): Achieving sustainable development in India requires an integrated approach involving multiple stakeholders. Reason (R): Government interventions alone are suf ficient to address the complex environmental challenges facing India.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation for A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation for A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A is false but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is true but R is false."
+  },
+  {
+    "qNo": 127,
+    "qId": "441009161543",
+    "page": 45,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 How do regulatory frameworks impact the growth and sustainability of Microfinance Institutions (MFIs) in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "They impose strict lending caps and interest rate ceilings, af fecting profitability .",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "They provide complete autonomy to MFIs, allowing unchecked expansion.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "They encourage rapid urban expansion of microfinance services.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "They focus solely on digital financial inclusion, ignoring traditional methods.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "They impose strict lending caps and interest rate ceilings, af fecting profitability ."
+  },
+  {
+    "qNo": 128,
+    "qId": "441009161549",
+    "page": 45,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 How can expanding the tax base contribute to increased government revenue without changing tax rates?",
+    "options": [
+      {
+        "num": "1",
+        "text": "By lowering the exemption threshold to include more taxpayers",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "By increasing tarif fs on imports",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "By providing more tax exemptions and deductions",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "By focusing exclusively on corporate tax collection",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "By lowering the exemption threshold to include more taxpayers"
+  },
+  {
+    "qNo": 129,
+    "qId": "441009161551",
+    "page": 46,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 How did the Green Revolution impact socio-economic disparities in rural India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Reduced income inequality across all regions",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Led to uniform economic growth in all rural areas",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Increased disparities between lar ge and small farmers due to dif ferential access to technology",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Fostered equal distribution of agricultural resources",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Increased disparities between lar ge and small farmers due to dif ferential access to technology"
+  },
+  {
+    "qNo": 130,
+    "qId": "441009161567",
+    "page": 46,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Over its 10-year span, the \"Make in India\" initiative has aimed to transform India into a global manufacturing hub. Which strategy best exemplifies the initiative's focus on enhancing India's competitiveness in the global market?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Imposing higher tarif fs on imported goods to protect local industries",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Prioritizing subsidies for traditional manufacturing sectors",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Centralizing economic planning to ensure uniform development across sectors",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Streamlining regulatory processes to attract foreign investment and foster innovation",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Streamlining regulatory processes to attract foreign investment and foster innovation"
+  },
+  {
+    "qNo": 131,
+    "qId": "4410091851",
+    "page": 46,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements regarding disaster prevention and mitigation strategies: 1. Structural mitigation measures, such as flood barriers and earthquake-resistant buildings, help reduce the impact of disasters. 2. Early warning systems and community awareness programs are examples of non-structural mitigation strategies. 3. Disaster mitigation focuses only on post-disaster recovery and does not include preparedness measures. Which of the above statements are correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1 and 2",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only 2 and 3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only 1 and 3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1, 2, and 3",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only 1 and 2"
+  },
+  {
+    "qNo": 133,
+    "qId": "441009185109",
+    "page": 47,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following factors contributes significantly to India's vulnerability to landslides?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Frequent volcanic activity in mountainous and hilly regions",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Deforestation and heavy rainfall in mountainous regions",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Low population density",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Stable geological formations",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Deforestation and heavy rainfall in mountainous regions"
+  },
+  {
+    "qNo": 134,
+    "qId": "441009185122",
+    "page": 47,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Match each disaster management strategy with its corresponding example: Strategies Examples A) Structural Mitigation 1) Public awareness campaigns B) Non-Structural Mitigation 2) T sunami detection buoys C) Early W arning System 3) Seismic-resistant buildings",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-2, B-1, C-3",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-3, B-1, C-2",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A-1, B-2, C-3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-1, B-3, C-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A-3, B-1, C-2"
+  },
+  {
+    "qNo": 136,
+    "qId": "441009147865",
+    "page": 48,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 T wo statements are given followed by two conclusions. Select which of the given conclusion(s) is/are true based on the given statement. The changes in the population of two cities P and Q for the years 2018, 2019 and 2020 are as follows: Population of city P was 1,80,600 in the year 2020 and it increased by 5% and 7.5% in 2019 and 2020, respectively . The population of city Q increased by 25% in 2019 and, in the same year , it was equal to 150% of the population of city P in 2018. In city Q, due to the spread of some chronic diseases, the growth rate in 2020 was half of that of the previous year . Statement A: For city Q, the male to female ratio for the years 2018, 2019 and 2020 was 5 : 7. Statement B: For city Q, the number of literate males in 2019 to illiterate males in 2020 is in the ratio of 3 : 2. Conclusion I: For city Q, the ratio of illiterate males in 2019 to literate males in 2020 was 16 : 27. Conclusion II: For city Q, the number of illiterate males in 2020 was 57.58% less than the number of females in 2018.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both conclusions I and II follow .",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither conclusion I nor conclusion II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only conclusion I follows."
+  },
+  {
+    "qNo": 137,
+    "qId": "441009147851",
+    "page": 49,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Study the given graph and answer the question that follows. The following chart shows the percentage distribution of the number of students of six dif ferent schools – P , Q, R, S, T and U, who have passed in three subjects – Mathematics, Physics and Chemistry . Statement A : The number of students in School P is 5 times the average number of students in Schools R, S and T . Statement B : The average number of students in Schools T and Q is one-fourth the sum of the students in Schools R and S. Statement C: The number of students who have passed in Chemistry in School S is 450. Statement D: The number of students in School P is 6,500. Based on the information, select the correct option about the following conclusions. Conclusion A: The number of students who have passed in Mathematics in school S is 31.82% less than the number of students who have passed in Mathematics in school R. Conclusion B: 1,980 students have passed in Mathematics in school R. Conclusion C: The average number of students in schools R and T is 1,050.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion A follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion C follows.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Only Conclusions A and C follow .",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Conclusions A, B and C follow .",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only Conclusion C follows."
+  },
+  {
+    "qNo": 138,
+    "qId": "441009147883",
+    "page": 50,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The pie charts show the percentage quantity of fruits at two fruit shops A and B. Shop A and Shop B have 1500 kg and 1200 kg of fruits, respectively . If the prices of mangoes, papaya, apples, oranges, strawberries and guava for shop A are ₹120/kg, ₹80/kg, ₹100/kg, ₹150/kg ₹160/kg and ₹90/kg and that for shop B are ₹250/kg, ₹120/kg, ₹200/kg, ₹180/kg ₹300/kg and ₹100/kg respectively , then what is the dif ference between the weighted mean price per kg (in ₹) for both the shops?",
+    "options": [
+      {
+        "num": "1",
+        "text": "93.70",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "81.30",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "75.50",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "90.20",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "81.30"
+  },
+  {
+    "qNo": 139,
+    "qId": "441009147850",
+    "page": 51,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Study the following graph and answer the question that follows. The given bar graph shows the number of products (in thousands) sold by various brands, P , V , T , R, L and A, in 3 dif ferent months. The quan tity of Br and L pr oducts sold in December is wha t per cen t ag e of the t ot al sale of all br ands' pr oducts sold in No v ember? (R ounded o ﬀ t o tw o decimal places.)",
+    "options": [
+      {
+        "num": "1",
+        "text": "18.15%",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "19.16%",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "19.83%",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "21.18%",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "19.83%"
+  },
+  {
+    "qNo": 140,
+    "qId": "441009147853",
+    "page": 52,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Study the line graph and answer the question that follows. The following line graph represents the distribution of employees across dif ferent grades/ranks in three companies: A, B, and C. However , the actual data for the number of Assistant IT Managers in Companies B and C was missing and marked as zero. I f 3 0 % o f t h e s u m o f a l l M a r k e ti n g M a n a g e r s i n a l l t h e t h r e e c o m p a n i e s i s e q u a l t o t h e a v e r a g e n u m b e r o f A s s i s t a n t I T M a n a g e r s i n C o m p a n i e s B a n d C , a n d t h e n u m b e r o f A s s i s t a n t I T M a n a g e r s i n B i s t w i c e t h e a v e r a g e n u m b e r o f F i n a n c i a l M a n a g e r s i n A , B a n d C , t h e n t h e n u m b e r o f A s s i s t a n t I T M a n a g e r s i n A i s w h a t p e r c e n t a g e m o r e / l e s s t h a n t h e n u m b e r o f A s s i s t a n t I T M a n a g e r s i n C ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "40.66% More",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "40.66% Less",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "42.86% More",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "42.86% Less",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "42.86% More"
+  },
+  {
+    "qNo": 141,
+    "qId": "441009147856",
+    "page": 53,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Study the given graph and answer the question that follows. The following bar graph shows the percentage distribution of the total expenditures of a company under various expense heads during 2021. If the dif ference between the expenditures on transport and taxes is ₹35 lakh, then what is the average expenditure on infrastructure, advertisement and interest on loans?",
+    "options": [
+      {
+        "num": "1",
+        "text": "₹1.45 lakh",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "₹2.45 crore",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "₹1.75 crore",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "₹2.75 lakh",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "₹2.45 crore"
+  },
+  {
+    "qNo": 142,
+    "qId": "441009147855",
+    "page": 54,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Study the charts and answer the question that follows. The following charts present data on the revenue of dif ferent car model sales for a particular car manufacturing company X over the past six years. The data is presented in the form of two charts: Chart 1 shows the revenue shares (in percentage) of the car models manufactured by company X over the past six years, and Chart 2 shows the revenue (in crores) generated by company X over the past six years. Note: Company X manufactures only four types of car models; Model A, Model B, Model C and Model D. If x is the mean of revenue share (in crores) of models B and D in 2020 and y is the mean of revenue share (in crores) of models A and C in 2018, then which of the following statements is correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "x − y = 65.05",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "y − x = 67.05",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "y + x = 532.71",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "y + x = 534.71",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "y − x = 67.05"
+  },
+  {
+    "qNo": 143,
+    "qId": "441009147859",
+    "page": 55,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Study the table and answer the question that follows. The following table shows the opening price, closing price, day’ s high price and day’ s low price for six shares, P , Q, R, S, T and U, for a particular day . Share Opening Closing High Low P 1700 1200 2400 900 Q 1200 1600 1700 900 R 1600 2300 2500 1200 S 1 100 900 1400 800 T 900 500 1200 450 U 1900 1400 2100 1200 Match Column I with Column II based on the above information. Column-I Column-II A: The share with the largest percentage decrease in price from its opening price to its closing price 1. P B: If an investor bought 10 shares of each share at its day's low price and sold them at its day's high price, then the highest percentage profit is got from share: 2. T C: The share with the highest intraday range (dif ference between day's high and day's low). 3. R",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-2, B-3, C-1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-2 or 3, C-1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-2, B-1 or 2, C-1",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A-1 or 2, B-1, C-3",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A-2, B-1 or 2, C-1"
+  },
+  {
+    "qNo": 144,
+    "qId": "441009147868",
+    "page": 56,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Study the given graph and answer the question that follows. The bar graph shows the production of wooden objects (cupboards, chairs and tables) by five carpenters C1, C2, C3, C4, and C5 in one month. W ooden objects Carpenters C1 C2 C3 C4 C5 Cupboards 8 20 15 10 30 Chairs 28 18 36 15 40 T ables 25 45 10 30 55 Match the statements of Column P to Column Q. Column P Column Q i. A verage number of wooden items made by the five carpenters. 1. 99 ii. Combined number of 20% of the cupboards, 60% of the tables, and 50% of the chairs made by the carpenters C2 and C5. 2. 77 iii. Dif ference between the combined number of chairs produced by carpenters C1, C3, and C5 and combined number of tables and cupboards made by all the carpenters. 3. 144",
+    "options": [
+      {
+        "num": "1",
+        "text": "i - 2, ii - 1 and iii - 3",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "i - 3, ii - 1 and iii - 2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "i - 2, ii - 3 and iii - 1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "i - 1, ii - 2 and iii - 3",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "i - 2, ii - 1 and iii - 3"
+  },
+  {
+    "qNo": 145,
+    "qId": "441009142716",
+    "page": 56,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The data set below gives the prices (in ₹) of a few items at a departmental store. 20, 40, 60, 50, 80 Find the variance of the data set. Note: For this question, discrepancy is found in question/answer . Full Marks is being awarded to all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "200",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "300",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "400",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "500",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  },
+  {
+    "qNo": 146,
+    "qId": "441009142704",
+    "page": 57,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Find the standard deviation (rounded to one decimal place) of the following test data. T est Scores: 20, 96, 104, 40, 60 Note: For this question, discrepancy is found in question/answer . Full Marks is being awarded to all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "31.2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "32.1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "33.7",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "34.6",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  },
+  {
+    "qNo": 147,
+    "qId": "441009142815",
+    "page": 57,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In a retail market, fruit vendors were selling mangoes kept in packing boxes. These boxes contained varying number of mangoes. The given table presents the distribution of mangoes according to the number of boxes. Study the table and answer the question that follows. Number of mangoes 40 - 42 43 - 45 46 - 48 49 - 51 52 - 54 55 - 57 Number of boxes 30 1 15 130 75 80 20 Find the mean number of mangoes (rounded to the nearest integer) kept in a packing box. Note: For this question, discrepancy is found in question/answer . Full Marks is being awarded to all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "45",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "48",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "42",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "51",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  },
+  {
+    "qNo": 148,
+    "qId": "441009147862",
+    "page": 57,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Study the given graph and answer the question that follows. The table shows the marks obtained by a certain number of students in class. Class 0-10 10-20 20-30 30-40 40-50 Frequency 12 28 x 25 13 If the mean marks of the following data, calculated using the assumed mean method, is 24.9, what is the total number of students in the class?",
+    "options": [
+      {
+        "num": "1",
+        "text": "100",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1 10",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "120",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "130",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "100"
+  },
+  {
+    "qNo": 149,
+    "qId": "441009142887",
+    "page": 57,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 Note: For this question, discrepancy is found in question/answer . Full Marks is being awarded to all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  },
+  {
+    "qNo": 150,
+    "qId": "441009144242",
+    "page": 58,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 The given table shows the weekly toy sales (in units) and the number of customers who purchased those quantities from a toy shop over a period of time. Study the table and answer the question that follows. W e e k l y T o y S a l e s N u m b e r o f C u s t o m e r s 3 5 - 5 0 1 0 5 0 - 6 5 1 8 6 5 - 8 0 7 8 0 - 9 5 1 5 9 5 - 1 1 0 1 0 1 1 0 - 1 2 5 2 0 What is the median weekly toy sales? Note: For this question, discrepancy is found in question/answer . Full Marks is being awarded to all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "65",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "68",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "75",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "85",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  }
+]

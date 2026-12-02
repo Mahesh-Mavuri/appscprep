@@ -1,0 +1,4392 @@
+[
+  {
+    "qNo": 1,
+    "qId": "441009800706",
+    "page": 1,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Consider a series R-C network connected to ac source; then determine the source voltage if the magnitudes of the voltage drops across resistor and capacitor are 8V and 6V , respectively .",
+    "options": [
+      {
+        "num": "1",
+        "text": "2V",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "4V",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "10V",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "14V",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "10V"
+  },
+  {
+    "qNo": 2,
+    "qId": "441009800729",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 If X and Y (in W atts) are the readings of the two-wattmeter method for three phase star circuit, then the active power is given by _________________ and the circuit is having a resistive load if ________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "X+Y , X>Y",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "X-Y , X",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "X+Y , X=Y",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "(X+Y)/(X-Y), X>Y",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "X+Y , X=Y"
+  },
+  {
+    "qNo": 3,
+    "qId": "441009935292",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 4,
+    "qId": "441009935293",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 5,
+    "qId": "441009935295",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 6,
+    "qId": "441009800714",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify the correct characteristic feature of the power curve related to maximum power transfer theorem.",
+    "options": [
+      {
+        "num": "1",
+        "text": "The power curve is typically constant throughout the entire range of load resistance.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The power curve is approximately symmetrical around the bottom peak, with power increasing on either side as the load resistance deviates from the matching value.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The power curve is approximately symmetrical around the top peak, with power decreasing on either side as the load resistance deviates from the matching value.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "The power curve resembles a linear behaviour with rise in power for rise in load resistance throughout its characteristics.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The power curve is approximately symmetrical around the top peak, with power decreasing on either side as the load resistance deviates from the matching value."
+  },
+  {
+    "qNo": 7,
+    "qId": "441009800720",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Determine the parameter “C” of ABCD parameter in a two-port network for a T network with resistors P , Q and R. Here P and R are series arms and Q is the shunt arm of the T network.",
+    "options": [
+      {
+        "num": "1",
+        "text": "PQ",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "R",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1/Q",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "P/QR",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "1/Q"
+  },
+  {
+    "qNo": 8,
+    "qId": "441009935294",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 9,
+    "qId": "441009935296",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 10,
+    "qId": "441009935298",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the apparent power supplied by an AC source if it supplies the following powers to a load? i) 4 kW ii) 15 kV Ar leading; and iii) 18 kV Ar lagging",
+    "options": [
+      {
+        "num": "1",
+        "text": "22 kV A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "37 kV A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "10 kV A",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "5 kV A Question Number : 1 1 Question Id : 441009800765 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 Identify whether the statements related to CUTSET in graph theory are correct. Statement I: In graph theory , a cutset (also called a cut edge set) is a set of edges in a graph that, which when removed, disconnects the graph. Statement II: In a more complex graph, a cutset could involve multiple edges.",
+        "isCorrect": true
+      },
+      {
+        "num": "1",
+        "text": "Only statement I is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only statement II is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both statements I and II are correct",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both statements I and II are incorrect",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "5 kV A Question Number : 1 1 Question Id : 441009800765 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 Identify whether the statements related to CUTSET in graph theory are correct. Statement I: In graph theory , a cutset (also called a cut edge set) is a set of edges in a graph that, which when removed, disconnects the graph. Statement II: In a more complex graph, a cutset could involve multiple edges."
+  },
+  {
+    "qNo": 12,
+    "qId": "441009935299",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 13,
+    "qId": "441009935300",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 14,
+    "qId": "441009935302",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is/are true with reference to AC circuits? I. Power factor of a purely capacitive circuit is zero. II. V oltage across the inductor lags the current flowing through it.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only I",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only II",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only I"
+  },
+  {
+    "qNo": 15,
+    "qId": "441009935303",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is/are true? I. If a network contains a diode, Norton's theorem cannot be applied. II. Norton's theorem is applicable to linear bilateral networks only .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only I",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only II",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both I and II"
+  },
+  {
+    "qNo": 16,
+    "qId": "441009935304",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 17,
+    "qId": "441009670664",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the capacitance C of a parallel plate capacitor with plate area A, plate separation d and free space between the plates?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 18,
+    "qId": "441009935309",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 19,
+    "qId": "441009935310",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 20,
+    "qId": "441009670795",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A point char ge Q is placed at the origin. What is the electric potential at a distance r from the char ge, and how does the potential change if the distance is doubled?",
+    "options": [
+      {
+        "num": "1",
+        "text": "; potential becomes half when distance is doubled",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "; potential becomes one-fourth when distance is doubled",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "; potential becomes one-fourth when distance is doubled",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "; potential becomes half when distance is doubled",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "; potential becomes half when distance is doubled"
+  },
+  {
+    "qNo": 21,
+    "qId": "441009670846",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A uniformly char ged solid sphere of radius a has total char ge Q distributed throughout its volume. What is the electric potential at a point inside the sphere at distance r<a from the centre?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 22,
+    "qId": "44100993531",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 23,
+    "qId": "441009935312",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 24,
+    "qId": "441009935314",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 25,
+    "qId": "441009670972",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A long solid cylindrical conductor carries current uniformly . What is the magnetic field (B) at a point inside the conductor at a distance (r) from the axis?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 26,
+    "qId": "441009935315",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 27,
+    "qId": "441009935316",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 28,
+    "qId": "441009935317",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 29,
+    "qId": "441009935318",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 30,
+    "qId": "441009935319",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 31,
+    "qId": "441009935320",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 32,
+    "qId": "441009801263",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is/are correct in relation to the Laplace transform? a. Laplace transforms help understand and analyze the transient response of first- and second-order systems. b. The Laplace transform converts dif ferential and integral equations into algebraic equations, which are generally easier to solve.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only a",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only b",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both a and b",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither a nor b",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both a and b"
+  },
+  {
+    "qNo": 33,
+    "qId": "44100980131",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "X(z)=32",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "X(z)=z^(-5)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "X(z)=32 z^(-5)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "X(z)=32 /z^(-5)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "X(z)=32 z^(-5)"
+  },
+  {
+    "qNo": 34,
+    "qId": "441009935322",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 35,
+    "qId": "441009935324",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 36,
+    "qId": "441009801232",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the Fourier T ransform of n t h order dif ferentiation of a signal x(t)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 37,
+    "qId": "441009935321",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 38,
+    "qId": "441009935325",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 39,
+    "qId": "441009935327",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 40,
+    "qId": "441009935328",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 41,
+    "qId": "441009800773",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the given conditions relate(s) to Dirichlet conditions for Fourier series? a. The integral over one period must conver ge. b. Function must have a finite number of maxima and minima and have a finite number of discontinuities within a period.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only a",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only b",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both a and b",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither a nor b",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both a and b"
+  },
+  {
+    "qNo": 42,
+    "qId": "441009935329",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 43,
+    "qId": "441009935330",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 44,
+    "qId": "441009935331",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 45,
+    "qId": "441009935332",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 46,
+    "qId": "441009935333",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is/are true? I. Impulse function is derivative of step function. II. Ramp function of unit slope is integral of unit step function.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only I",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only II",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both I and II"
+  },
+  {
+    "qNo": 47,
+    "qId": "441009935334",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 48,
+    "qId": "441009754194",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following best describes load regulation in a single-phase transformer?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Dif ference in voltage between standby and shutdown mode",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Dif ference between no-load and full-load voltage output",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Change in voltage due to input variation",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Regulation of current in a load resistor",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Dif ference between no-load and full-load voltage output"
+  },
+  {
+    "qNo": 49,
+    "qId": "441009754260",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following is not a condition required for synchronizing an alternator to the bus-bar?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Equal terminal voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Same frequency",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Equal power factor",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Identical phase sequence",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Equal power factor"
+  },
+  {
+    "qNo": 50,
+    "qId": "441009935335",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 51,
+    "qId": "441009754160",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The component of no-load current responsible for core losses in the transformer is:",
+    "options": [
+      {
+        "num": "1",
+        "text": "Magnetizing component",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Leakage current",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "W orking or active component",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Entire no-load current",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "W orking or active component"
+  },
+  {
+    "qNo": 52,
+    "qId": "441009754242",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What issue arises in a Y/Y transformer if the load is unbalanced?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The secondary voltage becomes constant",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Neutral point shifts, causing unequal phase voltages",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Line current becomes zero",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Phase angle between voltages increases beyond 30°",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Neutral point shifts, causing unequal phase voltages"
+  },
+  {
+    "qNo": 53,
+    "qId": "441009935338",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 54,
+    "qId": "441009935340",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 55,
+    "qId": "441009754276",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The torque developed in a synchronous motor is directly proportional to the _____.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Speed of the motor",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Cosine of the load angle",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Armature current",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Sine of the load angle",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Sine of the load angle"
+  },
+  {
+    "qNo": 56,
+    "qId": "441009935342",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A three-phase alternator has 4 poles, 48 slots. W inding pitch is 10 slots. By what electrical angle is the winding chorded?",
+    "options": [
+      {
+        "num": "1",
+        "text": "20°",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "30°",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "40°",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "10°",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "30°"
+  },
+  {
+    "qNo": 57,
+    "qId": "441009935343",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 58,
+    "qId": "441009935344",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The torque produced in a DC series motor is 100 N-m when the armature current is 50 A. What will be the torque produced if the armature current is increased to 100 A?",
+    "options": [
+      {
+        "num": "1",
+        "text": "200 N-m",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "100 N-m",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "50 N-m",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "400 N-m",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "400 N-m"
+  },
+  {
+    "qNo": 59,
+    "qId": "441009935345",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements are true with reference to DC motors? I. No load speed of DC shunt motor is fixed by the voltage applied across the armature. II. A DC series motor should never be started on no load.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only I",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only II",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Both I and II",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only II"
+  },
+  {
+    "qNo": 60,
+    "qId": "441009935346",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the Assertion (A) and Reason (R) given below and select the most appropriate option. A - The three-phase Induction Motor is self-starting. R - In a three-phase Induction Motor , the stator currents produce a rotating magnetic field.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation of A."
+  },
+  {
+    "qNo": 61,
+    "qId": "441009935350",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 62,
+    "qId": "441009935347",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 63,
+    "qId": "441009935349",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 64,
+    "qId": "441009754334",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The ‘most economical power factor ’ is defined as the power factor at which:",
+    "options": [
+      {
+        "num": "1",
+        "text": "The system operates with minimum reactive power flow",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The apparent power drawn from the supply is minimum",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The dif ference between savings in demand char ges and cost of correction is maximized",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "The consumer pays only for real power consumed",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The dif ference between savings in demand char ges and cost of correction is maximized"
+  },
+  {
+    "qNo": 65,
+    "qId": "441009935352",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 66,
+    "qId": "441009935353",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 67,
+    "qId": "441009754290",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which thermodynamic cycle is the basis of operation for a steam power station?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Brayton cycle",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Otto cycle",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Diesel cycle",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Rankine cycle",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Rankine cycle"
+  },
+  {
+    "qNo": 68,
+    "qId": "441009754304",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following is a major technical advantage of HVDC transmission over HV AC transmission?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Higher skin ef fect improves conductor usage",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Absence of inductance and capacitance reduces losses",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Lower voltage regulation",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Easy generation at higher voltages",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Absence of inductance and capacitance reduces losses"
+  },
+  {
+    "qNo": 69,
+    "qId": "441009935354",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The cost of the transmission line is ₹20/m at a transmission voltage of 440 kV . What will the cost (in ₹ per metre) if the transmission voltage is decreased to 1 10 kV?",
+    "options": [
+      {
+        "num": "1",
+        "text": "80",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "160",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "320",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "20",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "320"
+  },
+  {
+    "qNo": 70,
+    "qId": "441009935356",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 71,
+    "qId": "441009754348",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is true regarding symmetrical components?",
+    "options": [
+      {
+        "num": "1",
+        "text": "They are only applicable to balanced systems",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "They require the system to have identical impedance in all three phases",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "They are applicable to any three-vector system whose resultant is zero",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "They can only be used in delta-connected systems",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "They are applicable to any three-vector system whose resultant is zero"
+  },
+  {
+    "qNo": 72,
+    "qId": "441009935358",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 73,
+    "qId": "441009935359",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 74,
+    "qId": "441009935360",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 75,
+    "qId": "441009935361",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the statements is/are true with reference to stability of power system? I. In a stable system, the torque angle under goes oscillations which eventually dies out. II. Stability limit is the maximum power flow possible in the system when system is operating with stability .",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 76,
+    "qId": "441009935362",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 77,
+    "qId": "441009935363",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 78,
+    "qId": "441009935364",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 79,
+    "qId": "441009935365",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 80,
+    "qId": "441009801390",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In L TI systems, the standard form of state equations uses ____________ as system matrix and ___________ as output matrix.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Matrix C, Matrix A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Matrix D, Matrix B",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Matrix C, Matrix B",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Matrix A, Matrix C",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Matrix A, Matrix C"
+  },
+  {
+    "qNo": 81,
+    "qId": "441009935368",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 82,
+    "qId": "441009935369",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 83,
+    "qId": "441009801316",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 MA TCH THE COLUMNS with reference to Mason Gain’ s formula. P ar ame t er R ele v ance I. F or w ar d P a th A . The v alue of de t erminan t Δ e x cluding loop s tha t t ouch the k th f or w ar d pa th II. Loop B. A pa th tha t s t arts and ends a t the same node, without r e tr acing an y br anches III. Δ k C. A pa th tha t s t arts fr om the input node and ends a t the output node without r e",
+    "options": [
+      {
+        "num": "1",
+        "text": "I-C, II-A, III-B",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "I-A, II-B, III-C",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "I-C, II-B, III-A",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "I-B, II-C, III-A",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "I-C, II-B, III-A"
+  },
+  {
+    "qNo": 84,
+    "qId": "441009801365",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Determine the number of branches of Root Locus approaching infinity if the transfer function G(s).H(s) has 3 poles and 1 zero.",
+    "options": [
+      {
+        "num": "1",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "2"
+  },
+  {
+    "qNo": 85,
+    "qId": "441009935371",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 86,
+    "qId": "441009935372",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 87,
+    "qId": "441009935374",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 88,
+    "qId": "441009801349",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Determine the number of encirclements (N) of the critical point (-1, 0) by the Nyquist plot if the number of closed-loop poles in the right-half s- plane is 5 and there are 3 open-loop poles in the right-half s-plane.",
+    "options": [
+      {
+        "num": "1",
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "8",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "2"
+  },
+  {
+    "qNo": 89,
+    "qId": "441009935375",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 90,
+    "qId": "441009935376",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 91,
+    "qId": "441009935378",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is/are true? I. A centroid is a point where the root loci break from the real axis. II. A centroid is a point on the real axis where all asymptotes intersect.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 92,
+    "qId": "441009935379",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 93,
+    "qId": "441009935380",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 94,
+    "qId": "441009935366",
+    "page": 30,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following. List I List II A. underdamped system i) damping ratio is zero B. overdamped system ii) damping ratio is 0.5 C. undamped system iii) damping ratio is one D. critically damped system iv) damping ratio is more than one",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A -iii, B- i, C- iv , D- ii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 95,
+    "qId": "441009935381",
+    "page": 30,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 96,
+    "qId": "441009935382",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A - iii, B - i, C - iv , D - ii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 97,
+    "qId": "441009801421",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Determine the overall voltage gain of the 3-stage cascaded system which has the 1 s t stage and last stage as buf fers with CB configuration of gain 50 in between.",
+    "options": [
+      {
+        "num": "1",
+        "text": "16.67",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "150",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "50",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "100",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "50"
+  },
+  {
+    "qNo": 98,
+    "qId": "441009935383",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 99,
+    "qId": "441009935384",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 100,
+    "qId": "441009935386",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 101,
+    "qId": "441009801430",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the first and last stage of operational amplifier with reference to its block diagram.",
+    "options": [
+      {
+        "num": "1",
+        "text": "regulator , filter",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "dif ferential amplifier , power amplifier",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "low pass filter , regulator",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "dif ferential amplifier , full wave rectifier",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "dif ferential amplifier , power amplifier"
+  },
+  {
+    "qNo": 102,
+    "qId": "441009801436",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 An S-R latch is a fundamental memory element in digital circuits, capable of storing a __________ bit of data and it's essentially a _________ multivibrator .",
+    "options": [
+      {
+        "num": "1",
+        "text": "1, astable",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2, monostable",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1, bistable",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "1, monostable",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "1, bistable"
+  },
+  {
+    "qNo": 103,
+    "qId": "441009935387",
+    "page": 33,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 104,
+    "qId": "441009935389",
+    "page": 33,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 105,
+    "qId": "441009935391",
+    "page": 34,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 106,
+    "qId": "441009801413",
+    "page": 34,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the drain current in a self-biased D-MOSFET circuit with a 20V supply and a total resistance of 5kΩ (Rd + Rs) when biased at the midpoint?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1 mA",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "5 mA",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2 mA",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "10 mA",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "2 mA"
+  },
+  {
+    "qNo": 107,
+    "qId": "441009801481",
+    "page": 34,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which signal determines the count direction in an up-down counter , and what range of states does a decade counter cycle through?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Clock, 0 to 8",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Logic 1, 0 to 12",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Mode, 0 to 9",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Preset, 1 1 to 15",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Mode, 0 to 9"
+  },
+  {
+    "qNo": 108,
+    "qId": "441009935392",
+    "page": 34,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 109,
+    "qId": "441009935393",
+    "page": 35,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 10 Question Id : 441009935394 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 1 1 Question Id : 441009935395 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 12 Question Id : 441009935396 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II Question Number : 1 13 Question Id : 441009935398 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 14 Question Id : 441009935399 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 For the Assertion (A) and Reason (R) given below , choose the correct option. A. A voltage follower is a special case of non-inverting amplifier where partial output voltage is fed to the inverting input. R. The most important features of the voltage follower configuration are high input impedance and low output impedance.",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 15 Question Id : 441009935402 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": true
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 16 Question Id : 441009935403 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 Dynamometer type wattmeter is used in a circuit for power measurement. W attmeter indicates ______ power .",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "apparent",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "average",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "peak",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "instantaneous Question Number : 1 17 Question Id : 441009935404 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 Dissipation factor of a capacitor can be measured using which of the following ac bridges?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 18 Question Id : 441009935405 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": true
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 19 Question Id : 441009801509 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 In an electrodynamometer , the meter deflection is _______________________.",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Function of cube root of the current",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Function of mean of the squared current",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Function of cube of the current",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Function of square root of the current",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 120,
+    "qId": "441009801538",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify whether the given statements are correct. Statement I: The spectral analyser analyses the frequency spectrum of a signal, identifying the frequencies present and their amplitudes. Statement II: The network analyser is used to analyse the impedance and other parameters of devices at specific frequencies.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only statement I is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only statement II is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both statements I and II are correct",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both statements I and II are incorrect",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both statements I and II are correct"
+  },
+  {
+    "qNo": 121,
+    "qId": "441009935406",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 122,
+    "qId": "441009935408",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 123,
+    "qId": "441009935409",
+    "page": 39,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 124,
+    "qId": "441009801523",
+    "page": 39,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify whether the given statements related to Maxwell’ s Heavyside bridge are correct. Statement I: The Heaviside bridge circuit is used to measure mutual inductance. Statement II: The Maxwell’ s Heaviside bridge circuit voltage will lead the circuit current in balanced bridge condition.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only statement I is correct",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only statement II is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both statements I and II are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both statements I and II are incorrect",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only statement I is correct"
+  },
+  {
+    "qNo": 125,
+    "qId": "441009801531",
+    "page": 39,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Curve fitting aims to find a function that represents the underlying relationship between data points and helps in: a. Interpolation b. Extrapolation c. Prediction",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only a",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only b",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only a and c",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "a, b and c",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "a, b and c"
+  },
+  {
+    "qNo": 126,
+    "qId": "44100993541",
+    "page": 39,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 127,
+    "qId": "441009935412",
+    "page": 40,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 128,
+    "qId": "441009935413",
+    "page": 40,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 129,
+    "qId": "441009935414",
+    "page": 40,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the statements is/are true? i. PMMC instrument can be used for reading both ac and dc signals. Il. Deflecting torque in a PMMC meter is proportional to the current through the moving coil.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 130,
+    "qId": "441009935415",
+    "page": 41,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the statements is/are true? I. Resolution is the smallest measurable input change and threshold is the smallest measurable input. II. Precision is the measure of reproducibility of measurements.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 131,
+    "qId": "441009935416",
+    "page": 41,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 132,
+    "qId": "441009935401",
+    "page": 41,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 133,
+    "qId": "441009935419",
+    "page": 42,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 134,
+    "qId": "441009935420",
+    "page": 42,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following semiconductor devices can be triggered into conduction by a pulse of gating signal?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 135,
+    "qId": "441009935421",
+    "page": 42,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 136,
+    "qId": "441009935422",
+    "page": 43,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 137,
+    "qId": "441009801546",
+    "page": 43,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A Schottky diode has ___________ switching speed and ____________ turn-on voltage compared to normal PN junction diode.",
+    "options": [
+      {
+        "num": "1",
+        "text": "slower , higher",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "slower , lower",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "faster , higher",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "faster , lower",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "faster , lower"
+  },
+  {
+    "qNo": 138,
+    "qId": "441009801577",
+    "page": 43,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the correct condition for turning of f the SCR in single-phase full wave converter having line commutation mode of operation?",
+    "options": [
+      {
+        "num": "1",
+        "text": "SCR turns of f due to negative voltage applied to the gate terminal",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "SCR turns of f by natural reversal of ac supply voltage",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "SCR turns of f due to positive voltage applied to the gate terminal",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "SCR turns of f due to switching of f the power supply",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "SCR turns of f by natural reversal of ac supply voltage"
+  },
+  {
+    "qNo": 139,
+    "qId": "441009935424",
+    "page": 43,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is correct with reference to a two-quadrant ac to dc converter?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Polarity of voltage and current are always negative",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 140,
+    "qId": "441009935425",
+    "page": 44,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 141,
+    "qId": "441009935426",
+    "page": 44,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 142,
+    "qId": "441009935427",
+    "page": 44,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 143,
+    "qId": "441009801593",
+    "page": 44,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In ideal dual convertors, the firing angle of both the converters is controlled such that ______________",
+    "options": [
+      {
+        "num": "1",
+        "text": "The average output voltage of converter 2 is greater than converter 1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The average output voltage of the two converters are equal in magnitude",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The average output voltage of the two converters is independent and no matching or relation is required.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The average output voltage of converter 1 is greater than converter 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The average output voltage of the two converters are equal in magnitude"
+  },
+  {
+    "qNo": 144,
+    "qId": "441009935429",
+    "page": 45,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A single-phase full bridge inverter is operated from a 50 V supply . The load is a purely resistive load of 10 Ω. What is the rms value of output voltage, and the rms value of output voltage at the fundamental frequency?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 145,
+    "qId": "441009935430",
+    "page": 45,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 146,
+    "qId": "441009935431",
+    "page": 46,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 147,
+    "qId": "441009935432",
+    "page": 46,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the statements is/are true? I. Power electronic converters are the backbone of adjustable speed drives. Il. Harmonics are inevitable in power electronic converters.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 148,
+    "qId": "441009935433",
+    "page": 46,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the statements is/are true referred to DC-DC converters? I. Frequency modulation control strategy is more advantageous than pulse width modulation control II. Lar ge OFF time in frequency modulation may make the load current discontinuous.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither I nor II",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 149,
+    "qId": "441009935435",
+    "page": 47,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 For the Assertion (A) and Reason (R) given below , choose the correct alternative. A. IGBT combines best features of power MOSFET and bipolar transistor . R. Its input characteristics are similar to those of bipolar transistor and output characteristics similar to those of MOSFET .",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 150,
+    "qId": "441009935418",
+    "page": 47,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the items in List 1 with the items in List 2. List 1 List 2 A. T riac i. Bidirectional B. Diode ii. T urn of f by negative pulse C. MOSFET iii. Uncontrolled turn on and turn of f D. GT O iv . High switching speed",
+    "options": [
+      {
+        "num": "1",
+        "text": "A - i, B - ii, C - iii, D - iv",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A - ii, B - iv , C - i, D - iii",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A - iii, B - i, C - iv , D - ii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A - i, B - iii, C - iv , D - ii",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A - i, B - iii, C - iv , D - ii"
+  }
+]

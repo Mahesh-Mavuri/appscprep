@@ -1,0 +1,902 @@
+[
+  {
+    "qNo": 1,
+    "stem": "In a transmission system, the weight of copper used is proportional to",
+    "finalAnswerText": "1/E 2",
+    "isDeleted": false
+  },
+  {
+    "qNo": 2,
+    "stem": "The self-inductance of a long cylindrical conductor due to its internal flux linkages is K H/m. If the diameter of the conductor is doubled, then the self-inductance of the conductor due to its internal flux linkages would be",
+    "finalAnswerText": "K H/m",
+    "isDeleted": false
+  },
+  {
+    "qNo": 3,
+    "stem": "The skin effect of a conductor reduces with the increase in",
+    "finalAnswerText": "Resistivity of the conductor material",
+    "isDeleted": false
+  },
+  {
+    "qNo": 4,
+    "stem": "The inductance of a transmission line is minimum when",
+    "finalAnswerText": "GMD is low and GMR is high",
+    "isDeleted": false
+  },
+  {
+    "qNo": 5,
+    "stem": "Consider the following materials for line conductors: 1. Hard drawn copper 2. Cadmium copper 3. Aluminium 4. Galvanised steel The correct sequence of the descending order of their electrical conductivity is",
+    "finalAnswerText": "1, 2, 3, 4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 6,
+    "stem": "For a single-phase overhead line having solid copper conductors of diameter 1 cm spaced 60 cm between centres, the inductance in mH/km is 60 0.05 0.2 log 0.5",
+    "finalAnswerText": "+",
+    "isDeleted": false
+  },
+  {
+    "qNo": 7,
+    "stem": "The capacitance of an overhead transmission line increases with 1. Increases in mutual geometrical mean distance 2. Increase in height of conductors above ground Select the correct answer from the following",
+    "finalAnswerText": "Both 1 and 2 are false",
+    "isDeleted": false
+  },
+  {
+    "qNo": 8,
+    "stem": "A 3-phase overhead transmission line has its conductors horizontally spaced with spacing between adjacent conductors equal to ‘d’. If now the conductors of the line are rearranged to form an equilateral triangle of sides equal to ‘d’ then",
+    "finalAnswerText": "Average capacitance will increase and inductance will decrease",
+    "isDeleted": false
+  },
+  {
+    "qNo": 9,
+    "stem": "If in a short transmission line, resistance and inductive reactance are found to be equal and regulation appears to be zero, then the load will",
+    "finalAnswerText": "Be 0.707 leading",
+    "isDeleted": false
+  },
+  {
+    "qNo": 10,
+    "stem": "A short transmission line, having its line Impedance angle as  , is delivering a given power at the receiving end at a lagging power factor angle of  . Which one of the following is a set of conditions for which this line will have maximum and zero regulation? Maximum Regulation Zero Regulation   = 2    + =",
+    "finalAnswerText": "Electrical Engineering Question Paper-III",
+    "isDeleted": false
+  },
+  {
+    "qNo": 11,
+    "stem": "The A, B, C, D constants of a 220 kV line are: 0.94 10 A D = =  , 130 73 B =  , 0.001 90 C =  . If the sending-end voltage of the line for a given load delivered at a nominal voltage is 240 kV, the % voltage regulation of the line is",
+    "finalAnswerText": "16",
+    "isDeleted": false
+  },
+  {
+    "qNo": 12,
+    "stem": "The ABCD parameters of a 3-phase overhead transmission line are 0.9 0 A D = =  , 200 90 B =   , 3 0.95 10 90 C S − =   . At no-load condition a shunt inductive reactor is connected at the receiving end of the line to limit the receiving-end voltage to be equal to the sending-end voltage. The ohmic value of the reactor is",
+    "finalAnswerText": "2000 ",
+    "isDeleted": false
+  },
+  {
+    "qNo": 13,
+    "stem": "A 220 kV, 20 km long 3-phase transmission line has the following A, B, C, D constants. 0.96 3 A D = =  , 55 65 / B phase =   , 0.0005 80 / C S phase =  . Its charging current per phase is",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 14,
+    "stem": "The ABCD constants of a 3-phase transmission line are: 0.8 1 A D = =  , 170 85 B =   , 0.002 90.4 C mho =  . The sending-end voltage is 400 kV. The receiving end voltage under no-load condition is",
+    "finalAnswerText": "500 kV",
+    "isDeleted": false
+  },
+  {
+    "qNo": 15,
+    "stem": "The values of A, B, C and D constants for a short transmission line are respectively",
+    "finalAnswerText": "1, Z, 0 and 1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 16,
+    "stem": "What will be the most economical value of diameter of a single core cable to be used on 50 kV, single phase system, when the maximum permissible stress in the di-electric is not exceeding 40 kV/cm?",
+    "finalAnswerText": "3.53 cm",
+    "isDeleted": false
+  },
+  {
+    "qNo": 17,
+    "stem": "What is the empirical formula to calculate the number of strands?",
+    "finalAnswerText": "3n (n+1) + 1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 18,
+    "stem": "The presence of ground causes the line capacitance to",
+    "finalAnswerText": "Increases by about 0.2%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 19,
+    "stem": "A conductor is composed of seven identical copper strands each having a radius r, the self GMD of the conductor will be",
+    "finalAnswerText": "2.177 r",
+    "isDeleted": false
+  },
+  {
+    "qNo": 20,
+    "stem": "A 3-phase transmission line of negligible resistance and capacitance has an inductive reactance of 100 ohms per phase. When the sending-end and receiving-end voltages are maintained at 110 kV, the maximum power that can be transmitted will be",
+    "finalAnswerText": "121 MW",
+    "isDeleted": false
+  },
+  {
+    "qNo": 21,
+    "stem": "The sag of the conductors of a transmission line is 2.5 m, when the span is 250 m. Now if the height of supporting tower is increased by 25%, the sag will",
+    "finalAnswerText": "Remain unchanged",
+    "isDeleted": false
+  },
+  {
+    "qNo": 22,
+    "stem": "A 132 kV transmission line has following data: Wt. of conductor = 680 kg/km, Length of span = 260 m, Ultimate strength = 3100 kg, Safety factor = 2, Then the sag of the conductor will be",
+    "finalAnswerText": "3.7 m",
+    "isDeleted": false
+  },
+  {
+    "qNo": 23,
+    "stem": "A transmission line has a span of 200 metres between level supports. The conductor has a cross-sectional area of 1·29 cm 2 , weighs 1170 kg/km and has a breaking stress of 4218 kg/cm 2 with a safety factor 5, then what is the working tension on the conductor",
+    "finalAnswerText": "1088 kg",
+    "isDeleted": false
+  },
+  {
+    "qNo": 24,
+    "stem": "The propagation constant of a transmission line is given as j LC ",
+    "finalAnswerText": "Electrical Engineering Question Paper-III",
+    "isDeleted": false
+  },
+  {
+    "qNo": 25,
+    "stem": "A transmission line has R, L, G, C distributed parameters per unit length of line. If  is the propagation constant of the line, which one of the following expressions represents the characteristic impedance of the line R j L  +",
+    "finalAnswerText": "",
+    "isDeleted": false
+  },
+  {
+    "qNo": 26,
+    "stem": "Strain type insulators are used",
+    "finalAnswerText": "Any of ( At dead ends or At intermediate anchor towers)",
+    "isDeleted": false
+  },
+  {
+    "qNo": 27,
+    "stem": "The voltage rating of a multiple shell pin type insulator unit cannot be increased beyond a limiting value by increasing the number of shells, because",
+    "finalAnswerText": "The internal voltage distribution between shells becomes unequal",
+    "isDeleted": false
+  },
+  {
+    "qNo": 28,
+    "stem": "In three-unit insulator string, voltage across the lowest unit is 17.5 kV and string efficiency is 84.28%. The total voltage across the string will be equal to",
+    "finalAnswerText": "44.25 kV",
+    "isDeleted": false
+  },
+  {
+    "qNo": 29,
+    "stem": "The equivalent capacitor arrangement of a two-string insulator is shown in the figure. The maximum voltage that each unit can withstand should not exceed 17.5 kV. The line voltage of the complete string is C C’ = 1/8 C C LINE",
+    "finalAnswerText": "33 kV",
+    "isDeleted": false
+  },
+  {
+    "qNo": 30,
+    "stem": "If the frequency of a transmission system is changed from 50 Hz to 100 Hz, the string efficiency",
+    "finalAnswerText": "Remain unchanged",
+    "isDeleted": false
+  },
+  {
+    "qNo": 31,
+    "stem": "Two-insulator discs of identical capacitance value C makes up a string for a 22 kV, 50 Hz, single-phase overhead line insulation system. If the pin to earth capacitance is also C, then the string efficiency is",
+    "finalAnswerText": "75%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 32,
+    "stem": "A string insulator has 4 units. The voltage across the bottom most unit is 30% of the total voltage. Its string efficiency is",
+    "finalAnswerText": "83.33%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 33,
+    "stem": "A suspension type insulator has three units with self-capacitance C and ground capacitance of 0.2 C having a string efficiency of",
+    "finalAnswerText": "78%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 34,
+    "stem": "Consider the following statements: In the case of suspension type insulators, the string efficiency can be improved by 1. Using a longer cross arm 2. Using a guard ring 3. Grading the insulator discs 4. Reducing the cross-arm length Of these statements",
+    "finalAnswerText": "1, 2, and 3 are correct",
+    "isDeleted": false
+  },
+  {
+    "qNo": 35,
+    "stem": "Grading ring is used to equalize the potential distribution across the units of the suspension insulator because it",
+    "finalAnswerText": "Forms capacitances which help to cancel the charging current from link pins",
+    "isDeleted": false
+  },
+  {
+    "qNo": 36,
+    "stem": "Single-core cable should have armour made of",
+    "finalAnswerText": "Non-magnetic but conducting material",
+    "isDeleted": false
+  },
+  {
+    "qNo": 37,
+    "stem": "The insulation resistance of a single-core cable is 200 MΩ/km. The insulation resistance for 5 km length is 40 MΩ",
+    "finalAnswerText": "Electrical Engineering Question Paper-III",
+    "isDeleted": false
+  },
+  {
+    "qNo": 38,
+    "stem": "Three insulating materials with breakdown strengths of 250 kV/cm, 200 kV/cm, 150 kV/cm and permittivities of 2.5, 3.0 and 3.5 are used in a single core cable. If the factor of safety for the materials is 5, the location of the materials with respect to the core of the cable will be",
+    "finalAnswerText": "2.5, 3.0, 3.5",
+    "isDeleted": false
+  },
+  {
+    "qNo": 39,
+    "stem": "Grading of cables",
+    "finalAnswerText": "Reduces insulation cost and increases current rating",
+    "isDeleted": false
+  },
+  {
+    "qNo": 40,
+    "stem": "The intersheaths in cables are used to",
+    "finalAnswerText": "Provide proper stress distribution",
+    "isDeleted": false
+  },
+  {
+    "qNo": 41,
+    "stem": "Consider a 3-core, 3-phase, 50 Hz, 11 kV cable whose conductors are denoted as R, Y and B in the figure. The inter- phase capacitance (C 1 ) between each pair of conductors is 0.2 F  and the capacitance between each line conductor and the sheath is 0.4 F  . The per-phase charging current is",
+    "finalAnswerText": "2 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 42,
+    "stem": "For the circuit shown in figure, the capacitance measured between terminals B and Y will be ( ) 3 2",
+    "finalAnswerText": "s c C C +",
+    "isDeleted": false
+  },
+  {
+    "qNo": 43,
+    "stem": "In a test by Murray loop for ground fault on 500 m of cable having a resistance of 1·6 Ω/km, the faulty cable is looped with a sound cable of the same length and area of cross-section. If the ratio of the other two arms of the testing network at balance is 3:1, then what is the distance of the fault from the testing end of cables",
+    "finalAnswerText": "250 m",
+    "isDeleted": false
+  },
+  {
+    "qNo": 44,
+    "stem": "Dielectric hysteresis loss in a cable varies as",
+    "finalAnswerText": "(Impressed voltage) 2",
+    "isDeleted": false
+  },
+  {
+    "qNo": 45,
+    "stem": "The loss angle of a cable is  . The power factor is",
+    "finalAnswerText": "sin ",
+    "isDeleted": false
+  },
+  {
+    "qNo": 46,
+    "stem": "The maximum short-circuit current occurs in the case of",
+    "finalAnswerText": "Three-phase bolted fault",
+    "isDeleted": false
+  },
+  {
+    "qNo": 47,
+    "stem": "An isolated synchronous generator with transient reactance equal to 0.1 p.u on a 100 MVA base is connected to the high voltage bus through a step-up transformer of reactance 0.1 p.u on a 100 MVA base. The fault level at the bus is 500 MVA",
+    "finalAnswerText": "Electrical Engineering Question Paper-III",
+    "isDeleted": false
+  },
+  {
+    "qNo": 48,
+    "stem": "If the positive, negative and zero-sequence reactances of an element of a power system are 0.3, 0.3 and 0.8 p.u respectively, then the element would be a",
+    "finalAnswerText": "Transmission line",
+    "isDeleted": false
+  },
+  {
+    "qNo": 49,
+    "stem": "The load currents in short-circuit calculation are neglected because 1. Short-circuit currents are much larger than load currents 2. Short-circuit currents are greatly out of phase with load currents. Which of these statement(s) is/are correct?",
+    "finalAnswerText": "1 alone",
+    "isDeleted": false
+  },
+  {
+    "qNo": 50,
+    "stem": "A 10 kVA, 400 V/200 V single-phase transformer with 10% impedance, draws a steady short-circuit current of",
+    "finalAnswerText": "250 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 51,
+    "stem": "The line currents of a 3-phase power supply are 3 5 R I j A = + 2 2 Y I j A = + 2 1 B I j A = − − The zero-sequence current will be:",
+    "finalAnswerText": "1 2 j A +",
+    "isDeleted": false
+  },
+  {
+    "qNo": 52,
+    "stem": "The zero-sequence circuit of the three-phase transformer shown in the figure is",
+    "finalAnswerText": "",
+    "isDeleted": false
+  },
+  {
+    "qNo": 53,
+    "stem": "A 3-phase transmission line supplies Δ-connected load Z. The conductor ‘c’ of the line develops an open circuit fault as shown in figure. The currents in the lines are as shown on the diagram. The +ve sequence current component in line ‘a’ will be",
+    "finalAnswerText": "5.78 30  −",
+    "isDeleted": false
+  },
+  {
+    "qNo": 54,
+    "stem": "The positive, negative and zero sequence impedances of a solidly grounded system under steady state condition always follow the relations Z 1 > Z 2 > Z 0",
+    "finalAnswerText": "Electrical Engineering Question Paper-III",
+    "isDeleted": false
+  },
+  {
+    "qNo": 55,
+    "stem": "The bus admittance matrix of a power system is given as 50 10 5 10 30 10 5 10 25 j j j j j j j j j − + +     + − +     + + −   the impedance of the line between bus 2 and 3 will be equal to",
+    "finalAnswerText": "+j0.1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 56,
+    "stem": "The positive-sequence current for a L-L fault of a 2 kV system is 1400 A, and corresponding current for a L-L-G fault is 2220 A. the zero-sequence impedance of the system is",
+    "finalAnswerText": "0.5275 Ω",
+    "isDeleted": false
+  },
+  {
+    "qNo": 57,
+    "stem": "At a 220 kV substation of a power system, it is given that the three-phase fault level is 4000 MVA and single-line-to ground fault level is 5000 MVA. Neglect the resistance and the shunt capacitances of the system, then what is the positive sequence driving point reactance at the bus is",
+    "finalAnswerText": "12.1 Ω",
+    "isDeleted": false
+  },
+  {
+    "qNo": 58,
+    "stem": "What will be the sum of (I B + I Y ) in case of line to line fault, if the fault is occurring in the B and Y lines?",
+    "finalAnswerText": "0",
+    "isDeleted": false
+  },
+  {
+    "qNo": 59,
+    "stem": "A 3-phase, 3-wire system has a normal voltage of 10·4 kV between the lines. It is supplied by a generator having positive, negative and zero sequence reactances of 0·6, 0·5 and 0·2 Ω per phase respectively. What is the fault current which flows when a line-to-line fault occurs at the generator terminals?",
+    "finalAnswerText": "9447.5 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 60,
+    "stem": "In case of an unbalanced star-connected load supplied from an unbalanced 3-phase, 3-wire system, load currents will consists of",
+    "finalAnswerText": "Only Positive-sequence components and Negative-sequence components",
+    "isDeleted": false
+  },
+  {
+    "qNo": 61,
+    "stem": "What is the correct expression for the electrical power developed by a hydroelectric plant in kW? 0.736 75",
+    "finalAnswerText": "wQH ",
+    "isDeleted": false
+  },
+  {
+    "qNo": 62,
+    "stem": "Taking the density of water to be 1,000 kg/m 3 , how much power would be developed by a hydroelectric generator unit, assuming 100% efficiency, with 1.0 m head and 1.0 m 3 /s discharge?",
+    "finalAnswerText": "9.80 kW",
+    "isDeleted": false
+  },
+  {
+    "qNo": 63,
+    "stem": "If power P available from a hydro-scheme is given by the formula P = 9.81 QH, where Q is the flow rate through the turbine in / l s and H is the head in metres, then P will be in units of",
+    "finalAnswerText": "W",
+    "isDeleted": false
+  },
+  {
+    "qNo": 64,
+    "stem": "In a medium or high head hydroelectric power station, a surge tank is provided to",
+    "finalAnswerText": "Control the pressure variations in the penstock pipes due to sudden load changes",
+    "isDeleted": false
+  },
+  {
+    "qNo": 65,
+    "stem": "For harnessing lower variable water heads, the suitable hydraulic turbine with high percentage of reaction and runner adjustable vanes is",
+    "finalAnswerText": "Kaplan",
+    "isDeleted": false
+  },
+  {
+    "qNo": 66,
+    "stem": "A hydel power plant of run-off-river type should be provided with pondage, so that the",
+    "finalAnswerText": "Firm capacity of the plant is increased",
+    "isDeleted": false
+  },
+  {
+    "qNo": 67,
+    "stem": "In pumped storage hydro power plant, the electrical machine is made to work alternately as generator and motor. The efficiency of the generator working at the same electrical power level is",
+    "finalAnswerText": "Greater than that as motor",
+    "isDeleted": false
+  },
+  {
+    "qNo": 68,
+    "stem": "Consider the following statements concerning steam power plants: 1. Maintenance and operating costs are low 2. Water is required in huge quantity 3. Requires long time for starting 4. Handling of coal and disposal of ash can be done easily Which of the above statements is/are correct? 2 and 3",
+    "finalAnswerText": "Electrical Engineering Question Paper-III",
+    "isDeleted": false
+  },
+  {
+    "qNo": 69,
+    "stem": "Maximum efficiency of modern coal fired steam-raising thermal power plants is restricted to about 0.35, mainly because of",
+    "finalAnswerText": "High energy loss from turbine exhaust to condenser",
+    "isDeleted": false
+  },
+  {
+    "qNo": 70,
+    "stem": "Arrange the following in the correct sequence in which the flue gas passes through them after coming out of the boiler in a thermal power station: 1. ID Fan 2. Air preheater 3. Economiser 4. Electrostatic precipitator Select the answer using the given below codes",
+    "finalAnswerText": "3, 2, 4, 1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 71,
+    "stem": "A super critical boiler is one that operates above the pressure and temperature of the following values",
+    "finalAnswerText": "218 kg/cm 2 and 540 0 C",
+    "isDeleted": false
+  },
+  {
+    "qNo": 72,
+    "stem": "The major function of the condenser is to",
+    "finalAnswerText": "Reduce the back pressure so that maximum heat energy can be extracted from steam",
+    "isDeleted": false
+  },
+  {
+    "qNo": 73,
+    "stem": "For a 3-element feed water control in a coal-fired thermal power station, measurements of level of water in the boiler drums is made, so that the water level does not",
+    "finalAnswerText": "Violate specified upper and lower limits",
+    "isDeleted": false
+  },
+  {
+    "qNo": 74,
+    "stem": "In coal-fired thermal power stations, what are the electrostatic precipitators used for?",
+    "finalAnswerText": "To collect the dust particles from the flue gases",
+    "isDeleted": false
+  },
+  {
+    "qNo": 75,
+    "stem": "The efficiency of a nuclear power plant is less than that of a conventional fuel fired thermal plant because of",
+    "finalAnswerText": "Low temperature and pressure conditions",
+    "isDeleted": false
+  },
+  {
+    "qNo": 76,
+    "stem": "In the nuclear fission reactions, isotope of uranium used is",
+    "finalAnswerText": "U 235",
+    "isDeleted": false
+  },
+  {
+    "qNo": 77,
+    "stem": "Consider the following statements: 1. Nuclear fission occurs whenever uranium reacts with a neutron 2. Nuclear fission is accompanied by the release of neutrons and gamma rays 3. About 200 MeV of energy is released in the fission of a U 235 nucleus 4. Energy from the fission of U 235 nucleus is released mainly as kinetic energy of the neutrons and the energy of gamma radiations Which of the above statements are correct?",
+    "finalAnswerText": "1, 2, 3 and 4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 78,
+    "stem": "The radiation shield for a nuclear power reactor for biological safety is provided by having the reactor:",
+    "finalAnswerText": "Encased by thick concrete wall",
+    "isDeleted": false
+  },
+  {
+    "qNo": 79,
+    "stem": "A heavy water reactor",
+    "finalAnswerText": "Has higher neutron flux which can be produced at a given power level",
+    "isDeleted": false
+  },
+  {
+    "qNo": 80,
+    "stem": "Tarapur atomic power station has",
+    "finalAnswerText": "Boiling water reactors",
+    "isDeleted": false
+  },
+  {
+    "qNo": 81,
+    "stem": "The operating characteristics of a reactance relay in the complex impedance plane is a",
+    "finalAnswerText": "Straight line parallel to the X-axis",
+    "isDeleted": false
+  },
+  {
+    "qNo": 82,
+    "stem": "The plug setting of a n2egative sequence relay is 0.2 A. the current transformer ratio is 5:1. The minimum value of line to line fault current for the operation of the relay is",
+    "finalAnswerText": "1.732A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 83,
+    "stem": "Directional overcurrent relays have two exciting coils connected across",
+    "finalAnswerText": "CT and VT secondaries of the same phase",
+    "isDeleted": false
+  },
+  {
+    "qNo": 84,
+    "stem": "In distance protection, the relay measures",
+    "finalAnswerText": "Positive sequence impedance of the line from relay up to the fault point",
+    "isDeleted": false
+  },
+  {
+    "qNo": 85,
+    "stem": "A 3-phase 11/66 kV delta/star transformer, protected by merz-price scheme has CT ratio of 400/5 on lt side. Ratio of CT on ht side will be equal to Electrical Engineering Question Paper-III",
+    "finalAnswerText": "23 : 1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 86,
+    "stem": "For protection of parallel feeders fed from one end, the relays required are",
+    "finalAnswerText": "Non-directional relays at the source end and directional relays at the load end",
+    "isDeleted": false
+  },
+  {
+    "qNo": 87,
+    "stem": "The most efficient torque-producing actuating structure for induction-type relay is",
+    "finalAnswerText": "Induction-cup structure",
+    "isDeleted": false
+  },
+  {
+    "qNo": 88,
+    "stem": "Consider the following statements with reference to protective relays: 1. The minimum relay coil current at which the relay operates is called pick-up value 2. The pick-up value of a relay is 7.5 A and fault current is 30 A. therefore plug setting multiplier is 5 3. An earth fault current is generally lesser than the short-circuit current 4. Induction relays are used with both ac and dc quantities Which of these statements are correct?",
+    "finalAnswerText": "1 and 3",
+    "isDeleted": false
+  },
+  {
+    "qNo": 89,
+    "stem": "In an inverse definite minimum time, electromagnetic type over current relay, the minimum time feature is achieved because of",
+    "finalAnswerText": "Saturation of the magnetic circuit",
+    "isDeleted": false
+  },
+  {
+    "qNo": 90,
+    "stem": "A distance relay is said to be inherently directional if its characteristics on R-X diagram",
+    "finalAnswerText": "Is a circle that passes through the origin",
+    "isDeleted": false
+  },
+  {
+    "qNo": 91,
+    "stem": "For the protection a very long extra high voltage line, the protective relay used is",
+    "finalAnswerText": "Mho type distance relay",
+    "isDeleted": false
+  },
+  {
+    "qNo": 92,
+    "stem": "The short-circuit current of an alternator, in case of line-line fault, depends on its",
+    "finalAnswerText": "Synchronous reactance",
+    "isDeleted": false
+  },
+  {
+    "qNo": 93,
+    "stem": "We do not require any protection against prime mover failure in case of",
+    "finalAnswerText": "Turbo-generator sets",
+    "isDeleted": false
+  },
+  {
+    "qNo": 94,
+    "stem": "A large ac generator supplying power to an infinite bus has a sudden short circuit occurring at its terminals. Assuming the prime mover input and the voltage behind the transient reactance to remain constant immediately after the fault, the acceleration of the generator rotor is",
+    "finalAnswerText": "Inversely proportional to the moment of inertia of the machine",
+    "isDeleted": false
+  },
+  {
+    "qNo": 95,
+    "stem": "The bias factor S in unit protection of synchronous generators",
+    "finalAnswerText": "Lies between 0.05 and 0.1 pu",
+    "isDeleted": false
+  },
+  {
+    "qNo": 96,
+    "stem": "Consider a stator winding of an alternator with an internal high resistance ground fault. The currents under the fault conditions are as shown in figure. The winding is protected using a differential current scheme with current transformers of ratio 400/5 A as shown. The current through the operating coil is Operating Coil",
+    "finalAnswerText": "0.375 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 97,
+    "stem": "A negative sequence relay is commonly used to protect",
+    "finalAnswerText": "Alternator",
+    "isDeleted": false
+  },
+  {
+    "qNo": 98,
+    "stem": "A large –size synchronous generator is protected against overloads by",
+    "finalAnswerText": "Temperature sensitive relay",
+    "isDeleted": false
+  },
+  {
+    "qNo": 99,
+    "stem": "Which one of the following relays has the capability of anticipating the possible major fault in a transformer",
+    "finalAnswerText": "Buchholz relay",
+    "isDeleted": false
+  },
+  {
+    "qNo": 100,
+    "stem": "To protect the power transformer (Y-Y with neutral grounded) against fault, what type of connection do the CTs have? Electrical Engineering Question Paper-III",
+    "finalAnswerText": " −  connection (Two correct options are available)",
+    "isDeleted": false
+  },
+  {
+    "qNo": 101,
+    "stem": "For the protection of transformers, harmonic restraint is used to guard against",
+    "finalAnswerText": "Magnetising inrush current",
+    "isDeleted": false
+  },
+  {
+    "qNo": 102,
+    "stem": "The connections of CTs are opposite to that of transformer windings, so that current in the pilot wires of two are/have",
+    "finalAnswerText": "Same phase",
+    "isDeleted": false
+  },
+  {
+    "qNo": 103,
+    "stem": "The Buchholz relay protects a transformer from",
+    "finalAnswerText": "Types of internal faults",
+    "isDeleted": false
+  },
+  {
+    "qNo": 104,
+    "stem": "While energizing a transformer, to prevent the maloperation of a differentially connected relay, the relay restrained coil is biased with",
+    "finalAnswerText": "Second harmonic current",
+    "isDeleted": false
+  },
+  {
+    "qNo": 105,
+    "stem": "IDMT relays are used to protect the power transformers against",
+    "finalAnswerText": "Both External short circuits and Overloads",
+    "isDeleted": false
+  },
+  {
+    "qNo": 106,
+    "stem": "The interrupting time of a circuit breaker is the period between the instant of",
+    "finalAnswerText": "Energizing of the trip circuit and the arc extinction on an opening operation",
+    "isDeleted": false
+  },
+  {
+    "qNo": 107,
+    "stem": "The arc voltage in a circuit breaker is",
+    "finalAnswerText": "In the phase with the arcing current",
+    "isDeleted": false
+  },
+  {
+    "qNo": 108,
+    "stem": "In connection with the arc extinction in the circuit breaker, resistance switching is employed. Wherein a resistance is placed in parallel with the poles of the circuit breaker as shown in figure. This process introduces damping in the L-C circuit. For critical damping, the value of ‘R’ should be equal to 0.5 L",
+    "finalAnswerText": "C",
+    "isDeleted": false
+  },
+  {
+    "qNo": 109,
+    "stem": "A three-phase breaker is rated 2,000 MVA, 33 kV. Its making current will be",
+    "finalAnswerText": "89 kA",
+    "isDeleted": false
+  },
+  {
+    "qNo": 110,
+    "stem": "In a 220 kV system, the inductance and capacitance up to the circuit breaker location are 25 mH and 0.025 F  respectively. The value of resistor required to be connected across the breaker contacts which will give no transient oscillation is",
+    "finalAnswerText": "500 Ω",
+    "isDeleted": false
+  },
+  {
+    "qNo": 111,
+    "stem": "A 50 Hz, 3-phase synchronous generator has inductance per phase of 15 mH. The capacitance of generator and circuit breaker is 0.002 F  . What is the natural frequency of oscillation?",
+    "finalAnswerText": "29 kHz",
+    "isDeleted": false
+  },
+  {
+    "qNo": 112,
+    "stem": "The single most important property that makes SF 6 a very efficient medium for circuit breaking is",
+    "finalAnswerText": "It is highly electronegative in character",
+    "isDeleted": false
+  },
+  {
+    "qNo": 113,
+    "stem": "Keeping in view the cost and overall effectiveness, the following circuit breaker is best suited for capacitor bank switching",
+    "finalAnswerText": "Vacuum",
+    "isDeleted": false
+  },
+  {
+    "qNo": 114,
+    "stem": "The making and breaking currents of 3-phase ac circuit breakers in power system are respectively in what form?",
+    "finalAnswerText": "Instantaneous value, RMS value",
+    "isDeleted": false
+  },
+  {
+    "qNo": 115,
+    "stem": "A three –phase , 33 kV oil circuit breaker is rated 1200 A, 2000 MVA, 3 s. the symmetrical breaking current is 35 kA",
+    "finalAnswerText": "Electrical Engineering Question Paper-III",
+    "isDeleted": false
+  },
+  {
+    "qNo": 116,
+    "stem": "The annual load duration curve of a power supply system may be considered as a straight line from 40 MW to 8 MW. The load factor of the system is",
+    "finalAnswerText": "60%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 117,
+    "stem": "An industrial consumer has a load pattern of 2,000 kW, 0.8 lag for 12 hours and 1000 kW unity power factor for 12 hours. The load factor is",
+    "finalAnswerText": "0.75",
+    "isDeleted": false
+  },
+  {
+    "qNo": 118,
+    "stem": "A thermal generating station has an installed capacity of 15 MW and supplies a daily load of 10 MW for 12 hours and 5 MW of remaining 12 hours. The plant capacity factor for this station is",
+    "finalAnswerText": "0.5",
+    "isDeleted": false
+  },
+  {
+    "qNo": 119,
+    "stem": "A generating station has a maximum demand of 30 MW, a load factor of 60% and a plant capacity factor of 50%. The reserve capacity of the plant is",
+    "finalAnswerText": "6MW",
+    "isDeleted": false
+  },
+  {
+    "qNo": 120,
+    "stem": "The power which must be available ever under emergency conditions is known as",
+    "finalAnswerText": "Firm reserve",
+    "isDeleted": false
+  },
+  {
+    "qNo": 121,
+    "stem": "A power plant has a maximum demand of 15 MW. The load factor is 50% and the plant factor is 40%. The operating reserve is",
+    "finalAnswerText": "3.75 MW",
+    "isDeleted": false
+  },
+  {
+    "qNo": 122,
+    "stem": "In an interconnected grid system, the diversity factor of the whole system",
+    "finalAnswerText": "Increases",
+    "isDeleted": false
+  },
+  {
+    "qNo": 123,
+    "stem": "The annual cost of generating station can be expressed in the form of Rs ( ) A B kW C kWh +  +  , where A, B, C are constants and kW and kWh represent capacity of the station and energy generated per year respectively. The choice between the base-load station and peak-load station basically depends on the fact that",
+    "finalAnswerText": "Factor B should be less for the peak-load station and factor C should be less for the base-load station",
+    "isDeleted": false
+  },
+  {
+    "qNo": 124,
+    "stem": "In the optimum generator scheduling different power plants, the minimum fuel cost is obtained when",
+    "finalAnswerText": "The incremental fuel cost of each plant multiplied by its penalty factor is the same",
+    "isDeleted": false
+  },
+  {
+    "qNo": 125,
+    "stem": "Two generating stations connected to a load centre having capacity of 50 MVA and 75 MVA deliver 100 MW to the load. The incremental fuel cost of plant 1 is 15 + 0.15 P 1 and that of the plant 2 is 18 + 0.15 P 2 . What are the values of P 1 and P 2 , respectively?",
+    "finalAnswerText": "60 MW, 40MW",
+    "isDeleted": false
+  },
+  {
+    "qNo": 126,
+    "stem": "A lossless power system has to serve a load of 250 MW. There are two generators (G 1 and G 2 ) in the system with cost curves C 1 and C 2 respectively defined as follows: 2 1 1 1 1 ( ) 0.055 G G G C P P P = +  2 2 2 2 2 ( ) 3 0.03 G G G C P P P = +  Where P G1 and P G2 are the MW injections from generator G1 and G 2 respectively. Thus, the minimum Cost dispatch will be",
+    "finalAnswerText": "P G1 = 100 MW and P G2 = 150 MW",
+    "isDeleted": false
+  },
+  {
+    "qNo": 127,
+    "stem": "In terms of power generation and B mn coefficients, the transmission loss for a two-plant system is 2 2",
+    "finalAnswerText": "1 11 1 2 12 2 22 2 P B PP B P B + +",
+    "isDeleted": false
+  },
+  {
+    "qNo": 128,
+    "stem": "If penalty factor of a plant is unity, its incremental transmission loss is",
+    "finalAnswerText": "0.0",
+    "isDeleted": false
+  },
+  {
+    "qNo": 129,
+    "stem": "Two plants generate power as given below. P G1 = 50 MW and P G2 = 100 MW respectively. If the loss coefficients of the two plants are given as B 11 = 0.002, B 22 = 0.0015, B 12 = -0.0011. the power lost will be",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 130,
+    "stem": "For economic operation, the generator with highest positive incremental transmission loss will operate at",
+    "finalAnswerText": "The lowest positive incremental cost of production",
+    "isDeleted": false
+  },
+  {
+    "qNo": 131,
+    "stem": "Match the following List 1 List 2 Electrical Engineering Question Paper-III (Types of motors) (Characteristics) A. DC series motor 1. Constant speed B. DC shunt motor 2. High starting torque C. 3-phase induction motor 3. Low starting torque D. Synchronous motor 4. Poor stability Codes: A B C D",
+    "finalAnswerText": "2 1 3 4",
+    "isDeleted": false
+  },
+  {
+    "qNo": 132,
+    "stem": "The type of drive used for a paper mill requiring constant speed operation and flexibility of control is",
+    "finalAnswerText": "Individual or multi-motor drive",
+    "isDeleted": false
+  },
+  {
+    "qNo": 133,
+    "stem": "For estimation of power rating of an electric drive, its losses can be considered to be proportional to",
+    "finalAnswerText": "(Power) 2",
+    "isDeleted": false
+  },
+  {
+    "qNo": 134,
+    "stem": "Two adjustable speed dc separately excited motors have maximum speeds of 1000 and 500 rpm. Speed is controlled by variation of field flux. Motor-A drives a load requiring constant developed power over the speed range and Motor-B drives a load requiring constant torque. All losses, including armature resistance and armature reaction may be neglected and magnetic circuit is assumed linear. If the developed power is equal at 500 rpm and armature currents are each 800 A, what will be the armature current at 1000 rpm",
+    "finalAnswerText": "1600 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 135,
+    "stem": "An elevator drive is required to operate in",
+    "finalAnswerText": "Four quadrants",
+    "isDeleted": false
+  },
+  {
+    "qNo": 136,
+    "stem": "The load torque decreases with the increase in speed in case of",
+    "finalAnswerText": "Lathes, boring machines, milling machines",
+    "isDeleted": false
+  },
+  {
+    "qNo": 137,
+    "stem": "A small assembly shop 16 m long, 10 m wide and 3 m up to trusses is to be illuminated to level of 200 lux. The utilization and maintenance factors are 0.74 and 0.8 respectively. How many number of lamps are required to illuminate the whole area if the lumen output of the lamp selected is 3000 lumens",
+    "finalAnswerText": "18",
+    "isDeleted": false
+  },
+  {
+    "qNo": 138,
+    "stem": "For the same rating, the size of the single-phase induction motor is about ______ that of the corresponding three-phase induction motor",
+    "finalAnswerText": "1.5 times",
+    "isDeleted": false
+  },
+  {
+    "qNo": 139,
+    "stem": "The most economical method of electrical braking is",
+    "finalAnswerText": "Regenerative braking",
+    "isDeleted": false
+  },
+  {
+    "qNo": 140,
+    "stem": "The duty cycle of a motor is Load Duration 20 kW 120 s 10 kW 120 s Stopped 280 s The continuous rating of motor suitable for above application would be",
+    "finalAnswerText": "14.14 kW",
+    "isDeleted": false
+  },
+  {
+    "qNo": 141,
+    "stem": "A Lamp gives 1500 C.P. in every direction below the horizontal and no illumination above the horizontal, then how much of the total radiation sent vertically downward by the lamp in lumens.",
+    "finalAnswerText": "4710",
+    "isDeleted": false
+  },
+  {
+    "qNo": 142,
+    "stem": "The distances of the screen from the lamp under test and standard lamp when adjusted are 1.6 m and 0.9 m respectively. If the standard lamp be of 80 CP, then what is the CP of the lamp under test 252.84 CP",
+    "finalAnswerText": "Electrical Engineering Question Paper-III",
+    "isDeleted": false
+  },
+  {
+    "qNo": 143,
+    "stem": "Quadrilateral speed-time curve is the close approximation for",
+    "finalAnswerText": "Urban service/ Suburban service",
+    "isDeleted": false
+  },
+  {
+    "qNo": 144,
+    "stem": "Neutral earthing is provided for Both Reducing the voltage stress on lines and equipment with respect to earth under various operating and",
+    "finalAnswerText": "fault conditions and Controlling the earth fault currents for protective relaying",
+    "isDeleted": false
+  },
+  {
+    "qNo": 145,
+    "stem": "The method of neutral grounding effects the",
+    "finalAnswerText": "Zero-sequence network",
+    "isDeleted": false
+  },
+  {
+    "qNo": 146,
+    "stem": "What is the reactance of Peterson coil suitable for a 33 kV, 3-phase transmission line having a capacitance to earth of each conductor as 4.5 F  ? Assume supply frequency to be 50 Hz.",
+    "finalAnswerText": "235.8 Ω",
+    "isDeleted": false
+  },
+  {
+    "qNo": 147,
+    "stem": "A 230 kV, 3-phase, 50 Hz, 200 km transmission line has a capacitance to earth of 0.02 / F km  per phase. Then what is the inductance of the Peterson coil used for earthing the above system",
+    "finalAnswerText": "0.85 H",
+    "isDeleted": false
+  },
+  {
+    "qNo": 148,
+    "stem": "A 50 Hz overhead line has line to earth capacitance of 1.2 F  . It is desired to use earth fault neutralizer. What is the reactance to neutralize the capacitance of 90% of the length of the line",
+    "finalAnswerText": "982.43 Ω",
+    "isDeleted": false
+  },
+  {
+    "qNo": 149,
+    "stem": "When single line to earth fault occurs on an ungrounded neutral system, the capacitive current in the two healthy phases rises to _________ times the normal value",
+    "finalAnswerText": "3",
+    "isDeleted": false
+  },
+  {
+    "qNo": 150,
+    "stem": "In Peterson coil grounding, when inductive fault current becomes equal to capacitive current of the system, then",
+    "finalAnswerText": "3 ; 3 C L L C X X X X = =",
+    "isDeleted": false
+  }
+]

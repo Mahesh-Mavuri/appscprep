@@ -1,0 +1,4502 @@
+[
+  {
+    "qNo": 1,
+    "qId": "630680395717",
+    "page": 2,
+    "stem": "Which is the correct order of filling of orbitals according to Aufbau principle?",
+    "options": [
+      {
+        "num": "1",
+        "text": "6p < 5d < 7s < 5f",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "5d < 6p < 7s < 5f",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "5d < 7s < 6p < 5f",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "6p < 7s < 5d < 5f",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "5d < 6p < 7s < 5f"
+  },
+  {
+    "qNo": 2,
+    "qId": "630680395718",
+    "page": 2,
+    "stem": "The maximum number of electrons can be accommodated in ‘L’ shell are:",
+    "options": [
+      {
+        "num": "1",
+        "text": "8",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "16",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "8"
+  },
+  {
+    "qNo": 3,
+    "qId": "630680395719",
+    "page": 3,
+    "stem": "Statement-I: Bohr’s model of the hydrogen atom was better than the Rutherford’s nuclear model. Statement-II: Bohr’s model could explain the ability of atoms to form molecules by chemical bonds.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both the Statements are true.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both the Statements are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement I is true but Statement II is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Statement I is false but Statement II is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Statement I is true but Statement II is false."
+  },
+  {
+    "qNo": 4,
+    "qId": "630680395720",
+    "page": 3,
+    "stem": "What will be the molarity of NaOH in the solution prepared by dissolving its 16 g in enough water to form 500 ml of the solution?",
+    "options": [
+      {
+        "num": "1",
+        "text": "0.4 M",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "0.8 M",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "0.2 M",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "0.1 M",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "0.8 M"
+  },
+  {
+    "qNo": 5,
+    "qId": "630680395721",
+    "page": 4,
+    "stem": "What is the mass percentage of carbon, hydrogen and oxygen in Phenol?",
+    "options": [
+      {
+        "num": "1",
+        "text": "76.59%, 17.02% and 6.38%, respectively",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "76.59%, 6.38% and 17.02%, respectively",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "76.59%, 3.19% and 20.21%, respectively",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "76.59%, 5.38% and 18.02%, respectively",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "76.59%, 6.38% and 17.02%, respectively"
+  },
+  {
+    "qNo": 6,
+    "qId": "630680395722",
+    "page": 4,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-(I), B-(II), C-(III)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-(I), B-(III), C-(II)",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A-(II), B-(I), C-(III)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-(II), B-(III), C-(I)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A-(I), B-(III), C-(II)"
+  },
+  {
+    "qNo": 7,
+    "qId": "630680395723",
+    "page": 4,
+    "stem": "What will be the molar solubility of Cu(OH) 2 in 0.2 M NaOH. The ionic product of Cu(OH) 2 is 1.6×10 -19 .",
+    "options": [
+      {
+        "num": "1",
+        "text": "4.0×10 -18 M",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "4.0×10 -19 M",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2.0×10 -18 M",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2.0×10 -20 M",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "4.0×10 -18 M"
+  },
+  {
+    "qNo": 8,
+    "qId": "630680395724",
+    "page": 5,
+    "stem": "Which of the following statement is NOT true about buffer solutions?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The solutions which resist change in pH on dilution or with the addition of small amounts of acid or alkali are called Buffer solutions.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The examples of Buffer solutions are Blood and urine.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The mixture of acetic acid and sodium acetate acts as buffer solution around pH 4.75.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The mixture of ammonium chloride and ammonium sulphate acts as a buffer around pH 9.25.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The mixture of ammonium chloride and ammonium sulphate acts as a buffer around pH 9.25."
+  },
+  {
+    "qNo": 9,
+    "qId": "630680395725",
+    "page": 5,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-(I), B- (II), C-(III)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-(I), B-(III), C-(II)",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A-(II), B-(I), C-(III)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-(II), B-(III), C-(I)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A-(I), B-(III), C-(II)"
+  },
+  {
+    "qNo": 10,
+    "qId": "630680395726",
+    "page": 6,
+    "stem": "The concentration of the ore ‘Copper glance’ will be carried out by _______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Magnetic Separation",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Froth Floatation Method",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Hydraulic Washing",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Leaching",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Froth Floatation Method"
+  },
+  {
+    "qNo": 11,
+    "qId": "630680395727",
+    "page": 6,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-(I), B- (II), C-(III)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-(I), B-(III), C-(II)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-(III), B-(I), C-(II)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A-(III), B-(II), C-(I)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A-(III), B-(I), C-(II)"
+  },
+  {
+    "qNo": 12,
+    "qId": "630680395728",
+    "page": 7,
+    "stem": "Statement-A: van Arkel method is very useful for removing all the oxygen and nitrogen present in the form of impurity in certain metals like Zr and Ti. Statement-R: In van Arkel method, the metal is converted into its iodide as it is more covalent and volatilizes and then decomposed it on a tungsten filament.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both the statements are true.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both the statements are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement A is true but Statement R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Statement A is false but Statement R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both the statements are true."
+  },
+  {
+    "qNo": 13,
+    "qId": "630680395729",
+    "page": 7,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "1.68 V",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "0.84 V",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1.26 V",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2.96 V",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "0.84 V"
+  },
+  {
+    "qNo": 14,
+    "qId": "630680395730",
+    "page": 8,
+    "stem": "The correct increasing order of the oxidizing metals in the electrochemical series is:",
+    "options": [
+      {
+        "num": "1",
+        "text": "Ag < Cu < Zn < Mg",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Cu < Ag < Mg < Zn",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Mg < Zn < Ag < Cu",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Mg < Zn < Cu < Ag",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Ag < Cu < Zn < Mg"
+  },
+  {
+    "qNo": 15,
+    "qId": "630680395731",
+    "page": 8,
+    "stem": "The conductivity of electrolytic(ionic) solutions depends on: I. The nature of the electrolyte added II. Size of the ions produced and their salvation III. The nature of the solvent and its viscosity IV. Concentration of the electrolyte V. Temperature The correct statement/s from the above is/are:",
+    "options": [
+      {
+        "num": "1",
+        "text": "I, II, III only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "II, III, IV and V only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "I, III, V only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "I, II, III, IV and V",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "I, II, III, IV and V"
+  },
+  {
+    "qNo": 16,
+    "qId": "630680395732",
+    "page": 9,
+    "stem": "Which among the followings is NOT a metallic factor affecting chemical corrosion?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Electrode potential",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Hydrogen over voltage of the surface",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Presence of different phases in the surface of the metal",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Rate of flow of oxygen",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Rate of flow of oxygen"
+  },
+  {
+    "qNo": 17,
+    "qId": "630680395733",
+    "page": 9,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-(I), B- (II), C-(III)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-(I), B-(III), C-(II)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-(III), B-(I), C-(II)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A-(III), B-(II), C-(I)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A-(III), B-(I), C-(II)"
+  },
+  {
+    "qNo": 18,
+    "qId": "630680395734",
+    "page": 10,
+    "stem": "Statement-I: Thermosetting resins are formed by condensation polymerization. Statement-II: Thermoplastics resins consist of long-chain linear polymers with negligible cross- links.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both the Statements are true.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both the Statements are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement I is true but Statement II is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Statement I is false but Statement II is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both the Statements are true."
+  },
+  {
+    "qNo": 19,
+    "qId": "630680395735",
+    "page": 10,
+    "stem": "Which among the following is NOT a thermoplastic polymer?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Polythene",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "PVC",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Bakelite",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Polystyrenes",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Bakelite"
+  },
+  {
+    "qNo": 20,
+    "qId": "630680395736",
+    "page": 11,
+    "stem": "Which of the following is NOT true for the rubber?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Natural rubber becomes soft at high temperature and brittle at low temperature.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Natural rubber is soluble in non-polar solvents and is non-resistant to attach by oxidizing agents.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The properties of the rubber are improved by heating it with sulphur and appropriate additive at a high temperature.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "In the manufacture of tyre rubber, 25% of sulphur is used as a cross linking agent.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "In the manufacture of tyre rubber, 25% of sulphur is used as a cross linking agent."
+  },
+  {
+    "qNo": 21,
+    "qId": "630680395737",
+    "page": 11,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-(I), B- (II), C-(III)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-(I), B-(III), C-(II)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-(III), B-(I), C-(II)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-(III), B-(II), C-(I)",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A-(III), B-(II), C-(I)"
+  },
+  {
+    "qNo": 22,
+    "qId": "630680395738",
+    "page": 12,
+    "stem": "Statement-I: Calcium and Magnesium dissolved in water are two most common minerals that make water hard. Statement-II: Hard water requires more soap and synthetic detergents for home laundry and washing.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both the Statements are true.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both the Statements are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement-I is true but Statement-II is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Statement-I is false but Statement-II is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both the Statements are true."
+  },
+  {
+    "qNo": 23,
+    "qId": "630680395739",
+    "page": 12,
+    "stem": "The water with hardness 3.5 - 7.0 Grains per Gallon is:",
+    "options": [
+      {
+        "num": "1",
+        "text": "Slightly hard",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Hard",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Moderately hard",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Very hard",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Moderately hard"
+  },
+  {
+    "qNo": 24,
+    "qId": "630680395740",
+    "page": 13,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-(I), B- (II), C-(III)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-(I), B-(III), C-(II)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-(III), B-(I), C-(II)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A-(III), B-(II), C-(I)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A-(III), B-(I), C-(II)"
+  },
+  {
+    "qNo": 25,
+    "qId": "630680395741",
+    "page": 13,
+    "stem": "The advantages of Reverse Osmosis are: I. It significantly reduces salt, most other inorganic material present in the water and some organic compounds. II. It usually removes microscopic parasites. III. It also removes pesticides, solvents and other volatile organic chemicals. The correct statements from the above are:",
+    "options": [
+      {
+        "num": "1",
+        "text": "I, II and III",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "I and II",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "II and III",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "I and III",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "I and II"
+  },
+  {
+    "qNo": 26,
+    "qId": "630680395742",
+    "page": 14,
+    "stem": "The advantages of natural gas are: I. It burns easily without any smoke. Hence it is very useful as a domestic fuel. II. It has a very high calorific value (55 kJ/g) which is good for heating. III. It causes no pollution or produces no poisonous gases. IV. It can be supplied directly through pipes from the oil wells. This eliminates the need for storage and transport of the gases in cylinders. The correct statements from the above are:",
+    "options": [
+      {
+        "num": "1",
+        "text": "I, II and III only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "I, III and IV only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "I, II, III and IV",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "I and IV only",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "I, II, III and IV"
+  },
+  {
+    "qNo": 27,
+    "qId": "630680395743",
+    "page": 14,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-(II), B- (I), C-(III)",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-(I), B-(III), C-(II)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-(III), B-(I), C-(II)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-(III), B-(II), C-(I)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-(II), B- (I), C-(III)"
+  },
+  {
+    "qNo": 28,
+    "qId": "630680395744",
+    "page": 15,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-(I), B- (II), C-(III)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-(I), B-(III), C-(II)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-(III), B-(I), C-(II)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-(III), B-(II), C-(I)",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A-(III), B-(II), C-(I)"
+  },
+  {
+    "qNo": 29,
+    "qId": "630680395745",
+    "page": 15,
+    "stem": "Statement-A: The air around the city of Agra, where the Taj Mahal is located, contains fairly high levels of sulphur and nitrogen oxides. Statement-R: The government of India announced an action plan in early 1995 to prevent the disfiguring of the historican monument.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both the statements are true and Statement R is correct explanation of Statement A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both the statements are true but Statement R is NOT a correct explanation of Statement A",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Statement A is true but Statement R is False.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Statement A is False but Statement R is True.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Both the statements are true but Statement R is NOT a correct explanation of Statement A"
+  },
+  {
+    "qNo": 30,
+    "qId": "630680395746",
+    "page": 16,
+    "stem": "Chlorinated Hydrocarbons effects ecosystem by:",
+    "options": [
+      {
+        "num": "1",
+        "text": "Bioremediation",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Bioaccumulation",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Biofiltration",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Bioconversation",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Bioaccumulation"
+  },
+  {
+    "qNo": 31,
+    "qId": "630680395747",
+    "page": 16,
+    "stem": "What is the correct order of 3R principle?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Reuse, Recycle, Reduce",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Reduce, Reuse, Recycle",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Recycle, Reduce, Reuse",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Recycle, Reuse, Reduce",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Reduce, Reuse, Recycle"
+  },
+  {
+    "qNo": 32,
+    "qId": "630680395748",
+    "page": 17,
+    "stem": "Protection of the ozone layer is related with:",
+    "options": [
+      {
+        "num": "1",
+        "text": "Tokyo convention",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Vienna Convention",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Paris Convention",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "New York Convention",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Vienna Convention"
+  },
+  {
+    "qNo": 33,
+    "qId": "630680395749",
+    "page": 17,
+    "stem": "Which of the following is an integral component of CPU?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Registers",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Main memory",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Secondary memory",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Tertiary memory",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Registers"
+  },
+  {
+    "qNo": 34,
+    "qId": "630680395750",
+    "page": 17,
+    "stem": "Which of the following statements about input-output devices is True? (i) MICR can be used as an input as well as an output device. (ii) Both the scanner and the plotter are input devices.",
+    "options": [
+      {
+        "num": "1",
+        "text": "(i) only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "(ii) only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both (i) and (ii)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither (i) nor (ii)",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Neither (i) nor (ii)"
+  },
+  {
+    "qNo": 35,
+    "qId": "630680395751",
+    "page": 18,
+    "stem": "Which of the following category of virus saves itself in the memory of the computer and then infects other files and programs when its originating program is no longer working?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Boot sector virus",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Resident virus",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Polymorphic virus",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Macro virus",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Resident virus"
+  },
+  {
+    "qNo": 36,
+    "qId": "630680395752",
+    "page": 18,
+    "stem": "Which of the following is/are valid characteristics of an algorithm? (i) Definiteness (ii) Effectiveness",
+    "options": [
+      {
+        "num": "1",
+        "text": "(i) only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "(ii) only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both (i) and (ii)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither (i) nor (ii)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both (i) and (ii)"
+  },
+  {
+    "qNo": 37,
+    "qId": "630680395753",
+    "page": 19,
+    "stem": "Which of the following statements about network topologies is/are False? (i) Hubs or Switches are mainly used as connection devices in a physical star topology. (ii) In ring topology, the data flows in one direction, i.e., it is unidirectional.",
+    "options": [
+      {
+        "num": "1",
+        "text": "(i) only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "(ii) only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both (i) and (ii)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither (i) nor (ii)",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Neither (i) nor (ii)"
+  },
+  {
+    "qNo": 38,
+    "qId": "630680395754",
+    "page": 19,
+    "stem": "Which of the following network categories has smallest coverage area?",
+    "options": [
+      {
+        "num": "1",
+        "text": "MAN",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "PAN",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "WAN",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "LAN",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "PAN"
+  },
+  {
+    "qNo": 39,
+    "qId": "630680395755",
+    "page": 20,
+    "stem": "Which of the following network devices operates at the data link layer and used for interconnecting two LANs working on the same protocol?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Repeater",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Hub",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Switch",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Bridge",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Bridge"
+  },
+  {
+    "qNo": 40,
+    "qId": "630680395756",
+    "page": 20,
+    "stem": "The operating systems like iOS and Android are the examples of which of the following categories of operating system?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Real-time OS",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Mobile OS",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Time-sharing OS",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Networked OS",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Mobile OS"
+  },
+  {
+    "qNo": 41,
+    "qId": "630680395757",
+    "page": 20,
+    "stem": "Which of the following operating systems was released in 2015?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Windows Vista",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Windows 7",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Windows 8",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Windows 10",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Windows 10"
+  },
+  {
+    "qNo": 42,
+    "qId": "630680395758",
+    "page": 21,
+    "stem": "Which of the following is not a valid IPv4 address?",
+    "options": [
+      {
+        "num": "1",
+        "text": "10.100.200.300",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "10.20.30.40",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "200.100.50.10",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "20.255.10.20",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "10.100.200.300"
+  },
+  {
+    "qNo": 43,
+    "qId": "630680395759",
+    "page": 21,
+    "stem": "Database access language is one of the components of database systems. What is the full form of DML with respect to database access language?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Direct Manipulation Language",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Data Manipulation Language",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Data Mining Language",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Data Morphing Languuage",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Data Manipulation Language"
+  },
+  {
+    "qNo": 44,
+    "qId": "630680395760",
+    "page": 22,
+    "stem": "Which of the following is/are benefits of e-commerce? (i) Flexibility and Scalability (ii) 24×7 Working (iii) Cost-Effectiveness",
+    "options": [
+      {
+        "num": "1",
+        "text": "(i) and (ii) only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "(i) and (iii) only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "(ii) and (iii) only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "(i), (ii) and (iii)",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "(i), (ii) and (iii)"
+  },
+  {
+    "qNo": 45,
+    "qId": "630680395761",
+    "page": 22,
+    "stem": "Who is considered as a Father of Scientific Management?",
+    "options": [
+      {
+        "num": "1",
+        "text": "W. A. Shewhart",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Fredrick Winslow Taylor",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Frank B. Gilbreth",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Ralph M. Barnes",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Fredrick Winslow Taylor"
+  },
+  {
+    "qNo": 46,
+    "qId": "630680395762",
+    "page": 22,
+    "stem": "PERT stands for ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Program examination review technique",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Program exploration review technique",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Program evaluation review technique",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Program error review technique",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Program evaluation review technique"
+  },
+  {
+    "qNo": 47,
+    "qId": "630680395763",
+    "page": 23,
+    "stem": "The activity related to supplier evaluation, selection, and purchasing the materials is known as _____.",
+    "options": [
+      {
+        "num": "1",
+        "text": "advertising",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "outsourcing",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "sourcing",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "contracting Note: For this question, ambiguity is found in question/answer. Candidate will get full marks for this question if any of the correct options are chosen.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "outsourcing"
+  },
+  {
+    "qNo": 48,
+    "qId": "630680395764",
+    "page": 23,
+    "stem": "______ process provides the organization with adequate, competent, and qualified personnel at all levels in the enterprise.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Planning",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Staffing",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Organizing",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Controlling",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Staffing"
+  },
+  {
+    "qNo": 49,
+    "qId": "630680395765",
+    "page": 24,
+    "stem": "Three effective leadership includes the theories of ______, ______, ______ and ______. Note: For this question, discrepancy is found in question/answer. So,this question is ignored for all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "pacesetting, ethical, affiliative, behavioral",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "transformational, transactional, servant, full-range",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "democratic, autocractic, bureaucratic, charismatic, behavioral",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "trait, contingency, behavioral, full-range theories",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  },
+  {
+    "qNo": 50,
+    "qId": "630680395766",
+    "page": 24,
+    "stem": "List out the correct benefits of bin card which are used for keeping records? i) It gives up-to-date record of receipt, sits and closing balances of items of stores. ii) It is an account record which provides information about receipt, issue nod balances both in quantity and value. iii) It is helpful in placing requisitions for replenishment as when necessary. iv) It is maintained centrally in cost office from where consolidated information may be made available.",
+    "options": [
+      {
+        "num": "1",
+        "text": "ii, iv",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "i, iii",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "i, ii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "iii, iv",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "i, iii"
+  },
+  {
+    "qNo": 51,
+    "qId": "630680395767",
+    "page": 25,
+    "stem": "______ a map of the interior of the store that displays the various sections, shelves, or fixtures, and the ideal route for customer flow, all about the space available.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Store layout",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Layout Planning",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Decompression zone",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Customer flow",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Store layout"
+  },
+  {
+    "qNo": 52,
+    "qId": "630680395768",
+    "page": 25,
+    "stem": "Who will introduce the concept of “zero defects”?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Joseph M. Juran",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Philip B. Crosby",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Genichi Taguchi",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Kaoru Ishikawa",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Philip B. Crosby"
+  },
+  {
+    "qNo": 53,
+    "qId": "630680395769",
+    "page": 26,
+    "stem": "______ may be defined as any condition produced by industries that may cause injury or death to personnel or loss of product or property.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Industrial Hazard",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Hazard",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Industrial Safety",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Safety",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Industrial Hazard"
+  },
+  {
+    "qNo": 54,
+    "qId": "630680395770",
+    "page": 26,
+    "stem": "List out the different approaches tools available for the cost analysis of accidents in the industries as follows: i) Insurance based approach ii) Medical cost based approach iii) Labour capacity based approach iv) Cost of damage based approach",
+    "options": [
+      {
+        "num": "1",
+        "text": "ii, iv",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "i, iii",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "i, ii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "ii, iii",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "i, iii"
+  },
+  {
+    "qNo": 55,
+    "qId": "630680395771",
+    "page": 27,
+    "stem": "An ______ is an individual who creates a new business, bearing most of the risks and enjoying most of the rewards.",
+    "options": [
+      {
+        "num": "1",
+        "text": "planning",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "supervisory",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "organizing",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "entrepreneur",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "entrepreneur"
+  },
+  {
+    "qNo": 56,
+    "qId": "630680395772",
+    "page": 27,
+    "stem": "List out the correct overall goals of total quality management as: I) Encouraging input from all employees II) Preventive maintenance III) Reduced training time and costs IV) Maintaining equipment for increasing the life",
+    "options": [
+      {
+        "num": "1",
+        "text": "I, IV",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "II, III",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "III, IV",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "II, IV",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "I, IV"
+  },
+  {
+    "qNo": 57,
+    "qId": "630680395773",
+    "page": 28,
+    "stem": "“Self-Employment Schemes” for the handicapped person who want to set up their business run by the Central Government and provides the financial benefits of ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "a maximum limit of ₹10 Lakhs",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "a maximum limit of ₹30 Lakhs",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a maximum limit of ₹50 Lakhs",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "a maximum limit of ₹70 Lakhs",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "a maximum limit of ₹50 Lakhs"
+  },
+  {
+    "qNo": 58,
+    "qId": "630680395774",
+    "page": 28,
+    "stem": "List out the main objectives of management information system (MIS) as: i) defining quality standards for the deliverables. ii) provide a system of people, computers, procedures, interactive query facilities, documents for collecting, sorting, retrieving and transmitting information to the users. iii) making process by furnishing information in the proper time frame. iv) gaining the customers agreement with the targets set.",
+    "options": [
+      {
+        "num": "1",
+        "text": "i, iv",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "iii, iv",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "ii, iii",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "i, ii",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "ii, iii"
+  },
+  {
+    "qNo": 59,
+    "qId": "630680395775",
+    "page": 29,
+    "stem": "______ was first published in 1987 by the International Organization for Standardization (ISO).",
+    "options": [
+      {
+        "num": "1",
+        "text": "ISO 9001",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "ISO 9004",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "ISO 19011",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "ISO 9000",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "ISO 9000"
+  },
+  {
+    "qNo": 60,
+    "qId": "630680395776",
+    "page": 29,
+    "stem": "In which year Micro, Small, and Medium Enterprises was formed in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1959",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1961",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1963",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1965",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1961"
+  },
+  {
+    "qNo": 61,
+    "qId": "630680395777",
+    "page": 29,
+    "stem": "A driving force behind the rapid development of ______ technology has been the rise of pervasive commerce, sometimes dubbed the quiet revolution.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Information and Communication Technology",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Electronic Article Surveillance",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Surface-Mounting technology",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Radio Frequency Identification",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Radio Frequency Identification"
+  },
+  {
+    "qNo": 62,
+    "qId": "630680395778",
+    "page": 30,
+    "stem": "Identify the correct benefits of preventive maintenance from below: i) Less equipment downtime ii) Shorter asset life iii) Longer asset life iv) More failure equipment",
+    "options": [
+      {
+        "num": "1",
+        "text": "i, ii",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "i, iii",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "ii, iii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "iii, iv",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "i, iii"
+  },
+  {
+    "qNo": 63,
+    "qId": "630680395779",
+    "page": 30,
+    "stem": "PDSA cycles for improvement in six sigma stands for ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Planning-Do-Strategi-Act",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Plan-Document-Study-Act",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Planning-Development-System-Act",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Plan-Do-Study-Act",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Plan-Do-Study-Act"
+  },
+  {
+    "qNo": 64,
+    "qId": "630680395780",
+    "page": 31,
+    "stem": "There are seven basic tools of quality control are histogram, Pareto diagram, check sheet, flowchart, scatter diagram, ______ and ______. Find out the missing two tools for quality control method.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Total quality management diagram, Pie charts,",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Cause and effect diagram, Control charts",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Matrix diagram, Industrial management flow charts",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Total quality management diagram, Gantt charts",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Cause and effect diagram, Control charts"
+  },
+  {
+    "qNo": 65,
+    "qId": "630680395781",
+    "page": 31,
+    "stem": "In an IT company follows a piece rate system of incentive with guaranteed minimum wage for a particular project. On the basis of hourly work rate is ₹ 15 only. The piece rate for a particular type of job is ₹ 10. An average worker can make only 10 jobs a day (i.e. 8 hours a day). Determine an average worker’s daily earning.",
+    "options": [
+      {
+        "num": "1",
+        "text": "₹ 220/day",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "₹ 320/day",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "₹ 120/day",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "₹ 420/day",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "₹ 220/day"
+  },
+  {
+    "qNo": 66,
+    "qId": "630680395782",
+    "page": 32,
+    "stem": "An operator was kept under observation for 30 days. He was found working on 800 occasions and abstaining including idle time was 200. He produced 350 jobs during these days. The observation per day was for 6 hours only and the total number of observations was 1000. Take 110 as performance rating for operator and 30 per cent as allowance. Determine the standard time for an operator.",
+    "options": [
+      {
+        "num": "1",
+        "text": "15.30 minutes",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "25.30 minutes",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "35.30 minutes",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "45.30 minutes",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "35.30 minutes"
+  },
+  {
+    "qNo": 67,
+    "qId": "630680395783",
+    "page": 32,
+    "stem": "Find out the correct disadvantages of sampling plan: i) Convenience ii) Sampling error iii) Feasibility iv) Time constraints",
+    "options": [
+      {
+        "num": "1",
+        "text": "ii, iv",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "iii, iv",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "i, ii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "ii, iii",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "ii, iv"
+  },
+  {
+    "qNo": 68,
+    "qId": "630680395784",
+    "page": 33,
+    "stem": "______ is a statistical technique used to inspect the quality of a batch of products.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Time-consuming",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statistical sampling",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Quality control technique",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Acceptance sampling",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Acceptance sampling"
+  },
+  {
+    "qNo": 69,
+    "qId": "630680395785",
+    "page": 33,
+    "stem": "If 500 literature books are inspected and 20 books are found defective. Determine the fraction defective of the literature book is given as :",
+    "options": [
+      {
+        "num": "1",
+        "text": "0.02",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "0.04",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "0.06",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "0.08",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "0.04"
+  },
+  {
+    "qNo": 70,
+    "qId": "630680395786",
+    "page": 33,
+    "stem": "Find out the correct types of on-site quality inspection services are: i) Initial Production Check ii) Generates waste iii) During Production Inspection iv) Acceptable quality limit",
+    "options": [
+      {
+        "num": "1",
+        "text": "i, iii",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "ii, iv",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "i, ii",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "ii, iii",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "i, iii"
+  },
+  {
+    "qNo": 71,
+    "qId": "630680395787",
+    "page": 34,
+    "stem": "The control chart for process mean is the ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 72,
+    "qId": "630680395788",
+    "page": 34,
+    "stem": "Who is introduce the “Skill and Effort Rating” system in work measurement techniques?",
+    "options": [
+      {
+        "num": "1",
+        "text": "M. E. Mundel",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Sanders and McCormick",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Charles E. Bedaux",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Bedaux plan",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Charles E. Bedaux"
+  },
+  {
+    "qNo": 73,
+    "qId": "630680395789",
+    "page": 35,
+    "stem": "Suppose X can copy 100 pages in 25 hours while X and Y together can copy 150 pages in 30 hours. Then Y can copy 23 pages in how many hours?",
+    "options": [
+      {
+        "num": "1",
+        "text": "13",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "17",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "23",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "29",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "23"
+  },
+  {
+    "qNo": 74,
+    "qId": "630680395790",
+    "page": 35,
+    "stem": "A train crosses 110 m long platform in 12 s at the speed of 54 km/hr. What is the length of the train (in m)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "60",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "70",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "80",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "90",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "70"
+  },
+  {
+    "qNo": 75,
+    "qId": "630680395791",
+    "page": 36,
+    "stem": "A man walks from his house at an average speed of 6 km/hr and reaches his office 5 minutes late. If he walks at an average speed of 7 km/hr, he could reach 3 minutes early. What is distance of the office from his house (in km)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "5.6",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "6.5",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "8.5",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "10.6",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "5.6"
+  },
+  {
+    "qNo": 76,
+    "qId": "630680395792",
+    "page": 36,
+    "stem": "Suppose the price of an item was increased by 25%. Then the price was decreased by 20% and again increased by 10%. What is the resultant increase in the price of the item?",
+    "options": [
+      {
+        "num": "1",
+        "text": "6%",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "8%",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "10%",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "12%",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "10%"
+  },
+  {
+    "qNo": 77,
+    "qId": "630680395793",
+    "page": 36,
+    "stem": "Suppose zinc and copper are in the ratio of 5 : 4 in 225 gm of an alloy. How much grams of copper should be added to make the ratio as 4 : 5?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 78,
+    "qId": "630680395794",
+    "page": 37,
+    "stem": "On selling an article for Rs. 360, there is a loss of 10%. What is the cost price of that article (in Rs.)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "300",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "400",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "500",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "550",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "400"
+  },
+  {
+    "qNo": 79,
+    "qId": "630680395795",
+    "page": 37,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "3.5",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "5",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "5.5",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "5"
+  },
+  {
+    "qNo": 80,
+    "qId": "630680395796",
+    "page": 38,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "P-1; Q-2; R-3; S-4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "P-3; Q-2; R-1; S-4",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "P-2; Q-3; R-4; S-1",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "P-4; Q-3; R-2; S-1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "P-2; Q-3; R-4; S-1"
+  },
+  {
+    "qNo": 81,
+    "qId": "630680395797",
+    "page": 38,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "both A and R are true, and R is the correct explanation of A",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "both A and R are true, but R is not the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "both A and R are false",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "both A and R are true, and R is the correct explanation of A"
+  },
+  {
+    "qNo": 82,
+    "qId": "630680395798",
+    "page": 39,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 83,
+    "qId": "630680395799",
+    "page": 39,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "2.53",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2.73",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2.91",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2.93",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "2.93"
+  },
+  {
+    "qNo": 84,
+    "qId": "630680395800",
+    "page": 40,
+    "stem": "How many positive factors of 200 are there?",
+    "options": [
+      {
+        "num": "1",
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "9",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "12",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "15",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "12"
+  },
+  {
+    "qNo": 85,
+    "qId": "630680395801",
+    "page": 40,
+    "stem": "Let the HCF and LCM of two numbers be 11 and 363, respectively. If one of the numbers lies between 111 and 129, then what is that number?",
+    "options": [
+      {
+        "num": "1",
+        "text": "113",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "117",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "119",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "121",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "121"
+  },
+  {
+    "qNo": 86,
+    "qId": "630680395802",
+    "page": 41,
+    "stem": "What is the largest length (in cm) of the tape to be used to measure the room sides whose distances are 6 m 48 cm, 11 m 52 cm and 16 m 20 cm?",
+    "options": [
+      {
+        "num": "1",
+        "text": "72",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "36",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "32",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "45",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "36"
+  },
+  {
+    "qNo": 87,
+    "qId": "630680395803",
+    "page": 41,
+    "stem": "What number should be added to 231228 in order to make it exactly divisible by 11?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "3",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "3"
+  },
+  {
+    "qNo": 88,
+    "qId": "630680395804",
+    "page": 41,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "8",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "8"
+  },
+  {
+    "qNo": 89,
+    "qId": "630680395805",
+    "page": 42,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "3 : 2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "9 : 2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "3 : 4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "9 : 4",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "9 : 4"
+  },
+  {
+    "qNo": 90,
+    "qId": "630680395806",
+    "page": 42,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 91,
+    "qId": "630680395807",
+    "page": 43,
+    "stem": "Based on the linear equations in two variables, consider the following assertion and reason statements. Then which of the options is correct? Assertion (A): The equation of degree one in two variables is called a linear equation. Reason (R): The graph of an equation of degree one in two variables is a circle.",
+    "options": [
+      {
+        "num": "1",
+        "text": "both A and R are true, and R is the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "both A and R are true, but R is not the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "both A and R are false",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is true but R is false"
+  },
+  {
+    "qNo": 92,
+    "qId": "630680395808",
+    "page": 43,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 93,
+    "qId": "630680395809",
+    "page": 44,
+    "stem": "What is the sum of all positive integers lying between 200 and 400 that are multiples of 7?",
+    "options": [
+      {
+        "num": "1",
+        "text": "8703",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "8729",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "8297",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "8792",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "8729"
+  },
+  {
+    "qNo": 94,
+    "qId": "630680395810",
+    "page": 44,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 95,
+    "qId": "630680395811",
+    "page": 45,
+    "stem": "Suppose the marks scored by a student in a mathematics test are 17, 12, 7, 2, 15, 8, 14, 18, 11, 14, 18, 10, 4, 7, 8, 5. Then what is the median of this data?",
+    "options": [
+      {
+        "num": "1",
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "10.5",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "18",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "10.5"
+  },
+  {
+    "qNo": 96,
+    "qId": "630680395812",
+    "page": 45,
+    "stem": "Based on the circle, consider the following assertion and reason statements. Then which of the options is correct? Assertion (A): Through three collinear points, a circle can be drawn. Reason (R): A circle can pass through only two collinear points as well as through three collinear points.",
+    "options": [
+      {
+        "num": "1",
+        "text": "both A and R are true, but R is not the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "both A and R are true, and R is the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "both A and R are false",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "both A and R are false"
+  },
+  {
+    "qNo": 97,
+    "qId": "630680395813",
+    "page": 46,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 98,
+    "qId": "630680395814",
+    "page": 46,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 99,
+    "qId": "630680395815",
+    "page": 47,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 100,
+    "qId": "630680395816",
+    "page": 47,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "Assertion and reason are true and reason is the correct explanation of assertion.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both assertion and reason are true but reason is not the correct explanation of assertion.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assertion is true but reason is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion is false but reason is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Assertion and reason are true and reason is the correct explanation of assertion."
+  },
+  {
+    "qNo": 101,
+    "qId": "630680395817",
+    "page": 48,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "Assertion is false but reason is true",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both assertion and reason are true but reason is not the correct explanation of assertion",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assertion is true but reason is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion and reason are true and reason is the correct explanation of assertion",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Assertion and reason are true and reason is the correct explanation of assertion"
+  },
+  {
+    "qNo": 102,
+    "qId": "630680395818",
+    "page": 48,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "30°",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "45°",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "60°",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "90°",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "90°"
+  },
+  {
+    "qNo": 103,
+    "qId": "630680395819",
+    "page": 49,
+    "stem": "The angle of elevation of a tower from a distance 75 m from its foot is 60°. Height of the tower (in m) is:",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 104,
+    "qId": "630680395820",
+    "page": 49,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 105,
+    "qId": "630680395821",
+    "page": 50,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "A – 1, B – 2, C – 3",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A – 2, B – 1, C – 3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A – 2, B – 3, C – 1",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A – 3, B – 1, C – 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A – 2, B – 3, C – 1"
+  },
+  {
+    "qNo": 106,
+    "qId": "630680395822",
+    "page": 50,
+    "stem": "Find the area (in sq. cm) of a triangle two sides of which are 15 cm and 12 cm and the perimeter is 40 cm.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 107,
+    "qId": "630680395823",
+    "page": 51,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A)",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Assertion (A) is true but Reason (R) is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion (A) is false but Reason (R) is true",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A)"
+  },
+  {
+    "qNo": 108,
+    "qId": "630680395824",
+    "page": 51,
+    "stem": "What is the height of a cone (in inches) whose radius is 7 inches and curved surface area is 550 in 2 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "25",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "24",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "23",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "22",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "24"
+  },
+  {
+    "qNo": 109,
+    "qId": "630680395825",
+    "page": 52,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "a-TRUE, b-TRUE",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "a-TRUE, b-FALSE",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a-FALSE, b-TRUE",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "a-FALSE, b-FALSE",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "a-FALSE, b-TRUE"
+  },
+  {
+    "qNo": 110,
+    "qId": "630680395826",
+    "page": 52,
+    "stem": "The volume of a sphere has grown 8 times. Then how many times has the surface area grown in the meanwhile?",
+    "options": [
+      {
+        "num": "1",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "16",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "4"
+  },
+  {
+    "qNo": 111,
+    "qId": "630680395827",
+    "page": 53,
+    "stem": "A breakfast cereal producer wants to produce a cereal box with a volume of 24000 cubic cm. if dimensions of cuboid are in ratio 2 : 3 : 4, then what are the dimensions (in cm)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "20, 30, 40",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "20, 40, 60",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "10, 20, 30",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "15, 30, 45",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "20, 30, 40"
+  },
+  {
+    "qNo": 112,
+    "qId": "630680395828",
+    "page": 53,
+    "stem": "In an inelastic collision, the physical quantity that remains constant is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Kinetic Energy",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Momentum",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Potential Energy",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Force",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Momentum"
+  },
+  {
+    "qNo": 113,
+    "qId": "630680395829",
+    "page": 54,
+    "stem": "A person moving through a distance of 5m is carrying of 5 N. The force carried by the person is perpendicular to the displacement made by him. The work done by him is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Positive",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Negative",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Zero",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Unity",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Zero"
+  },
+  {
+    "qNo": 114,
+    "qId": "630680395830",
+    "page": 54,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "Linear Motion",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Simple Harmonic Motion",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Circular Motion",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Curvilinear Motion",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Simple Harmonic Motion"
+  },
+  {
+    "qNo": 115,
+    "qId": "630680395831",
+    "page": 54,
+    "stem": "Given below are two statements. Identify the CORRECT statement(s). Statement A: The periodic increase and decrease of loudness of sound when two sounds of nearly equal frequencies interfere with each other is called the Doppler Effect. Statement B: The apparent change in frequency of sound due to relative motion between source and observer produces beats.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement A and Statement B are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statement A is correct and Statement B is incorrect",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement B is correct and Statement A is incorrect",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both the statements A and B are incorrect",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Both the statements A and B are incorrect"
+  },
+  {
+    "qNo": 116,
+    "qId": "630680395832",
+    "page": 55,
+    "stem": "The susceptibility of a superconductor is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Positive and small",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Positive and high",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Zero",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Negative",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Negative"
+  },
+  {
+    "qNo": 117,
+    "qId": "630680395833",
+    "page": 55,
+    "stem": "As the size of the particle is reduced to nano level, then ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Surface to volume ratio of atoms increases",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Surface to volume ratio of atoms is zero",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Surface to volume ratio of atoms does not change",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Surface to volume ratio of atoms decreases.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Surface to volume ratio of atoms increases"
+  },
+  {
+    "qNo": 118,
+    "qId": "630680395834",
+    "page": 56,
+    "stem": "Frictional force is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Conservative",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "always zero",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Non-conservative",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "always constant in magnitude",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Non-conservative"
+  },
+  {
+    "qNo": 119,
+    "qId": "630680395835",
+    "page": 56,
+    "stem": "In graded –index fibers, the refractive index of core ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Is uniform",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Increases with radial distance from the axis of the fiber",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Is constant",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "decreases with radial distance from the axis of the fiber",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "decreases with radial distance from the axis of the fiber"
+  },
+  {
+    "qNo": 120,
+    "qId": "630680395836",
+    "page": 56,
+    "stem": "The magnitude of three vectors is such that P + Q = R. Then the angle between P and Q is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "0°",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "45°",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "60°",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "90°",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "90°"
+  },
+  {
+    "qNo": 121,
+    "qId": "630680395837",
+    "page": 57,
+    "stem": "The S.I. unit of coefficient of viscosity is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Nm -2 s",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Nm -1 s",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Nm -2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Nms -1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Nm -2 s"
+  },
+  {
+    "qNo": 122,
+    "qId": "630680395838",
+    "page": 57,
+    "stem": "The body with higher Kinetic energy when a plastic ball and an iron ball are moving with a momentum of 5 Kgms -1 is ______. (Here mass of iron ball is greater than the mass of plastic ball)",
+    "options": [
+      {
+        "num": "1",
+        "text": "Plastic ball",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Iron ball",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Kinetic energy of iron ball is equal to that of plastic ball",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Kinetic energy of iron ball and plastic ball is zero",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Plastic ball"
+  },
+  {
+    "qNo": 123,
+    "qId": "630680395839",
+    "page": 58,
+    "stem": "The force acting between two charges q 1 and q 2 separated by a distanced is F. What is the direction of force acting between the charges?",
+    "options": [
+      {
+        "num": "1",
+        "text": "It acts at an angle of 90° to the charges",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "It acts along an angle of 45° to the charges",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "It acts at an angle of 60° to the two charges",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "It acts along the line joining the two charges",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "It acts along the line joining the two charges"
+  },
+  {
+    "qNo": 124,
+    "qId": "630680395840",
+    "page": 58,
+    "stem": "Given below are two statements. Identify the CORRECT statement(s). Statement A: The inability of a body to change its position from rest or of uniform motion unless acted by an external force is called Inertia. Statement B: Inertia is independent of mass of the body.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement A and Statement B are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statement A is correct and Statement B is incorrect",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Statement A is incorrect and Statement B is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both the statements A and B are incorrect",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Statement A is correct and Statement B is incorrect"
+  },
+  {
+    "qNo": 125,
+    "qId": "630680395841",
+    "page": 59,
+    "stem": "The angle between the vectors whose scalar product is zero is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "0°",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "45°",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "60°",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "90°",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "90°"
+  },
+  {
+    "qNo": 126,
+    "qId": "630680395842",
+    "page": 59,
+    "stem": "The velocity of sound is maximum in ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Iron",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Water",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Oxygen",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Vacuum",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Iron"
+  },
+  {
+    "qNo": 127,
+    "qId": "630680395843",
+    "page": 59,
+    "stem": "Given below are two statements. Identify the CORRECT statement(s). Statement A: Unit of Force in S.I. Unit is Kgms -1 Statement B: Unit of Power in S.I. unit is Kgms -3",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement A and Statement B are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statement A is correct and Statement B is incorrect",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both the statements A and B are incorrect",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Statement A is incorrect and Statement B is correct",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both the statements A and B are incorrect"
+  },
+  {
+    "qNo": 128,
+    "qId": "630680395844",
+    "page": 60,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "a - 2; b - 3; c - 4; d - 1",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "a - 3; b - 2; c - 4; d - 1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a - 2; b - 3; c - 1; d - 4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "a - 3; b - 2; c - 1; d - 4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "a - 2; b - 3; c - 4; d - 1"
+  },
+  {
+    "qNo": 129,
+    "qId": "630680395845",
+    "page": 60,
+    "stem": "The S.I. unit of magnetic field is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Ampere",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Tesla",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Henry",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Oersted",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Tesla"
+  },
+  {
+    "qNo": 130,
+    "qId": "630680395846",
+    "page": 61,
+    "stem": "The Young’s modulus (Y) of a wire of initial length ‘L’ and area of cross-section ‘A’ undergoing an extension ‘l’, when a stretching force ‘F’ is applied in the direction of its length is given by Y = ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 131,
+    "qId": "630680395847",
+    "page": 61,
+    "stem": "One mole of a gas at a temperature of 27°C having a volume of 150 ml is compressed isothermally to 75 ml. The final temperature of the gas is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "0 K",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "150 K",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "300 K",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "600 K",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "300 K"
+  },
+  {
+    "qNo": 132,
+    "qId": "630680395848",
+    "page": 62,
+    "stem": "Two particles of masses m 1 and m 2 are moving in concentric circles of radii r 1 and r 2 such that their periods are same. The ratio of their centripetal acceleration is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 133,
+    "qId": "630680395849",
+    "page": 62,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 134,
+    "qId": "630680395850",
+    "page": 63,
+    "stem": "A force of 50 N is applied on a perfectly elastic body of length 10 m along its length. When the force is removed, the length becomes ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "5 m",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "5 cm",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "10 cm",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "10 m",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "10 m"
+  },
+  {
+    "qNo": 135,
+    "qId": "630680395851",
+    "page": 63,
+    "stem": "The linear elongation of a material of mass 5 Kg is elongated to 2 m. If the lateral contraction of the body is 0.5 m, the Poisson’s ratio is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "20 m",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1.25 m",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "4 m",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "0.25 m",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "0.25 m"
+  },
+  {
+    "qNo": 136,
+    "qId": "630680395852",
+    "page": 64,
+    "stem": "The horizontal range of a projectile is maximum, when the body is projected at an angle of _______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "45°",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "90°",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "0°",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "135°",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "45°"
+  },
+  {
+    "qNo": 137,
+    "qId": "630680395853",
+    "page": 64,
+    "stem": "The dimensional formula of Impulse is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 138,
+    "qId": "630680395854",
+    "page": 64,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 139,
+    "qId": "630680395855",
+    "page": 65,
+    "stem": "When the body is at rest, its ______ is maximum.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Kinetic Energy",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Potential Energy",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Velocity",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Acceleration",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Potential Energy"
+  },
+  {
+    "qNo": 140,
+    "qId": "630680395856",
+    "page": 65,
+    "stem": "Ohm’s law is valid only for ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Copper",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Germanium",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Mica",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Arsenic",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Copper"
+  },
+  {
+    "qNo": 141,
+    "qId": "630680395857",
+    "page": 66,
+    "stem": "The unit of stress is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Newton",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Pascal",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Nm 2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Pascal/m 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Pascal"
+  },
+  {
+    "qNo": 142,
+    "qId": "630680395858",
+    "page": 66,
+    "stem": "The following statement is correct in case of Noise -",
+    "options": [
+      {
+        "num": "1",
+        "text": "Vibrations of the particles of the medium are regular",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The pitch and loudness are within the specified limits",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "There will be sudden change in amplitude",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Pitch is within the specific limits",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "There will be sudden change in amplitude"
+  },
+  {
+    "qNo": 143,
+    "qId": "630680395859",
+    "page": 67,
+    "stem": "In an optical fiber, the refractive index of core is n 1 and the refractive index of cladding is n 2 . The light gets transmitted through the fiber without any loss when ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 144,
+    "qId": "630680395860",
+    "page": 67,
+    "stem": "One mole gas at temperature 27°C is compressed isothermally from a volume of 20 litre to 10 litre. The final temperature of the gas is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "300 K",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "150 K",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "600 K",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "75 K",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "300 K"
+  },
+  {
+    "qNo": 145,
+    "qId": "630680395861",
+    "page": 67,
+    "stem": "Two forces 15 N and 8 N are perpendicular to each other. The resultant of the two vectors is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "23 N",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "7 N",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "17 N",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "529 N",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "17 N"
+  },
+  {
+    "qNo": 146,
+    "qId": "630680395862",
+    "page": 68,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "a - 4; b - 2; c - 1; d - 3",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "a - 2; b - 4; c - 3; d - 1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a - 4; b - 2; c - 3; d - 1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "a - 2; b - 4; c - 1; d - 3",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "a - 4; b - 2; c - 1; d - 3"
+  },
+  {
+    "qNo": 147,
+    "qId": "630680395863",
+    "page": 68,
+    "stem": "Let H be the maximum height reached by the projectile. At the highest point the physical quantity that becomes zero is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Vertical velocity",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Angle of projection",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Horizontal velocity",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Vertical distance",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Vertical velocity"
+  },
+  {
+    "qNo": 148,
+    "qId": "630680395864",
+    "page": 69,
+    "stem": "",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 149,
+    "qId": "630680395865",
+    "page": 69,
+    "stem": "If m 1 , m 2 are masses of two particles, separated by a distance ‘d’ then the force of attraction between the particles is ‘F’. When both the masses of the particles are doubled and the distance becomes (d/2), then the new force of attraction between the bodies will be _____.",
+    "options": [
+      {
+        "num": "1",
+        "text": "16 F",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "4 F",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2 F",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "F",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "16 F"
+  },
+  {
+    "qNo": 150,
+    "qId": "630680395866",
+    "page": 70,
+    "stem": "Vanderwaal’s gases deviate from ideal gas behavior because ______",
+    "options": [
+      {
+        "num": "1",
+        "text": "The molecules of the gas interact with each other by collisions",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "No interaction takes place between the molecules of a gas",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Individual motion of molecules does not exist",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Their kinetic energy becomes zero",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The molecules of the gas interact with each other by collisions"
+  }
+]

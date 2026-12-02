@@ -1,0 +1,236 @@
+/**
+ * Canonical exam metadata, status labels, syllabus unit resolvers, and progress storage helpers.
+ */
+
+export const EXAMS = [
+  { id: 'group1', shortName: 'Group-I', name: 'APPSC Group-I Services' },
+  { id: 'group2', shortName: 'Group-II', name: 'APPSC Group-II Services' },
+  {
+    id: 'aee_electrical',
+    shortName: 'AEE Electrical',
+    name: 'AEE (Electrical) in A.P. R&B Dept',
+  },
+  {
+    id: 'ipo',
+    shortName: 'IPO',
+    name: 'Industrial Promotion Officers (IPO)',
+  },
+  {
+    id: 'aswo_bc_welfare',
+    shortName: 'Welfare Officers',
+    name: 'ASWO / ATWO / BC Welfare Officer',
+  },
+  {
+    id: 'eo_grade3',
+    shortName: 'EO Grade-III',
+    name: 'Executive Officer Grade-III (Endowments)',
+  },
+];
+
+export const EXAM_MAP = Object.fromEntries(EXAMS.map((e) => [e.id, e]));
+
+export const KEY_STATUS_META = {
+  verified_final_key: {
+    label: 'Verified Final Key',
+    shortLabel: 'Final Key',
+    tone: 'success',
+  },
+  verified_web_corroborated: {
+    label: 'Web Corroborated',
+    shortLabel: 'Corroborated',
+    tone: 'info',
+  },
+  deleted_by_appsc: {
+    label: 'Deleted by APPSC',
+    shortLabel: 'Deleted',
+    tone: 'warning',
+  },
+  descriptive_mains: {
+    label: 'Descriptive Mains',
+    shortLabel: 'Descriptive',
+    tone: 'neutral',
+  },
+};
+
+export const WEIGHTAGE_META = {
+  high: { label: 'High Weightage', shortLabel: 'High Yield', tone: 'high' },
+  medium: { label: 'Medium Weightage', shortLabel: 'Medium', tone: 'medium' },
+  standard: { label: 'Standard', shortLabel: 'Standard', tone: 'standard' },
+};
+
+export function getExamShortName(examId) {
+  return EXAM_MAP[examId]?.shortName || examId || 'Unknown';
+}
+
+export function getUnitId(unit) {
+  return unit?.id || unit?.code || '';
+}
+
+/**
+ * Resolves all units for a paper, expanding `usesCommonGsma` papers via `syllabus.commonGsmaUnits`.
+ */
+export function getPaperUnits(paper, commonGsmaUnits = []) {
+  if (!paper) return [];
+  if (paper.usesCommonGsma && (!paper.units || paper.units.length === 0)) {
+    return commonGsmaUnits.map((u) => ({
+      ...u,
+      id: u.code || u.id,
+      isCommonGsma: true,
+    }));
+  }
+  return paper.units || [];
+}
+
+/**
+ * Builds a flat index of all syllabus units keyed by unitId, plus per-exam unit lists.
+ */
+export function buildSyllabusIndex(syllabus) {
+  const unitById = new Map();
+  const unitsByExam = new Map();
+  const commonUnits = syllabus?.commonGsmaUnits || [];
+
+  for (const cu of commonUnits) {
+    const uid = getUnitId(cu);
+    if (uid) {
+      unitById.set(uid, {
+        ...cu,
+        id: uid,
+        examId: 'common_gsma',
+        examShortName: 'Common GSMA',
+        paperName: 'Common 10-Unit General Studies & Mental Ability',
+        stage: 'Common Paper-I',
+      });
+    }
+  }
+
+  for (const exam of syllabus?.exams || []) {
+    const list = [];
+    for (const paper of exam.papers || []) {
+      const resolvedUnits = getPaperUnits(paper, commonUnits);
+      for (const unit of resolvedUnits) {
+        const uid = getUnitId(unit);
+        const enriched = {
+          ...unit,
+          id: uid,
+          examId: exam.id,
+          examShortName: exam.shortName || getExamShortName(exam.id),
+          paperId: paper.id,
+          paperName: paper.name,
+          stage: paper.stage,
+        };
+        list.push(enriched);
+        // Prefer exam-specific unit entries if not already set; keep commonGsma indexed by code
+        if (uid && (!unitById.has(uid) || !unit.isCommonGsma)) {
+          unitById.set(uid, enriched);
+        }
+      }
+    }
+    unitsByExam.set(exam.id, list);
+  }
+
+  return { unitById, unitsByExam };
+}
+
+/**
+ * Matches authoritative sources from `sources.json` for a syllabus unit & exam.
+ */
+export function matchSourcesForUnit(unit, examId, sources = []) {
+  const sub = (unit?.subject || '').toLowerCase();
+  const title = (unit?.title || '').toLowerCase();
+  return (sources || []).filter((src) => {
+    const examMatch =
+      !examId ||
+      examId === 'common_gsma' ||
+      (Array.isArray(src.exams) && src.exams.includes(examId));
+    const srcSub = (src.subject || '').toLowerCase();
+    const subMatch =
+      srcSub === sub ||
+      (sub.includes('history') && srcSub.includes('history')) ||
+      (sub.includes('society') && (srcSub.includes('society') || srcSub.includes('welfare'))) ||
+      (sub.includes('welfare') && srcSub.includes('welfare')) ||
+      (sub.includes('constitution') && srcSub.includes('polity')) ||
+      (sub.includes('governance') && srcSub.includes('polity')) ||
+      (sub.includes('ethics') && (srcSub.includes('polity') || srcSub.includes('endowment'))) ||
+      (sub.includes('science') && (srcSub.includes('science') || srcSub.includes('isro'))) ||
+      (sub.includes('environment') && (srcSub.includes('science') || srcSub.includes('geography'))) ||
+      (sub.includes('disaster') && (srcSub.includes('science') || srcSub.includes('isro') || srcSub.includes('geography'))) ||
+      (sub.includes('data') && (srcSub.includes('mental') || srcSub.includes('economy'))) ||
+      (sub.includes('management') && srcSub.includes('ipo')) ||
+      (sub.includes('engineering') && (srcSub.includes('electrical') || srcSub.includes('ipo'))) ||
+      (sub.includes('electrical') && srcSub.includes('electrical')) ||
+      (sub.includes('machine') && srcSub.includes('electrical')) ||
+      (sub.includes('power') && srcSub.includes('electrical')) ||
+      (sub.includes('control') && srcSub.includes('electrical')) ||
+      (sub.includes('circuit') && srcSub.includes('electrical')) ||
+      (sub.includes('hindu') && srcSub.includes('endowment')) ||
+      (sub.includes('endowment') && srcSub.includes('endowment')) ||
+      (title.includes('endowment') && srcSub.includes('endowment')) ||
+      (sub.includes('essay') && (srcSub.includes('polity') || srcSub.includes('economy') || srcSub.includes('pib')));
+    return examMatch && subMatch;
+  });
+}
+
+/**
+ * Checks whether a question belongs to an exam directly or via `examCrossRefs`.
+ */
+export function matchesExam(question, examId, includeOverlap = false) {
+  if (!examId || examId === 'all') return true;
+  if (question.examId === examId) return true;
+  if (
+    includeOverlap &&
+    Array.isArray(question.examCrossRefs) &&
+    question.examCrossRefs.includes(examId)
+  ) {
+    return true;
+  }
+  return false;
+}
+
+/**
+ * Normalizes option letter (e.g. "A) Text" -> "A") for comparison with `finalAnswer`.
+ */
+export function getOptionLetter(optionText, index) {
+  if (typeof optionText === 'string') {
+    const match = optionText.trim().match(/^([A-Ea-e])[).:\-\s]/);
+    if (match) return match[1].toUpperCase();
+  }
+  return String.fromCharCode(65 + index);
+}
+
+export function loadUserProgress(username) {
+  const empty = { bookmarks: [], revised: [], completedUnits: [], attempts: {} };
+  if (!username) return empty;
+  try {
+    const raw = localStorage.getItem(
+      `appscprep_progress_${username.trim().toLowerCase()}`
+    );
+    if (!raw) return empty;
+    const parsed = JSON.parse(raw);
+    return {
+      bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
+      revised: Array.isArray(parsed.revised) ? parsed.revised : [],
+      completedUnits: Array.isArray(parsed.completedUnits) ? parsed.completedUnits : [],
+      attempts:
+        parsed.attempts && typeof parsed.attempts === 'object'
+          ? parsed.attempts
+          : {},
+    };
+  } catch {
+    return empty;
+  }
+}
+
+export function saveUserProgress(username, progress) {
+  if (!username) return;
+  try {
+    localStorage.setItem(
+      `appscprep_progress_${username.trim().toLowerCase()}`,
+      JSON.stringify(progress)
+    );
+  } catch {
+    // ignore storage errors
+  }
+}
+
+export const YEAR_MIN = 2011;
+export const YEAR_MAX = 2026;

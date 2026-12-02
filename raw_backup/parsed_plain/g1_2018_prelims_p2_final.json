@@ -1,0 +1,722 @@
+[
+  {
+    "qNo": 1,
+    "stem": "If 2 is added to the first digit of each of the numbers, how many numbers thus formed will be divisible by three?",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 2,
+    "stem": "The following question is based on the diagram given below in which the rectangle stands for illiterate, the square stands for employed, the triangle stands for farmer and the circle stands for the backward. Which of the following statements is not true ? Some backward farmers who are employed are not illiterate.",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 3,
+    "stem": "Identify the missing square.",
+    "finalAnswerText": "",
+    "isDeleted": false
+  },
+  {
+    "qNo": 4,
+    "stem": "ba_ b a_b ac_ ac b_c b a c ccba 4. ba_ba_bac_acb_cbac",
+    "finalAnswerText": "ccba",
+    "isDeleted": false
+  },
+  {
+    "qNo": 5,
+    "stem": "A, B, N, C, D, O, E, F, P, ?, ?, ?",
+    "finalAnswerText": "G, H, Q",
+    "isDeleted": false
+  },
+  {
+    "qNo": 6,
+    "stem": "If BAG = 71, then VICE = ?",
+    "finalAnswerText": "69",
+    "isDeleted": false
+  },
+  {
+    "qNo": 7,
+    "stem": "In a certain coding system, „SHEEP‟ is written as „GAXXR‟ and „BLEAT‟ as „HPXTN‟. How can „SLATE‟ be written in that same coding system?",
+    "finalAnswerText": "GPTNX",
+    "isDeleted": false
+  },
+  {
+    "qNo": 8,
+    "stem": "Each of these questions is based on the following information : M % N means M is the son of N. M @ N means M is the sister of N. M $ N means M is the father of N. Which of the following shows the relation that C is the granddaughter of E ? C @ B % F % E 5. A, B, N, C, D, O, E, F, P, ?, ?, ? G, H, Q 69 GPTNX ఉంటాభ :",
+    "finalAnswerText": "C @ B % F % E",
+    "isDeleted": false
+  },
+  {
+    "qNo": 9,
+    "stem": "If P + Q means P is the husband of Q, P  Q means P is the sister of Q and P  Q means P is the son of Q, which of the following shows A is the daughter of B ?",
+    "finalAnswerText": "A  D  B",
+    "isDeleted": false
+  },
+  {
+    "qNo": 10,
+    "stem": "How many days are there in x weeks x days ?",
+    "finalAnswerText": "8x",
+    "isDeleted": false
+  },
+  {
+    "qNo": 11,
+    "stem": "At what time between 5:30 and 6 will the hands of a clock be at right angles? 7 43",
+    "finalAnswerText": "11 min. past 5",
+    "isDeleted": false
+  },
+  {
+    "qNo": 12,
+    "stem": "Find the remainder when 2 89 is divided by 89. 2 A  D  B 8x 7 43 11",
+    "finalAnswerText": "2",
+    "isDeleted": false
+  },
+  {
+    "qNo": 13,
+    "stem": "What is the minimum number of square marbles required to tile a floor of length 5 metres 78 cm and width 3 metres 74 cm ?",
+    "finalAnswerText": "187",
+    "isDeleted": false
+  },
+  {
+    "qNo": 14,
+    "stem": "Income of Rahim is Rs. 12000 per month and that of Ami is Rs. 191520 per annum. If the monthly expenditure of each of them is Rs. 9960 per month, find the ratio of their savings.",
+    "finalAnswerText": "17 : 50",
+    "isDeleted": false
+  },
+  {
+    "qNo": 15,
+    "stem": "In a bag, there are a certain number of toy-blocks with alphabets A, B, C and D written on them. The ratio of blocks A:B:C:D is in the ratio 4:7:3:1. If the number of „A‟ blocks is 50 more than the number of „C‟ blocks, what is the number of „B‟ blocks ?",
+    "finalAnswerText": "350",
+    "isDeleted": false
+  },
+  {
+    "qNo": 16,
+    "stem": "The percentage of values in a set of values which are less than ( more than ) the median value is 50 percent 187 17 : 50 350",
+    "finalAnswerText": "50 ఱహతం",
+    "isDeleted": false
+  },
+  {
+    "qNo": 17,
+    "stem": "In case of 15% trimmed mean, the percentage of observations utilised is",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 18,
+    "stem": "What should come in place of the question marks in 3 ? 100 2.56 ?  ?",
+    "finalAnswerText": "64",
+    "isDeleted": false
+  },
+  {
+    "qNo": 19,
+    "stem": "The least common multiple of two numbers is 168 and highest common factor of them is 12. If the difference between the numbers is 60, what is the sum of the numbers ?",
+    "finalAnswerText": "108",
+    "isDeleted": false
+  },
+  {
+    "qNo": 20,
+    "stem": "Suresh invested Rs. 500 in SBI for 2 years. He also invested Rs. 300 in ICICI for 4 years. At the end he received Rs. 220 from both banks as simple interest. What must have been the rate of interest ? 10% DELETED 3 ? 100 2.56 ?  64 108",
+    "finalAnswerText": "10%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 21,
+    "stem": "If X% of Y is 100 and Y% of Z is 200, find the relation between X and Z.",
+    "finalAnswerText": "Z = 2X",
+    "isDeleted": false
+  },
+  {
+    "qNo": 22,
+    "stem": "A man can do a piece of work in 5 days, but with the help of his son, he can do it in 3 days. In what time can the son do it alone ?",
+    "finalAnswerText": "7¹/ ₂ days",
+    "isDeleted": false
+  },
+  {
+    "qNo": 23,
+    "stem": "Two trains of length 150 m and 170 m respectively are running at the speed of 40 km/hr and 32 km/hr on parallel tracks in opposite directions. In what time will they cross each other ?",
+    "finalAnswerText": "16 seconds",
+    "isDeleted": false
+  },
+  {
+    "qNo": 24,
+    "stem": "External dimensions of a wooden cuboid are 30 cm × 25 cm × 20 cm. If the thickness of the wood is 2 cm all around, find the volume of the wood contained in the cuboid formed. 6264 cm 3 Z = 2X",
+    "finalAnswerText": "6264 cm 3",
+    "isDeleted": false
+  },
+  {
+    "qNo": 25,
+    "stem": "A 5 cm cube is cut into as many 1 cm cubes as possible. What is the ratio of the surface area of the larger cube to that of the sum of the surface areas of the smaller cubes ?",
+    "finalAnswerText": "1 : 5",
+    "isDeleted": false
+  },
+  {
+    "qNo": 26,
+    "stem": "In the given figure, lines PQ, RS, TV intersect at O. If x : y : z = 1 : 2 : 3, then find the values of x, y, z.",
+    "finalAnswerText": "x=30  , y=60  , z=90 ",
+    "isDeleted": false
+  },
+  {
+    "qNo": 27,
+    "stem": "Find the supplement of the angle 4/5 of 90°. 108  1 : 5 x=30  , y=60  , z=90 ",
+    "finalAnswerText": "108 ",
+    "isDeleted": false
+  },
+  {
+    "qNo": 28,
+    "stem": "The value of 1 1 1 1 ... 1 2 2 3 3 4 15 16        ",
+    "finalAnswerText": "3",
+    "isDeleted": false
+  },
+  {
+    "qNo": 29,
+    "stem": "For what value of *, the statement * * 1 15 135 X  ?",
+    "finalAnswerText": "45",
+    "isDeleted": false
+  },
+  {
+    "qNo": 30,
+    "stem": "A division of a company consists of seven men and five women. If two of these twelve employees are randomly selected as representatives of the division, what is the probability that both representatives will be female ?",
+    "finalAnswerText": "5/33",
+    "isDeleted": false
+  },
+  {
+    "qNo": 31,
+    "stem": "Which of the following makes measuring Emotional Intelligence challenging ? (1) and (2 ) only 1 1 1 1 ... 1 2 2 3 3 4 15 16         3 * * 1 15 135 X  ? 45",
+    "finalAnswerText": "5/33",
+    "isDeleted": false
+  },
+  {
+    "qNo": 32,
+    "stem": "JURISPRUDENCE is coded in a code as LWTKURTWFGPEG . What is the code for AMAZINGLY under the same rule ?",
+    "finalAnswerText": "COCBKPINA",
+    "isDeleted": false
+  },
+  {
+    "qNo": 33,
+    "stem": "At the end of a busy day at work, you accidentally send an e-mail containing an attachment with some confidential client information to the wrong person. Which of the following would be the best thing to do ? Immediately send a follow up email to the „„wrong‟‟ person, or if possible telephone them explaining your mistake. Then send the",
+    "finalAnswerText": "email to the correct person.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 34,
+    "stem": "Everyone in your department has received a new computer system except for you. What would you do ? Please choose the most effective response. Assume this is a mistake and speak to your manager. LWTKURTWFGPEG గహ మహయబడుతే , మమ",
+    "finalAnswerText": "COCBKPINA",
+    "isDeleted": false
+  },
+  {
+    "qNo": 35,
+    "stem": "I f × is replaced with +, ÷ is replaced with ×, – is replaced with ÷, + is replaced with – , then 50 ÷ 10 × 75 – 25 + 7 = ?",
+    "finalAnswerText": "496",
+    "isDeleted": false
+  },
+  {
+    "qNo": 36,
+    "stem": "Identify the wrong number in the following series. 3, 27, 75, 150, 243, 363",
+    "finalAnswerText": "150",
+    "isDeleted": false
+  },
+  {
+    "qNo": 37,
+    "stem": "It was Saturday on March 16, 2019. What will be the day of the week on March 16, 2025 ?",
+    "finalAnswerText": "Sunday",
+    "isDeleted": false
+  },
+  {
+    "qNo": 38,
+    "stem": "Pramod walked 100 metres towards East, took a right turn and walked 400 metres. Then he took a left turn and walked 300 metres. In which direction is he now from the starting point ? South-East 10 × 75 – 25 + 7 = ? 496 3, 27, 75, 150, 243, 363 150 Directions : The following pie chart indicates the expenditure of a country on various sports during a particular year. Study the pie chart",
+    "finalAnswerText": "and answer questions number 39 to 43.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 39,
+    "stem": "The ratio of the total expenditure on football to that of expenditure on hockey is",
+    "finalAnswerText": "1 : 1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 40,
+    "stem": "If the total expenditure on sports during the year was Rs. 1,20,00,000, how much was spent on basketball ? Rs. 15,00,000 1 : 1 ఎంత ?",
+    "finalAnswerText": "రౄ 15,00,000",
+    "isDeleted": false
+  },
+  {
+    "qNo": 41,
+    "stem": "The chart shows that the most popular game of the country is",
+    "finalAnswerText": "Cricket",
+    "isDeleted": false
+  },
+  {
+    "qNo": 42,
+    "stem": "Out of the following, country‟s expenditure is the same on",
+    "finalAnswerText": "Golf and Basketball",
+    "isDeleted": false
+  },
+  {
+    "qNo": 43,
+    "stem": "If the total expenditure on sport during the year was Rs. 1,50,00,000, the expenditure on cricket and hockey together was Rs. 60,00,000 షమానం :",
+    "finalAnswerText": "రౄ 60,00,000",
+    "isDeleted": false
+  },
+  {
+    "qNo": 44,
+    "stem": "Find out from amongst the four alternatives as to how the pattern would appear when the transparent sheet of X is folded towards left at the dotted line. X 1 2 3 4",
+    "finalAnswerText": "3",
+    "isDeleted": false
+  },
+  {
+    "qNo": 45,
+    "stem": "Find the number of squares in the given figure. 24 X 1 2 3 4 3",
+    "finalAnswerText": "24",
+    "isDeleted": false
+  },
+  {
+    "qNo": 46,
+    "stem": "Which digit will appear on the face opposite to the face with number 4 ?",
+    "finalAnswerText": "3",
+    "isDeleted": false
+  },
+  {
+    "qNo": 47,
+    "stem": "In a drawer there are 4 white socks, 3 blue socks and 5 grey socks. Two socks are picked randomly. What is the possibility that both the socks are of grey colour ? 33",
+    "finalAnswerText": "5",
+    "isDeleted": false
+  },
+  {
+    "qNo": 48,
+    "stem": "A can do a piece of work in 20 days. He works at it for 5 days and then B finishes it in 10 more days. In how many days will A and B together finish the work? 8 ఏది ? 3 33 5",
+    "finalAnswerText": "8",
+    "isDeleted": false
+  },
+  {
+    "qNo": 49,
+    "stem": "A person lives in a remote village which is quite far from the city and the bus stop is also three hours away from that village. The villager‟s landlord is trying to occupy the poor villager‟s land by force. You are the District Magistrate and busy in a meeting called by a State Minister. The villager has come all the way, by bus and on foot, to see you and give an application seeking protection from the powerful landlord. The villager keeps on waiting outside the meeting hall for an hour. You come out of the meeting and are rushing to another meeting. The villager follows you to submit his application. What would you do ? Call one of your senior subordinate officers and ask him/her to solve the villager‟s",
+    "finalAnswerText": "problem.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 50,
+    "stem": "While travelling in an Andhra Pradesh registered commercial taxi from Amaravati to an adjacent city (another State), your taxi driver informs you that as he has no permit for running the taxi in that city, he will stop at its Transport Office and pay the prescribed fee of < 50 for a day. While paying the fee at the counter you find that the transport clerk is taking an extra < 50 for which no receipt is being given. You are in a hurry for an office meeting. Under such circumstances, what would you do ? Take note of the incident and subsequently report the matter to the concerned",
+    "finalAnswerText": "authorities.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 51,
+    "stem": "Anjali has been a very bright student in class but in the recent examination she has performed very poorly. She is not even behaving well in the class as well as with her friends. You come to know that she is going through a tragic phase as her father died in a car accident recently. The school principal has asked you to call her mother to inform about her poor performance. In such a situation what will you do ? You will tell her mother that Anjali‟s poor performance is due to the effect of her father‟s demise and also counsel her mother",
+    "finalAnswerText": "how to help her child.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 52,
+    "stem": "You are working as an officer with a government financial institution. As a team leader of a group you have been sent to a village to identify the grass-root financial problems of the villagers. You will Submit a report after consulting all the group members giving all the details and",
+    "finalAnswerText": "viewpoints of all members.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 53,
+    "stem": "A religious fair is going to happen in Vijayawada. As a Police Officer of that area you have been asked to organize a stampede-free religious fair around the holy shrine. You will : Make proper arrangements to control the crowd by",
+    "finalAnswerText": "deploying police officers at various places.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 54,
+    "stem": "The communication process consists of several steps. In _____________, the receiver interprets the message and translates it into meaningful information.",
+    "finalAnswerText": "Decoding",
+    "isDeleted": false
+  },
+  {
+    "qNo": 55,
+    "stem": "By choosing to speak from the floor instead of the dais, a speaker can show the audience a sense of",
+    "finalAnswerText": "Equality",
+    "isDeleted": false
+  },
+  {
+    "qNo": 56,
+    "stem": "Emotional intelligence is The ability to monitor one‟s own and others‟",
+    "finalAnswerText": "feelings and one‟s thinking and actions",
+    "isDeleted": false
+  },
+  {
+    "qNo": 57,
+    "stem": "What is intuitive decision making based on ?",
+    "finalAnswerText": "Instinct",
+    "isDeleted": false
+  },
+  {
+    "qNo": 58,
+    "stem": "Critical thinking concerns",
+    "finalAnswerText": "Determining the quality of our beliefs",
+    "isDeleted": false
+  },
+  {
+    "qNo": 59,
+    "stem": "UNIVERSAL is coded in a code as VRUILSANE. What is the code for ABOLISHED under the same rule ?",
+    "finalAnswerText": "LSAODHEBI",
+    "isDeleted": false
+  },
+  {
+    "qNo": 60,
+    "stem": "In a particular code, HOSPITALS is coded as HSOLSAPTI. The code of BIOLOGICALS will be BSILOALCOIG 59. UNIVERSAL అనే ప్దం ఑క్ కోడ్ లో VRUILSANE LSAODHEBI 60. HOSPITALS అనే ప్దం ఑క్ కోడ్ లో HSOLSAPTI BSILOALCOIG PART B (i)",
+    "finalAnswerText": "Science and Technology",
+    "isDeleted": false
+  },
+  {
+    "qNo": 61,
+    "stem": "The National Chemical Laboratory has developed a nanogenerator that could produce electric power when pressure is applied. Which of the following principles or technology is used in this ?",
+    "finalAnswerText": "Piezoelectric effect",
+    "isDeleted": false
+  },
+  {
+    "qNo": 62,
+    "stem": "Which of the following is the new instrument developed by NASA that could search for signatures of life on Mars?",
+    "finalAnswerText": "Bili",
+    "isDeleted": false
+  },
+  {
+    "qNo": 63,
+    "stem": "Common salt besides being used in kitchen can also be used as the raw material for making the following : DELETED నృలి",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 64,
+    "stem": "Magnification produced by a rear view mirror fitted in vehicles",
+    "finalAnswerText": "is less than one",
+    "isDeleted": false
+  },
+  {
+    "qNo": 65,
+    "stem": "Which of the following phenomena of light are involved in the formation of a rainbow ?",
+    "finalAnswerText": "Refraction, dispersion and internal reflection",
+    "isDeleted": false
+  },
+  {
+    "qNo": 66,
+    "stem": "Which of the following was the first digital wallet company in India ?",
+    "finalAnswerText": "MobiKwik",
+    "isDeleted": false
+  },
+  {
+    "qNo": 67,
+    "stem": "‘ OneerTM ’ is a/ an Innovative technology for „„Drinking Water",
+    "finalAnswerText": "Disinfection System‟‟",
+    "isDeleted": false
+  },
+  {
+    "qNo": 68,
+    "stem": "Which of the following is a ‘‘ Fire and Forget ’’ anti - tank missile ?",
+    "finalAnswerText": "Nag",
+    "isDeleted": false
+  },
+  {
+    "qNo": 69,
+    "stem": "IPv4 and IPv6 are addresses used to identify computers on the Internet. Number of bits required for IPv4 address is less than number of bits required for IPv6",
+    "finalAnswerText": "address",
+    "isDeleted": false
+  },
+  {
+    "qNo": 70,
+    "stem": "The first computer virus is known as",
+    "finalAnswerText": "Creeper Virus",
+    "isDeleted": false
+  },
+  {
+    "qNo": 71,
+    "stem": "The use of mobile and wireless applications (e.g., SMS, apps, wearable devices, remote sensing and use of social media, such as Facebook, Twitter and Instagram) for health related purposes describes ______ . m-health ఏది ?",
+    "finalAnswerText": "నాగ్",
+    "isDeleted": false
+  },
+  {
+    "qNo": 72,
+    "stem": "What is the full form of Li-Fi network ?",
+    "finalAnswerText": "Light Fidelity",
+    "isDeleted": false
+  },
+  {
+    "qNo": 73,
+    "stem": "MoU was signed between ISRO ’ s Telemetry Tracking Command Ne twork and which other organisations on Aug ust 6, 2017 ?",
+    "finalAnswerText": "All of the above",
+    "isDeleted": false
+  },
+  {
+    "qNo": 74,
+    "stem": "Where will NASA send its next - generation atomic clock in 201 9 ?",
+    "finalAnswerText": "Space",
+    "isDeleted": false
+  },
+  {
+    "qNo": 75,
+    "stem": "ScatSat is for",
+    "finalAnswerText": "Weather monitoring",
+    "isDeleted": false
+  },
+  {
+    "qNo": 76,
+    "stem": "What was the Chandrayaan I ? Lunar Probe",
+    "finalAnswerText": "సేుస్",
+    "isDeleted": false
+  },
+  {
+    "qNo": 77,
+    "stem": "ISRO opened its 1 st visitor’s gallery to watch rocket launches at Andhra Pradesh ’ s Sriharikota. Its capacity is",
+    "finalAnswerText": "5,000",
+    "isDeleted": false
+  },
+  {
+    "qNo": 78,
+    "stem": "What is ‘Varunastra’?",
+    "finalAnswerText": "A torpedo",
+    "isDeleted": false
+  },
+  {
+    "qNo": 79,
+    "stem": "Jagadish Chandra Bose Centre for Advanced Technology w as e stablished with the help of",
+    "finalAnswerText": "DRDO",
+    "isDeleted": false
+  },
+  {
+    "qNo": 80,
+    "stem": "Which of the following DRDO’ s missile is used to destroy enemy radars and communication facilities ? Anti - radiation missile",
+    "finalAnswerText": "5,000",
+    "isDeleted": false
+  },
+  {
+    "qNo": 81,
+    "stem": "Which materials are used for Superheater tubes ?",
+    "finalAnswerText": "Chromium Molybdenum",
+    "isDeleted": false
+  },
+  {
+    "qNo": 82,
+    "stem": "Which is the first S tate in India to make roof - top rain water harvesting compulsory for all the houses?",
+    "finalAnswerText": "Tamil Nadu",
+    "isDeleted": false
+  },
+  {
+    "qNo": 83,
+    "stem": "How is Asthma caused in human beings ?",
+    "finalAnswerText": "Because of air pollution",
+    "isDeleted": false
+  },
+  {
+    "qNo": 84,
+    "stem": "Two biodiversity hot-spots in India are",
+    "finalAnswerText": "Eastern Himalayas and Western Ghats",
+    "isDeleted": false
+  },
+  {
+    "qNo": 85,
+    "stem": "The Statue of Liberty is green because of",
+    "finalAnswerText": "Oxidized copper",
+    "isDeleted": false
+  },
+  {
+    "qNo": 86,
+    "stem": "A device used to measure the amount of moisture in the atmosphere is called a",
+    "finalAnswerText": "Hygrometer",
+    "isDeleted": false
+  },
+  {
+    "qNo": 87,
+    "stem": "The noble gas used for the treatment of cancer is",
+    "finalAnswerText": "Radon",
+    "isDeleted": false
+  },
+  {
+    "qNo": 88,
+    "stem": "The E arth’ s atmosphere is divided into layers based on the vertical profile of",
+    "finalAnswerText": "Air temperature",
+    "isDeleted": false
+  },
+  {
+    "qNo": 89,
+    "stem": "The broad, green part of the leaf is called",
+    "finalAnswerText": "Lamina or blade",
+    "isDeleted": false
+  },
+  {
+    "qNo": 90,
+    "stem": "The disease ‚Itai Itai‛ is caused by Cadmium ఩తరత . PART B (i i ) Current Events of Regional, National and",
+    "finalAnswerText": "International Importance",
+    "isDeleted": false
+  },
+  {
+    "qNo": 91,
+    "stem": "MERA India has been launched to eliminate malaria from India by which year ?",
+    "finalAnswerText": "2030",
+    "isDeleted": false
+  },
+  {
+    "qNo": 92,
+    "stem": "Divyansh Singh Panwar, who secured 2020 Tokyo Olympic Quota, is associated with which field ?",
+    "finalAnswerText": "Shooting",
+    "isDeleted": false
+  },
+  {
+    "qNo": 93,
+    "stem": "Where is the headquarters of Centre for Cellular and Molecular Biology (CCMB) located ?",
+    "finalAnswerText": "Hyderabad",
+    "isDeleted": false
+  },
+  {
+    "qNo": 94,
+    "stem": "The world’s tallest 131 ft indoor waterfall has opened in which of the following countries ? Singapore",
+    "finalAnswerText": "2030",
+    "isDeleted": false
+  },
+  {
+    "qNo": 95,
+    "stem": "The London School of Economics and Political Science (LSE) has established a new academic position in honor of which Indian-born philosopher and economist ?",
+    "finalAnswerText": "Dr. Amartya Sen",
+    "isDeleted": false
+  },
+  {
+    "qNo": 96,
+    "stem": "Which State Government has reduced the tenure of Lokayukta from eight years to five years ?",
+    "finalAnswerText": "Rajasthan",
+    "isDeleted": false
+  },
+  {
+    "qNo": 97,
+    "stem": "According to Forbes billionaire list 2019, who is the world’s wealthiest person ?",
+    "finalAnswerText": "Jeff Bezos",
+    "isDeleted": false
+  },
+  {
+    "qNo": 98,
+    "stem": "Who has been appointed as the head of the mediation panel on Ayodhya’s Ram Janmabhoomi – Babri Masjid land dispute case ?",
+    "finalAnswerText": "Justice F.M.I. Kalifulla",
+    "isDeleted": false
+  },
+  {
+    "qNo": 99,
+    "stem": "Indian archaeologists recently unearthed a rare life- sized stucco sculpture from a Buddhist site in",
+    "finalAnswerText": "Telangana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 100,
+    "stem": "Which is the correct descending order of rice producing States in India ? West Bengal, Uttar Pradesh, Punjab and",
+    "finalAnswerText": "Andhra Pradesh",
+    "isDeleted": false
+  },
+  {
+    "qNo": 101,
+    "stem": "Which of the following statements is not correct ? India is the biggest producer of vegetables in the",
+    "finalAnswerText": "world.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 102,
+    "stem": "The Global Business Summit 2019 was held in",
+    "finalAnswerText": "New Delhi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 103,
+    "stem": "Which committee of UNSC designated Pakistan- based Jaish-e-Mohammad Chief Masood Azhar as a global terrorist ?",
+    "finalAnswerText": "1267 Committee",
+    "isDeleted": false
+  },
+  {
+    "qNo": 104,
+    "stem": "The Supreme Court of India has removed C.B.I Director Ranjit Sinha from",
+    "finalAnswerText": "2G Case investigation",
+    "isDeleted": false
+  },
+  {
+    "qNo": 105,
+    "stem": "The last captive white tiger named Bajirao died recently at",
+    "finalAnswerText": "Sanjay Gandhi National Park",
+    "isDeleted": false
+  },
+  {
+    "qNo": 106,
+    "stem": "Different names of cyclones and places affected are given below. Match the following : DELETED 1267 కమిటీ",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 107,
+    "stem": "According to a recent research study, Global warming can wipe out two times more ocean-dwelling species than land and dwelling species from habitats. This study was conducted by",
+    "finalAnswerText": "Rutgers University in U.S.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 108,
+    "stem": "To provide reservations to economically weaker sections, the Lok Sabha has passed the following amendment bill.",
+    "finalAnswerText": "124 th Constitutional Amendment Bill",
+    "isDeleted": false
+  },
+  {
+    "qNo": 109,
+    "stem": "The Union Cabinet has approved amendment to the POCSO Act recently. What is the full form of the POCSO ?",
+    "finalAnswerText": "Protection of Children from Sexual Offences",
+    "isDeleted": false
+  },
+  {
+    "qNo": 110,
+    "stem": "On the occasion of World Press Freedom Day, the UNESCO conferred World Press Freedom Prize 2019 awarded to two Myanmar journalists, who reported on alleged human rights violations in Myanmar. They are",
+    "finalAnswerText": "Kyaw Soe Oo and Wa Lone",
+    "isDeleted": false
+  },
+  {
+    "qNo": 111,
+    "stem": "A science teacher Peter Tabichi has won the prestigious Global Teacher Prize 2019, which honours the world’s best teacher. He belongs to",
+    "finalAnswerText": "Kenya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 112,
+    "stem": "The Asian Competitiveness Institute (ACI) has released the Ease of Doing Business Rankings for Indian States. Identify the States in descending order :",
+    "finalAnswerText": "Andhra Pradesh, Maharastra and Delhi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 113,
+    "stem": "Andhra Pradesh has topped Ease of Living Index Rankings under AMRUT in 2018. It was followed by",
+    "finalAnswerText": "Odisha and Madhya Pradesh",
+    "isDeleted": false
+  },
+  {
+    "qNo": 114,
+    "stem": "According to UNCTAD’s Trade and Development Report (TDR) 2017, one of the following statements is not correct : India and China at their current levels of growth, they will become “growth poles” for global economy in near future.",
+    "finalAnswerText": "క నాో",
+    "isDeleted": false
+  },
+  {
+    "qNo": 115,
+    "stem": "Union Government has constituted a six member committee to look at selling as many as 149 State- owned gas and oil fields. The committee will be headed by",
+    "finalAnswerText": "Rajiv Kumar",
+    "isDeleted": false
+  },
+  {
+    "qNo": 116,
+    "stem": "Who is the winner of United Nations Human Rights Prize 2018, in the field of activities for the rights of Women and Girls Three options are correct i.e Ms. Joenia Wapichana, Ms. Asma Jahangir and Ms.",
+    "finalAnswerText": "Rebeca Gyumi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 117,
+    "stem": "How many Municipal Corporations are there in Andhra Pradesh ? 16 Three options are correct i.e మిస్ . జోతుయా ఴ఩఺చానా ,",
+    "finalAnswerText": "16",
+    "isDeleted": false
+  },
+  {
+    "qNo": 118,
+    "stem": "Who is the first IPS and ITBP woman officer to successfully conquer the South Pole ?",
+    "finalAnswerText": "Aparna Kumar",
+    "isDeleted": false
+  },
+  {
+    "qNo": 119,
+    "stem": "Prana Raksha web application has been developed by the Chittoor Police. The app has been designed To save the lives of road accident victims and",
+    "finalAnswerText": "reach out to women in distress.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 120,
+    "stem": "Who has taken charge as the first Chief Justice of Andhra Pradesh in Vijayawada ?",
+    "finalAnswerText": "Justice Praveen Kumar",
+    "isDeleted": false
+  }
+]

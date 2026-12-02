@@ -1,0 +1,11 @@
+{
+  "url": "https://portal-psc.ap.gov.in/HomePages/KeysToPapers#menuskiper",
+  "label": "sub_2",
+  "title": "",
+  "status": null,
+  "navLinks": [],
+  "allLinks": [],
+  "tables": [],
+  "textSample": "",
+  "error": "page.goto: Navigation to \"https://portal-psc.ap.gov.in/HomePages/KeysToPapers#menuskiper\" is interrupted by another navigation to \"https://portal-psc.ap.gov.in/HomePages/KeysToPapers#\"\nCall log:\n\u001b[2m  - navigating to \"https://portal-psc.ap.gov.in/HomePages/KeysToPapers#menuskiper\", waiting until \"domcontentloaded\"\u001b[22m\n"
+}

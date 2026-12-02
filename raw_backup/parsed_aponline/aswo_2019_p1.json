@@ -1,0 +1,2962 @@
+[
+  {
+    "qNo": 1,
+    "qId": "862521",
+    "page": 1,
+    "stem": "Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 50,
+    "qId": "862521200",
+    "page": 23,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 51,
+    "qId": "862521201",
+    "page": 23,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 52,
+    "qId": "862521202",
+    "page": 24,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 53,
+    "qId": "862521203",
+    "page": 25,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 54,
+    "qId": "862521204",
+    "page": 25,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 55,
+    "qId": "862521205",
+    "page": 25,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 56,
+    "qId": "862521206",
+    "page": 26,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 57,
+    "qId": "862521207",
+    "page": 26,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 58,
+    "qId": "862521208",
+    "page": 26,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 59,
+    "qId": "862521209",
+    "page": 27,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 60,
+    "qId": "862521210",
+    "page": 27,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 61,
+    "qId": "86252121",
+    "page": 28,
+    "stem": "Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 62,
+    "qId": "862521212",
+    "page": 28,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 63,
+    "qId": "862521213",
+    "page": 28,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 64,
+    "qId": "862521214",
+    "page": 29,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 65,
+    "qId": "862521215",
+    "page": 29,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 66,
+    "qId": "862521216",
+    "page": 30,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 67,
+    "qId": "862521217",
+    "page": 30,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 68,
+    "qId": "862521218",
+    "page": 30,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 69,
+    "qId": "862521219",
+    "page": 31,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 70,
+    "qId": "862521220",
+    "page": 31,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 71,
+    "qId": "862521221",
+    "page": 31,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 72,
+    "qId": "862521222",
+    "page": 32,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 73,
+    "qId": "862521223",
+    "page": 32,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 74,
+    "qId": "862521224",
+    "page": 33,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 75,
+    "qId": "862521225",
+    "page": 33,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 76,
+    "qId": "862521226",
+    "page": 34,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 77,
+    "qId": "862521227",
+    "page": 34,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 78,
+    "qId": "862521228",
+    "page": 35,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 79,
+    "qId": "862521229",
+    "page": 35,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 80,
+    "qId": "862521230",
+    "page": 36,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 81,
+    "qId": "862521231",
+    "page": 36,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 82,
+    "qId": "862521232",
+    "page": 36,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 83,
+    "qId": "862521233",
+    "page": 37,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 84,
+    "qId": "862521234",
+    "page": 37,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 85,
+    "qId": "862521235",
+    "page": 37,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 86,
+    "qId": "862521236",
+    "page": 38,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 87,
+    "qId": "862521237",
+    "page": 38,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 88,
+    "qId": "862521238",
+    "page": 39,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 89,
+    "qId": "862521239",
+    "page": 39,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 90,
+    "qId": "862521240",
+    "page": 39,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 91,
+    "qId": "862521241",
+    "page": 40,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 92,
+    "qId": "862521242",
+    "page": 40,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 93,
+    "qId": "862521243",
+    "page": 41,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 94,
+    "qId": "862521244",
+    "page": 41,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 95,
+    "qId": "862521245",
+    "page": 42,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 96,
+    "qId": "862521246",
+    "page": 42,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 97,
+    "qId": "862521247",
+    "page": 42,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 98,
+    "qId": "862521248",
+    "page": 43,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 99,
+    "qId": "862521249",
+    "page": 43,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 100,
+    "qId": "862521250",
+    "page": 44,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 101,
+    "qId": "862521251",
+    "page": 44,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 102,
+    "qId": "862521252",
+    "page": 44,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 103,
+    "qId": "862521253",
+    "page": 45,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 104,
+    "qId": "862521254",
+    "page": 45,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 105,
+    "qId": "862521255",
+    "page": 45,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 106,
+    "qId": "862521256",
+    "page": 46,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 107,
+    "qId": "862521257",
+    "page": 46,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 108,
+    "qId": "862521258",
+    "page": 47,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 109,
+    "qId": "862521259",
+    "page": 47,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 10 Question Id : 862521260 Question T ype : MCQ Option Shuffling : Y es Is Question Mandatory : No Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 1 1 Question Id : 862521261 Question T ype : MCQ Option Shuffling : Y es Is Question Mandatory : No Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 12 Question Id : 862521262 Question T ype : MCQ Option Shuffling : Y es Is Question Mandatory : No Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+        "isCorrect": true
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 13 Question Id : 862521263 Question T ype : MCQ Option Shuffling : Y es Is Question Mandatory : No Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 14 Question Id : 862521264 Question T ype : MCQ Option Shuffling : Y es Is Question Mandatory : No Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 15 Question Id : 862521265 Question T ype : MCQ Option Shuffling : Y es Is Question Mandatory : No Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 16 Question Id : 862521266 Question T ype : MCQ Option Shuffling : Y es Is Question Mandatory : No Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 17 Question Id : 862521267 Question T ype : MCQ Option Shuffling : Y es Is Question Mandatory : No Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 18 Question Id : 862521268 Question T ype : MCQ Option Shuffling : Y es Is Question Mandatory : No Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 19 Question Id : 862521269 Question T ype : MCQ Option Shuffling : Y es Is Question Mandatory : No Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 120,
+    "qId": "862521270",
+    "page": 52,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 121,
+    "qId": "862521271",
+    "page": 52,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 122,
+    "qId": "862521272",
+    "page": 52,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 123,
+    "qId": "862521273",
+    "page": 53,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 124,
+    "qId": "862521274",
+    "page": 53,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 125,
+    "qId": "862521275",
+    "page": 54,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Shuffling Allowed : Y es",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Question Shuffling Allowed : Y es"
+  },
+  {
+    "qNo": 126,
+    "qId": "862521276",
+    "page": 54,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33 Note: For this question, discrepancy is found in question/answer . So,this question is ignored for all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  },
+  {
+    "qNo": 127,
+    "qId": "862521277",
+    "page": 54,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 128,
+    "qId": "862521278",
+    "page": 55,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 129,
+    "qId": "862521279",
+    "page": 55,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 130,
+    "qId": "862521280",
+    "page": 56,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 131,
+    "qId": "862521281",
+    "page": 56,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 132,
+    "qId": "862521282",
+    "page": 56,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 133,
+    "qId": "862521283",
+    "page": 57,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 134,
+    "qId": "862521284",
+    "page": 57,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 135,
+    "qId": "862521285",
+    "page": 58,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 136,
+    "qId": "862521286",
+    "page": 58,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 137,
+    "qId": "862521287",
+    "page": 59,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 138,
+    "qId": "862521288",
+    "page": 60,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 139,
+    "qId": "862521289",
+    "page": 60,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 140,
+    "qId": "862521290",
+    "page": 61,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 141,
+    "qId": "862521291",
+    "page": 61,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 142,
+    "qId": "862521292",
+    "page": 62,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 143,
+    "qId": "862521293",
+    "page": 62,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 144,
+    "qId": "862521294",
+    "page": 63,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 145,
+    "qId": "862521295",
+    "page": 64,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 146,
+    "qId": "862521296",
+    "page": 65,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 147,
+    "qId": "862521297",
+    "page": 66,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 148,
+    "qId": "862521298",
+    "page": 67,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 149,
+    "qId": "862521299",
+    "page": 68,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 150,
+    "qId": "862521300",
+    "page": 69,
+    "stem": "Negative Marks Display T ext : 1/3 Option Orientation : V ertical Corr ect Marks : 1 W r ong Marks : 0.33",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  }
+]

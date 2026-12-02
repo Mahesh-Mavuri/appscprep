@@ -1,0 +1,4392 @@
+[
+  {
+    "qNo": 1,
+    "qId": "44100965271",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 W h i c h o f t h e f o l l o w i n g s t a t e m e n t s o f a c c u r a t e a n d p r e c i s e m e a s u r e m e n t s i s / a r e c o r r e c t ? a . A n a c c u r a t e m e a s u r e m e n t i s o n e i n w h i c h s y s t e m a ti c e r r o r s a r e s m a l l b . A p r e c i s e m e a s u r e m e n t i s o n e i n w h i c h t h e r a n d o m e r r o r s a r e s m a l l c . A n a c c u r a t e m e a s u r e m e n t i s o n e i n w h i c h t h e r a n d o m e r r o r s a r e s m a l l d . A p r e c i s e m e a s u r e m e n t i s o n e i n w h i c h s y s t e m a ti c e r r o r s a r e s m a l l",
+    "options": [
+      {
+        "num": "1",
+        "text": "O n l y d i s c o r r e c t",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "B o t h b a n d c",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "B o t h a a n d b",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "O n l y b i s c o r r e c t",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "B o t h a a n d b"
+  },
+  {
+    "qNo": 2,
+    "qId": "441009652712",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 R e a d t h e f o l l o w i n g A s s e r ti o n ( A ) a n d R e a s o n ( R ) a n d s e l e c t t h e c o r r e c t a n s w e r . A s s e r ti o n ( A ) : I n a n a n a l y ti c fu n c ti o n , t h e v a r i a b l e s x , y c a n b e r e p l a c e d b y t h e i r e q u i v a l e n t s i n t e r m s o f a n d w d e p e n d s o n l y o n a n d d o e s n o t i n v o l v e R e a s o n ( R ) : S i n c e w , b y h y p o t h e s i s , i s a n a n a l y ti c fu n c ti o n , a n d u a n d v s a ti s f y t h e C a u c h y - R i e m a n n c o n d i ti o n s .",
+    "options": [
+      {
+        "num": "1",
+        "text": "A is false but R is true",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are false",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both A and R are true",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Both A and R are true"
+  },
+  {
+    "qNo": 3,
+    "qId": "441009652713",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 R e a d t h e s t a t e m e n t a n d c o n c l u s i o n a n d s e l e c t t h e c o r r e c t o p ti o n . S t a t e m e n t : F o u r i e r s e r i e s a r e e x t e n s i v e l y u s e d t o r e p r e s e n t p e r i o d i c fu n c ti o n s , e s p e c i a l l y w a v e f o r m s f o r s i g n a l p r o c e s s i n g . C o n c l u s i o n : I n t h e s t u d y o f e l e c t r i c a l c i r c u i t y , t h e p e r i o d i c s q u a r e w a v e p o t e n ti a l c a n b e e x p a n d e d b y a F o u r i e r s e r i e s o f t a n g e n t p e r i o d i c fu n c ti o n .",
+    "options": [
+      {
+        "num": "1",
+        "text": "T h e c o n c l u s i o n s t a t e d i s p r o b a b l y f a l s e",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T h e c o n c l u s i o n s t a t e d i s d e ﬁ n i t e l y f a l s e",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "T h e c o n c l u s i o n s t a t e d i s d e ﬁ n i t e l y t r u e",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "N o c o n c l u s i o n c a n b e r e a c h e d",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "T h e c o n c l u s i o n s t a t e d i s d e ﬁ n i t e l y f a l s e"
+  },
+  {
+    "qNo": 4,
+    "qId": "441009652718",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 W h i c h o f t h e f o l l o w i n g s t a t e m e n t s r e g a r d i n g a c c u r a t e a n d p r e c i s e m e a s u r e m e n t s i s / a r e c o r r e c t ? a . A n a c c u r a t e m e a s u r e m e n t i s o n e i n w h i c h s y s t e m a ti c e r r o r s a r e s m a l l b . A p r e c i s e m e a s u r e m e n t i s o n e i n w h i c h t h e r a n d o m e r r o r s a r e s m a l l c . A n a c c u r a t e m e a s u r e m e n t i s o n e i n w h i c h t h e r a n d o m e r r o r s a r e s m a l l d . A p r e c i s e m e a s u r e m e n t i s o n e i n w h i c h s y s t e m a ti c e r r o r s a r e s m a l l",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only d is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both b and c",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both a and b",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Only b is correct",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both a and b"
+  },
+  {
+    "qNo": 5,
+    "qId": "441009652835",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The integrating factor in the dif ferential equation dy/dx + P(x) y = Q(x) is given by:",
+    "options": [
+      {
+        "num": "1",
+        "text": "e ∫ P ( x ) d x",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "∫P(x)dx",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "e ∫ Q ( x ) d x",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "∫Q(x)dx",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "e ∫ P ( x ) d x"
+  },
+  {
+    "qNo": 6,
+    "qId": "441009937258",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the integrating factor (I.F .) for the equation ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "e x",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "e 2 x",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "e − 2 x",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "x 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "e 2 x"
+  },
+  {
+    "qNo": 7,
+    "qId": "441009652716",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In 200 tosses of a coin, 1 15 heads and 85 tails were observed. Find the value of Chi-square .",
+    "options": [
+      {
+        "num": "1",
+        "text": "5.4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "4.5",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "2.4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "6.2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "4.5"
+  },
+  {
+    "qNo": 8,
+    "qId": "441009652719",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-R , B-Q , C-P , D-T",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-R , B-P , C-Q, D-S",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-P , B-Q , C-R , D-T",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-Q , B-R , C-P , D-T",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-R , B-Q , C-P , D-T"
+  },
+  {
+    "qNo": 9,
+    "qId": "441009652751",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 10,
+    "qId": "441009652831",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the determinant of any matrix in the SU(2) group?",
+    "options": [
+      {
+        "num": "1",
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "-1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Any real number Question Number : 1 1 Question Id : 441009937275 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 What is the value of the first Hermite polynomial H 1 (x)?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2x",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "x",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1"
+  },
+  {
+    "qNo": 12,
+    "qId": "441009937286",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which series can represent a function with an isolated singularity within an annulus?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T aylor series",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Laurent series",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Fourier series",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Maclaurin series",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Laurent series"
+  },
+  {
+    "qNo": 13,
+    "qId": "441009652715",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Fit a straight line for the following data using least square method. x −1 0 1 2 y 10 9 7 5",
+    "options": [
+      {
+        "num": "1",
+        "text": "y = −2.4x + 7.6",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "y = −4.2x − 6.7",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "y = −1.7x + 8.6",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "y = 4.3x + 10.2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "y = −1.7x + 8.6"
+  },
+  {
+    "qNo": 14,
+    "qId": "441009652717",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 M a t c h t h e n o r m a l e q u a ti o n s f o r d i ﬀ e r e n t P o l y n o m i a l s . Polynomial Normal equations A. P . B. Q. C. R. D. S.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-R, B-P , C-S , D-Q",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-P , B-S , C-R , D-Q",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A- S, B- P , C-Q, D-R",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-S, B-P , C-R, D-Q",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-R, B-P , C-S , D-Q"
+  },
+  {
+    "qNo": 15,
+    "qId": "441009652752",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 16,
+    "qId": "441009652791",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "1, 1, 0",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1, −1, 0",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1, −1, 2",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "2, 0, 1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "1, −1, 2"
+  },
+  {
+    "qNo": 17,
+    "qId": "441009652832",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "f(z) has a pole of order 2 at z = 1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "f(z) has a simple pole at z = -1",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "f(z) has an essential singularity at z = 1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "f(z) has no poles",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "f(z) has a simple pole at z = -1"
+  },
+  {
+    "qNo": 18,
+    "qId": "441009937299",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the residue of f(z)=1/(z 2 +1) at z=i?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1/(2i)",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1/(−2i)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "i",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "-i",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1/(2i)"
+  },
+  {
+    "qNo": 19,
+    "qId": "441009652750",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 U n d e r t h e c o n v e n ti o n a l c o n s i d e r a ti o n o f L o r e n t z t r a n s f o r m a ti o n f o r c o o r d i n a t e s , w h i c h o f t h e f o l l o w i n g i s c o r r e c t ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "P",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Q",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "R",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "S",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "P"
+  },
+  {
+    "qNo": 20,
+    "qId": "441009652828",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Given below is a statement and a conclusion. Select the correct options. Statement: In a perfectly inelastic collision, two bodies stick together after the collision. Conclusion: The kinetic ener gy of the system is conserved in a perfectly inelastic collision.",
+    "options": [
+      {
+        "num": "1",
+        "text": "The conclusion follows the statement",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The conclusion does not follow the statement",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The conclusion is true if the bodies have equal mass",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The conclusion is true only for one-dimensional collisions",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The conclusion does not follow the statement"
+  },
+  {
+    "qNo": 21,
+    "qId": "441009901905",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the following two statements carefully and choose the correct option based on their correctness and the relationship between them. Statement I: The motion of a planet around the Sun is confined to a plane. Statement II: The gravitational force between the Sun and planet is a central force.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both statements are true, and II explains I",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both are true, but II does not explain I",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "I is true, II is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "I is false, II is true",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both statements are true, and II explains I"
+  },
+  {
+    "qNo": 22,
+    "qId": "441009937330",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A boy pushes a wall with a force of 50 N. What is the force exerted by the wall on the boy?",
+    "options": [
+      {
+        "num": "1",
+        "text": "0 N",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "25 N",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "50 N",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Cannot be determined",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "50 N"
+  },
+  {
+    "qNo": 23,
+    "qId": "441009652710",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 R ead the giv en s t a t emen ts and c onclusions c ar e fully and decide which of the giv en c onclusion(s) logic ally f ollo w(s) fr om the s t a t emen ts. St a t emen t: In our thr ee-dimensional w orld, the number n of g ener aliz ed c oor dina t ed f or N particles is cert ainly not mor e than 3N and, f or a c ons tr ained s y s t em is usually less. Conclusion I: Gener aliz ed c oor dina t es ar e dependen t v ariables. Conclusion II: F or a rigid body , the number of particles N ma y be of or der 10 2 3 , wher e a number of g ener aliz ed c oor dina t es n is 6 which is c on tr adict or y t o the s t a t emen t.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both the conclusions follow",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither conclusion I nor II follows",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Neither conclusion I nor II follows"
+  },
+  {
+    "qNo": 24,
+    "qId": "441009652748",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The principal moments of inertia of a uniform circular disk of mass (M) and radius (a) are given by:",
+    "options": [
+      {
+        "num": "1",
+        "text": "1/4 Ma 2 , 1/4 Ma 2 , 1/2 Ma 2",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1/4 Ma 2 , 1/2 Ma 2 , 1/2 Ma 2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Ma 2 , Ma 2 , 2 Ma 2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1/2 Ma 2 , Ma 2 , Ma 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1/4 Ma 2 , 1/4 Ma 2 , 1/2 Ma 2"
+  },
+  {
+    "qNo": 25,
+    "qId": "441009652824",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the coordinates/variable with their properties in periodic motion and select the correct option. Coordinates/V ariable Properties 1 Cyclic Coordinate a Appears in the Lagrangian but does not appear in the Hamiltonian equations of motion 2 Non-cyclic Coordinate b The conjugate momentum is conserved and can be used to find the action variable 3 Action V ariable c The coordinate for which the Lagrangian does not explicitly depend on it 4 Generalized Coordinate d Represents the position in the phase space that changes with time",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-c, 2-d, 3-b, 4-a",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1-d, 2-c, 3-b, 4-a",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1-c, 2-d, 3-a, 4-b",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-a, 2-b, 3-c, 4-d",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1-c, 2-d, 3-b, 4-a"
+  },
+  {
+    "qNo": 26,
+    "qId": "441009652825",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In the context of canonical transformations, the conservation of which quantity is directly related to Liouville's theorem?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Ener gy",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Momentum",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Phase space volume",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Angular momentum",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Phase space volume"
+  },
+  {
+    "qNo": 27,
+    "qId": "441009652842",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Let A, B, and C be functions of phase space variables (coordinates and momenta of a mechanical system). If { , } represents the Poisson bracket, the value of {A, {B,C}} – {{A, B}, C} is given by:",
+    "options": [
+      {
+        "num": "1",
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "{B, {C, A}}",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "{A, {C, B}}",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "{{C, A}, B}",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "{{C, A}, B}"
+  },
+  {
+    "qNo": 28,
+    "qId": "441009652844",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A particle of mass 'm' mo v es in one dimensional pot en tial V(x) = a x 3 /3 + b x 4 /4, wher e a , b > 0. One of the equilibrium poin ts is x = 0. The angular fr equency of the small oscilla tions about the other equilibrium poin t is:",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 29,
+    "qId": "441009652826",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the pseudo forces with their properties in central force motion and select the correct option. Pseudo forces Properties in central force 1 Centrifugal force a Influences the particle's motion by changing its apparent velocity relative to the rotating frame. 2 Coriolis Force b Acts perpendicular to the direction of the particle's velocity and is dependent on the rotation rate of the frame 3 Linear Acceleration Force c Causes a pseudo force that is proportional to the linear acceleration of the reference frame 4 d'Alembert's Force d Appears as a result of inertia and is used to transform a dynamic problem into a static one in a non-inertial frame",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-b, 2-a, 3-c, 4-d",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1-a, 2-b, 3-c, 4-d",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1-c, 2-b, 3-d, 4-a",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-b, 2-a, 3-d, 4-c",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1-b, 2-a, 3-c, 4-d"
+  },
+  {
+    "qNo": 30,
+    "qId": "441009652829",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "Stable",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Unstable",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Conditionally stable depending on the length L",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neutrally stable",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Stable"
+  },
+  {
+    "qNo": 31,
+    "qId": "441009652841",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In a s y s t em described b y the Lagr angian L = L( q i , q . i , t), wher e q i r epr esen ts g ener aliz ed c oor dina t es and q . i r epr esen ts g ener aliz ed v elocities, the Euler -Lagr ang e equa tion is used t o ﬁ nd the equa tions of motion. Giv en tha t L is e xplicitly dependen t on time t, which of the f ollo wing c orr ectly e xpr esses the Euler -Lagr ang e equa tion?",
+    "options": [
+      {
+        "num": "1",
+        "text": "d / d t ( ∂ L / ∂ q . ) + ∂ L / ∂ q = 0",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "d / d t ( ∂ L / ∂ q . ) − ∂ L / ∂ q = 0",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "d / d t ( ∂ L / ∂ q ) − ∂ L / ∂ q . = 0",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "d / d t ( ∂ L / ∂ q ) + ∂ L / ∂ q . = 0",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "d / d t ( ∂ L / ∂ q . ) − ∂ L / ∂ q = 0"
+  },
+  {
+    "qNo": 32,
+    "qId": "441009901940",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following between Situation in Non-Inertial Frame (Column A) and Pseudoforce experienced (Column B). Column A Column B A A person in an accelerating elevator going up 1 Rightward force B A person sitting in a car taking a left turn 2 Backward force C A mass hanging from a string in a car accelerating forward 3 Downward force D A person standing on a rotating merry-go- round 4 Outward (radially away) force",
+    "options": [
+      {
+        "num": "1",
+        "text": "A → 3 B → 1 C → 2 D → 4",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A → 4 B → 1 C → 2 D → 3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A → 3 B → 2 C → 1 D → 4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A → 3 B → 4 C → 2 D → 1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A → 3 B → 1 C → 2 D → 4"
+  },
+  {
+    "qNo": 33,
+    "qId": "441009937352",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 For a 1D potential V(x), the equilibrium point x 0 is stable if ________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "V′(x 0 )=0 and V′′(x 0 )<0",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "V′(x 0 )≠0",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V′(x 0 )=0 and V′′(x 0 )>0",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "V(x 0 )=0",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "V′(x 0 )=0 and V′′(x 0 )>0"
+  },
+  {
+    "qNo": 34,
+    "qId": "441009652823",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following conditions must be met for Gauss's Law to be useful in calculating the electric field?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The char ge distribution must be uniform",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The surface must be symmetrical, like a sphere or cylinder",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The char ges must be in motion",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The surface must be non-conductive",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The surface must be symmetrical, like a sphere or cylinder"
+  },
+  {
+    "qNo": 35,
+    "qId": "441009652846",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A s t a t emen t is giv en f ollo w ed b y tw o c onclusions. Iden tif y which of the giv en c onclusions is/ ar e true based on the f ollo wing s t a t emen t. St a t emen t: Acc or ding t o the Biot -Sa v art La w , the magne tic ﬁ eld B a t a poin t in space due t o a curr en t -c arr ying wir e segmen t is pr oportional t o the magnitude of the curr en t and the leng th of the wir e segmen t. Conclusions: (I) The magne tic ﬁ eld is dir ectly pr oportional t o the curr en t ﬂ o wing thr ough the wir e. (II) The magne tic ﬁ eld is in v er sely pr oportional t o the dis t ance fr om the wir e segmen t.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I is true.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II is true.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both conclusions I and II are true.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither conclusion I nor II is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only conclusion I is true."
+  },
+  {
+    "qNo": 36,
+    "qId": "441009652849",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The velocity of plane electromagnetic wave in vacuum is given by:",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 37,
+    "qId": "441009909663",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following conclusions follow(s) with respect to the given statement? Statement: Biot Savart law is used to determine the magnetic field at the centre of a circular current carrying loop. Conclusion I: Magnetic field at the centre is inversely proportional to the radius of the loop. Conclusion II: Magnetic field at the centre is directly proportional to the square of the radius of the loop.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both I and II follow",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only conclusion I follows"
+  },
+  {
+    "qNo": 38,
+    "qId": "441009937432",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following will NOT contribute to the net electric flux through a closed surface according to Gauss’ s law?",
+    "options": [
+      {
+        "num": "1",
+        "text": "A point char ge located outside the surface",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A point char ge enclosed within the surface",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A uniformly distributed char ge enclosed by the surface",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A conducting shell carrying a net char ge placed entirely inside the surface",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A point char ge located outside the surface"
+  },
+  {
+    "qNo": 39,
+    "qId": "441009652744",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 I d e n ti f y t h e p o l a r i z a ti o n o f t h e w a v e g i v e n t h a t Ex = 2 c o s w t a n d E y = c o s w t .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Elloptical",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Parallel",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Circular",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Linear",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Linear"
+  },
+  {
+    "qNo": 40,
+    "qId": "441009652745",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 M a t c h L i s t - I w i t h L i s t - I I . L i s t - I L i s t - I I El e c t r o m a g n e ti c w a v e s W a v e l e n g t h ( m ) P . M i c r o w a v e s A . 1 0 5 Q . G a m m a r a y s B . 1 0 − 1 R . U l t r a vi o l e t w a v e s C . 1 0 − 7 S . R F w a v e s D . 1 0 − 1 2 C h o o s e t h e c o r r e c t a n s w e r fr o m t h e o p ti o n s g i v e n b e l o w .",
+    "options": [
+      {
+        "num": "1",
+        "text": "P - B , Q - D , R - A , S - C",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "P - B , Q - D , R - C , S - A",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "P - C , Q - D , R - B , S - A",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "P - D , Q - A , R - C , S - B",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "P - B , Q - D , R - C , S - A"
+  },
+  {
+    "qNo": 41,
+    "qId": "441009652789",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The coherence length of an electromagnetic wave is ___________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "the distance over which the wave maintains a fixed amplitude",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "the maximum distance over which two points on the wavefront are coherent",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "the distance light travels in one period",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "the distance over which the wave's phase is maintained in a fiber optic cable",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "the maximum distance over which two points on the wavefront are coherent"
+  },
+  {
+    "qNo": 42,
+    "qId": "441009652790",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusion carefully and select the correct option. Statement: The Brewster angle is the angle of incidence at which no reflection occurs for light polarised parallel to the plane of incidence. Conclusion: At Brewster's angle, the reflected wave is perfectly polarized perpendicular to the plane of incidence.",
+    "options": [
+      {
+        "num": "1",
+        "text": "The statement and conclusion are true, and the conclusion is a correct explanation of the statement.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "The statement and conclusion are true, and the conclusion is not correct explanation of the statement.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The statement is true but the conclusion is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The statement is false and the conclusion is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The statement and conclusion are true, and the conclusion is a correct explanation of the statement."
+  },
+  {
+    "qNo": 43,
+    "qId": "441009652851",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A point char ge q is performing simple harmonic oscillations of amplitude A at angular frequency ω. Using Larmor ’ s formula, the power radiated by the char ge is proportional to:",
+    "options": [
+      {
+        "num": "1",
+        "text": "q w 2 A 2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "q w 4 A 2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "q 2 w 2 A 2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "q 2 w 4 A 2",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "q 2 w 4 A 2"
+  },
+  {
+    "qNo": 44,
+    "qId": "441009902772",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the statement and the conclusions that follow . Select which of the conclusions logically follow(s) from the statement. Statement: When an electromagnetic wave strikes the boundary between two media at normal incidence, part of it gets reflected and part transmitted. Conclusion I: The reflection depends on the dif ference in refractive indices of the two media. Conclusion II: T otal reflection occurs only if the second medium is a perfect conductor .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion I follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion II follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Conclusion I and II follow .",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither Conclusion I nor II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both Conclusion I and II follow ."
+  },
+  {
+    "qNo": 45,
+    "qId": "441009937490",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The coherence length of a wave is the distance over which the __________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "amplitude drops to zero",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "frequency changes",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "phase correlation is maintained",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "polarization remains unchanged",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "phase correlation is maintained"
+  },
+  {
+    "qNo": 46,
+    "qId": "441009652726",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 C a l c u l a t e t h e r e ﬂ e c ti o n c o e ﬃ c i e n t f o r t h e n o r m a l i n c i d e n c e o f e l e c t r o m a g n e ti c w a v e s p o l a r i z e d p a r a l l e l t o t h e p l a n e o f i n c i d e n c e . ( C o n s i d e r )",
+    "options": [
+      {
+        "num": "1",
+        "text": "0.025",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "0.046",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "0.04",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "0.03",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "0.04"
+  },
+  {
+    "qNo": 47,
+    "qId": "441009652788",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Dif fraction occurs when electromagnetic waves ___________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Pass through a medium with varying refractive index",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Reflect of f a surface",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Encounter an obstacle or opening that is comparable in size to their wavelength",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Refract at the interface of two dif ferent media",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Encounter an obstacle or opening that is comparable in size to their wavelength"
+  },
+  {
+    "qNo": 48,
+    "qId": "441009652848",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A circular conducting ring of radius R rotates with constant angular velocity ω about its diameter placed along the x -axis. A uniform magnetic field B is applied along the y -axis. If at time t = 0, the ring is entirely in the xy-plane, the emf induced in the ring at time t > 0 is:",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 49,
+    "qId": "441009652852",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Ma t ch the quan tities r ela t ed t o r e t ar ded pot en tials (le ft c olumn) with their c orr ect de ﬁ nitions (righ t c olumn) and select the c orr ect op tion. Q u a n ti ti e s D e ﬁ n i ti o n s (P) R e t a r d e d ti m e ( t r ) (A) ( 1 / 4 p e o ) ( r ( r ' , t r ) / r ) d t ’ (Q) R e t a r d e d v e c t o r p o t e n ti a l A ( r , t ) (B) - Ñ V ( r , t ) - ∂ A ( r , t )/ ∂ t (R) R e t a r d e d e l e c t r i c p o t e n ti a l V ( r , t ) (C) ( 1 / 4 p e o ) ( J ( r ' , t r ) / r ) d t ’ (S) El e c t r i c ﬁ e l d E ( r , t ) (D) t - r / c",
+    "options": [
+      {
+        "num": "1",
+        "text": "P – B, Q – A, R – C, S - D",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "P – D, Q – C, R – A, S - B",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "P – D, Q – B, R – C, S - A",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "P – C, Q – A, R – B, S - D",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "P – D, Q – C, R – A, S - B"
+  },
+  {
+    "qNo": 50,
+    "qId": "441009937501",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which EM wave is most likely to under go significant dif fraction around buildings?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Gamma rays",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "X-rays",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V isible light",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Radio waves",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Radio waves"
+  },
+  {
+    "qNo": 51,
+    "qId": "441009965725",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following quantities with respect to retarded potentials List A (Quantities) List B (Description) P . Retarded scalar potentials A. Depends on source charge, its position, and retarded time Q. Guage choice B. Ensures scalar and vector potentials satisfy wave equations R. Lienard Wiechert Potentials C. Solutions of Maxwell’ s equations for a moving point charge",
+    "options": [
+      {
+        "num": "1",
+        "text": "P-A, Q-B, R-C",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "P-C, Q-B, R-A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "P-B, Q-A, R-C",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "P-A, Q-C, R-B",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "P-A, Q-B, R-C"
+  },
+  {
+    "qNo": 52,
+    "qId": "441009652708",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Consider the statement and answer which of the given conclusions can be derived based on the statement. Statement: Matter has dual 'W ave-particle' nature. In some cases, it behaves like a particle, while in other cases like a wave process. Conclusion: The particle and wave properties are strictly complementary .",
+    "options": [
+      {
+        "num": "1",
+        "text": "The conclusion stated is probably false",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The conclusion stated is definitely false",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The conclusion stated is definitely true",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "No conclusion can be reached",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The conclusion stated is definitely true"
+  },
+  {
+    "qNo": 53,
+    "qId": "441009652777",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The Klein-Gordon equation is derived from which fundamental relativistic relation?",
+    "options": [
+      {
+        "num": "1",
+        "text": "E 2 = p 2 + m 2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "E 2 = p 2 c 2 + m 2 c 4",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "E = mc 2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "E=pc",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "E 2 = p 2 c 2 + m 2 c 4"
+  },
+  {
+    "qNo": 54,
+    "qId": "441009652787",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The ener gy levels of a particle in a box are ____________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Equally spaced",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Inversely proportional to the quantum number n",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Proportional to the square of the quantum number n",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Independent of the quantum number n",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Proportional to the square of the quantum number n"
+  },
+  {
+    "qNo": 55,
+    "qId": "441009938646",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The quantum number n for the particle in a box:",
+    "options": [
+      {
+        "num": "1",
+        "text": "Can be zero or positive",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Can take any value",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Starts from 1",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Starts from -1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Starts from 1"
+  },
+  {
+    "qNo": 56,
+    "qId": "441009938700",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The Klein-Gordon equation is a/an ___________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "first-order dif ferential equation in time",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "second-order dif ferential equation in both space and time",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "first-order in space and second-order in time",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "algebraic equation",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "second-order dif ferential equation in both space and time"
+  },
+  {
+    "qNo": 57,
+    "qId": "441009652705",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the following Assertion and Reason and select the correct option. Assertion (A): Fermi Golden rule has been successfully employed to calculate the transition probabilities between two states and their corresponding life times. Reason (R): The intensities of spectral lines are proportional to transition probabilities as they depend on the rate of transfer of ener gy between electromagnetic field and the system.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are false",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A is false but R is true",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is true but R is false",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Both A and R are true"
+  },
+  {
+    "qNo": 58,
+    "qId": "441009652706",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 M a t c h t h e f o l l o w i n g p a r ti c l e t y p e s a n d t h e i r c o r r e s p o n d i n g w a v e fu n c ti o n p r o p e r ti e s w i t h t h e c o r r e c t c h a r a c t e r i s ti c s a n d b e h a vi o u r s . Particle T ypes and W ave Function Properties Characteristics and Behaviors A. Iden tic al particles with half in t eg er spins P . An tis ymme tric w a v e functions B. Iden tic al particles with in t eg er spins Q. S ymme tric w a v e functions C. P articles tha t ar e described b y an tis ymme tric w a v e functions R. c an occup y a s t a t e with an y number D. P articles tha t ar e described b y s ymme tric w a v e functions S. c an occup y a s t a t e with 0 or 1.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-P , B- Q, C-S , D-R",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-Q , B- P , C-S , D-R",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-P , B- Q, C-R , D-S",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-P , B- R, C-S , D-Q",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-P , B- Q, C-S , D-R"
+  },
+  {
+    "qNo": 59,
+    "qId": "441009652707",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "6.68 fm 2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "6.25 π fm 2",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "4.8 π fm 2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2.6 fm 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "6.25 π fm 2"
+  },
+  {
+    "qNo": 60,
+    "qId": "441009652779",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is true regarding the application of perturbation theory to systems of identical particles?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The Pauli exclusion principle requires that the total wavefunction for identical fermions must be symmetric",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The perturbation Hamiltonian does not af fect the symmetry properties of the wavefunction for identical particles",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The perturbation theory must account for the symmetry of the wavefunction due to the indistinguishability of the particles",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The perturbation theory only applies to systems of non-interacting particles",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The perturbation Hamiltonian does not af fect the symmetry properties of the wavefunction for identical particles"
+  },
+  {
+    "qNo": 61,
+    "qId": "441009652780",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In perturbation theory , which of the following is generally treated as the unperturbed Hamiltonian H 0 in the case of the hydrogen atom?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The full Hamiltonian including the electron-electron repulsion",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The Hamiltonian excluding relativistic ef fects and electron-electron repulsion",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The Hamiltonian that includes spin-orbit coupling",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The Hamiltonian that includes the interaction with an external electric field",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The Hamiltonian excluding relativistic ef fects and electron-electron repulsion"
+  },
+  {
+    "qNo": 62,
+    "qId": "441009652855",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Consider the following statements and choose the correct answer from the options given. Statement A: In perturbation theory , it is easier to compute the changes in the ener gy levels and wavefunctions with a scheme of successive corrections to the zero- field values. Statement B: Perturbation theory is applicable if the problem at hand cannot be solved exactly , but can be formulated by adding a \"small\" term to the mathematical description of the exactly solvable problem.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement A is true and B is false",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statement B is true and A is false",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both the statements are true",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both the statements are false",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both the statements are true"
+  },
+  {
+    "qNo": 63,
+    "qId": "441009938670",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In non-degenerate perturbation theory , the first-order correction to the ener gy is ____________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "zero",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "the expectation value of the perturbation",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "the square of the perturbation",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "imaginary",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "the expectation value of the perturbation"
+  },
+  {
+    "qNo": 64,
+    "qId": "441009938687",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 For two identical fermions in the same quantum state, the total wavefunction is _________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "symmetric",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "antisymmetric",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "zero",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "real and non-zero",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "zero"
+  },
+  {
+    "qNo": 65,
+    "qId": "441009652775",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The Dirac equation was formulated to describe which type of particles?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Spin-0 particles",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Spin-1 particles",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Spin-1/2 particles",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Spin-2 particles",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Spin-1/2 particles"
+  },
+  {
+    "qNo": 66,
+    "qId": "441009652782",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusion carefully and select the correct option. Statement: The Stern-Gerlach experiment can be used to measure the spin components of electrons and thus provides information about the spin projection along the direction of the magnetic field. Conclusion: The results of the Stern-Gerlach experiment depend on the strength of the magnetic field used.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both the statement and conclusion are correct, and the conclusion follows from the statement",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both the statement and conclusion are correct, but the conclusion does not follow from the statement",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The statement is correct, but the conclusion is incorrect",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The statement is incorrect, but the conclusion is correct",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Both the statement and conclusion are correct, but the conclusion does not follow from the statement"
+  },
+  {
+    "qNo": 67,
+    "qId": "441009902779",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the following statement and conclusion carefully and choose the correct option. Statement (S): In the Stern–Gerlach experiment with silver atoms, the observed splitting of the atomic beam into two components implies that the electron has an intrinsic spin. Conclusion (C): The central potential in the atom is responsible for the observed deflection pattern.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both S and C are true, and C is the correct explanation of S.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both S and C are true, but C is not the correct explanation of S.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "S is true, but C is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "S is false, but C is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "S is true, but C is false."
+  },
+  {
+    "qNo": 68,
+    "qId": "441009938707",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The negative ener gy solutions of the Dirac equation led to the prediction of __________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "positrons",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "neutrons",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "photons",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "quarks",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "positrons"
+  },
+  {
+    "qNo": 69,
+    "qId": "4410091000130",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following depicts the correct relation between momentum and position wave function?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 70,
+    "qId": "441009652765",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given Assertion and Reason carefully and select the correct option. Assertion (A): The principle of detailed balance ensures that in equilibrium, the rate of transition from state i to state j is equal to the rate of transition from state j to state i. Reason (R): Detailed balance is a condition for a system to be in thermodynamic equilibrium, which implies that the forward and backward transition rates between any two states are equal.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Assertion and Reason are true, and the Reason is the correct explanation for the Assertion",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both Assertion and Reason are true, but the Reason is not the correct explanation for the Assertion",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assertion is true, but the Reason is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion is false, but the Reason is true",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Assertion and Reason are true, and the Reason is the correct explanation for the Assertion"
+  },
+  {
+    "qNo": 71,
+    "qId": "441009652767",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the following statement and conclusion and select the correct option . Statement: The classical ideal gas law is derived from statistical mechanics by considering a system of non-interacting particles. Conclusion: The ideal gas law applies to systems where the interactions between particles are negligible.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement and Conclusion are true",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Statement is true, and Conclusion is false",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement is false, and Conclusion is true",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Statement is false, and Conclusion is false",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Statement and Conclusion are true"
+  },
+  {
+    "qNo": 72,
+    "qId": "441009652774",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-b, 2-d, 3-c, 4-a",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1-b, 2-d, 3-a, 4-c",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1-d, 2-b, 3-c, 4-a",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-a, 2-c, 3-b, 4-d",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "1-a, 2-c, 3-b, 4-d"
+  },
+  {
+    "qNo": 73,
+    "qId": "441009902790",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following Thermodynamic Expressions and their Partial Derivatives. Thermodynamic Expressions V alue A (∂U/∂V) S 1 T B (∂H/∂S) P 2 −S C (∂G/∂T) P 3 −P",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-3, B-1, C-2",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-1, B-2, C-3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-1, B-3, C-2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-3, B-2, C-1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-3, B-1, C-2"
+  },
+  {
+    "qNo": 74,
+    "qId": "441009902817",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the statement and the conclusions that follow . Select which of the conclusions logically follow(s) from the statement. Statement: Classical statistics assumes particles are distinguishable. Conclusion I: The Maxwell-Boltzmann distribution is derived under this assumption. Conclusion II: Classical statistics fails at low temperatures or high densities.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion I follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion II follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Conclusion I and II follow .",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither Conclusion I nor II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both Conclusion I and II follow ."
+  },
+  {
+    "qNo": 75,
+    "qId": "441009902819",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): In thermal equilibrium, the rate of upward transitions equals the rate of downward transitions between two ener gy levels. Reason (R): The principle of detailed balance ensures that every elementary process is balanced by its reverse process in equilibrium.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true and R is the correct explanation of A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true and R is the correct explanation of A."
+  },
+  {
+    "qNo": 76,
+    "qId": "441009652704",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 C o n s i d e r t h e s t a t e m e n t a n d a n s w e r w h i c h o f t h e g i v e n c o n c l u s i o n s c a n b e d e r i v e d b a s e o n t h e s t a t e m e n t . S t a t e m e n t : W o r k d o n e o n t h e b o d y i n a r e v e r s i b l e p r o c e s s a t c o n s t a n t t e m p e r a t u r e i s t h e c h a n g e o f i t s H e l m h o l t z fr e e e n e r g y . C o n c l u s i o n : H e l m h o l t z fr e e e n e r g y m e a s u r e s t h e u s e fu l w o r k o b t a i n a b l e fr o m a t h e r m o d y n a m i c s y s t e m a t a c o n s t a n t t e m p e r a t u r e a n d p r e s s u r e .",
+    "options": [
+      {
+        "num": "1",
+        "text": "T h e c o n c l u s i o n s t a t e d i s p r o b a b l y f a l s e",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T h e c o n c l u s i o n s t a t e d i s d e ﬁ n i t e l y f a l s e",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "T h e c o n c l u s i o n s t a t e d i s d e ﬁ n i t e l y t r u e",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "N o c o n c l u s i o n c a n b e r e a c h e d .",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "T h e c o n c l u s i o n s t a t e d i s d e ﬁ n i t e l y f a l s e"
+  },
+  {
+    "qNo": 77,
+    "qId": "441009652769",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-b, 2-c, 3-d, 4-a",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1-b, 2-c, 3-a, 4-d",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1-c, 2-b, 3-d, 4-a",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-b, 2-d, 3-c, 4-a",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1-b, 2-c, 3-d, 4-a"
+  },
+  {
+    "qNo": 78,
+    "qId": "441009652857",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The minimum attainable pressure of an ideal gas, in the process given by T = a + bV 2 , is",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 79,
+    "qId": "441009652861",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The individual systems of a canonical ensemble are separated by:",
+    "options": [
+      {
+        "num": "1",
+        "text": "rigid and permeable walls",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "non-rigid and permeable walls",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "rigid, impermeable and conducting walls",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "non-rigid, impermeable and non-conducting walls",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "rigid, impermeable and conducting walls"
+  },
+  {
+    "qNo": 80,
+    "qId": "441009902800",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match List I (Concepts/Quantities) with List II (Corresponding Descriptions/Formulas) for a Grand Canonical Ensemble. Concepts/Quantities Descriptions A Grand Partition Function 1 μ B A verage number of particles ⟨ N ⟩ 2 C Chemical potential 3 (∂lnZ/∂μ) T , V D Probability of microstate (N,E i ) 4 1/(Z.e β ( μ N − E i ) )",
+    "options": [
+      {
+        "num": "1",
+        "text": "A–2, B–3, C–1, D–4",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A–2, B–3, C–4, D–1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A–3, B–2, C–1, D–4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A–1, B–2, C–3, D–4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A–2, B–3, C–1, D–4"
+  },
+  {
+    "qNo": 81,
+    "qId": "441009993442",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following expressions correctly connects canonical partition function and Helmholtz free ener gy?",
+    "options": [
+      {
+        "num": "1",
+        "text": "F = -kTlnZ",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "F = kT/lnZ",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "F = kTZ",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "F = -kTZ",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "F = -kTlnZ"
+  },
+  {
+    "qNo": 82,
+    "qId": "441009652735",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 ,",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 83,
+    "qId": "441009652859",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): The phase space usually consists of all possible values of position and momentum variables. Reason (R): In a phase space, every degree of freedom or parameter of the system is represented as an axis of a multidimensional space.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both (A) and (R) are true and (R) is not the correct explanation of (A).",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "(A) is true, but (R) is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "(A) is false, but (R) is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  },
+  {
+    "qNo": 84,
+    "qId": "441009652860",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Consider the following statements: Statement A: A microstate is a specific configuration of a system that describes the precise positions and momenta of all the individual particles or components that make up the system. Statement B: The macrostate of a system refers to its macroscopic properties, such as its temperature, pressure, volume, and density . In the context of the above two statements, which of the following options is correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement A is true and B is false",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statement B is true and A is false",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both the statements are true",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both the statements are false",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both the statements are true"
+  },
+  {
+    "qNo": 85,
+    "qId": "441009965703",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following conclusions follow(s) with respect to the given statement? Statement: For a system in equilibrium, all accessible microstates corresponding to a given macrostate are equally probable. Conclusion I: In equilibrium state both entropy and thermodynamic probability is maximum. Conclusion II: The entropy of a system is a function of the probability of the state of the system.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both I and II follow",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Both I and II follow"
+  },
+  {
+    "qNo": 86,
+    "qId": "441009965705",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): In classical system, the number of accessible microstates in phase space are infinite. Reasoning (R): Classical systems cannot attain equilibrium state and hence infinite accessible microstates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is true, but R is false."
+  },
+  {
+    "qNo": 87,
+    "qId": "441009652792",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The photo generated current increases with the increase of: A. diode current B. temperature",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only B",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Both A and B",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither A nor B",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only B"
+  },
+  {
+    "qNo": 88,
+    "qId": "441009652797",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Ma t ch the f ollo wing and select the c orr ect op tion. Column 1 Column 2 1. Amplitude modula tion A. Angle modula tion t echnique 2. Fr equency modula tion B. V aries the fr equency of the c arrier signal C. V aries the amplitude of the c arrier signal D. Double sideband full c arrier t echnique",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-A,B; 2-C,D",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1-C,D; 2-A,B",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1-A,C; 2-B,D",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-C,B; 2-A,D",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1-C,D; 2-A,B"
+  },
+  {
+    "qNo": 89,
+    "qId": "441009652800",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is INCORRECT for an ideal operational amplifier?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Open loop voltage gain is infinite",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Common mode rejection ratio is infinite",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Input resistance is infinite",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Input of fset voltage is infinite",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Input of fset voltage is infinite"
+  },
+  {
+    "qNo": 90,
+    "qId": "441009910017",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following conclusions follow(s) with respect to the given statement? Statement: An ideal operational amplifier has an infinite bandwidth. Conclusion I: The dif ferential gain drops at low frequencies. Conclusion II: It can amplify the input signal of any frequency with the same dif ferential gain.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both I and II follow",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only conclusion II follows"
+  },
+  {
+    "qNo": 91,
+    "qId": "441009965618",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following digital communication system components with their description. List A (Communication system components) List B (Description) P . T ransducer A. Combines message signal with carrier wave Q. Encoder B. Recovers original signal from received code R. Modulator C. Input signal converts into transmittable code S. Decoder D. Converts signal to electrical form",
+    "options": [
+      {
+        "num": "1",
+        "text": "P-C, Q-A, R-D, S-B",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "P-A, Q-C, R-B, S-D",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "P-B, Q-D, R-A, S-C",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "P-D, Q-C, R-A, S-B",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "P-D, Q-C, R-A, S-B"
+  },
+  {
+    "qNo": 92,
+    "qId": "441009652776",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 How many diodes are used for making the bridge rectifier?",
+    "options": [
+      {
+        "num": "1",
+        "text": "One",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T wo",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Three",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Four",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Four"
+  },
+  {
+    "qNo": 93,
+    "qId": "441009652781",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 R ead the assertion f ollo w ed b y the r easoning. Select the c orr ect ans w er fr om the giv en op tions. Assertion (A) – JFET ’ s ar e suit able then Bipolar junction tr ansis t or f or the use in ICs. R eason (B) – JFET ’ s ar e typic ally much smaller than bipolar tr ansis t or in siz e.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only A is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only B is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both A and B are correct",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither A nor B is correct",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both A and B are correct"
+  },
+  {
+    "qNo": 94,
+    "qId": "441009652783",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A s s h o w n i n t h e ﬁ g u r e , a n A C a m p l i ﬁ e r ' s m i d b a n d v o l t a g e g a i n i s 2 0 0 a n d c u t o ﬀ fr e q u e n c i e s a r e f 1 = 2 0 H z a n d f 2 = 2 0 K H z . F i n d t h e v o l t a g e g a i n i f t h e i n p u t f r e q u e n c y i s 5 H z .",
+    "options": [
+      {
+        "num": "1",
+        "text": "28.5",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "38.5",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "48.5",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "58.5",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "48.5"
+  },
+  {
+    "qNo": 95,
+    "qId": "441009652795",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 I f i n t h e f o l l o w i n g g i v e n ﬁ g u r e o f D / A c o n v e r t e r A 1 , A 2 , A 5 a n d A 7 i n p u t s a r e h i g h a n d a l l o t h e r i n p u t s a r e l o w t h e n w h a t i s t h e o u t p u t v o l t a g e ( V 0 ) ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "5.69 V",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "7.89 V",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "8.89 V",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "9.69 V",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "7.89 V"
+  },
+  {
+    "qNo": 96,
+    "qId": "441009902824",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the following statements carefully and choose the correct option. Statement I: In an n-channel MOSFET , increasing the gate voltage increases the conductivity of the channel. Statement II: A positive gate voltage enhances the formation of an n-type channel in enhancement-mode MOSFET s.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both statements are true, and Statement II is the correct explanation of Statement I",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both statements are true, but Statement II is not the correct explanation of Statement I",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement I is true, Statement II is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both statements are false",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both statements are true, and Statement II is the correct explanation of Statement I"
+  },
+  {
+    "qNo": 97,
+    "qId": "441009945015",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A field-ef fect transistor (FET) operates primarily by controlling the ___________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "base current",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "collector voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "gate voltage",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "emitter resistance",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "gate voltage"
+  },
+  {
+    "qNo": 98,
+    "qId": "441009945033",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The resolution of an n-bit DAC is defined as ___________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "the maximum output voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "the number of bits converted per second",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "the smallest change in output voltage corresponding to a 1-bit change",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "the sampling rate",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "the smallest change in output voltage corresponding to a 1-bit change"
+  },
+  {
+    "qNo": 99,
+    "qId": "441009652796",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Quantization error of 8 bit A/D and 10-bit A/D converter are respectively equal to:",
+    "options": [
+      {
+        "num": "1",
+        "text": "0.1 % and 0.4 %",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1 % and 4 %",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "0.4 % and 0.1 %",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "4 % and 1%",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "0.4 % and 0.1 %"
+  },
+  {
+    "qNo": 100,
+    "qId": "441009652798",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "3.6 watt",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "7.2 watt",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "14.4 watt",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "28.8 watt",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "7.2 watt"
+  },
+  {
+    "qNo": 101,
+    "qId": "441009945040",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following modulation techniques requires the least bandwidth for transmission?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Amplitude Modulation",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Frequency Modulation",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Phase Modulation",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Single Sideband Modulation",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Single Sideband Modulation"
+  },
+  {
+    "qNo": 102,
+    "qId": "441009652760",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the primary purpose of optical pumping in laser systems?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T o cool the laser medium",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T o excite atoms or molecules from the ground state to a higher ener gy state",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "T o generate coherent light directly",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "T o align the polarisation of light",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "T o excite atoms or molecules from the ground state to a higher ener gy state"
+  },
+  {
+    "qNo": 103,
+    "qId": "441009652865",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The splitting of spectral lines in a weak magnetic field involves the Landé g-factor . This factor is due to:",
+    "options": [
+      {
+        "num": "1",
+        "text": "Relativistic correction",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Pauli’ s exclusion principle",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Larmor precession",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Spin-Orbit coupling",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Spin-Orbit coupling"
+  },
+  {
+    "qNo": 104,
+    "qId": "441009945070",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Optical pumping is most ef fective in systems where:",
+    "options": [
+      {
+        "num": "1",
+        "text": "The lifetime of the lower laser level is longer than that of the upper level",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Thermal equilibrium exists between ener gy levels",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Metastable states are present",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "The transition is forbidden",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Metastable states are present"
+  },
+  {
+    "qNo": 105,
+    "qId": "441009978448",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The relativistic variation of mass of electron in Hydrogen atom leads to ___________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "An increase in all ener gy levels equally",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A decrease in all ener gy levels equally",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Removal of degeneracy between states of same n and dif ferent l",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "An increase in ground state ener gy",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Removal of degeneracy between states of same n and dif ferent l"
+  },
+  {
+    "qNo": 106,
+    "qId": "441009652720",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 W h i c h o f t h e f o l l o w i n g p r o p e r t i e s o f i s o t o p e s h i f t o f H y d r o g e n a n d D e u t e r i u m i s / a r e I N C O R R E C T ? a . I s o t o p e s h i f t i s r e f e r r e d t o t h e c h a n g e i n e n e r g y l e v e l s o f e l e c t r o n s i n a t o m s o r m o l e c u l e s t h a t o c c u r f o r d i f f e r e n t i s o t o p e s . b . T h e e n e r g y s h i f t b e t w e e n t h e H y d r o g e n a n d t h e D e u t e r i u m i s o t o p e c a n b e e x p l a i n e d w i t h t h e m a s s e f f e c t . c . T h e c h a n g e i n w a v e l e n g t h o f t h e c o r r e s p o n d i n g s p e c t r a l l i n e s c a n b e d e t e c t e d w i t h a m e d i u m r e s o l u t i o n s p e c t r o m e t e r . d . D e u t e r i u m l i n e s a r e s h i f t e d t o l o n g e r w a v e l e n g t h s c o r r e s p o n d i n g t o h y d r o g e n l i n e s .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only c",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both b and c",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only d",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both c and d",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Only d"
+  },
+  {
+    "qNo": 107,
+    "qId": "441009652763",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In the presence of a magnetic field, the splitting of spectral lines in the Zeeman ef fect occurs due to the interaction of the magnetic field with _______________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "The nucleus of the atom",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The electron's spin only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The electron's orbital motion only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both the electron's spin and orbital motion",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Both the electron's spin and orbital motion"
+  },
+  {
+    "qNo": 108,
+    "qId": "441009652863",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The experiment that first detected the spin of electron is:",
+    "options": [
+      {
+        "num": "1",
+        "text": "Michelson-Morley experiment",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Davisson-Germer experiment",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Stern-Gerlach experiment",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Rutherford experiment",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Stern-Gerlach experiment"
+  },
+  {
+    "qNo": 109,
+    "qId": "441009652866",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Consider the following statements: Statement A: All spectral lines have a natural line width. Statement B: The natural line width of spectral lines is due to Doppler ef fect. In the context of the above two statements, which of the following options is correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement A is true and B is false",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Statement B is true and A is false",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both the statements are true",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both the statements are false Question Number : 1 10 Question Id : 441009945044 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 H o w m a n y Z e e m a n c o m p o n e n t s a r e o b s e r v e d i n t h e s p e c t r a l l i n e c o r r e s p o n d i n g t o t h e t r a n s i ti o n l = 1 t o l = 0 i n h y d r o g e n u n d e r t h e n o r m a l Z e e m a n e ﬀ e c t ?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "3",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "4 Question Number : 1 1 1 Question Id : 441009965306 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following conclusions follow(s) with respect to the given statement? Statement: Greater the mean life of an atom in a particular state, the smaller is the ener gy breadth of that state. Conclusion I: The ground states and metastable states of atoms are sharp, whereas other states are broad. Conclusion II: Spectral lines arising from longer lived states always have higher intensity .",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both I and II follow Question Number : 1 12 Question Id : 441009970180 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 The spin multiplicity of terms of one electron atom is _______.",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "2S",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2S+1",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "2S-1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "S(S+1) Question Number : 1 13 Question Id : 441009652703 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 R ead the giv en s t a t emen t and c onclusion and select the c orr ect op tion. St a t emen t: Selection rules f or Hy dr og en ﬁ ne s tructur e of H-alpha line (n=3 → n=2) ar e ∆ l = ± 1 a n d ∆ j = 0 , ± 1 Conclusion-I: Selection rules allo w f our tr ansitions Conclusion-II: Selection rules indic a t e tha t tr ansitions ar e allo w ed be tw een an y S le v el and an y P le v el.",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both conclusion I and II follow",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither conclusion I nor II follows Question Number : 1 14 Question Id : 441009652762 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following quantum numbers plays a crucial role in determining the splitting pattern of ener gy levels in the Stark ef fect for hydrogen?",
+        "isCorrect": true
+      },
+      {
+        "num": "1",
+        "text": "Principal quantum number (n)",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Orbital angular momentum quantum number (l)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Magnetic quantum number (m)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Parity quantum number Question Number : 1 15 Question Id : 441009652862 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 The shape of the orbital, whose “l” is 1, is:",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Spherical",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Double dumbbell",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Dumbbell",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "T riangular Question Number : 1 16 Question Id : 441009945052 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 The ener gy shift ΔE due to the linear Stark ef fect is proportional to __________. (Where E is the external electric field strength)",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "E",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "E 2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "√E",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1/E Question Number : 1 17 Question Id : 441009970153 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 How many quantum states can exist for orbital angular quantum number l =2, when both the magnetic quantum number m l and spin quantum number m s are considered?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "10",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "32",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "12 Question Number : 1 18 Question Id : 441009652810 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 The quantum of ener gy of an ____________ wave is called phonon. Phonons are _________ and ___________.",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "elastic, fermion, conserved",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "elastic, boson, not conserved",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "elastic, boson, conserved",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "electromagnetic, boson, conserved Question Number : 1 19 Question Id : 441009652817 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 In the free electron theory developed by Drude and Lorentz, the mean free path λ varies with temperature T as:",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Statement A is true and B is false"
+  },
+  {
+    "qNo": 120,
+    "qId": "441009652819",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): Metals are good conductors of electricity . Reason (R): In metals, the valence band and conduction band overlap, allowing free movement of electrons.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, and R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation of A."
+  },
+  {
+    "qNo": 121,
+    "qId": "441009945138",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 According to the Drude model, the thermal conductivity κ and electrical conductivity σ are related by __________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "W iedemann–Franz Law",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Stefan–Boltzmann Law",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Ohm’ s Law",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Planck’ s Radiation Law",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "W iedemann–Franz Law"
+  },
+  {
+    "qNo": 122,
+    "qId": "441009951374",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): In a periodic potential lattice, the electron ener gy values are discontinuous, separated into allowed and forbidden bands. Reason (R): The periodic potential experienced by electrons in a crystal causes their wavefunctions to interfere constructively and destructively , creating ener gy gaps.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation of A."
+  },
+  {
+    "qNo": 123,
+    "qId": "441009652808",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 At low temperatures T , the specific heat of a normal metal has the form A T + BT 3 (A and B are constants), in which the linear term is due to:",
+    "options": [
+      {
+        "num": "1",
+        "text": "Lattice vibration only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Electronic excitations only",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Both lattice vibration and electronic excitations",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither electronic excitations nor lattice vibration",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Electronic excitations only"
+  },
+  {
+    "qNo": 124,
+    "qId": "441009652809",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The lowest ener gy of an electron confined to move in a three-dimensional potential box of length 0.5 ×10 − 1 0 metre is equal to:",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 125,
+    "qId": "441009652814",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 For which of the following planes are dif fraction peaks for the bcc structure NOT allowed?",
+    "options": [
+      {
+        "num": "1",
+        "text": "(121)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "(123)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "(−122)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "(220)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "(−122)"
+  },
+  {
+    "qNo": 126,
+    "qId": "441009652815",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the op tion tha t is true r eg ar ding the f ollo wing tw o s t a t emen ts labelled Assertion (A) and R eason (R). Assertion (A) – The r ecipr oc al la ttice is used t o describe the periodicity of a cr y s t al in r ecipr oc al space. R eason (R) – R ecipr oc al la ttice of BCC la ttice is alw a y s a BCC la ttice.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, and R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is true, but R is false."
+  },
+  {
+    "qNo": 127,
+    "qId": "441009945074",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 For a simple cubic structure with one atom per unit cell at the origin, the structure factor is:",
+    "options": [
+      {
+        "num": "1",
+        "text": "Zero",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "f",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "2f",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "f/2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "f"
+  },
+  {
+    "qNo": 128,
+    "qId": "441009945165",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In an isotropic phase of matter , __________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "there is both positional and orientational order",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "there is positional order only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "there is orientational order only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "there is no orientational or positional order",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "there is no orientational or positional order"
+  },
+  {
+    "qNo": 129,
+    "qId": "441009970142",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 At lower temperatures the lattice specific heat varies as _________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "T 3",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1/T",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "T",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1/T 3",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "T 3"
+  },
+  {
+    "qNo": 130,
+    "qId": "441009652805",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A s t a t emen t is giv en f ollo w ed b y tw o c onclusions. Iden tif y which of the giv en c onclusions is/ ar e c orr ect based on the f ollo wing s t a t emen t. St a t emen t: Quasicr y s t als e xhibit long-r ang e orien t a tional or der but lack of tr ansla tional s ymme tr y , r esulting in unique di ﬀ r action pa tt erns. Liquid cr y s t als, on the other hand, c an ﬂ o w lik e liquids but ha v e some degr ee of molecular or der . Conclusions: A - Quasicr y s t als ha v e periodic a t omic arr ang emen ts. B - Liquid cr y s t als c an e xhibit pr operties of both solids and liquids.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A is correct, but B is false",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A is false, but B is correct",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Both A and B are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither A nor B is correct",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A is false, but B is correct"
+  },
+  {
+    "qNo": 131,
+    "qId": "441009652806",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The molecules in liquid crystals are _________, a typical length range being ___________, respectively .",
+    "options": [
+      {
+        "num": "1",
+        "text": "small, 1-15 Å",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "long, 1-15 Å",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "small, 15-40 Å",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "long, 15-40 Å",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "long, 15-40 Å"
+  },
+  {
+    "qNo": 132,
+    "qId": "441009652807",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A unif orm silv er wir e has a r esis tivity of 1 × 10 − 8 Ωm a t r oom t emper a tur e. F or an electric ﬁ eld along the wir e of 1 V olt/ cm, assuming tha t ther e ar e 5 × 10 2 8 c onduction electr ons/m 3 , the mobility and r ela x a tion time of the electr on in SI unit ar e r espectiv ely equal t o:",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 133,
+    "qId": "441009945175",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Smectic liquid crystals dif fer from nematic liquid crystals because they exhibit _________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "no molecular order at all",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "only orientational order",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "orientational and partial positional order",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "crystalline structure",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "orientational and partial positional order"
+  },
+  {
+    "qNo": 134,
+    "qId": "441009652757",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following provides evidence for the shell structure in an atomic nuclei?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The uniform distribution of nucleons",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The observed magic numbers",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The isospin symmetry of nucleons",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The spontaneous emission of photons",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The observed magic numbers"
+  },
+  {
+    "qNo": 135,
+    "qId": "441009652868",
+    "page": 30,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The nucleus of an atom is positive due to:",
+    "options": [
+      {
+        "num": "1",
+        "text": "the presence of electrons",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "the presence of neutrons",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "the presence of protons",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "the presence of gamma rays",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "the presence of protons"
+  },
+  {
+    "qNo": 136,
+    "qId": "441009652874",
+    "page": 30,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the list I with list II and select the correct option. Lis t – I Lis t - II A) Splitting of nucleus in t o smaller nuclei (i) nuclear fusion B) Ligh t er nuclei c ombining t o f orm hea vier nucleus ii) nuclear ﬁ ssion C) The ener gy r eleased during a nuclear r eaction is due t o iii) it r eleases tr emendous amoun t of ener gy D) Nuclear r eaction is bene ﬁ cial bec ause iv) c on v er sion of mass in t o ener gy",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-(i), B-(ii), C(iii), D-(iv)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-(ii), B-(i), C(iii), D-(iv)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-(ii), B-(i), C(iv), D-(iii)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A-(i), B-(iii), C(ii), D-(iv)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A-(ii), B-(i), C(iv), D-(iii)"
+  },
+  {
+    "qNo": 137,
+    "qId": "441009945227",
+    "page": 30,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which property of nuclei shows sudden changes at magic numbers, indicating shell closures?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Atomic mass",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Half-life",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Binding ener gy per nucleon",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Atomic char ge",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Binding ener gy per nucleon"
+  },
+  {
+    "qNo": 138,
+    "qId": "441009978815",
+    "page": 30,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the value of isospin component T z for a nucleus with N neutrons and P protons?",
+    "options": [
+      {
+        "num": "1",
+        "text": "N-Z",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "N+Z",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "(Z-N)/2",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "N(N-Z)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "(Z-N)/2"
+  },
+  {
+    "qNo": 139,
+    "qId": "441009652727",
+    "page": 30,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Consider the case of capture of a slow neutron by Al 2 7 to form the compound nucleus Al 2 8 (mass 27.99077 amu). The masses of interacting neutron and nucleus are 1.00898 and 26.99008 amu. What is the excitation ener gy of a compound nucleus? ( G i v e n : 1 a m u = 9 3 1 . 5 M e V )",
+    "options": [
+      {
+        "num": "1",
+        "text": "5.2 Mev",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "7.72 MeV",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "3.36 Mev",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "8.56 Mev",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "7.72 MeV"
+  },
+  {
+    "qNo": 140,
+    "qId": "441009652731",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 M a t c h L i s t - I w i t h L i s t - I I . L i s t - I L i s t - I I A . N u c l e a r r a d i u s p r o p o r ti o n a l c o n s t a n t P . 1 0 5 fm B . T h e v a l u e o f s k i n t h i c k n e s s p a r a m e t e r o f n u c l e a r c h a r g e d i s t r i b u ti o n Q . 1 . 2 fm C . C h a r g e a n d m a tt e r r a d i i o f n u c l e i a r e n e a r l y e q u a l , t o w i t h i n a b o u t R . 2 . 3 fm D . A t o m i c r a d i u s S . 0 . 1 fm",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-Q, B-R, C-S, D-P",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-Q, B-P , C-S, D-R",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-R, B-Q, C-S, D-P",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-P , B-R, C-S, D-Q",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-Q, B-R, C-S, D-P"
+  },
+  {
+    "qNo": 141,
+    "qId": "441009652755",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the following statement and conclusion and select the correct option. Statement: T wo light atomic nuclei collide and mer ge to form a heavier nucleus, releasing a substantial amount of ener gy in the process. This reaction is common in the cores of stars. Conclusion: The reaction described is an example of nuclear fusion.",
+    "options": [
+      {
+        "num": "1",
+        "text": "The conclusion follows the statement",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "The conclusion does not follow the statement",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The statement is incorrect",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The statement and conclusion are both incorrect",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The conclusion follows the statement"
+  },
+  {
+    "qNo": 142,
+    "qId": "441009652869",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match List I (left column) with List II (right column) and select the correct option L i s t – I L i s t - I I (A) P o s i ti v e c h a r g e o f a n a t o m i s d u e t o (i) i s o t o n e s (B) En ti r e m a s s o f a n a t o m i s l o c a t e d i n t h e (ii) s c a tt e r i n g e x p e r i m e n t (C) N u c l e i w i t h s a m e n u m b e r o f n e u t r o n s a r e k n o w n a s (iii) n u c l e u s (D) S i z e o f t h e n u c l e u s m a y b e m e a s u r e d u s i n g (iv) p r o t o n s",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-(iv), B-(iii), C-(i), D-(ii)",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-(ii), B-(i), C-(iii), D-(iv)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-(i), B-(iii), C-(ii), D-(iv)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-(ii), B-(i), C-(iv), D-(iii)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-(iv), B-(iii), C-(i), D-(ii)"
+  },
+  {
+    "qNo": 143,
+    "qId": "441009902886",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is true regarding the following. Statement: In a direct reaction, the projectile interacts with only a small portion of the tar get nucleus. Conclusion: Direct reactions are useful in studying the internal structure of the nucleus.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Statement and Conclusion are correct, and the Conclusion is the correct explanation.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both Statement and Conclusion are correct, but the Conclusion is not the correct explanation.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement is correct, but Conclusion is incorrect.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Statement is incorrect, but Conclusion is correct.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Statement and Conclusion are correct, and the Conclusion is the correct explanation."
+  },
+  {
+    "qNo": 144,
+    "qId": "441009927606",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following conclusions follow(s) with respect to the given statement? Statement: The direct reactions occur on a short time scale of about 10 - 2 3 sec. Conclusion I: The angular distribution of the ejected particles is strongly forward peaked. Conclusion II: It involves two step interactions between incident particle and tar get nucleus.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both I and II follow",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only conclusion I follows"
+  },
+  {
+    "qNo": 145,
+    "qId": "441009652756",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 . ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 146,
+    "qId": "441009652871",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following can help in understanding a nuclear fission?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Mesons theory for nuclear forces",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Proton-proton cyclic process",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Single particle model of nucleus",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Liquid drop model of nucleus",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Liquid drop model of nucleus"
+  },
+  {
+    "qNo": 147,
+    "qId": "441009652872",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Consider the following statements: Statement A: Nuclei containing magic numbers of protons and neutrons show very high stability . Statement B: Nuclei with magic numbers of neutrons or protons have their first excited states at higher ener gies compared to the neighbouring nuclei. In the context of the above two statements, which of the given options is correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement A is true and B is false",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both the statements are true",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Both the statements are false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Statement B is true and A is false",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Both the statements are true"
+  },
+  {
+    "qNo": 148,
+    "qId": "441009652877",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The conservation of parity is violated:",
+    "options": [
+      {
+        "num": "1",
+        "text": "for strong nuclear interaction",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "for weak interaction",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "for electromagnetic interaction",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "for both electromagnetic and strong interaction",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "for weak interaction"
+  },
+  {
+    "qNo": 149,
+    "qId": "441009927561",
+    "page": 33,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following conclusions follow(s) with respect to the given statement? Statement: Spin orbit coupling term in the shell model causes splitting of ener gy levels with same orbital and principal quantum number but dif ferent total angular momenta. Conclusion I: The splitting of ener gy levels correctly reproduces the observed magic numbers. Conclusion II: The spin orbit coupling is derived assuming spherical symmetry .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both I and II follows",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Both I and II follows"
+  },
+  {
+    "qNo": 150,
+    "qId": "441009945246",
+    "page": 33,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following best explains why alpha particles are emitted from certain unstable nuclei?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The Coulomb repulsion between protons overcomes the strong nuclear binding ener gy .",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Quantum tunneling allows the alpha particle to escape the nuclear potential barrier .",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The alpha particle acquires suf ficient kinetic ener gy to classically escape the nuclear well.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The weak nuclear force mediates the disintegration of the nucleus.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Quantum tunneling allows the alpha particle to escape the nuclear potential barrier ."
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "target": {
+    "text": "Online Application Submission for the 2026 Notifications - Click Here",
+    "url": "https://psc.ap.gov.in/OnlineApplication/LandingPage_Application"
+  },
+  "count": 1,
+  "links": [
+    {
+      "text": "Group-II Application Submission",
+      "url": "https://portal-psc.ap.gov.in/GROUPII_2026/",
+      "isPdf": false,
+      "row": ""
+    }
+  ]
+}

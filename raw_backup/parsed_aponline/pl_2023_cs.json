@@ -1,0 +1,4392 @@
+[
+  {
+    "qNo": 1,
+    "qId": "441009675345",
+    "page": 1,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 2,
+    "qId": "441009925674",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which logic gate outputs 1 only when all its inputs are 1?",
+    "options": [
+      {
+        "num": "1",
+        "text": "OR Gate",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "NOT Gate",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "AND Gate",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "XOR Gate",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "AND Gate"
+  },
+  {
+    "qNo": 3,
+    "qId": "441009675347",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 4,
+    "qId": "441009675349",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 5,
+    "qId": "441009675351",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 6,
+    "qId": "441009925715",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following best describes the function of a register in a computer system?",
+    "options": [
+      {
+        "num": "1",
+        "text": "It performs arithmetic operations.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "It stores a group of bits temporarily during processing.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "It decodes instruction sets from memory .",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "It transmits data to output devices.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "It stores a group of bits temporarily during processing."
+  },
+  {
+    "qNo": 7,
+    "qId": "441009925740",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following Boolean algebra identities is correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "A + AB = B",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A + A = 0",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A · (A + B) = A",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A + 1 = A",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A · (A + B) = A"
+  },
+  {
+    "qNo": 8,
+    "qId": "441009675354",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 9,
+    "qId": "441009925748",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the hexadecimal equivalent of the binary number 11010110 ?",
+    "options": [
+      {
+        "num": "1",
+        "text": "D6",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A5",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "C4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "B7",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "D6"
+  },
+  {
+    "qNo": 10,
+    "qId": "441009675346",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A Multiplexer is a combinational circuit that ___________. (i) receives binary information from one of 2 n input data lines and directs it to a single output line. (ii) receives binary information from a single input line and directs it to 2 n output data lines.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 1 Question Id : 441009971994 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 A statement is given followed by two conclusions. Identify which of the given conclusions is/are valid based on the following statement. Statement: All logic gates perform basic logical operations on one or more binary inputs to produce a single output. Conclusions: I. AND, OR, and NOT are called universal gates. II. Logic gates are essential for building complex circuits.",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Only Conclusion I is valid",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion II is valid",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Both Conclusions I and II are valid",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither Conclusion I nor II is valid",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 12,
+    "qId": "441009972085",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): The output depends only on the present inputs in combinational circuits. Reason (R): Combinational circuits have memory elements to store previous inputs.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A is true, but R is false",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A is true, but R is false"
+  },
+  {
+    "qNo": 13,
+    "qId": "441009675355",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 14,
+    "qId": "441009675455",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 15,
+    "qId": "441009675457",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 16,
+    "qId": "441009925759",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 If set A = {1, 2, 3} and set B = {3, 4, 5}, what is A ∩ B?",
+    "options": [
+      {
+        "num": "1",
+        "text": "{1, 2, 3, 4, 5}",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "{3}",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "{1, 2}",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "∅",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "{3}"
+  },
+  {
+    "qNo": 17,
+    "qId": "441009675458",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following notations represents the set of all non-zero integers, in other words, {........,-2,-1, 1, 2, ........ }?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 18,
+    "qId": "441009925790",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In a lattice (L, ∨ , ∧ ), which of the following properties is always true for all elements a, b in L?",
+    "options": [
+      {
+        "num": "1",
+        "text": "a ∨ b=a ∧ b",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "a ∨ a=b ∨ b",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a ∨ b=b ∨ a",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "a ∧ (b ∨ a)=b",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "a ∨ b=b ∨ a"
+  },
+  {
+    "qNo": 19,
+    "qId": "441009925797",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following defines a correct recursive function for computing factorial of a number nnn, where n≥0n \\geq 0n≥0?",
+    "options": [
+      {
+        "num": "1",
+        "text": "f(n)=n ⋅ f(n−1), f(0)=1",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "f(n)=f(n+1) ⋅ n, f(1)=1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "f(n)=n+f(n−1), f(1)=1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "f(n)=n ⋅ f(n), f(0)=1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "f(n)=n ⋅ f(n−1), f(0)=1"
+  },
+  {
+    "qNo": 20,
+    "qId": "441009675461",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 21,
+    "qId": "441009925829",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is true regarding the adjacency matrix representation of an undirected graph with n vertices and e edges (no self-loops)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The matrix is always symmetric and has exactly 2e non-zero entries.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "The matrix is always skew-symmetric and has e non-zero entries.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The matrix is triangular and contains only 0s on the diagonal.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The number of non-zero entries is always n2n^2n2.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The matrix is always symmetric and has exactly 2e non-zero entries."
+  },
+  {
+    "qNo": 22,
+    "qId": "441009925837",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following algorithms always finds the shortest path from a single source to all other vertices in a weighted graph with non- negative edge weights?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Depth-First Search (DFS)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Breadth-First Search (BFS)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Dijkstra's Algorithm",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Prim’ s Algorithm",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Dijkstra's Algorithm"
+  },
+  {
+    "qNo": 23,
+    "qId": "441009675464",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 24,
+    "qId": "4410099721",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A statement is given followed by two conclusions. Identify which of the given conclusions is/are valid based on the following statement. Statement: Every reflexive relation on a set is symmetric in discrete mathematics. Conclusions: a. All reflexive relations are symmetric. b. A relation can be reflexive but not symmetric. Note: For this question, discrepancy is found in question/answer . So,this question is ignored for all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion b is valid",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion a is valid",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Conclusions a and b are valid",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither Conclusion a nor b is valid",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  },
+  {
+    "qNo": 25,
+    "qId": "441009675466",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 26,
+    "qId": "441009972134",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given assertion (A) and reason (B) and select the most appropriate option. (A): Dijkstra's algorithm always finds the shortest path from the source to all other vertices in a graph with non-negative edge weights. (B): Dijkstra's algorithm selects the vertex with the smallest known distance that has not been visited yet and updates the distances to its neighbours.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and B are true, but B is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A is true, but B is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both A and B are true, and B is the correct explanation of A.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A is false, but B is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both A and B are true, and B is the correct explanation of A."
+  },
+  {
+    "qNo": 27,
+    "qId": "441009675468",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 28,
+    "qId": "441009675482",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 29,
+    "qId": "441009935187",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which class of languages is accepted by a Pushdown Automaton (PDA)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Regular languages",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Context-Free languages",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Context-Sensitive languages",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Recursive languages",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Context-Free languages"
+  },
+  {
+    "qNo": 30,
+    "qId": "441009935191",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following correctly describes a T ype 0 grammar in the Chomsky hierarchy?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Regular grammar",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Context-free grammar",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Context-sensitive grammar",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Unrestricted grammar",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Unrestricted grammar"
+  },
+  {
+    "qNo": 31,
+    "qId": "441009675485",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 32,
+    "qId": "441009675486",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 33,
+    "qId": "441009935196",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following is a valid production rule in a T ype 0 (unrestricted) grammar but NOT valid in a T ype 1 (context-sensitive) grammar?",
+    "options": [
+      {
+        "num": "1",
+        "text": "AB→BA",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A→aB",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "AB→ABC",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A→ε",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A→ε"
+  },
+  {
+    "qNo": 34,
+    "qId": "441009675489",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 35,
+    "qId": "441009935229",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following languages is generated by a Context-Free Grammar (CFG), i.e., is context-free?",
+    "options": [
+      {
+        "num": "1",
+        "text": "L 1 ={a n b n c n ∣ n≥1}",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "L 2 ={w ∈ {a,b} ∗ ∣ w is a palindrome}",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "L 3 ={a n b m ∣ n = m 2 }",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "L 4 ={a i b j ∣ gcd (i,j)=1}",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "L 2 ={w ∈ {a,b} ∗ ∣ w is a palindrome}"
+  },
+  {
+    "qNo": 36,
+    "qId": "441009935246",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements about a T uring Machine (TM) is true?",
+    "options": [
+      {
+        "num": "1",
+        "text": "A T uring Machine can accept only regular languages.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A T uring Machine has a finite memory like a finite automaton.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A T uring Machine can simulate any algorithm that can be computed.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A T uring Machine cannot move its tape head to the left.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A T uring Machine can simulate any algorithm that can be computed."
+  },
+  {
+    "qNo": 37,
+    "qId": "441009675490",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 38,
+    "qId": "441009972171",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statements and conclusions and select the most appropriate option. Statements: In theory of computation a finite automaton has a finite number of states. The language accepted by a finite automaton is regular . Conclusions: I. All infinite languages cannot be accepted by finite automata. II. Some infinite languages can be accepted by finite automata.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion I is accepted",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Neither Conclusion I nor II is accepted",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only Conclusion II is accepted",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both Conclusions I and II are accepted",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Only Conclusion II is accepted"
+  },
+  {
+    "qNo": 39,
+    "qId": "441009972178",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given assertion (a) and reason (b) and select the most appropriate option. (a): Pushdown Automata (PDA) can accept languages that are not regular . (b): PDA uses a finite control along with a stack for memory .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both a and b are true, and b is the correct explanation of a.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both a and b are true, and b is not the correct explanation of a.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a is true, but b is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "a is false, but b is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both a and b are true, and b is the correct explanation of a."
+  },
+  {
+    "qNo": 40,
+    "qId": "441009972562",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following regarding Finite Automata. Column I Column II A. DF A 1. Can have ε-transitions B. NF A 2. Accepts regular languages C. ε-NF A 3. Exactly one transition for each symbol from every state D. Regular Languages 4. Equivalent to DF A in language acceptance",
+    "options": [
+      {
+        "num": "1",
+        "text": "A → 3, B → 4, C → 1, D → 2",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A → 3, B → 4, C → 2, D → 1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A → 2, B → 3, C → 4, D → 1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A → 4, B → 3, C → 1, D → 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A → 3, B → 4, C → 1, D → 2"
+  },
+  {
+    "qNo": 41,
+    "qId": "441009675469",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 42,
+    "qId": "441009675470",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 43,
+    "qId": "441009935280",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the main dif ference between LL and LR parsers?",
+    "options": [
+      {
+        "num": "1",
+        "text": "LL parsers parse input from right to left, LR from left to right.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "LL parsers use bottom-up parsing, LR parsers use top-down.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "LL parsers use top-down parsing, LR parsers use bottom-up.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "LL and LR parsers are both non-deterministic.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "LL parsers use top-down parsing, LR parsers use bottom-up."
+  },
+  {
+    "qNo": 44,
+    "qId": "441009675473",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 45,
+    "qId": "441009935750",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements about Flex (Fast Lexical Analyzer Generator) is correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Flex is used to generate syntax trees based on context-free grammars.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Flex uses regular expressions to generate a DF A-based lexical analyzer .",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Flex generates a recursive-descent parser using LL(1) grammar rules.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Flex is primarily used in the code generation phase of the compiler .",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Flex uses regular expressions to generate a DF A-based lexical analyzer ."
+  },
+  {
+    "qNo": 46,
+    "qId": "441009935763",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements about Bison is correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Bison generates lexical analyzers from regular expressions.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Bison is used to create bottom-up parsers from context-free grammars.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Bison only supports LL(1) grammars for top-down parsing.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Bison works independently and does not require integration with Flex.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Bison is used to create bottom-up parsers from context-free grammars."
+  },
+  {
+    "qNo": 47,
+    "qId": "441009675477",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Note: For this question, discrepancy is found in question/answer . So,this question is ignored for all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "{w ∈ {0,1} ∗∣ w contains exactly three 1s}",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  },
+  {
+    "qNo": 48,
+    "qId": "441009935272",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements about lexical analyzers is true?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Lexical analyzers are responsible for syntax tree generation.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Lexical analyzers can be implemented using deterministic finite automata (DF A).",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Lexical analyzers use a stack to parse nested structures like parentheses.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Lexical analyzers detect type errors in the source program.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Lexical analyzers can be implemented using deterministic finite automata (DF A)."
+  },
+  {
+    "qNo": 49,
+    "qId": "441009935442",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is true regarding LL and LR parsers?",
+    "options": [
+      {
+        "num": "1",
+        "text": "LL parsers are more powerful than LR parsers because they can handle ambiguous grammars.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "LR parsers use a top-down parsing strategy and are suitable only for regular languages.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "LL parsers make parsing decisions based only on the current non-terminal and one lookahead symbol.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "LR parsers construct a leftmost derivation of the input string, starting from the start symbol.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "LL parsers make parsing decisions based only on the current non-terminal and one lookahead symbol."
+  },
+  {
+    "qNo": 50,
+    "qId": "441009972574",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusions and select the most appropriate option. Statement: Lexical analysis is the first phase of the compiler that converts the source code into tokens in the compilers. Conclusions: A. A lexical analyser eliminates whitespace and comments from the source code. B. A lexical analyser is responsible for syntax error detection.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Neither Conclusion A nor B is valid",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion B is valid",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only Conclusion A is valid",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both Conclusions A and B are valid",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Only Conclusion A is valid"
+  },
+  {
+    "qNo": 51,
+    "qId": "441009935283",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following correctly describes the role of the parser in a compiler?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The parser checks the spelling of keywords in the source code.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The parser breaks the program into tokens.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The parser checks the source code for syntax errors using grammar rules.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "The parser converts intermediate code to machine code.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The parser checks the source code for syntax errors using grammar rules."
+  },
+  {
+    "qNo": 52,
+    "qId": "441009973144",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following parsing components with their respective descriptions. Components Description A. FIRST Set 1. Uses a set of mutually recursive procedures for each non-terminal B. FOLLOW Set 2. Implements Bottom-Up parsing using stack operations C. Recursive Descent 3. Set of terminals that begin strings derivable from a non-terminal D. Shift-Reduce 4. Set of terminals that can appear immediately to the right of a non-terminal",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-3, B-2, C-4, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-3, C-4, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-4, C-1, D-2",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A-1, B-4, C-3, D-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A-3, B-4, C-1, D-2"
+  },
+  {
+    "qNo": 53,
+    "qId": "441009675358",
+    "page": 13,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 54,
+    "qId": "441009675368",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 55,
+    "qId": "441009935810",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following symbols is used to terminate a statement in the C programming language?",
+    "options": [
+      {
+        "num": "1",
+        "text": ":",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": ".",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": ";",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": ",",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ";"
+  },
+  {
+    "qNo": 56,
+    "qId": "441009935806",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements correctly dif ferentiates procedural programming from object-oriented programming?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Procedural programming promotes code reuse through inheritance, while object-oriented programming does not.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Object-oriented programming focuses on dividing the program into functions, while procedural programming emphasizes data encapsulation.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Object-oriented programming or ganizes code around objects and data, whereas procedural programming or ganizes code around procedures and functions.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Procedural programming is suitable only for web-based applications, while object-oriented programming is used only for system programming.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Object-oriented programming or ganizes code around objects and data, whereas procedural programming or ganizes code around procedures and functions."
+  },
+  {
+    "qNo": 57,
+    "qId": "441009935813",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What will be the output of the following C code? #include <stdio.h> int main() { int x = 10; int y = 5; int z = x++ - ++y; printf(\"%d\", z); return 0; }",
+    "options": [
+      {
+        "num": "1",
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "6",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "4"
+  },
+  {
+    "qNo": 58,
+    "qId": "441009935820",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following correctly demonstrates the concept of function overloading in C++?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Defining two functions with the same name and same parameters",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Defining two functions with the same name but dif ferent return types only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Defining two functions with the same name but dif ferent parameter lists",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Defining functions in base and derived classes with the same name",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Defining two functions with the same name but dif ferent parameter lists"
+  },
+  {
+    "qNo": 59,
+    "qId": "441009675363",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 60,
+    "qId": "441009675364",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 61,
+    "qId": "441009935832",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What will be the output of the following C++ code? #include <iostream> using namespace std; class Base { public: void show() { cout << \"Base class show()\" << endl; } virtual void display() { cout << \"Base class display()\" << endl; } }; class Derived : public Base { public: void show() { cout << \"Derived class show()\" << endl; } void display() override { cout << \"Derived class display()\" << endl; } }; int main() { Base* ptr; Derived d; ptr = &d; ptr ->show(); ptr ->display(); return 0; }",
+    "options": [
+      {
+        "num": "1",
+        "text": "Derived class show() Derived class display()",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Base class show() Base class display()",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Base class show() Derived class display()",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Derived class show() Base class display()",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Base class show() Derived class display()"
+  },
+  {
+    "qNo": 62,
+    "qId": "441009975081",
+    "page": 16,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusions and select the most appropriate option. Statement: A flowchart is a diagrammatic representation of an algorithm showing the steps in a process using dif ferent symbols in programming. Conclusions: A. Flowcharts help in understanding the logic before actual coding. B. Flowcharts eliminate the need for testing the program.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Neither Conclusion A nor B is true",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion B is true",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Conclusion A and B are true",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Only Conclusion A is true",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Only Conclusion A is true"
+  },
+  {
+    "qNo": 63,
+    "qId": "441009975086",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given assertion (A) and reason (B) and select the most appropriate option. (A): Structured programming promotes code clarity and reduces complexity . (B): Structured programming encourages the use of GOT O statements for easy control flow .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and B are true, and B is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and B are true, but B is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but B is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both A and B are false.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is true, but B is false."
+  },
+  {
+    "qNo": 64,
+    "qId": "441009975095",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following CPP programming language terms with description. T erm Description A. V ariable 1. Fixed value that cannot be changed B. Constant 2. Named memory location to store data C. Class 3. It is a user -defined data type that we can use in our program D. Object 4. It is an instance of a class that encapsulates data and functionality pertaining to that data",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-1, B-2, C-3, D-4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-1, C-3, D-4",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A-1, B-3, C-1, D-2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-3, B-4, C-1, D-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A-2, B-1, C-3, D-4"
+  },
+  {
+    "qNo": 65,
+    "qId": "441009975091",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following Data T ypes of C programming language with their meaning. T ype Meaning A. int 1. Integer number storage B. float 2. Decimal number storage C. char 3. Single character storage D. bool 4. Represent logical values that can be either true or false",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-1, B-2, C-3, D-4",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-3, C-4, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-4, C-1, D-2",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-3, B-1, C-4, D-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A-1, B-2, C-3, D-4"
+  },
+  {
+    "qNo": 66,
+    "qId": "441009675370",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 67,
+    "qId": "441009675373",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 68,
+    "qId": "441009675382",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 69,
+    "qId": "441009675374",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 70,
+    "qId": "441009675383",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following divide-and-conquer problem-solving techniques with their respective worst-case time complexities. (a) Mer ge Sort (i) O(n 2 . 8 1 ) (b) Quick Sort (ii) O(n log n) (c) Strassen’ s Matrix Multiplication (iii) O(n 2 )",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 71,
+    "qId": "441009935938",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements about an A VL T ree is correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "An A VL T ree allows the balance factor of any node to be up to ±2.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A VL T rees guarantee O(n) time for search, insert and delete operations.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A VL T rees automatically rebalance themselves after insertions and deletions to maintain height balance.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "In an A VL T ree, the left and right subtrees of any node must have equal height.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A VL T rees automatically rebalance themselves after insertions and deletions to maintain height balance."
+  },
+  {
+    "qNo": 72,
+    "qId": "441009675375",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 73,
+    "qId": "441009675378",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 74,
+    "qId": "441009936547",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following sorting algorithms has the best worst-case time complexity for comparison-based sorting, and why?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Mer ge Sort ; because it avoids worst-case scenarios through partitioning",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Heap Sort ; because it guarantees linear time for all cases",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Quick Sort ; because its average-case is the same as worst-case",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Mer ge Sort ; because it maintains O(n log n) time complexity in all cases",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Mer ge Sort ; because it maintains O(n log n) time complexity in all cases"
+  },
+  {
+    "qNo": 75,
+    "qId": "441009675379",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 76,
+    "qId": "441009675380",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 77,
+    "qId": "441009675381",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 78,
+    "qId": "441009975577",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following Binary Search T ree terms. List A List B A. Inorder T raversal of BST 1. O(log n) B. Height-balanced BST 2. O(n) C. A verage Search T ime Complexity 3. Sorted Order of items D. W orst-case Search T ime 4. A VL T ree",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-1, B-2, C-3, D-4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-1, C-3, D-4",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-4, C-1, D-2",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A-3, B-1, C-2, D-4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A-3, B-4, C-1, D-2"
+  },
+  {
+    "qNo": 79,
+    "qId": "441009936528",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following rotations is required to balance an A VL T ree after inserting a node into the left subtree of the left child of a node (LL case)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Single Right Rotation",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Single Left Rotation",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Left-Right (LR) Rotation",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Right-Left (RL) Rotation",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Single Right Rotation"
+  },
+  {
+    "qNo": 80,
+    "qId": "441009675444",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 81,
+    "qId": "441009936593",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following is a standard language used to query and manipulate relational databases?",
+    "options": [
+      {
+        "num": "1",
+        "text": "HTML",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "XML",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "SQL",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "HTTP",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "SQL"
+  },
+  {
+    "qNo": 82,
+    "qId": "441009675448",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 83,
+    "qId": "441009675453",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 84,
+    "qId": "441009936632",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is correct about the dif ferences between primary and secondary indexes in DBMS?",
+    "options": [
+      {
+        "num": "1",
+        "text": "A primary index is always sparse, while a secondary index is always dense.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A primary index is created on non-key fields, while a secondary index is created on primary keys.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A secondary index does not support sorted access to records.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A primary index supports range queries, while a secondary index does not.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A primary index is always sparse, while a secondary index is always dense."
+  },
+  {
+    "qNo": 85,
+    "qId": "441009675454",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 86,
+    "qId": "441009936581",
+    "page": 22,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements about the Enhanced Entity-Relationship (EER) model is correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The EER model does not support generalisation or specialisation.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "In EER models, a subclass can have instances that do not belong to the superclass.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The EER model supports categories (union types) where an entity may be a member of multiple superclasses.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "The EER model eliminates the concept of weak entities.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The EER model supports categories (union types) where an entity may be a member of multiple superclasses."
+  },
+  {
+    "qNo": 87,
+    "qId": "441009975585",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusions and select the most appropriate option. Statement: Relational databases are the most widely used database model for structured data storage. Conclusions: a: Relational databases cannot represent real-world entities ef fectively . b: Relational databases use tables to represent data and relationships.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion b is valid",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Neither conclusion a nor b is valid",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only conclusion a is valid",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both conclusions a and b are valid",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only conclusion b is valid"
+  },
+  {
+    "qNo": 88,
+    "qId": "441009675450",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 89,
+    "qId": "441009975593",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following types of query languages which are used in database management system with their respective features. T ype Feature A. DDL 1. Used to manipulate data in tables B. DML 2. Used to retrieve data from a database C. DQL 3. Manages transactions in a database D. TCL 4. Used to define database structure",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-2, B-1, C-3, D-4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-3, B-4, C-1, D-2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-4, C-2, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-4, B-1, C-2, D-3",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A-4, B-1, C-2, D-3"
+  },
+  {
+    "qNo": 90,
+    "qId": "441009975599",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following SQL functions of database management system with their respective query types. Function Query T ypes A. INSER T 1. Data Definition B. CREA TE 2. Data Manipulation C. COMMIT 3. T ransaction Control D. UPDA TE 4. Modification Control Note: For this question, discrepancy is found in question/answer . So,this question is ignored for all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-2, B-1, C-3, D-4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-3, B-4, C-1, D-2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-4, C-2, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-4, B-2, C-3, D-1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  },
+  {
+    "qNo": 91,
+    "qId": "441009675385",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 92,
+    "qId": "441009936949",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following options best describes the dif ference between a process and a thread?",
+    "options": [
+      {
+        "num": "1",
+        "text": "A process is faster than a thread.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A thread has its own memory space, while a process shares memory .",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A process has its own memory space, while threads share the memory of the process.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Threads cannot run concurrently , but processes can.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A process has its own memory space, while threads share the memory of the process."
+  },
+  {
+    "qNo": 93,
+    "qId": "441009675387",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 94,
+    "qId": "441009675390",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 95,
+    "qId": "441009936972",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which memory allocation strategy always chooses the smallest available partition that is big enough to accommodate the process, and what is a common drawback of this method?",
+    "options": [
+      {
+        "num": "1",
+        "text": "First Fit; causes excessive external fragmentation",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "W orst Fit; leads to inef ficient use of memory",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Best Fit; causes small leftover spaces and external fragmentation",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Next Fit; results in maximum memory utilisation",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Best Fit; causes small leftover spaces and external fragmentation"
+  },
+  {
+    "qNo": 96,
+    "qId": "441009936982",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements correctly dif ferentiates paging and segmentation in memory management?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Paging divides the process into logical units ; segmentation divides memory into fixed-size pages",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "In paging, the size of pages can vary ; in segmentation, all segments are of equal size",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Paging avoids external fragmentation but suf fers from internal fragmentation; segmentation avoids internal fragmentation but may cause external fragmentation",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both paging and segmentation suf fer only from internal fragmentation.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Paging avoids external fragmentation but suf fers from internal fragmentation; segmentation avoids internal fragmentation but may cause external fragmentation"
+  },
+  {
+    "qNo": 97,
+    "qId": "441009675389",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 98,
+    "qId": "441009675392",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 99,
+    "qId": "441009936962",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Given the following set of processes with their arrival times and burst times, and using the pr eemptive Shortest Remaining T ime First (SR TF) scheduling algorithm, what is the average waiting time? Pr ocess Arrival T ime Burst T ime P1 0 ms 7 ms P2 2 ms 4 ms P3 4 ms 1 ms P4 5 ms 4 ms",
+    "options": [
+      {
+        "num": "1",
+        "text": "2.75 ms",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "4.25 ms",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "3.0 ms",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "5.5 ms",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "3.0 ms"
+  },
+  {
+    "qNo": 100,
+    "qId": "441009975614",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusions and select the most appropriate option. Statement: In operating systems, all threads within the same process share the same memory space, but processes are completely isolated from each other . Conclusions: A. Threads are more lightweight than processes in terms of context switching. B. Processes can share data more easily compared to threads.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion B is accurate",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion A is accurate",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Neither conclusion A nor B is accurate",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both conclusion A and B are accurate",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only conclusion A is accurate"
+  },
+  {
+    "qNo": 101,
+    "qId": "441009675394",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 102,
+    "qId": "441009976287",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following types of memory allocation with their respective descriptions. T ype Description A. Paging 1. The process where memory is allocated before the program starts running B. Segmentation 2. The process where memory is allocated during program execution C. Static Memory Allocation 3. Dividing memory into fixed-size blocks called frames D. Dynamic Memory Allocation 4. Dividing memory based on logical program components",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-4, B-2, C-3, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-3, B-4, C-1, D-2",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A-2, B-1, C-4, D-3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-1, B-2, C-3, D-4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A-3, B-4, C-1, D-2"
+  },
+  {
+    "qNo": 103,
+    "qId": "441009976296",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following memory allocation algorithms used in operating systems with their respective characteristics. Algorithm Characteristics A. First fit 1. Allocates the first available suf ficient partition B. Best fit 2. Allocates the smallest suf ficient free partition C. W orst fit 3. Allocates the lar gest available partition D. Next-fit 4. It starts searching from where it last allocated, potentially improving performance",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-4, B-2, C-3, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-3, B-4, C-1, D-2",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-1, B-2, C-3, D-4",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A-2, B-3, C-1, D-2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A-1, B-2, C-3, D-4"
+  },
+  {
+    "qNo": 104,
+    "qId": "441009675397",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 105,
+    "qId": "441009675398",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 106,
+    "qId": "441009940300",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is correct regarding the operation of TCP and UDP?",
+    "options": [
+      {
+        "num": "1",
+        "text": "TCP provides faster data transfer than UDP due to connection establishment.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "UDP guarantees reliable and ordered delivery of packets.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "TCP uses acknowledgments and retransmissions to ensure reliability .",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "UDP uses a three-way handshake to establish a connection before data transfer .",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "TCP uses acknowledgments and retransmissions to ensure reliability ."
+  },
+  {
+    "qNo": 107,
+    "qId": "441009675400",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 108,
+    "qId": "441009675409",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following channelization protocols with their description: (a ) FDMA (i) One channel carries all transmissions simultaneously (b) TDMA (ii) the available bandwidth of the common channel is divided into bands that are separated by guard band CDM (c ) CDMA (iii) the bandwidth is just one channel that is time shared between dif ferent stations",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 109,
+    "qId": "441009675410",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 10 Question Id : 441009675404 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 1 1 Question Id : 441009675405 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": true
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 12 Question Id : 441009940395 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements correctly describes a fundamental dif ference between IPv4 and IPv6 that impacts packet forwarding and header processing ef ficiency?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "IPv6 uses variable-length headers that improve flexibility but reduce ef ficiency compared to IPv4.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "IPv4 supports built-in IPsec, while IPv6 requires external security configuration.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "IPv6 eliminates the need for NA T by providing a vastly lar ger address space, simplifying end-to-end connectivity .",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "IPv4 supports multicast natively , while IPv6 does not support multicast at all. Question Number : 1 13 Question Id : 441009675406 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 14 Question Id : 441009976356 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusions and select the most appropriate option. Statement: File T ransfer Protocol uses two separate connections between client and server . Conclusions: a: One connection is used for control information and the other for data transfer . b: Both connections use TCP for reliable communication.",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Only conclusion a is accurate",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both conclusion a and b are accurate",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Neither conclusion a nor b is accurate",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Only conclusion b is accurate Question Number : 1 15 Question Id : 441009675402 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 16 Question Id : 441009940365 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following options best explains why Skype can function ef fectively over the Internet even behind NA T (Network Address T ranslation)?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Skype uses only HTTP and HTTPS to bypass NA T and firewalls.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Skype relies on a central server for all communications between users.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Skype uses a combination of peer -to-peer (P2P) networking and supernodes to route traf fic ef ficiently .",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Skype does not require any signalling protocols to establish calls. Question Number : 1 17 Question Id : 441009940379 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 In a complex IP r outing scenario, a r outer r eceives multiple r outing advertisements for the same destination network (192.168.10.0/24) fr om differ ent pr otocols: OSPF with cost = 1 10 RIP with hop count = 2 EIGRP with composite metric = 156160 Static route with administrative distance = 1 Which r oute will the r outer install in its r outing table and why?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "RIP route, because it has the shortest hop count",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "OSPF route, because it uses a link-state algorithm",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "EIGRP route, because it has the lowest composite metric",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Static route, because it has the lowest administrative distance Question Number : 1 18 Question Id : 441009675433 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": true
+      },
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Question Number : 1 19 Question Id : 441009675435 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "getpixel(x, y)",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 120,
+    "qId": "441009675437",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 121,
+    "qId": "441009675442",
+    "page": 31,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 122,
+    "qId": "441009940420",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following options best describes how the DDA algorithm handles line drawing when the slope (m) of the line is greater than 1?",
+    "options": [
+      {
+        "num": "1",
+        "text": "It increments the x-coordinate by 1 and calculates the corresponding y-coordinate using the slope.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "It increments the y-coordinate by 1 and calculates the corresponding x-coordinate using the inverse slope.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "It plots only vertical lines since the slope is greater than 1.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "It switches to the Bresenham algorithm automatically for accuracy .",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "It increments the y-coordinate by 1 and calculates the corresponding x-coordinate using the inverse slope."
+  },
+  {
+    "qNo": 123,
+    "qId": "441009675438",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 124,
+    "qId": "441009976366",
+    "page": 32,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusions and select the most appropriate option. Statement: The Digital Dif ferential Analyzer (DDA) algorithm of computer graphics can be used to draw lines by calculating intermediate points between two given endpoints. Conclusions: 1. DDA algorithm is an incremental algorithm that uses floating-point operations. 2. DDA algorithm can only draw lines with positive slopes.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Neither conclusion 1 nor 2 is accurate",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both conclusion 1 and 2 are accurate",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only conclusion 1 is accurate",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Only conclusion 2 is accurate",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Only conclusion 1 is accurate"
+  },
+  {
+    "qNo": 125,
+    "qId": "441009675440",
+    "page": 33,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 126,
+    "qId": "441009976385",
+    "page": 33,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given assertion (A) and reason (B) and select the most appropriate option. (A): Bresenham's Line Drawing Algorithm uses only integer arithmetic. (B): The algorithm uses floating-point operations to calculate pixel positions.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and B are true, and B is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and B are true, but B is NOT the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but B is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A is false, but B is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is true, but B is false."
+  },
+  {
+    "qNo": 127,
+    "qId": "441009675434",
+    "page": 33,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 128,
+    "qId": "441009675443",
+    "page": 34,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 129,
+    "qId": "441009675422",
+    "page": 34,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 130,
+    "qId": "441009675423",
+    "page": 34,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 131,
+    "qId": "441009940642",
+    "page": 34,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following is commonly used in AI for representing knowledge in the form of facts and rules?",
+    "options": [
+      {
+        "num": "1",
+        "text": "HTML",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Prolog",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Photoshop",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "SQL",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Prolog"
+  },
+  {
+    "qNo": 132,
+    "qId": "441009675427",
+    "page": 35,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 133,
+    "qId": "441009940484",
+    "page": 35,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In Natural Language Processing, what is the primary purpose of Part-of-Speech (POS) tagging?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T ranslating a sentence into another language",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Identifying the grammatical role of each word in a sentence",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Generating a summary of a document",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Converting text into speech",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Identifying the grammatical role of each word in a sentence"
+  },
+  {
+    "qNo": 134,
+    "qId": "441009940669",
+    "page": 35,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In LISP , what will be the output of the following expression? (car (cdr '(a b c d)))",
+    "options": [
+      {
+        "num": "1",
+        "text": "a",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "b",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "(b c d)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "(a b)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "b"
+  },
+  {
+    "qNo": 135,
+    "qId": "441009940681",
+    "page": 35,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Given the following Prolog facts and rule: parent(john, mary). parent(mary , susan). ancestor(X, Y) :- parent(X, Y). ancestor(X, Y) :- parent(X, Z), ancestor(Z, Y). What will be the result of the query: ?- ancestor(john, susan).",
+    "options": [
+      {
+        "num": "1",
+        "text": "false",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "ancestor(john, susan)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "true",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "john is not an ancestor of susan",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "true"
+  },
+  {
+    "qNo": 136,
+    "qId": "441009675429",
+    "page": 35,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 137,
+    "qId": "441009940540",
+    "page": 36,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In the context of machine learning, which of the following scenarios would most likely lead to overfitting in a supervised learning model?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Using a small training dataset with a simple linear model",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T raining a deep neural network on a lar ge dataset with regularization",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Using a very complex model on a small and noisy training dataset without cross-validation",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Reducing the number of features in the dataset through dimensionality reduction",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Using a very complex model on a small and noisy training dataset without cross-validation"
+  },
+  {
+    "qNo": 138,
+    "qId": "441009675430",
+    "page": 36,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": ""
+  },
+  {
+    "qNo": 139,
+    "qId": "441009675431",
+    "page": 36,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both (i) and (ii)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both (i) and (ii)"
+  },
+  {
+    "qNo": 140,
+    "qId": "441009976427",
+    "page": 37,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following knowledge representations in artificial intelligence with their respective methods. Knowledge Representation Methods A. Logic-Based Systems 1. Semantic Networks B. Structured Representations 2. Embeddings C. Probabilistic Models 3. Bayesian Networks D. Distributed Representations 4. Propositional Logic",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-3, B-4, C-2, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-4, B-3, C-2, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-1, B-3, C-2, D-4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A-4, B-1, C-3, D-2",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A-4, B-1, C-3, D-2"
+  },
+  {
+    "qNo": 141,
+    "qId": "441009675412",
+    "page": 37,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 142,
+    "qId": "441009940694",
+    "page": 37,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following is the first phase of the Software Development Life Cycle (SDLC)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Design",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T esting",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Requirement Analysis",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Implementation",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Requirement Analysis"
+  },
+  {
+    "qNo": 143,
+    "qId": "441009940853",
+    "page": 37,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following best enhances modularity in software design and is essential for developing maintainable and reusable modules?",
+    "options": [
+      {
+        "num": "1",
+        "text": "High coupling and low cohesion",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Low coupling and high cohesion",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "High coupling and high cohesion",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Low coupling and low cohesion",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Low coupling and high cohesion"
+  },
+  {
+    "qNo": 144,
+    "qId": "441009940862",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements best distinguishes validation from verification in software testing?",
+    "options": [
+      {
+        "num": "1",
+        "text": "V alidation ensures the code is free of syntax errors, while verification ensures user satisfaction.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "V alidation checks whether the product was built correctly , whereas verification checks if the right product was built.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V alidation checks if the product meets the user ’ s requirements, while verification ensures the product is built according to specifications.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "V alidation is done only by developers, while verification is done only by testers.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "V alidation checks if the product meets the user ’ s requirements, while verification ensures the product is built according to specifications."
+  },
+  {
+    "qNo": 145,
+    "qId": "441009675416",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": ""
+  },
+  {
+    "qNo": 146,
+    "qId": "441009940870",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following best describes the limitation of using Integrated CASE (I-CASE) tools in lar ge-scale software development projects?",
+    "options": [
+      {
+        "num": "1",
+        "text": "They only support code-level testing and ignore design documentation.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "They completely eliminate the need for human involvement in requirements analysis.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "They may cause reduced developer productivity due to over -dependence and complexity of integration.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "They are designed only for agile methodologies and are incompatible with structured methods.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "They may cause reduced developer productivity due to over -dependence and complexity of integration."
+  },
+  {
+    "qNo": 147,
+    "qId": "441009976434",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusions and select the most appropriate option. Statement: The Software Development Life Cycle (SDLC) provides a structured approach to software development, ensuring systematic progress through phases like requirement analysis, design, implementation, testing, deployment, and maintenance. Conclusions: a: SDLC eliminates the possibility of errors in software development. b: SDLC helps in minimising project risks and improving quality .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both conclusions a and b are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion b is correct",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Only conclusion a is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither conclusion a nor b is correct",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only conclusion b is correct"
+  },
+  {
+    "qNo": 148,
+    "qId": "441009675418",
+    "page": 38,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": ""
+  },
+  {
+    "qNo": 149,
+    "qId": "441009976467",
+    "page": 39,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following test types in software engineering with their respective descriptions. T est Description A. Black Box 1. testing the software from the user ’ s perspective B. White Box 2. testing the logic, the flow , and how the code is structured C. Unit T est 3. testing checks how well dif ferent parts of the software work together D. Integration T est 4. testing individual parts or functions of the software to make sure each piece works properly on its own",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-4, B-3, C-2, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-3, C-4, D-1",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-1, B-2, C-4, D-3",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A-3, B-2, C-4, D-1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A-1, B-2, C-4, D-3"
+  },
+  {
+    "qNo": 150,
+    "qId": "441009940880",
+    "page": 39,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following best describes the primary goal of system analysis in software engineering?",
+    "options": [
+      {
+        "num": "1",
+        "text": "W riting the program code for the system",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Designing user interfaces for the system",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Understanding and documenting what the system should do",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "T esting the final product for bugs",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Understanding and documenting what the system should do"
+  }
+]

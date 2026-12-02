@@ -1,0 +1,39 @@
+{
+  "name": "appscprep",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "encrypt": "node scripts/encrypt-vault.mjs",
+    "crawl": "node scripts/crawl-appsc.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mahesh-Mavuri/appscprep.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Mahesh-Mavuri/appscprep/issues"
+  },
+  "homepage": "https://github.com/Mahesh-Mavuri/appscprep#readme",
+  "description": "",
+  "dependencies": {
+    "lucide-react": "^1.85.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "adm-zip": "^0.6.1",
+    "canvas": "^3.2.3",
+    "pdfjs-dist": "^6.5.438",
+    "playwright": "^1.65.2",
+    "tesseract.js": "^7.0.0",
+    "vite": "^8.4.0"
+  },
+  "type": "module"
+}

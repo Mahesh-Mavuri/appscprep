@@ -1,0 +1,902 @@
+[
+  {
+    "qNo": 1,
+    "stem": "Which Economist first coined the concept of “Missing Women” ? Nobel Laureate Economist,",
+    "finalAnswerText": "Amartya Kumar Sen",
+    "isDeleted": false
+  },
+  {
+    "qNo": 2,
+    "stem": "What is the sex ratio in India according to 2011 population census ?",
+    "finalAnswerText": "943",
+    "isDeleted": false
+  },
+  {
+    "qNo": 3,
+    "stem": "Which of the following takes the responsibility to even out supply-demand mismatches in the power supply in India ?",
+    "finalAnswerText": "All India Power Grid",
+    "isDeleted": false
+  },
+  {
+    "qNo": 4,
+    "stem": "Which of the following is the program with the objective of reducing maternal and neonatal mortality rate among poor pregnant women ?",
+    "finalAnswerText": "Janani Suraksha Yojana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 5,
+    "stem": "Which of the following is the component of “Sarva Shiksha Abhiyan” ? Both Kasturba Gandhi balika vidyalaya and National Programme for Education of Girls at",
+    "finalAnswerText": "Elementary Level",
+    "isDeleted": false
+  },
+  {
+    "qNo": 6,
+    "stem": "Among the given options, identify the non - developmental expenditure . Defence, Maintenance of Law and",
+    "finalAnswerText": "Order",
+    "isDeleted": false
+  },
+  {
+    "qNo": 7,
+    "stem": "Which of the following statements is not true ? IHDI combines a country’s average achievements in health and",
+    "finalAnswerText": "income.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 8,
+    "stem": "Rajesh‟s car is facing towards South. He drives 10 km and turns left and drives 10 km. Then, he turns right and drives 40 km. He turns right again and drives 30 km. Lastly, he turns right and drives 50 km. How far is Rajesh from the starting point ?",
+    "finalAnswerText": "20 km",
+    "isDeleted": false
+  },
+  {
+    "qNo": 9,
+    "stem": "In an examination, a student scores 4 marks for every correct answer and loses 1 mark for every wrong answer. If he attempts all 60 questions and secures 130 marks, the number of questions he attempts correctly are",
+    "finalAnswerText": "38",
+    "isDeleted": false
+  },
+  {
+    "qNo": 10,
+    "stem": "The ratio of the ages of the father and the son at present is 5 : 1. After 10 years, the ratio will become 3 : 1. What is the sum of the present ages of the father and the son ?",
+    "finalAnswerText": "60 years",
+    "isDeleted": false
+  },
+  {
+    "qNo": 11,
+    "stem": "The average age of 8 men is increased by 2 years when one of them, whose age is 20 years, is replaced by a new man. What is the age of the new man ?",
+    "finalAnswerText": "36 years",
+    "isDeleted": false
+  },
+  {
+    "qNo": 12,
+    "stem": "There are two examination rooms A and B. If 10 candidates are sent from A to B, the number of students in each room is the same. If 20 candidates are sent from B to A, the number of students in A is double the number of students in B. Find the number of students in each room.",
+    "finalAnswerText": "100 in A and 80 in B",
+    "isDeleted": false
+  },
+  {
+    "qNo": 13,
+    "stem": "The numbers 1 to 29 are written side-by-side as follows : 1 2 3 4 5 6 7 8 9 10 11 12 …….. 28 29 If the number is divided by 9, then what is the remainder ?",
+    "finalAnswerText": "3",
+    "isDeleted": false
+  },
+  {
+    "qNo": 14,
+    "stem": "A number when divided by 765 leaves a remainder 42. What will be the remainder if the number is divided by 17 ?",
+    "finalAnswerText": "8",
+    "isDeleted": false
+  },
+  {
+    "qNo": 15,
+    "stem": "The LCM and HCF of two numbers are 84 and 21 respectively. If the ratio of the two numbers is 1 : 4, then the larger of the two numbers is",
+    "finalAnswerText": "84",
+    "isDeleted": false
+  },
+  {
+    "qNo": 16,
+    "stem": "A sum of ₹ 370 is to be divided among A, B and C such that 4 3 share s C’ share s B’ share s B’ share s A’   . Then, A‟s share is",
+    "finalAnswerText": "₹ 90",
+    "isDeleted": false
+  },
+  {
+    "qNo": 17,
+    "stem": "The dimensions of a rectangular room when increased by 4 m are in ratio of 4 : 3 and when decreased by 4 m are in ratio of 2 : 1. The dimensions of the room are",
+    "finalAnswerText": "12 m and 8 m",
+    "isDeleted": false
+  },
+  {
+    "qNo": 18,
+    "stem": "The total emoluments of A and B are equal. However, A gets 65% of his basic salary as allowance and B gets 80% of his basic salary as allowance. What is the ratio of the basic salaries of A and B ?",
+    "finalAnswerText": "12 : 11",
+    "isDeleted": false
+  },
+  {
+    "qNo": 19,
+    "stem": "The average of three numbers is 135. The largest number is 180 and the difference between the others is 25. The smallest number is",
+    "finalAnswerText": "100",
+    "isDeleted": false
+  },
+  {
+    "qNo": 20,
+    "stem": "The difference between the compound interest and the simple interest on a certain sum of money for 2 years at 15% per annum is ₹ 45. Find the sum.",
+    "finalAnswerText": "₹ 2,000",
+    "isDeleted": false
+  },
+  {
+    "qNo": 21,
+    "stem": "A 12 m long road can be dug by 18 men in 20 days. What length of road can be dug by 12 men in 15 days ?",
+    "finalAnswerText": "6 m",
+    "isDeleted": false
+  },
+  {
+    "qNo": 22,
+    "stem": "During a journey of 80 km, a train covers the first 60 km with a speed of 40 km/h and completes the remaining distance with a speed of 20 km/h. What is the average speed of the train during the whole journey ?",
+    "finalAnswerText": "32 km/h",
+    "isDeleted": false
+  },
+  {
+    "qNo": 23,
+    "stem": "In a family, the father took 1/4 th of the cake and he had 3 times as much as others had. The total number of family members is",
+    "finalAnswerText": "10",
+    "isDeleted": false
+  },
+  {
+    "qNo": 24,
+    "stem": "A‟s age is 1/6 th of B‟s age. B‟s age will be twice of C‟s age after 10 years. If C‟s eighth birthday was celebrated two years ago, then the present age of A must be",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 25,
+    "stem": "The sum of the digits of a three-digit number is 16. If the ten‟s digit of the number is 3 times the unit‟s digit and the unit‟s digit is one-fourth of the hundred‟s digit, then what is the number ?",
+    "finalAnswerText": "862",
+    "isDeleted": false
+  },
+  {
+    "qNo": 26,
+    "stem": "Name the scheme where the farmers‟ contribution has to be < 100 per month. Pradhan Mantri Kisan Pension",
+    "finalAnswerText": "Yojana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 27,
+    "stem": "In which city will the Oscar Academy open its office ?",
+    "finalAnswerText": "Mumbai",
+    "isDeleted": false
+  },
+  {
+    "qNo": 28,
+    "stem": "Who has won the Miss India Title 2019 ?",
+    "finalAnswerText": "Suman Rao",
+    "isDeleted": false
+  },
+  {
+    "qNo": 29,
+    "stem": "Which State introduced the Mukhyamantri Vriddhajan Pension Yojana for poor people above 60 years ?",
+    "finalAnswerText": "Bihar",
+    "isDeleted": false
+  },
+  {
+    "qNo": 30,
+    "stem": "Who has been appointed as the BJP‟s Working President ?",
+    "finalAnswerText": "J.P. Nadda",
+    "isDeleted": false
+  },
+  {
+    "qNo": 31,
+    "stem": "Which company has launched an initiative “Tech Bee” to train and hire students who have completed XII standard ?",
+    "finalAnswerText": "HCL Technologies",
+    "isDeleted": false
+  },
+  {
+    "qNo": 32,
+    "stem": "Open market operation is a part of",
+    "finalAnswerText": "Credit policy",
+    "isDeleted": false
+  },
+  {
+    "qNo": 33,
+    "stem": "Consider the following statements in respect to „Dadabhai Naoroji‟ : a. Dadabhai Naoroji played a crucial role in founding the Indian National Congress along with A.O. Hume and Dinshaw Edulji Wacha. b. Drain Theory was given by Dadabhai Naoroji, which exposed economic exploitation of the British. Which of the above statement/s is/are incorrect ?",
+    "finalAnswerText": "Neither a nor b",
+    "isDeleted": false
+  },
+  {
+    "qNo": 34,
+    "stem": "In which year did Bankim Chandra Chattopadhyay write “Anand Math” ?",
+    "finalAnswerText": "1882 AD",
+    "isDeleted": false
+  },
+  {
+    "qNo": 35,
+    "stem": "Which was the first newspaper in India ?",
+    "finalAnswerText": "Bengal Gazette",
+    "isDeleted": false
+  },
+  {
+    "qNo": 36,
+    "stem": "Consider the following pairs : Movement/ Organization Leader a. All India Anti-Untouchability League : Mahatma Gandhi b. All India Kisan Sabha : Swami Sahajanand Saraswati c. Self-Respect Movement : E.V. Ramaswamy Naicker Which of the pairs given above is/are correctly matched ?",
+    "finalAnswerText": "All of the above",
+    "isDeleted": false
+  },
+  {
+    "qNo": 37,
+    "stem": "Who among the following is the author of „„Role of Women In Freedom Struggle In Andhra Pradesh‟‟ ?",
+    "finalAnswerText": "K. Janaki",
+    "isDeleted": false
+  },
+  {
+    "qNo": 38,
+    "stem": "Consider the following statements in respect to „Justice Malimath Committee‟ : a. Justice Malimath Committee report is related to the reforms in the Panchayati Raj system. b. The Committee suggested constituting a National Judicial Commission and amending Article 124 to make impeachment of judges less difficult. Which of the above statement/s is/are correct ?",
+    "finalAnswerText": "Only b",
+    "isDeleted": false
+  },
+  {
+    "qNo": 39,
+    "stem": "Which Article of the Constitution of India safeguards one‟s right to marry the person of one‟s choice ?",
+    "finalAnswerText": "Article 21",
+    "isDeleted": false
+  },
+  {
+    "qNo": 40,
+    "stem": "Which Article of the Indian Constitution places a duty upon the State to provide a lawyer to any citizen who is unable to engage one due to poverty or other disability ?",
+    "finalAnswerText": "Article 39 A",
+    "isDeleted": false
+  },
+  {
+    "qNo": 41,
+    "stem": "Right to religion in India is a",
+    "finalAnswerText": "Fundamental right",
+    "isDeleted": false
+  },
+  {
+    "qNo": 42,
+    "stem": "Select the correct code. Literacy Status, 2011 District Female literacy rate higher than All India average : West Godavari, Krishna, East",
+    "finalAnswerText": "Godavari",
+    "isDeleted": false
+  },
+  {
+    "qNo": 43,
+    "stem": "Which of the following States has the lowest concentration of tribal population ?",
+    "finalAnswerText": "Tripura",
+    "isDeleted": false
+  },
+  {
+    "qNo": 44,
+    "stem": "Where did the first steel plant in the shore region c o me into operation in 1992 ?",
+    "finalAnswerText": "Visakhapatnam",
+    "isDeleted": false
+  },
+  {
+    "qNo": 45,
+    "stem": "Which Committee recommended the revision of “Programme of Action of 1986” and slight revision of „„National Educational Policy, 1986‟‟ ?",
+    "finalAnswerText": "Janardhan Reddy Committee",
+    "isDeleted": false
+  },
+  {
+    "qNo": 46,
+    "stem": "Which fact is not associated with “National Knowledge Commission” (NKC) ? In 2009, the Commission brought",
+    "finalAnswerText": "out a “Report to the Nation, 2009”.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 47,
+    "stem": "Which one is the simplest form of cognition ?",
+    "finalAnswerText": "Sensation",
+    "isDeleted": false
+  },
+  {
+    "qNo": 48,
+    "stem": "Motivation should be followed by",
+    "finalAnswerText": "Reward",
+    "isDeleted": false
+  },
+  {
+    "qNo": 49,
+    "stem": "Punishment is Presentation of a negative stimulus",
+    "finalAnswerText": "or removal of a positive one",
+    "isDeleted": false
+  },
+  {
+    "qNo": 50,
+    "stem": "Which among the following fields of psychology focuses on the interaction between the physical world and human behaviour ?",
+    "finalAnswerText": "Environmental psychology",
+    "isDeleted": false
+  },
+  {
+    "qNo": 51,
+    "stem": "The Pancha Kosha Theory of Education was elaborated by",
+    "finalAnswerText": "Aurobindo",
+    "isDeleted": false
+  },
+  {
+    "qNo": 52,
+    "stem": "The idea of Basic Education was propounde d by",
+    "finalAnswerText": "Mahatma Gandhi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 53,
+    "stem": "Who has propounded the concept of „„Sanskritization” ?",
+    "finalAnswerText": "M.N. Srinivas",
+    "isDeleted": false
+  },
+  {
+    "qNo": 54,
+    "stem": "Which of the following is not the basis for social stratification ?",
+    "finalAnswerText": "Language",
+    "isDeleted": false
+  },
+  {
+    "qNo": 55,
+    "stem": "Social objective of education means Both Equal educational opportunities to all",
+    "finalAnswerText": "and Social change",
+    "isDeleted": false
+  },
+  {
+    "qNo": 56,
+    "stem": "Adult education‟s main objective is to",
+    "finalAnswerText": "Enable the adults to read and write",
+    "isDeleted": false
+  },
+  {
+    "qNo": 57,
+    "stem": "Acculturation is the process of Being influenced by the cultural",
+    "finalAnswerText": "imperatives of a nation",
+    "isDeleted": false
+  },
+  {
+    "qNo": 58,
+    "stem": "The branch of philosophy that is concerned with reasoning is called",
+    "finalAnswerText": "Logic",
+    "isDeleted": false
+  },
+  {
+    "qNo": 59,
+    "stem": "Which of the following is a measure of variability ?",
+    "finalAnswerText": "Standard deviation",
+    "isDeleted": false
+  },
+  {
+    "qNo": 60,
+    "stem": "In a class of 15 students, 5 students failed in a test. The test scores of the remaining students are as follows : 8, 6, 7, 6, 5, 3, 7, 8, 4, 7 The median of the scores of all 15 students will be",
+    "finalAnswerText": "5",
+    "isDeleted": false
+  },
+  {
+    "qNo": 61,
+    "stem": "Who is the Chairman of the New National Education Policy, 2019 ?",
+    "finalAnswerText": "Dr. Kasturirangan",
+    "isDeleted": false
+  },
+  {
+    "qNo": 62,
+    "stem": "Read the following statements carefully and choose the wrong one : The 1986 National Educational Policy was reviewed by Yashpal",
+    "finalAnswerText": "Committee.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 63,
+    "stem": "Which one is not correct in regard to Rashtriya Madhyamik Shiksha Abhiyan (RMSA) ? Ensuring accessibility, availability and affordability to quality secondary education is a constitutional commitment of the Government of",
+    "finalAnswerText": "India.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 64,
+    "stem": "Which is the nodal agency for the Secondary Education Management Information System (SEMIS) ? National University of Educational Planning and Administration",
+    "finalAnswerText": "(NUEPA), New Delhi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 65,
+    "stem": "Credit for launching “Operation Blackboard Scheme” can be given to which educational policy ?",
+    "finalAnswerText": "National Policy on Education, 1986",
+    "isDeleted": false
+  },
+  {
+    "qNo": 66,
+    "stem": "Which statement is not associated with Rashtriya Madhyamik Shiksha Abhiyan (RMSA) ? It aims to provide universal education for all children between",
+    "finalAnswerText": "6 – 16 years age group.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 67,
+    "stem": "Article 46 of the Indian Constitution protects the educational interests of",
+    "finalAnswerText": "Scheduled Castes and Scheduled Tribes",
+    "isDeleted": false
+  },
+  {
+    "qNo": 68,
+    "stem": "Which is not a method of Social Work ?",
+    "finalAnswerText": "Case Study",
+    "isDeleted": false
+  },
+  {
+    "qNo": 69,
+    "stem": "Social legislation attempts to",
+    "finalAnswerText": "All of the above",
+    "isDeleted": false
+  },
+  {
+    "qNo": 70,
+    "stem": "The legislation that caters to the needs of women is",
+    "finalAnswerText": "The Maternity Benefit Act, 1961",
+    "isDeleted": false
+  },
+  {
+    "qNo": 71,
+    "stem": "The Family Courts Act was passed in the year",
+    "finalAnswerText": "1984",
+    "isDeleted": false
+  },
+  {
+    "qNo": 72,
+    "stem": "ndia introduced the National Policy for Empowerment of Women in the year",
+    "finalAnswerText": "2001",
+    "isDeleted": false
+  },
+  {
+    "qNo": 73,
+    "stem": "National Women‟s Day of India was observed on 13 th February, 2014 in memory of 135 th birthday of",
+    "finalAnswerText": "Dr. Sarojini Naidu",
+    "isDeleted": false
+  },
+  {
+    "qNo": 74,
+    "stem": "The Central Social Welfare Board was registered under Section 25 of the Indian Companies",
+    "finalAnswerText": "Act, 1956",
+    "isDeleted": false
+  },
+  {
+    "qNo": 75,
+    "stem": "The number of Articles included in the United Nations Convention on the Rights of the Child (UNCRC), 1989 is",
+    "finalAnswerText": "54",
+    "isDeleted": false
+  },
+  {
+    "qNo": 76,
+    "stem": "International Year of Microcredit was",
+    "finalAnswerText": "2005",
+    "isDeleted": false
+  },
+  {
+    "qNo": 77,
+    "stem": "What, according to WEF‟s Global Gender Gap Report 2018, is the rank of India among 149 nations ?",
+    "finalAnswerText": "108 th",
+    "isDeleted": false
+  },
+  {
+    "qNo": 78,
+    "stem": "In development programmes, NGOs are to be treated as",
+    "finalAnswerText": "Observationalists in Development",
+    "isDeleted": false
+  },
+  {
+    "qNo": 79,
+    "stem": "In India, Right to Education has been now accepted as a fundamental right; it is an extension of the already existing fundamental right of",
+    "finalAnswerText": "Right to life",
+    "isDeleted": false
+  },
+  {
+    "qNo": 80,
+    "stem": "Which of the following statements is not true about Kasturba Gandhi Balika Vidyalaya Yojana ? It is funded by State Governments.",
+    "finalAnswerText": ".",
+    "isDeleted": false
+  },
+  {
+    "qNo": 81,
+    "stem": "Rishi Valley School is founded on the basis of the philosophy of",
+    "finalAnswerText": "J. Krishnamurthy",
+    "isDeleted": false
+  },
+  {
+    "qNo": 82,
+    "stem": "Axiology is the study of the",
+    "finalAnswerText": "Nature of values",
+    "isDeleted": false
+  },
+  {
+    "qNo": 83,
+    "stem": "Social structure, culture and personality combined together form",
+    "finalAnswerText": "A social system",
+    "isDeleted": false
+  },
+  {
+    "qNo": 84,
+    "stem": "Language, literature and art are the type of",
+    "finalAnswerText": "Non-material culture",
+    "isDeleted": false
+  },
+  {
+    "qNo": 85,
+    "stem": "Which of the following is not an obstacle to educational change ?",
+    "finalAnswerText": "Cultural lag",
+    "isDeleted": false
+  },
+  {
+    "qNo": 86,
+    "stem": "When the culture traits spread from one society to another, the process is called",
+    "finalAnswerText": "Diffusion",
+    "isDeleted": false
+  },
+  {
+    "qNo": 87,
+    "stem": "Which of the following is not a source of social change ? Migration of nomads in a particular",
+    "finalAnswerText": "season",
+    "isDeleted": false
+  },
+  {
+    "qNo": 88,
+    "stem": "„Phoenix Statement‟ is related with",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 89,
+    "stem": "“A school is a sacred place where all are learning about the complexity of life and its simplicity.” Whose statement is this ?",
+    "finalAnswerText": "J. Krishnamurthy",
+    "isDeleted": false
+  },
+  {
+    "qNo": 90,
+    "stem": "Which Constitutional Article gives the States the right to promote educational interests of the Scheduled Castes and Scheduled Tribes and Other Backward Classes of India ?",
+    "finalAnswerText": "Article 46",
+    "isDeleted": false
+  },
+  {
+    "qNo": 91,
+    "stem": "Which Constitutional Amendment has included Education in the Concurrent list ?",
+    "finalAnswerText": "42 nd",
+    "isDeleted": false
+  },
+  {
+    "qNo": 92,
+    "stem": "Which Article of the Indian Constitution states that “Untouchability should be abolished” ?",
+    "finalAnswerText": "Article 17",
+    "isDeleted": false
+  },
+  {
+    "qNo": 93,
+    "stem": "What IQ would a person have whose mental age is 10 and chronological age is 15 ?",
+    "finalAnswerText": "67",
+    "isDeleted": false
+  },
+  {
+    "qNo": 94,
+    "stem": "In Maslow‟s theory of motivation, at which stage does peak experience occur ?",
+    "finalAnswerText": "Self-actualization needs",
+    "isDeleted": false
+  },
+  {
+    "qNo": 95,
+    "stem": "Who among the following was the Chairman of first National Commission for Women ?",
+    "finalAnswerText": "Jayanti Patnaik",
+    "isDeleted": false
+  },
+  {
+    "qNo": 96,
+    "stem": "Arrange the following programmes in order of their introduction in India : a. Adult Education Programme b. National Adult Education Programme c. National Extension Service d. Total Literacy Campaign Code :",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 97,
+    "stem": "Which National programme included the social education programme ? Community development",
+    "finalAnswerText": "programme",
+    "isDeleted": false
+  },
+  {
+    "qNo": 98,
+    "stem": "In which district was the first successful total literacy campaign carried out ?",
+    "finalAnswerText": "Ernakulam",
+    "isDeleted": false
+  },
+  {
+    "qNo": 99,
+    "stem": "Which of the following examinations does the National Institute of Open Schooling conduct ?",
+    "finalAnswerText": "Senior Secondary Examination",
+    "isDeleted": false
+  },
+  {
+    "qNo": 100,
+    "stem": "Which of the following practices leads to social exclusion ?",
+    "finalAnswerText": "Special School for blind",
+    "isDeleted": false
+  },
+  {
+    "qNo": 101,
+    "stem": "Identify the specific interventions introduced for Universalization of education (elementary). To answer, choose the correct option from the code given below : a. Mid-day meals b. Distribution of free books and uniforms c. Distribution of free laptops d. Sarva Shiksha Abhiyan e. Kasturba Gandhi Balika Vidyalaya Code :",
+    "finalAnswerText": "a, b, d and e",
+    "isDeleted": false
+  },
+  {
+    "qNo": 102,
+    "stem": "In the Indian Constitution, „Education‟ is in the",
+    "finalAnswerText": "Concurrent List",
+    "isDeleted": false
+  },
+  {
+    "qNo": 103,
+    "stem": "Which of the following Commissions suggested silent meditation as a part of moral values ?",
+    "finalAnswerText": "University Education Commission",
+    "isDeleted": false
+  },
+  {
+    "qNo": 104,
+    "stem": "Which of the following Commissions first decentralized the primary education ?",
+    "finalAnswerText": "Hunter Commission",
+    "isDeleted": false
+  },
+  {
+    "qNo": 105,
+    "stem": "The mid-day meal programme for primary schools was initiated with a view to",
+    "finalAnswerText": "Increase enrolment",
+    "isDeleted": false
+  },
+  {
+    "qNo": 106,
+    "stem": "Provision of „„right to equality‟‟ has been incorporated in Indian Constitution under the Articles",
+    "finalAnswerText": "14 to 18",
+    "isDeleted": false
+  },
+  {
+    "qNo": 107,
+    "stem": "Who was the Chairman of Emotional Integration Committee ?",
+    "finalAnswerText": "Sampurnananda",
+    "isDeleted": false
+  },
+  {
+    "qNo": 108,
+    "stem": "As one of the Indian Constitutional values, Secularism means Equal respect for all religions and no discrimination in any matter on",
+    "finalAnswerText": "the grounds of religion",
+    "isDeleted": false
+  },
+  {
+    "qNo": 109,
+    "stem": "The Right of Children to Free and Compulsory Education Act, 2009 ensures the right of children with disabilities to free education from",
+    "finalAnswerText": "6 years to 1 4 years",
+    "isDeleted": false
+  },
+  {
+    "qNo": 110,
+    "stem": "The word „Socialist‟ was added to the Preamble of Constitution of India by which Amendment ? 42 nd",
+    "finalAnswerText": "Amendment",
+    "isDeleted": false
+  },
+  {
+    "qNo": 111,
+    "stem": "The gap between two Sessions of Parliament shall not exceed",
+    "finalAnswerText": "Six months",
+    "isDeleted": false
+  },
+  {
+    "qNo": 112,
+    "stem": "The Comptroller and Auditor General of India is appointed by",
+    "finalAnswerText": "The President",
+    "isDeleted": false
+  },
+  {
+    "qNo": 113,
+    "stem": "Who is the Chairman of Union Public Service Commission ?",
+    "finalAnswerText": "Arvind Saxena",
+    "isDeleted": false
+  },
+  {
+    "qNo": 114,
+    "stem": "When was the Andhra Pradesh Public Service Commission established ?",
+    "finalAnswerText": "1956",
+    "isDeleted": false
+  },
+  {
+    "qNo": 115,
+    "stem": "When did the Government of India appoint M.M. Punchhi Commission on Centre-State Relations ?",
+    "finalAnswerText": "2007",
+    "isDeleted": false
+  },
+  {
+    "qNo": 116,
+    "stem": "The Inter-State Council was established in the year",
+    "finalAnswerText": "1990",
+    "isDeleted": false
+  },
+  {
+    "qNo": 117,
+    "stem": "When was the Yuvajana Sramika Rythu Congress Party founded in Andhra Pradesh ?",
+    "finalAnswerText": "March, 2011",
+    "isDeleted": false
+  },
+  {
+    "qNo": 118,
+    "stem": "When was the Sri Krishna Committee appointed by the Government of India ?",
+    "finalAnswerText": "February, 2010",
+    "isDeleted": false
+  },
+  {
+    "qNo": 119,
+    "stem": "Who appoints the State Human Rights Commission ?",
+    "finalAnswerText": "Governor",
+    "isDeleted": false
+  },
+  {
+    "qNo": 120,
+    "stem": "Who is the present Lokpal of India ?",
+    "finalAnswerText": "Pinaki Chandra Ghose",
+    "isDeleted": false
+  },
+  {
+    "qNo": 121,
+    "stem": "The Nirbhaya Act came into existence on 3 rd",
+    "finalAnswerText": "April, 2013",
+    "isDeleted": false
+  },
+  {
+    "qNo": 122,
+    "stem": "Name the Minister for Women and Child Welfare of Andhra Pradesh.",
+    "finalAnswerText": "Taneti Vanitha",
+    "isDeleted": false
+  },
+  {
+    "qNo": 123,
+    "stem": "In which year was the Domestic Violence Prevention Act enacted ?",
+    "finalAnswerText": "2005",
+    "isDeleted": false
+  },
+  {
+    "qNo": 124,
+    "stem": "Which district in Andhra Pradesh is known for its copper mines ?",
+    "finalAnswerText": "Guntur",
+    "isDeleted": false
+  },
+  {
+    "qNo": 125,
+    "stem": "Which inscription refers to Ashoka as guiding the teachers to inculcate interest among the students towards Dharma ?",
+    "finalAnswerText": "Erragudi inscription",
+    "isDeleted": false
+  },
+  {
+    "qNo": 126,
+    "stem": "Acharya Nagarjuna propounded the „doctrine of welfare state‟ in his work",
+    "finalAnswerText": "Ratnavali-Rajaparikatha",
+    "isDeleted": false
+  },
+  {
+    "qNo": 127,
+    "stem": "Who was conferred the title Gandharva-vidya-visarada in the Chalukyan Court ?",
+    "finalAnswerText": "Chellavva",
+    "isDeleted": false
+  },
+  {
+    "qNo": 128,
+    "stem": "Pavuluri Mallana, the mathematician, lived in the court of",
+    "finalAnswerText": "Rajaraja Narendra",
+    "isDeleted": false
+  },
+  {
+    "qNo": 129,
+    "stem": "„Ranganatha Ramayanam‟ was composed by",
+    "finalAnswerText": "Gona Buddhareddy",
+    "isDeleted": false
+  },
+  {
+    "qNo": 130,
+    "stem": "The „Dasa-samajam‟ was established in Andhra by",
+    "finalAnswerText": "Brahma Naidu",
+    "isDeleted": false
+  },
+  {
+    "qNo": 131,
+    "stem": "The title „Andhra Suratrana‟ was first borne by",
+    "finalAnswerText": "Kapaya Nayaka",
+    "isDeleted": false
+  },
+  {
+    "qNo": 132,
+    "stem": "The poet who gave a graphic description of the socio-economic life of the Palnadu people was",
+    "finalAnswerText": "Srinatha",
+    "isDeleted": false
+  },
+  {
+    "qNo": 133,
+    "stem": "The Samaya of the Kakatiya period denotes",
+    "finalAnswerText": "caste organisation",
+    "isDeleted": false
+  },
+  {
+    "qNo": 134,
+    "stem": "Krishnadevaraya composed „Amuktamalyada‟ while he was resting at",
+    "finalAnswerText": "Srikakulam",
+    "isDeleted": false
+  },
+  {
+    "qNo": 135,
+    "stem": "Who among the following foreign travellers described the skills of women-accountants of the Vijayanagara period ?",
+    "finalAnswerText": "Fernao Nuniz",
+    "isDeleted": false
+  },
+  {
+    "qNo": 136,
+    "stem": "How many sub-castes were there among the Dommaras in medieval Andhra, according to their claim ?",
+    "finalAnswerText": "24",
+    "isDeleted": false
+  },
+  {
+    "qNo": 137,
+    "stem": "„Abhinava Dandi‟ was the title of",
+    "finalAnswerText": "Ketana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 138,
+    "stem": "From which movement onwards, the students of Andhra had started taking active part in the politics of the country ?",
+    "finalAnswerText": "Vandemataram",
+    "isDeleted": false
+  },
+  {
+    "qNo": 139,
+    "stem": "Who tried to instigate the Muslims of Kadapa towards Jihad against the British and in support of the Revolt of 1857 ?",
+    "finalAnswerText": "Shaik Peer Saheb",
+    "isDeleted": false
+  },
+  {
+    "qNo": 140,
+    "stem": "The Congress leader from Andhra who presided over the Nagpur Session of Indian National Congress of 1891 was",
+    "finalAnswerText": "P. Anandacharyulu",
+    "isDeleted": false
+  },
+  {
+    "qNo": 141,
+    "stem": "The first widow remarriage was celebrated in Andhra on",
+    "finalAnswerText": "11 th December, 1881",
+    "isDeleted": false
+  },
+  {
+    "qNo": 142,
+    "stem": "The first Telugu journal published for the propagation of Christianity was",
+    "finalAnswerText": "Satyaduta",
+    "isDeleted": false
+  },
+  {
+    "qNo": 143,
+    "stem": "Who was the first President of the Andhra State Congress ?",
+    "finalAnswerText": "Nyapati Subba Rao",
+    "isDeleted": false
+  },
+  {
+    "qNo": 144,
+    "stem": "„Kanyasulkam‟ a work aiming at the popular awareness on social evils is written by",
+    "finalAnswerText": "Guruzada Appa Rao",
+    "isDeleted": false
+  },
+  {
+    "qNo": 145,
+    "stem": "How many members signed on the Gentlemen‟s Agreement ?",
+    "finalAnswerText": "8",
+    "isDeleted": false
+  },
+  {
+    "qNo": 146,
+    "stem": "Andhra University was shifted from Vijayawada to Visakhapatnam on the recommendation of",
+    "finalAnswerText": "C.R.Reddy’s Report",
+    "isDeleted": false
+  },
+  {
+    "qNo": 147,
+    "stem": "„Gabbilam‟, which aims to sensitise popular feelings against untouchability, was composed by",
+    "finalAnswerText": "Gurram Jashuva",
+    "isDeleted": false
+  },
+  {
+    "qNo": 148,
+    "stem": "„Antaranolla Atmakathalu‟ was written by",
+    "finalAnswerText": "Endluri Sudhakar",
+    "isDeleted": false
+  },
+  {
+    "qNo": 149,
+    "stem": "The duration of Y.S. Rajasekhara Reddy as Chief Minister of Andhra Pradesh for the first term was",
+    "finalAnswerText": "May, 2004 to May, 2009",
+    "isDeleted": false
+  },
+  {
+    "qNo": 150,
+    "stem": "„„Prataparudriyam‟‟, a rhetorical work, which describes the nature of „„Prataparudra‟s‟‟ character was composed by",
+    "finalAnswerText": "Vidyanatha",
+    "isDeleted": false
+  }
+]

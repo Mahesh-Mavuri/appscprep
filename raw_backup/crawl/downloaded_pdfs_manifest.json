@@ -1,0 +1,682 @@
+[
+  {
+    "cat": "group1",
+    "name": "g1_2011_mains_p1_essay.pdf",
+    "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/NotificationNo%2015-2011%20and%2018-2011_Paper%20I-General%20Essay-SAE-102-2016.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2011_mains_p1_essay.pdf",
+    "size": 59275,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2011_mains_p2_hist_const.pdf",
+    "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/NotificationNo%2015-2011%20and%2018-2011_PAPER%20II-History%20and%20Indian%20Constitution-%20SAE%20-%20103%20-%202016.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2011_mains_p2_hist_const.pdf",
+    "size": 73417,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2011_mains_p3_economy.pdf",
+    "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/NotificationNo%2015-2011%20and%2018-2011_PAPER%20III-Indian%20Economy%20and%20AP%20Economy-%20SAE%20-%20104%20-%202016.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2011_mains_p3_economy.pdf",
+    "size": 76564,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2011_mains_p4_st.pdf",
+    "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/NotificationNo%2015-2011%20and%2018-2011_PAPER%20IV-Science%20and%20Technology-%20SAE%20-%20105%20-%202016.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2011_mains_p4_st.pdf",
+    "size": 93123,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2011_mains_p5_di.pdf",
+    "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/NotificationNo%2015-2011%20and%2018-2011_PAPER%20V-Data%20Appreciation%20and%20Interpretation-%20SAE-106-2016.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2011_mains_p5_di.pdf",
+    "size": 375461,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2016_prelims_gsma.pdf",
+    "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group-I%20Services%20Screening%20Test%20Not.no.%2036-2016.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_prelims_gsma.pdf",
+    "size": 8324070,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2016_mains_p1_essay.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/SAE-102%20(General%20Essay).pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_mains_p1_essay.pdf",
+    "size": 259691,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2016_mains_p2.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/SAE-103.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_mains_p2.pdf",
+    "size": 287817,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2016_mains_p3.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/SAE-104.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_mains_p3.pdf",
+    "size": 289379,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2016_mains_p4.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/SAE-105.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_mains_p4.pdf",
+    "size": 319696,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2016_mains_p5.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/SAE-106.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_mains_p5.pdf",
+    "size": 630184,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2018_prelims_p1_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Group-I/GR1_Paper1_FinalKey.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_prelims_p1_final.pdf",
+    "size": 1285297,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2018_prelims_p2_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Group-I/PaperII_Finalkey.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_prelims_p2_final.pdf",
+    "size": 1136093,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2018_mains_p1_essay.pdf",
+    "url": "https://psc.ap.gov.in/Documents/GroupI/QuestionPapers/General%20%20Essay.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_mains_p1_essay.pdf",
+    "size": 554203,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2018_mains_p2_hist_geo.pdf",
+    "url": "https://psc.ap.gov.in/Documents/GroupI/QuestionPapers/History_Culture_%20Gepgraphy%20of%20India%20_%20AP.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_mains_p2_hist_geo.pdf",
+    "size": 559631,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2018_mains_p3_polity_ethics.pdf",
+    "url": "https://psc.ap.gov.in/Documents/GroupI/QuestionPapers/PolityConstitutionGovernanceLawEthics.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_mains_p3_polity_ethics.pdf",
+    "size": 708670,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2018_mains_p4_economy.pdf",
+    "url": "https://psc.ap.gov.in/Documents/GroupI/QuestionPapers/Economy_Development%20of%20India%20_AP.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_mains_p4_economy.pdf",
+    "size": 569949,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2018_mains_p5_st_env.pdf",
+    "url": "https://psc.ap.gov.in/Documents/GroupI/QuestionPapers/Science_Technology_Environmental%20Issues.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_mains_p5_st_env.pdf",
+    "size": 717935,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2022_prelims_p1_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/28_2022/FinalKeys/GS-1G-100%20GROUP-I%20PAPER-I%20FINAL%20KEY.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_prelims_p1_final.pdf",
+    "size": 1578912,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2022_prelims_p2_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/28_2022/FinalKeys/GS-1G-101%20GROUP-I%20PAPER-II%20FINAL%20KEY.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_prelims_p2_final.pdf",
+    "size": 1552994,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2022_mains_p1_essay.pdf",
+    "url": "https://psc.ap.gov.in/Documents/Group_I_282022/QuestionPapers/Paper%20-%20I%20-%20General%20Essay_282022_20062023.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_mains_p1_essay.pdf",
+    "size": 804765,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2022_mains_p2_hist_geo.pdf",
+    "url": "https://psc.ap.gov.in/Documents/Group_I_282022/QuestionPapers/Paper-II%20-HistoryCulturalandGeographyofIndiaandAndhraPradesh_282022_20062023.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_mains_p2_hist_geo.pdf",
+    "size": 1659093,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2022_mains_p3_polity_ethics.pdf",
+    "url": "https://psc.ap.gov.in/Documents/Group_I_282022/QuestionPapers/Paper%20-III%20-%20PolityConstitutionGovernanceLawandEthics_282022_20062023.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_mains_p3_polity_ethics.pdf",
+    "size": 1676863,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2022_mains_p4_economy.pdf",
+    "url": "https://psc.ap.gov.in/Documents/Group_I_282022/QuestionPapers/Paper%20-IV%20-%20Economy%20and%20Development%20of%20India%20and%20Andhra%20Pradesh_282022_20062023.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_mains_p4_economy.pdf",
+    "size": 2135241,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2022_mains_p5_st_env.pdf",
+    "url": "https://psc.ap.gov.in/Documents/Group_I_282022/QuestionPapers/Paper%20-V%20-%20ScienceTechnologyandEnvironmentalIssues_282022_20062023.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_mains_p5_st_env.pdf",
+    "size": 1949341,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2023_prelims_p1_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/122023/FinalKeys/Group-I%20Paper-I%20Final%20KEY_122023_13042024.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_prelims_p1_final.pdf",
+    "size": 20835840,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2023_prelims_p2_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/122023/FinalKeys/Group-I%20Paper-II%20Final%20Key_122023_13042024.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_prelims_p2_final.pdf",
+    "size": 49324000,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2023_mains_p1_essay.pdf",
+    "url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperI_General_Essay_122023_05052025.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_mains_p1_essay.pdf",
+    "size": 235054,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2023_mains_p2_hist_geo.pdf",
+    "url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperII_History_Cultural_Geography_India_Andhra%20Pradesh_122023_06052025.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_mains_p2_hist_geo.pdf",
+    "size": 338900,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2023_mains_p3_polity_ethics.pdf",
+    "url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperIIIPolityConstitutionGovernanceLawandEthics_122023_07052025.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_mains_p3_polity_ethics.pdf",
+    "size": 299868,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2023_mains_p4_economy.pdf",
+    "url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperIVEconomyandDevelopmentofIndiaandAndhraPradesh_122023_08052025.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_mains_p4_economy.pdf",
+    "size": 358853,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_2023_mains_p5_st_env.pdf",
+    "url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperVScienceTechnologyandEnvironmentalIssues_122023_09052025.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_mains_p5_st_env.pdf",
+    "size": 300064,
+    "ok": true
+  },
+  {
+    "cat": "group1",
+    "name": "g1_official_ref_books.pdf",
+    "url": "https://psc.ap.gov.in/Documents/Syllabus1/81.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_official_ref_books.pdf",
+    "size": 35701,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_old_p1.pdf",
+    "url": "https://psc.ap.gov.in/Documents/Syllabus1/82.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_old_p1.pdf",
+    "size": 5442796,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_2016_screening.pdf",
+    "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group-II%20Screening%20Test%20Not.No.18-2016.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2016_screening.pdf",
+    "size": 6744221,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_2018_screening_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Group-II/Set%20A%20-%20FINAL%20KEY.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_screening_final.pdf",
+    "size": 430137,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_2018_mains_p1_gsma_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Group_II_Mains/GSMAFinalKeyGroupII.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_mains_p1_gsma_final.pdf",
+    "size": 3191386,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_2018_mains_p2_aphist_const_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Group_II_Mains/SocialHistoryFinalKeyGroupII.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_mains_p2_aphist_const_final.pdf",
+    "size": 3057957,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_2018_mains_p3_economy_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Group_II_Mains/EconomyFinalKeyGroupII.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_mains_p3_economy_final.pdf",
+    "size": 3239442,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_2018_mains_p2_qa.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Group_II_Mains/PAPER_II_AP_SOCIAL_HISTORY_AND_CONSTITUTION.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_mains_p2_qa.pdf",
+    "size": 1128787,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_2018_mains_p3_qa.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Group_II_Mains/PAPER_III_PLANNING_IN_INDIA_AND_INDIAN_ECONOMY.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_mains_p3_qa.pdf",
+    "size": 1011799,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_2023_screening_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/112023/FinalKeys/Group-II_ScreeningTest_11_2023_FinalKey.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2023_screening_final.pdf",
+    "size": 15389268,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_2023_mains_p1_final_qp.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/112023/MainsFinalKeys_04042025/GroupIIMainsPaper_I_SeriesAFinalKey112023.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2023_mains_p1_final_qp.pdf",
+    "size": 13000589,
+    "ok": true
+  },
+  {
+    "cat": "group2",
+    "name": "g2_2023_mains_p2_final_qp.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/112023/MainsFinalKeys_04042025/Group_II_Mains_Paper_II_Series_A_FinalKey112023.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2023_mains_p2_final_qp.pdf",
+    "size": 10975414,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "aee_2016_elect_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/AEE/Final%20Paper%20For%20AEE%20(Elect)%20with%20Ans-One.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2016_elect_final.pdf",
+    "size": 601317,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "aee_2018_gsma_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/AEE_ACE_AD/GS_AEE_ACE_AD_FinalKey.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2018_gsma_final.pdf",
+    "size": 483842,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "aee_2018_elect_p2_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/AEE_ACE_AD/Elect_Eng_Pape_II_FinalKey.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2018_elect_p2_final.pdf",
+    "size": 587393,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "aee_2018_elect_p3_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/AEE_ACE_AD/Elec_Engineering_PaperIII_FinalKey.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2018_elect_p3_final.pdf",
+    "size": 435435,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "aee_2018_elect_p2_qa.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/AEE_ACE_AD/Elect_Eng_Pape_II_RK.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2018_elect_p2_qa.pdf",
+    "size": 98219,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "aee_2018_elect_p3_qa.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/AEE_ACE_AD/Elec_Engineering_Paper_III_RK.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2018_elect_p3_qa.pdf",
+    "size": 120414,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "aee_2022_gsma_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/AEE_192022_280820233/FinalKeys/Paper_GSMA_192022_09112023.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2022_gsma_final.pdf",
+    "size": 6076829,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "elec_inspector_2024_p2_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/102024/FinalKeys/Paper%20II%20Electrical%20Engineering_102024.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\elec_inspector_2024_p2_final.pdf",
+    "size": 1317535,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "pl_2023_eee_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/132023/FinalKeys/ElectricalElectronicsEngineering.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\pl_2023_eee_final.pdf",
+    "size": 2223136,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "pl_2018_eee_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/082018/FinalKeys/35211417_Electrical_and_Electronics_Engineering_28th%20Oct%202018%20S2.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\pl_2018_eee_final.pdf",
+    "size": 3781258,
+    "ok": true
+  },
+  {
+    "cat": "aee",
+    "name": "insp_factories_2008_elec.pdf",
+    "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Notification%20No.%2002-2008%20_Inspector%20of%20Factories%20(Electrical).PDF",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\insp_factories_2008_elec.pdf",
+    "size": 4147738,
+    "ok": true
+  },
+  {
+    "cat": "ipo",
+    "name": "ipo_2022_p2_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/NonGazetted_11_2022/PC_07_112022/FinalKeys/Paper%20II%20Applied%20Science%20and%20Engineering.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\ipo_2022_p2_final.pdf",
+    "size": 1990939,
+    "ok": true
+  },
+  {
+    "cat": "ipo",
+    "name": "ipo_2022_p1_gsma_initial.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/NonGazetted_11_2022/PC_07_112022/InitialKeys/Paper%20I%20GSMA%20common%20for%20various%20posts_10102023.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\ipo_2022_p1_gsma_initial.pdf",
+    "size": 5418424,
+    "ok": true
+  },
+  {
+    "cat": "ipo",
+    "name": "pl_2023_physics_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/132023/FinalKeys/Physics.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\pl_2023_physics_final.pdf",
+    "size": 1755854,
+    "ok": true
+  },
+  {
+    "cat": "ipo",
+    "name": "pl_2023_chem_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/132023/FinalKeys/Chemistry.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\pl_2023_chem_final.pdf",
+    "size": 3056295,
+    "ok": true
+  },
+  {
+    "cat": "ipo",
+    "name": "pl_2023_math_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/132023/FinalKeys/Mathematics.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\pl_2023_math_final.pdf",
+    "size": 2067713,
+    "ok": true
+  },
+  {
+    "cat": "ipo",
+    "name": "pl_2023_cs_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/132023/FinalKeys/ComputerEngineering.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\pl_2023_cs_final.pdf",
+    "size": 2426086,
+    "ok": true
+  },
+  {
+    "cat": "welfare",
+    "name": "aswo_2024_p1_gsma_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/052024/FinalKeys/PaperI_GSMA_common.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2024_p1_gsma_final.pdf",
+    "size": 3121381,
+    "ok": true
+  },
+  {
+    "cat": "welfare",
+    "name": "aswo_2024_p2_sch_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/052024/FinalKeys/Paper%20II%20Subject%20SCH_30th%20Apr%202025_S1_052024.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2024_p2_sch_final.pdf",
+    "size": 2496438,
+    "ok": true
+  },
+  {
+    "cat": "welfare",
+    "name": "aswo_2024_p3_const_welfare_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/052024/FinalKeys/Paper%20III%20Subject_30th%20Apr%202025_S2_052024.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2024_p3_const_welfare_final.pdf",
+    "size": 2512467,
+    "ok": true
+  },
+  {
+    "cat": "welfare",
+    "name": "aswo_2019_p1_gsma_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Gazetted_14_2019/FinalKeys/PC1/8625212_GSMA22S1.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2019_p1_gsma_final.pdf",
+    "size": 7517365,
+    "ok": true
+  },
+  {
+    "cat": "welfare",
+    "name": "aswo_2019_p2_sch_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Gazetted_14_2019/FinalKeys/PC1/19273224_SCH%20GAZETTED.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2019_p2_sch_final.pdf",
+    "size": 7985007,
+    "ok": true
+  },
+  {
+    "cat": "welfare",
+    "name": "aswo_2019_p3_law_welfare_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Gazetted_14_2019/FinalKeys/PC1/8625211_LAW.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2019_p3_law_welfare_final.pdf",
+    "size": 8614019,
+    "ok": true
+  },
+  {
+    "cat": "welfare",
+    "name": "bc_welfare_2018_gsma_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Asst_Bc_Social_Tribal/BC_WELFARE_FINAL_KEY.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\bc_welfare_2018_gsma_final.pdf",
+    "size": 1109376,
+    "ok": true
+  },
+  {
+    "cat": "eo",
+    "name": "eo_2025_p1_gsma_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/102025/FinalKeys/GSMA.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\eo_2025_p1_gsma_final.pdf",
+    "size": 13939642,
+    "ok": true
+  },
+  {
+    "cat": "eo",
+    "name": "eo_2025_p2_hindu_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/102025/FinalKeys/PaperII.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\eo_2025_p2_hindu_final.pdf",
+    "size": 13389309,
+    "ok": true
+  },
+  {
+    "cat": "eo",
+    "name": "eo_2021_p1_gsma_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/24_2021/FinalKeys/6306801053_TNR_NEW_GSMA.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\eo_2021_p1_gsma_final.pdf",
+    "size": 12343273,
+    "ok": true
+  },
+  {
+    "cat": "eo",
+    "name": "eo_2021_p2_hindu_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/24_2021/FinalKeys/6306801088_TNR_NEW_HinduPhilosophy.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\eo_2021_p2_hindu_final.pdf",
+    "size": 7938115,
+    "ok": true
+  },
+  {
+    "cat": "eo",
+    "name": "ac_endowments_2019_p2_hindu_law.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/AEE_ACE_AD/Hindu%20Law%20QA%20Paper%20II-13.05.19%20FN.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\ac_endowments_2019_p2_hindu_law.pdf",
+    "size": 255023,
+    "ok": true
+  },
+  {
+    "cat": "eo",
+    "name": "ac_endowments_2019_p3_act.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/AEE_ACE_AD/Hindu%20Relegious%20Endows%20Act%2013.05.2019.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\ac_endowments_2019_p3_act.pdf",
+    "size": 118823,
+    "ok": true
+  },
+  {
+    "cat": "eo",
+    "name": "ac_endowments_2021_p2_hindu_law.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Gazetted_19_2021/FinalKeys/PC6_1.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\ac_endowments_2021_p2_hindu_law.pdf",
+    "size": 1173283,
+    "ok": true
+  },
+  {
+    "cat": "eo",
+    "name": "ac_endowments_2021_p3_act.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/Gazetted_19_2021/FinalKeys/PC6_2.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\ac_endowments_2021_p3_act.pdf",
+    "size": 1192140,
+    "ok": true
+  },
+  {
+    "cat": "gsma",
+    "name": "gsma_2012_common.pdf",
+    "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/NotificationNo%2030-2008_GeneralScience%20and%20Mental%20Ability_CommontoAll_GS_500_2012_SERIES-B_GS%20and%20MA.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2012_common.pdf",
+    "size": 9103115,
+    "ok": true
+  },
+  {
+    "cat": "gsma",
+    "name": "gsma_2025_272025_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/272025/FinalKeys/GSMA.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2025_272025_final.pdf",
+    "size": 14708227,
+    "ok": true
+  },
+  {
+    "cat": "gsma",
+    "name": "gsma_2025_fro_112024_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/112024/FinalKeys/FRO_FinalKey_112024_30042025.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2025_fro_112024_final.pdf",
+    "size": 2129850,
+    "ok": true
+  },
+  {
+    "cat": "gsma",
+    "name": "gsma_2025_fso_072025_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/072025/FinalKeys/FSO_FinalKey_072025_09102025.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2025_fso_072025_final.pdf",
+    "size": 22112928,
+    "ok": true
+  },
+  {
+    "cat": "gsma",
+    "name": "gsma_2025_172025_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/172025/FinalKeys/GSMA.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2025_172025_final.pdf",
+    "size": 14708227,
+    "ok": true
+  },
+  {
+    "cat": "gsma",
+    "name": "gsma_2025_222025_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/222025/FinalKeys/GSMA.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2025_222025_final.pdf",
+    "size": 14708227,
+    "ok": true
+  },
+  {
+    "cat": "gsma",
+    "name": "gsma_2024_deo_142023_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/DEO_142023/Finalkeys/DEO_Mains_FinalKeys_PaperI.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2024_deo_142023_final.pdf",
+    "size": 3428434,
+    "ok": true
+  },
+  {
+    "cat": "gsma",
+    "name": "gsma_2019_fro_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/FRO/FRO_FINAL_KEYS.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2019_fro_final.pdf",
+    "size": 886265,
+    "ok": true
+  },
+  {
+    "cat": "gsma",
+    "name": "gsma_2019_eo_apro_final.pdf",
+    "url": "https://psc.ap.gov.in/Documents/KEYS/EO_APRO_RO/FinalKey_GSMA.pdf",
+    "dest": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2019_eo_apro_final.pdf",
+    "size": 1249549,
+    "ok": true
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "url": "https://psc.ap.gov.in/",
+  "label": "psc_home",
+  "title": "APPSC",
+  "status": 200,
+  "navLinks": [],
+  "allLinks": [
+    {
+      "text": "APPSC Website",
+      "url": "https://portal-psc.ap.gov.in/Default.aspx",
+      "isPdf": false,
+      "rowText": "APPSC Website"
+    },
+    {
+      "text": "OTPR Registration",
+      "url": "https://otpr-psc.ap.gov.in/",
+      "isPdf": false,
+      "rowText": "OTPR Registration"
+    },
+    {
+      "text": "Online Application Submission",
+      "url": "https://psc.ap.gov.in/OnlineApplication/LandingPage_Application.aspx",
+      "isPdf": false,
+      "rowText": "Online Application Submission"
+    },
+    {
+      "text": "Download Hallticket",
+      "url": "https://portal-psc.ap.gov.in/Download_HallTickets",
+      "isPdf": false,
+      "rowText": "Download Hallticket"
+    }
+  ],
+  "tables": [],
+  "textSample": "ANDHRA PRADESH PUBLIC SERVICE COMMISSION APPSC Website OTPR Registration Online Application Submission Download Hallticket Designed & Developed by Site Maintained By Information Systems Wing APPSC",
+  "error": null
+}

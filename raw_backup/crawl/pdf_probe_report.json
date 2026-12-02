@@ -1,0 +1,803 @@
+[
+  {
+    "cat": "aee",
+    "file": "aee_2016_elect_final.pdf",
+    "numPages": 24,
+    "totalChars": 26010,
+    "avgChars": 1084,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2016_elect_final.pdf"
+  },
+  {
+    "cat": "aee",
+    "file": "aee_2018_elect_p2_final.pdf",
+    "numPages": 25,
+    "totalChars": 29445,
+    "avgChars": 1178,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2018_elect_p2_final.pdf"
+  },
+  {
+    "cat": "aee",
+    "file": "aee_2018_elect_p2_qa.pdf",
+    "numPages": 2,
+    "totalChars": 2451,
+    "avgChars": 1226,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2018_elect_p2_qa.pdf"
+  },
+  {
+    "cat": "aee",
+    "file": "aee_2018_elect_p3_final.pdf",
+    "numPages": 12,
+    "totalChars": 27278,
+    "avgChars": 2273,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2018_elect_p3_final.pdf"
+  },
+  {
+    "cat": "aee",
+    "file": "aee_2018_elect_p3_qa.pdf",
+    "numPages": 2,
+    "totalChars": 2836,
+    "avgChars": 1418,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2018_elect_p3_qa.pdf"
+  },
+  {
+    "cat": "aee",
+    "file": "aee_2018_gsma_final.pdf",
+    "numPages": 11,
+    "totalChars": 15368,
+    "avgChars": 1397,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2018_gsma_final.pdf"
+  },
+  {
+    "cat": "aee",
+    "file": "aee_2022_gsma_final.pdf",
+    "numPages": 81,
+    "totalChars": 0,
+    "avgChars": 0,
+    "mode": "SCANNED",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\aee_2022_gsma_final.pdf"
+  },
+  {
+    "cat": "aee",
+    "file": "elec_inspector_2024_p2_final.pdf",
+    "numPages": 29,
+    "totalChars": 69134,
+    "avgChars": 2384,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\elec_inspector_2024_p2_final.pdf"
+  },
+  {
+    "cat": "aee",
+    "file": "insp_factories_2008_elec.pdf",
+    "numPages": 20,
+    "totalChars": 0,
+    "avgChars": 0,
+    "mode": "SCANNED",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\insp_factories_2008_elec.pdf"
+  },
+  {
+    "cat": "aee",
+    "file": "pl_2018_eee_final.pdf",
+    "numPages": 87,
+    "totalChars": 28335,
+    "avgChars": 326,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\pl_2018_eee_final.pdf"
+  },
+  {
+    "cat": "aee",
+    "file": "pl_2023_eee_final.pdf",
+    "numPages": 47,
+    "totalChars": 35132,
+    "avgChars": 747,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\aee\\pl_2023_eee_final.pdf"
+  },
+  {
+    "cat": "eo",
+    "file": "ac_endowments_2019_p2_hindu_law.pdf",
+    "numPages": 16,
+    "totalChars": 17656,
+    "avgChars": 1104,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\ac_endowments_2019_p2_hindu_law.pdf"
+  },
+  {
+    "cat": "eo",
+    "file": "ac_endowments_2019_p3_act.pdf",
+    "numPages": 16,
+    "totalChars": 19863,
+    "avgChars": 1241,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\ac_endowments_2019_p3_act.pdf"
+  },
+  {
+    "cat": "eo",
+    "file": "ac_endowments_2021_p2_hindu_law.pdf",
+    "numPages": 62,
+    "totalChars": 96239,
+    "avgChars": 1552,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\ac_endowments_2021_p2_hindu_law.pdf"
+  },
+  {
+    "cat": "eo",
+    "file": "ac_endowments_2021_p3_act.pdf",
+    "numPages": 64,
+    "totalChars": 100965,
+    "avgChars": 1578,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\ac_endowments_2021_p3_act.pdf"
+  },
+  {
+    "cat": "eo",
+    "file": "eo_2021_p1_gsma_final.pdf",
+    "numPages": 71,
+    "totalChars": 99464,
+    "avgChars": 1401,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\eo_2021_p1_gsma_final.pdf"
+  },
+  {
+    "cat": "eo",
+    "file": "eo_2021_p2_hindu_final.pdf",
+    "numPages": 71,
+    "totalChars": 75159,
+    "avgChars": 1059,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\eo_2021_p2_hindu_final.pdf"
+  },
+  {
+    "cat": "eo",
+    "file": "eo_2025_p1_gsma_final.pdf",
+    "numPages": 46,
+    "totalChars": 67959,
+    "avgChars": 1477,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\eo_2025_p1_gsma_final.pdf"
+  },
+  {
+    "cat": "eo",
+    "file": "eo_2025_p2_hindu_final.pdf",
+    "numPages": 40,
+    "totalChars": 53890,
+    "avgChars": 1347,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\eo\\eo_2025_p2_hindu_final.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2011_mains_p1_essay.pdf",
+    "numPages": 3,
+    "totalChars": 4315,
+    "avgChars": 1438,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2011_mains_p1_essay.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2011_mains_p2_hist_const.pdf",
+    "numPages": 6,
+    "totalChars": 7455,
+    "avgChars": 1243,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2011_mains_p2_hist_const.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2011_mains_p3_economy.pdf",
+    "numPages": 8,
+    "totalChars": 8953,
+    "avgChars": 1119,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2011_mains_p3_economy.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2011_mains_p4_st.pdf",
+    "numPages": 9,
+    "totalChars": 12811,
+    "avgChars": 1423,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2011_mains_p4_st.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2011_mains_p5_di.pdf",
+    "numPages": 21,
+    "totalChars": 28396,
+    "avgChars": 1352,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2011_mains_p5_di.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2016_mains_p1_essay.pdf",
+    "numPages": 4,
+    "totalChars": 6623,
+    "avgChars": 1656,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_mains_p1_essay.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2016_mains_p2.pdf",
+    "numPages": 8,
+    "totalChars": 10670,
+    "avgChars": 1334,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_mains_p2.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2016_mains_p3.pdf",
+    "numPages": 10,
+    "totalChars": 13174,
+    "avgChars": 1317,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_mains_p3.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2016_mains_p4.pdf",
+    "numPages": 8,
+    "totalChars": 10130,
+    "avgChars": 1266,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_mains_p4.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2016_mains_p5.pdf",
+    "numPages": 32,
+    "totalChars": 42752,
+    "avgChars": 1336,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_mains_p5.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2016_prelims_gsma.pdf",
+    "numPages": 48,
+    "totalChars": 0,
+    "avgChars": 0,
+    "mode": "SCANNED",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2016_prelims_gsma.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2018_mains_p1_essay.pdf",
+    "numPages": 3,
+    "totalChars": 3747,
+    "avgChars": 1249,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_mains_p1_essay.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2018_mains_p2_hist_geo.pdf",
+    "numPages": 7,
+    "totalChars": 8685,
+    "avgChars": 1241,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_mains_p2_hist_geo.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2018_mains_p3_polity_ethics.pdf",
+    "numPages": 9,
+    "totalChars": 11413,
+    "avgChars": 1268,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_mains_p3_polity_ethics.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2018_mains_p4_economy.pdf",
+    "numPages": 8,
+    "totalChars": 9990,
+    "avgChars": 1249,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_mains_p4_economy.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2018_mains_p5_st_env.pdf",
+    "numPages": 13,
+    "totalChars": 16239,
+    "avgChars": 1249,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_mains_p5_st_env.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2018_prelims_p1_final.pdf",
+    "numPages": 36,
+    "totalChars": 32890,
+    "avgChars": 914,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_prelims_p1_final.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2018_prelims_p2_final.pdf",
+    "numPages": 35,
+    "totalChars": 33079,
+    "avgChars": 945,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2018_prelims_p2_final.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2022_mains_p1_essay.pdf",
+    "numPages": 4,
+    "totalChars": 4831,
+    "avgChars": 1208,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_mains_p1_essay.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2022_mains_p2_hist_geo.pdf",
+    "numPages": 8,
+    "totalChars": 9815,
+    "avgChars": 1227,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_mains_p2_hist_geo.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2022_mains_p3_polity_ethics.pdf",
+    "numPages": 8,
+    "totalChars": 10791,
+    "avgChars": 1349,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_mains_p3_polity_ethics.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2022_mains_p4_economy.pdf",
+    "numPages": 11,
+    "totalChars": 13754,
+    "avgChars": 1250,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_mains_p4_economy.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2022_mains_p5_st_env.pdf",
+    "numPages": 11,
+    "totalChars": 11952,
+    "avgChars": 1087,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_mains_p5_st_env.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2022_prelims_p1_final.pdf",
+    "numPages": 41,
+    "totalChars": 59451,
+    "avgChars": 1450,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_prelims_p1_final.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2022_prelims_p2_final.pdf",
+    "numPages": 48,
+    "totalChars": 83813,
+    "avgChars": 1746,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2022_prelims_p2_final.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2023_mains_p1_essay.pdf",
+    "numPages": 4,
+    "totalChars": 4298,
+    "avgChars": 1075,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_mains_p1_essay.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2023_mains_p2_hist_geo.pdf",
+    "numPages": 7,
+    "totalChars": 10161,
+    "avgChars": 1452,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_mains_p2_hist_geo.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2023_mains_p3_polity_ethics.pdf",
+    "numPages": 8,
+    "totalChars": 12172,
+    "avgChars": 1522,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_mains_p3_polity_ethics.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2023_mains_p4_economy.pdf",
+    "numPages": 9,
+    "totalChars": 14682,
+    "avgChars": 1631,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_mains_p4_economy.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2023_mains_p5_st_env.pdf",
+    "numPages": 8,
+    "totalChars": 11715,
+    "avgChars": 1464,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_mains_p5_st_env.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2023_prelims_p1_final.pdf",
+    "numPages": 64,
+    "totalChars": 45137,
+    "avgChars": 705,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_prelims_p1_final.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_2023_prelims_p2_final.pdf",
+    "numPages": 52,
+    "totalChars": 0,
+    "avgChars": 0,
+    "mode": "SCANNED",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_2023_prelims_p2_final.pdf"
+  },
+  {
+    "cat": "group1",
+    "file": "g1_official_ref_books.pdf",
+    "numPages": 6,
+    "totalChars": 9610,
+    "avgChars": 1602,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group1\\g1_official_ref_books.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_2016_screening.pdf",
+    "numPages": 40,
+    "totalChars": 0,
+    "avgChars": 0,
+    "mode": "SCANNED",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2016_screening.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_2018_mains_p1_gsma_final.pdf",
+    "numPages": 58,
+    "totalChars": 70721,
+    "avgChars": 1219,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_mains_p1_gsma_final.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_2018_mains_p2_aphist_const_final.pdf",
+    "numPages": 57,
+    "totalChars": 69651,
+    "avgChars": 1222,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_mains_p2_aphist_const_final.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_2018_mains_p2_qa.pdf",
+    "numPages": 21,
+    "totalChars": 31236,
+    "avgChars": 1487,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_mains_p2_qa.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_2018_mains_p3_economy_final.pdf",
+    "numPages": 58,
+    "totalChars": 70386,
+    "avgChars": 1214,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_mains_p3_economy_final.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_2018_mains_p3_qa.pdf",
+    "numPages": 26,
+    "totalChars": 33432,
+    "avgChars": 1286,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_mains_p3_qa.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_2018_screening_final.pdf",
+    "numPages": 35,
+    "totalChars": 32285,
+    "avgChars": 922,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2018_screening_final.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_2023_mains_p1_final_qp.pdf",
+    "numPages": 48,
+    "totalChars": 74527,
+    "avgChars": 1553,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2023_mains_p1_final_qp.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_2023_mains_p2_final_qp.pdf",
+    "numPages": 48,
+    "totalChars": 64226,
+    "avgChars": 1338,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2023_mains_p2_final_qp.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_2023_screening_final.pdf",
+    "numPages": 56,
+    "totalChars": 78236,
+    "avgChars": 1397,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_2023_screening_final.pdf"
+  },
+  {
+    "cat": "group2",
+    "file": "g2_old_p1.pdf",
+    "numPages": 39,
+    "totalChars": 0,
+    "avgChars": 0,
+    "mode": "SCANNED",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\group2\\g2_old_p1.pdf"
+  },
+  {
+    "cat": "gsma",
+    "file": "gsma_2012_common.pdf",
+    "numPages": 40,
+    "totalChars": 0,
+    "avgChars": 0,
+    "mode": "SCANNED",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2012_common.pdf"
+  },
+  {
+    "cat": "gsma",
+    "file": "gsma_2019_eo_apro_final.pdf",
+    "numPages": 23,
+    "totalChars": 26689,
+    "avgChars": 1160,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2019_eo_apro_final.pdf"
+  },
+  {
+    "cat": "gsma",
+    "file": "gsma_2019_fro_final.pdf",
+    "numPages": 17,
+    "totalChars": 17547,
+    "avgChars": 1032,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2019_fro_final.pdf"
+  },
+  {
+    "cat": "gsma",
+    "file": "gsma_2024_deo_142023_final.pdf",
+    "numPages": 97,
+    "totalChars": 138872,
+    "avgChars": 1432,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2024_deo_142023_final.pdf"
+  },
+  {
+    "cat": "gsma",
+    "file": "gsma_2025_172025_final.pdf",
+    "numPages": 40,
+    "totalChars": 54835,
+    "avgChars": 1371,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2025_172025_final.pdf"
+  },
+  {
+    "cat": "gsma",
+    "file": "gsma_2025_222025_final.pdf",
+    "numPages": 40,
+    "totalChars": 54835,
+    "avgChars": 1371,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2025_222025_final.pdf"
+  },
+  {
+    "cat": "gsma",
+    "file": "gsma_2025_272025_final.pdf",
+    "numPages": 40,
+    "totalChars": 54835,
+    "avgChars": 1371,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2025_272025_final.pdf"
+  },
+  {
+    "cat": "gsma",
+    "file": "gsma_2025_fro_112024_final.pdf",
+    "numPages": 70,
+    "totalChars": 119576,
+    "avgChars": 1708,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2025_fro_112024_final.pdf"
+  },
+  {
+    "cat": "gsma",
+    "file": "gsma_2025_fso_072025_final.pdf",
+    "numPages": 32,
+    "totalChars": 42714,
+    "avgChars": 1335,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\gsma\\gsma_2025_fso_072025_final.pdf"
+  },
+  {
+    "cat": "ipo",
+    "file": "ipo_2022_p1_gsma_initial.pdf",
+    "numPages": 130,
+    "totalChars": 120632,
+    "avgChars": 928,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\ipo_2022_p1_gsma_initial.pdf"
+  },
+  {
+    "cat": "ipo",
+    "file": "ipo_2022_p2_final.pdf",
+    "numPages": 70,
+    "totalChars": 60230,
+    "avgChars": 860,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\ipo_2022_p2_final.pdf"
+  },
+  {
+    "cat": "ipo",
+    "file": "pl_2023_chem_final.pdf",
+    "numPages": 48,
+    "totalChars": 40553,
+    "avgChars": 845,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\pl_2023_chem_final.pdf"
+  },
+  {
+    "cat": "ipo",
+    "file": "pl_2023_cs_final.pdf",
+    "numPages": 39,
+    "totalChars": 48930,
+    "avgChars": 1255,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\pl_2023_cs_final.pdf"
+  },
+  {
+    "cat": "ipo",
+    "file": "pl_2023_math_final.pdf",
+    "numPages": 56,
+    "totalChars": 28709,
+    "avgChars": 513,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\pl_2023_math_final.pdf"
+  },
+  {
+    "cat": "ipo",
+    "file": "pl_2023_physics_final.pdf",
+    "numPages": 33,
+    "totalChars": 63962,
+    "avgChars": 1938,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\ipo\\pl_2023_physics_final.pdf"
+  },
+  {
+    "cat": "welfare",
+    "file": "aswo_2019_p1_gsma_final.pdf",
+    "numPages": 70,
+    "totalChars": 36843,
+    "avgChars": 526,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2019_p1_gsma_final.pdf"
+  },
+  {
+    "cat": "welfare",
+    "file": "aswo_2019_p2_sch_final.pdf",
+    "numPages": 68,
+    "totalChars": 37036,
+    "avgChars": 545,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2019_p2_sch_final.pdf"
+  },
+  {
+    "cat": "welfare",
+    "file": "aswo_2019_p3_law_welfare_final.pdf",
+    "numPages": 73,
+    "totalChars": 36595,
+    "avgChars": 501,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2019_p3_law_welfare_final.pdf"
+  },
+  {
+    "cat": "welfare",
+    "file": "aswo_2024_p1_gsma_final.pdf",
+    "numPages": 58,
+    "totalChars": 134216,
+    "avgChars": 2314,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2024_p1_gsma_final.pdf"
+  },
+  {
+    "cat": "welfare",
+    "file": "aswo_2024_p2_sch_final.pdf",
+    "numPages": 79,
+    "totalChars": 121340,
+    "avgChars": 1536,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2024_p2_sch_final.pdf"
+  },
+  {
+    "cat": "welfare",
+    "file": "aswo_2024_p3_const_welfare_final.pdf",
+    "numPages": 83,
+    "totalChars": 137274,
+    "avgChars": 1654,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\aswo_2024_p3_const_welfare_final.pdf"
+  },
+  {
+    "cat": "welfare",
+    "file": "bc_welfare_2018_gsma_final.pdf",
+    "numPages": 39,
+    "totalChars": 35360,
+    "avgChars": 907,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\appscprep\\raw_backup\\pdfs\\welfare\\bc_welfare_2018_gsma_final.pdf"
+  },
+  {
+    "cat": "local_applied",
+    "file": "GSMA (1).pdf",
+    "numPages": 40,
+    "totalChars": 54835,
+    "avgChars": 1371,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\APPSC\\AEE\\Previous Papers\\GSMA (1).pdf"
+  },
+  {
+    "cat": "local_applied",
+    "file": "GSMA_Common_14_Notifications_03022026.pdf",
+    "numPages": 40,
+    "totalChars": 49954,
+    "avgChars": 1249,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\APPSC\\AEE\\Previous Papers\\GSMA_Common_14_Notifications_03022026.pdf"
+  },
+  {
+    "cat": "local_applied",
+    "file": "GSMA.pdf",
+    "numPages": 46,
+    "totalChars": 67959,
+    "avgChars": 1477,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\APPSC\\EXECUTIVE OFFICER GRADE-III IN A.P. ENDOWMENTS SUBORDINATE SERVICE\\Previous Papers\\GSMA.pdf"
+  },
+  {
+    "cat": "local_applied",
+    "file": "PaperII.pdf",
+    "numPages": 40,
+    "totalChars": 53890,
+    "avgChars": 1347,
+    "mode": "TEXT",
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\APPSC\\EXECUTIVE OFFICER GRADE-III IN A.P. ENDOWMENTS SUBORDINATE SERVICE\\Previous Papers\\PaperII.pdf"
+  }
+]

@@ -1,0 +1,354 @@
+[
+  {
+    "id": "src_laxmikanth",
+    "title": "Indian Polity (7th Ed.)",
+    "authorOrBody": "M. Laxmikanth",
+    "category": "Standard Textbook",
+    "authority": "Prestigious Standard Exam Textbook",
+    "subject": "Polity & Governance",
+    "url": "https://www.indiacode.nic.in/",
+    "officialComplementUrl": "https://legislative.gov.in/constitution-of-india/",
+    "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
+    "chapters": [
+      "Ch 1-3: Historical Background, Making & Salient Features",
+      "Ch 7-11: Fundamental Rights, DPSP & Fundamental Duties",
+      "Ch 17-26: President, PM, Parliament, Supreme Court & Judicial Review",
+      "Ch 30-37: Governor, CM, State Legislature & High Court",
+      "Ch 38-39: Panchayati Raj & Municipalities (73rd/74th Amendments)",
+      "Ch 42-55: Election Commission, CAG, Finance Commission, NCSC/NCST/NCBC"
+    ],
+    "examRecallTip": "Keep Article clusters in comparative tables (Parliament Art 79-122 vs State Art 168-212; President vs Governor Ordinance/Pardon powers) and revise 42nd/44th/73rd/74th/101st-106th Amendments together.",
+    "freeLearningResources": [
+      { "label": "Sansad TV Constitution Explainers (YouTube)", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Sansad+TV+Samvidhan+Constitution+of+India" },
+      { "label": "M. Laxmikanth Rapid Revision (YouTube)", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Laxmikanth+Indian+Polity+marathon+revision" },
+      { "label": "SWAYAM Constitutional Law Course", "type": "SWAYAM/NPTEL", "url": "https://swayam.gov.in/" }
+    ]
+  },
+  {
+    "id": "src_constitution_bare_act",
+    "title": "Constitution of India (Bare Act) & India Code",
+    "authorOrBody": "Legislative Department, Ministry of Law & Justice, Govt. of India",
+    "category": "Government Portal",
+    "authority": "Official Government Statutory Portal",
+    "subject": "Polity & Governance",
+    "url": "https://legislative.gov.in/constitution-of-india/",
+    "officialComplementUrl": "https://www.indiacode.nic.in/",
+    "exams": ["group1", "group2", "aswo_bc_welfare", "aee_electrical", "ipo", "eo_grade3"],
+    "chapters": [
+      "Part III (Art 12-35): Fundamental Rights & Writ Jurisdiction",
+      "Part IV (Art 36-51): Directive Principles of State Policy",
+      "Part XVI (Art 330-342A): Special Provisions for SCs, STs, SEBCs & Commissions",
+      "Schedule V & VI: Scheduled Areas & Tribal Areas Administration",
+      "Schedule VII, XI & XII: Union/State/Concurrent Lists & Local Bodies"
+    ],
+    "examRecallTip": "Memorize exact Schedule V vs VI tribal area triggers and Art 338 / 338A / 338B amendments (89th & 102nd Amendments) asked repeatedly in Group-II & ASWO.",
+    "freeLearningResources": [
+      { "label": "Samvidhan Series (Rajya Sabha TV)", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Samvidhan+Rajya+Sabha+TV+All+Episodes" }
+    ]
+  },
+  {
+    "id": "src_spectrum_modern_india",
+    "title": "A Brief History of Modern India",
+    "authorOrBody": "Rajiv Ahir (Spectrum) & Bipan Chandra",
+    "category": "Standard Textbook",
+    "authority": "Prestigious Standard Exam Textbook",
+    "subject": "History & Culture",
+    "url": "https://ncert.nic.in/textbook.php",
+    "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
+    "chapters": [
+      "Ch 5-7: British Expansion & Revolt of 1857",
+      "Ch 8-9: Socio-Religious Reform Movements (Brahmo, Arya Samaj, Phule, Ambedkar)",
+      "Ch 10-14: Rise of Indian Nationalism, INC, Swadeshi & Home Rule",
+      "Ch 15-21: Gandhian Era (NCM, CDM, Quit India, Constitutional Developments)",
+      "Ch 22-25: Towards Freedom, Cabinet Mission, Partition & Integration"
+    ],
+    "examRecallTip": "Use Spectrum's Appendices (Governors-General, INC Sessions, Newspapers & Reformers tables) in the final 7 days for 100% chronological accuracy.",
+    "freeLearningResources": [
+      { "label": "Pratik Nayak Modern History Marathon", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Spectrum+Modern+History+complete+revision+marathon" },
+      { "label": "ePathshala NCERT History", "type": "Portal", "url": "https://epathshala.nic.in/" }
+    ]
+  },
+  {
+    "id": "src_thapar_ncert_ancient",
+    "title": "Early India & Ancient Indian History + NCERT Class VI-XII",
+    "authorOrBody": "Romila Thapar / R.S. Sharma / NCERT Official Portal",
+    "category": "University & NCERT Textbook",
+    "authority": "Prestigious Scholarly Text + Official NCERT Government Portal",
+    "subject": "History & Culture",
+    "url": "https://ncert.nic.in/textbook.php?lehs1=0-4",
+    "localRef": "Books/Ancient Indian History by Romila Thapar.pdf; Social VI/fees101-114.pdf",
+    "exams": ["group1", "group2", "eo_grade3", "aswo_bc_welfare"],
+    "chapters": [
+      "Ch 1-3: Indus Valley Civilization & Vedic Age",
+      "Ch 4-5: Buddhism, Jainism & Mahajanapadas",
+      "Ch 6-7: Mauryan Empire (Ashoka Dhamma) & Post-Mauryan",
+      "Ch 8-10: Gupta Golden Age, Harshavardhana & South Indian Kingdoms (Satavahanas, Pallavas, Cholas)"
+    ],
+    "examRecallTip": "Group Buddhist Councils (President/King/Venue) + Ashoka Rock/Pillar Edicts + South Indian Architecture styles (Nagara, Dravida, Vesara) into 1-page visual mindmaps.",
+    "freeLearningResources": [
+      { "label": "RS Sharma & Ancient India Visual Revision", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=RS+Sharma+Ancient+India+complete+revision" },
+      { "label": "CCRT Indian Heritage & Culture", "type": "Portal", "url": "https://ccrtindia.gov.in/" }
+    ]
+  },
+  {
+    "id": "src_telugu_akademi_ap_history",
+    "title": "Social & Cultural History of Andhra Pradesh",
+    "authorOrBody": "Telugu Akademi / B.S.L. Hanumantha Rao / AP SCERT",
+    "category": "State Academic & Government Textbook",
+    "authority": "Official State Akademi & University Curriculum Textbook",
+    "subject": "History & AP Culture",
+    "url": "https://scert.ap.gov.in/",
+    "localRef": "Books/AP History.pdf; Books/History Sem I-III.pdf",
+    "exams": ["group1", "group2", "aswo_bc_welfare", "aee_electrical", "ipo", "eo_grade3"],
+    "chapters": [
+      "Unit 1: Satavahanas, Ikshvakus, Vishnukundins & Eastern Chalukyas",
+      "Unit 2: Kakatiyas, Vijayanagara Empire, Qutb Shahis & Asaf Jahis",
+      "Unit 3: British Rule in Andhra, 1857-1947 Freedom Struggle & Vandemataram/Rampa",
+      "Unit 4: Social Reform in Andhra (Veeresalingam, Gurajada, Raghupati Venkataratnam)",
+      "Unit 5: Andhra Movement (1913-1953), Potti Sriramulu, Visalandhra & 2014 Bifurcation"
+    ],
+    "examRecallTip": "Build a Dynasty -> Inscriptions -> Copper Plates -> Capitals -> Poets chart (Satavahana Nanaghat/Nasik; Ikshvaku Nagarjunakonda; Chalukya Vipparla/Addanki; Kakatiya Bayyaram/Motupalli).",
+    "freeLearningResources": [
+      { "label": "AP History Revision Classes (Telugu/English)", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=APPSC+Group+2+AP+History+full+revision" },
+      { "label": "Mana TV / APPSC History Lectures", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Mana+TV+AP+History+APPSC" }
+    ]
+  },
+  {
+    "id": "src_ncert_scert_social_6_12",
+    "title": "NCERT (Class VI-XII) & AP SCERT Official Textbooks",
+    "authorOrBody": "National Council of Educational Research and Training (NCERT) & SCERT AP",
+    "category": "Government Portal",
+    "authority": "Official Central & State Government Textbook Portal",
+    "subject": "Geography",
+    "url": "https://ncert.nic.in/textbook.php",
+    "officialComplementUrl": "https://scert.ap.gov.in/",
+    "localRef": "Social VI/fees101.pdf - fees114.pdf",
+    "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
+    "chapters": [
+      "Class VI Our Pasts-I & The Earth Our Habitat",
+      "Class XI Fundamentals of Physical Geography & India: Physical Environment",
+      "Class XII India People and Economy & Indian Society"
+    ],
+    "examRecallTip": "Map AP river tributaries (Godavari, Krishna, Penna, Vamsadhara, Nagavali), eastern ghats peaks, red/black/alluvial soil belts, and National Parks on a blank AP map.",
+    "freeLearningResources": [
+      { "label": "Amit Sengupta & Sudarshan Gurjar NCERT Geo", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=NCERT+Class+11+Geography+complete+revision" },
+      { "label": "AP Geography Complete Mapping", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Andhra+Pradesh+Geography+rivers+minerals+APPSC" }
+    ]
+  },
+  {
+    "id": "src_ap_socio_economic_survey",
+    "title": "Socio-Economic Survey of Andhra Pradesh & Union Economic Survey",
+    "authorOrBody": "Directorate of Economics & Statistics, Govt. of AP & Ministry of Finance, GoI",
+    "category": "Government Portal",
+    "authority": "Official Government Statistics & Budget Portal",
+    "subject": "Economy",
+    "url": "https://des.ap.gov.in/",
+    "officialComplementUrl": "https://www.indiabudget.gov.in/economicsurvey/",
+    "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
+    "chapters": [
+      "GSDP, Per Capita Income & Sectoral Growth (AP vs India)",
+      "Agriculture, Irrigation Projects (Polavaram/Handri-Neeva), MSME & Industrial Corridors",
+      "Public Finance, 16th Finance Commission, Fiscal Deficit & AP Reorganisation Act Grants",
+      "Welfare Programmes (Navaratnalu, Annadata Sukhibhava, Thalliki Vandanam, Social Security)"
+    ],
+    "examRecallTip": "Always keep exact latest AP GSDP current/constant growth rates, Agri/Industry/Services shares, and AP vs India MMR/IMR/Literacy comparisons on one flash sheet.",
+    "freeLearningResources": [
+      { "label": "AP Socio-Economic Survey Highlights (YouTube)", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=AP+Socio+Economic+Survey+2025+2026+APPSC" },
+      { "label": "PIB India Budget & Survey Explainers", "type": "Portal", "url": "https://pib.gov.in/" }
+    ]
+  },
+  {
+    "id": "src_indian_economy_ramesh",
+    "title": "Indian Economy + RBI & NITI Aayog Official Reports",
+    "authorOrBody": "Ramesh Singh / Vivek Singh / RBI / NITI Aayog",
+    "category": "Standard Textbook",
+    "authority": "Prestigious Standard Textbook + Official Monetary/Planning Portals",
+    "subject": "Economy",
+    "url": "https://www.rbi.org.in/",
+    "officialComplementUrl": "https://www.niti.gov.in/",
+    "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare"],
+    "chapters": [
+      "National Income, HDI, MPI & Sustainable Development Goals",
+      "Monetary Policy, RBI Instruments, Inflation & Banking Reforms",
+      "Fiscal Policy, GST, FRBM Act & Capital Markets",
+      "Balance of Payments, WTO, FDI & Infrastructure"
+    ],
+    "examRecallTip": "Focus on RBI repo/SLR/CRR mechanisms, FRBM deficit definitions (Revenue vs Effective Revenue vs Fiscal vs Primary), and Finance Commission horizontal devolution criteria.",
+    "freeLearningResources": [
+      { "label": "Vivek Singh / Mrunal Economy Revision", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Indian+Economy+UPSC+APPSC+complete+concepts" }
+    ]
+  },
+  {
+    "id": "src_ignou_indian_society_welfare",
+    "title": "eGyanKosh (IGNOU) Sociology & Indian Society + Social Welfare Portals",
+    "authorOrBody": "IGNOU / Ram Ahuja / Ministry of Social Justice & Empowerment",
+    "category": "University & Government Portal",
+    "authority": "National Open University Official Repository + Central Ministries",
+    "subject": "Indian Society & Welfare",
+    "url": "https://egyankosh.ac.in/",
+    "officialComplementUrl": "https://socialjustice.gov.in/",
+    "localRef": "GROUP-II SERVICES/Indian Society Notes.pdf",
+    "exams": ["group1", "group2", "aswo_bc_welfare"],
+    "chapters": [
+      "Family, Marriage, Kinship, Caste, Tribe & Gender Issues in India",
+      "Social Justice Acts: SC/ST (PoA) Act 1989, PCR Act 1955, Forest Rights Act 2006, PESA 1996",
+      "National & AP Commissions/Corporations for SC, ST, BC, Minorities & Women",
+      "AP & Central Welfare Schemes (Pre/Post-Matric Scholarships, Stand-Up India, PM-AJAY, TRIFED)"
+    ],
+    "examRecallTip": "Remember exact enactment years & key section numbers of PCR Act 1955, Dowry Prohibition 1961, SC/ST PoA Act 1989 (amended 2015/2018), PESA 1996, and Forest Rights Act 2006.",
+    "freeLearningResources": [
+      { "label": "APPSC Indian Society & Welfare Classes", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=APPSC+Group+2+Indian+Society+complete+classes" },
+      { "label": "Ministry of Tribal Affairs Schemes", "type": "Portal", "url": "https://tribal.nic.in/" }
+    ]
+  },
+  {
+    "id": "src_igov_science_isro_ndma",
+    "title": "ISRO, DST, MoEFCC & NDMA Official Portals + NCERT Class XI-XII Science",
+    "authorOrBody": "ISRO, Dept of Science & Technology, MoEFCC, NDMA (Govt. of India)",
+    "category": "Government Portal",
+    "authority": "Official Science, Space & Disaster Management Portals",
+    "subject": "Science & Technology",
+    "url": "https://www.isro.gov.in/",
+    "officialComplementUrl": "https://ndma.gov.in/",
+    "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
+    "chapters": [
+      "ISRO Launch Vehicles (PSLV, GSLV Mk-III/LVM3), Chandrayaan-3, Aditya-L1 & Gaganyaan",
+      "DRDO Missiles, IGMDP, Defence Indigenisation & Strategic Tech",
+      "Biotechnology, CRISPR, Vaccines, Renewable Energy & National Green Hydrogen Mission",
+      "Sendai Framework, NDMA Act 2005, Cyclone/Flood Early Warning & Remote Sensing (NRSC)"
+    ],
+    "examRecallTip": "Revise ISRO orbit types (LEO/SSO vs GEO) + recent 2024-2026 PSLV/GSLV/SSLV payloads + Environmental Acts (Wildlife 1972, Water 1974, Forest Conservation 1980, EPA 1986).",
+    "freeLearningResources": [
+      { "label": "Science & Tech + Environment Marathon", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=APPSC+Science+and+Technology+ISRO+DRDO+Environment" }
+    ]
+  },
+  {
+    "id": "src_pib_current_affairs",
+    "title": "Press Information Bureau (PIB) & I&PR Andhra Pradesh",
+    "authorOrBody": "Press Information Bureau (GoI) & AP Information & Public Relations",
+    "category": "Government Portal",
+    "authority": "Official Union & State Government Release Portals",
+    "subject": "Current Affairs",
+    "url": "https://pib.gov.in/",
+    "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
+    "chapters": [
+      "National Indices, Summit Declarations & Constitutional Bills",
+      "Andhra Pradesh Major Initiatives (Swarna Andhra 2047, Polavaram, Amaravati, Industrial Policies)",
+      "Awards, Defence Exercises, Sports & Science Milestones"
+    ],
+    "examRecallTip": "Cover last 12 months before exam in 4 buckets: Summits/Indices, Awards/Sports, Defence/Space, and AP Govt G.O.s/Schemes.",
+    "freeLearningResources": [
+      { "label": "PIB Monthly & Current Affairs Compilations", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=AP+Current+Affairs+APPSC+monthly+marathon" }
+    ]
+  },
+  {
+    "id": "src_rs_aggarwal_aptitude",
+    "title": "Quantitative Aptitude & Verbal/Non-Verbal Reasoning",
+    "authorOrBody": "R.S. Aggarwal (S. Chand)",
+    "category": "Standard Textbook",
+    "authority": "Prestigious Standard Exam Textbook",
+    "subject": "Mental Ability",
+    "url": "https://ncert.nic.in/textbook.php",
+    "localRef": "Books/Aptitude/RS Agarwal Book.pdf",
+    "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
+    "chapters": [
+      "Number System, Percentage, Profit & Loss, Ratio, Time & Work, SI/CI",
+      "Series, Coding-Decoding, Blood Relations, Syllogisms & Seating Arrangement",
+      "Data Interpretation: Tables, Bar/Pie Charts, Data Sufficiency"
+    ],
+    "examRecallTip": "Practice fraction-to-percentage tables (1/2 to 1/20) and Mean/Median/Mode/Variance formulas (`Variance = MeanSq - SqMean`) for 100% speed & zero calculation errors.",
+    "freeLearningResources": [
+      { "label": "Mental Ability & Data Analysis Shortcuts", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Feel+Free+to+Learn+Quantitative+Aptitude+Reasoning+tricks" }
+    ]
+  },
+  {
+    "id": "src_nptel_eee_aee",
+    "title": "NPTEL (IIT) Electrical Engineering + Theraja, Bimbhra, Mehta, Sawhney & CEA",
+    "authorOrBody": "IIT Professors (NPTEL) / B.L. Theraja / P.S. Bimbhra / V.K. Mehta / A.K. Sawhney / CEA",
+    "category": "IIT Courseware & Standard Textbook",
+    "authority": "Prestigious IIT/IISc NPTEL Portal + Standard Engineering Texts + Central Electricity Authority",
+    "subject": "Electrical Engineering",
+    "url": "https://nptel.ac.in/courses?disciplineId=108",
+    "officialComplementUrl": "https://cea.nic.in/",
+    "exams": ["aee_electrical"],
+    "chapters": [
+      "Electric Circuits & Network Theorems (NPTEL Prof. S.C. Dutta Roy / Alexander & Sadiku)",
+      "Electrical Measurements & Instrumentation (A.K. Sawhney Ch 1-14)",
+      "Electrical Machines: DC, Transformers, Induction, Synchronous (P.S. Bimbhra / B.L. Theraja Vol II)",
+      "Power Systems: Generation, T&D, Insulators, Cables, Faults & Tariffs (V.K. Mehta / C.L. Wadhwa)",
+      "Switchgear, Relays & Circuit Breakers (Sunil S. Rao / NPTEL Prof. S.A. Soman)",
+      "Utilization of Electrical Energy & Illumination (J.B. Gupta / Bureau of Energy Efficiency)"
+    ],
+    "examRecallTip": "Create a 2-page Formula Handbook for AEE: String Efficiency (`k`), Ferranti Effect, Symmetrical Components (`1 + a + a^2 = 0`), Induction Motor Torque-Slip ratios (`s_max = R2/X2`), and Equal Area Criterion.",
+    "freeLearningResources": [
+      { "label": "ACE Online / OHM AEE Electrical Marathon", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=APPSC+AEE+Electrical+Engineering+revision+marathon" },
+      { "label": "NPTEL Electrical Machines & Power Systems", "type": "SWAYAM/NPTEL", "url": "https://www.youtube.com/results?search_query=NPTEL+Power+Systems+Electrical+Machines+IIT" }
+    ]
+  },
+  {
+    "id": "src_ipo_nptel_management_ncert",
+    "title": "NPTEL Industrial Engg/Management + NCERT PCM + MSME Portal + O.P. Khanna",
+    "authorOrBody": "NPTEL / NCERT / Ministry of MSME / O.P. Khanna / P.K. Sinha",
+    "category": "IIT Courseware, Gov Portal & Standard Text",
+    "authority": "Prestigious IIT/NCERT Academic Portals + Ministry of MSME + Standard Engineering Text",
+    "subject": "Applied Science & Engg (IPO)",
+    "url": "https://nptel.ac.in/",
+    "officialComplementUrl": "https://msme.gov.in/",
+    "exams": ["ipo"],
+    "chapters": [
+      "Mathematics (Diploma): Algebra, Trigonometry, Coordinate Geometry, Mensuration, Statistics",
+      "Applied Physics & Chemistry (NCERT Class XI-XII + State SBTET Diploma Curriculum)",
+      "Industrial Management & MSME Policies (O.P. Khanna / MSMED Act 2006 / AP Industrial Policy)",
+      "Work Study, Ergonomics, SQC Charts (X-bar, R, p, c) & Quality Circles (E.L. Grant / NPTEL)",
+      "Computer Fundamentals: Architecture, OS, DBMS, SQL & Networking (P.K. Sinha / NPTEL)"
+    ],
+    "examRecallTip": "Memorize EOQ formula (`sqrt(2DS/H)`), Halsey & Rowan incentive formulas, Therbligs symbols (Operation/Inspection/Transport/Delay/Storage), PERT variance `((tp-to)/6)^2`, and MSME classification investment/turnover limits.",
+    "freeLearningResources": [
+      { "label": "NPTEL Work Study & SQC Lectures", "type": "SWAYAM/NPTEL", "url": "https://www.youtube.com/results?search_query=NPTEL+Industrial+Engineering+Work+Study+SQC" },
+      { "label": "APPSC IPO Paper-2 Revision", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=APPSC+Industrial+Promotion+Officer+Paper+2+classes" }
+    ]
+  },
+  {
+    "id": "src_eo_ttd_act30_endowments",
+    "title": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
+    "authorOrBody": "AP Endowments Dept, TTD Publications, Swami Harshananda, M. Hiriyanna, CCRT",
+    "category": "Government Act & Prestigious Religious Texts",
+    "authority": "Official AP Statutory Bare Acts + Tirumala Tirupati Devasthanams & Ministry of Culture",
+    "subject": "Hindu Philosophy & Endowments",
+    "url": "https://endowments.ap.gov.in/",
+    "officialComplementUrl": "https://ccrtindia.gov.in/",
+    "exams": ["eo_grade3"],
+    "chapters": [
+      "Itihasas & Puranas: Valmiki Ramayana, Mahabharata, Bhagavata Purana, 18 Mahapuranas (TTD)",
+      "Vedas, Upanishads, Shad-Darshanas & Bhakti Schools (M. Hiriyanna / Swami Harshananda)",
+      "Agamas (Vaikhanasa, Pancharatra, Shaiva), Vastu & Classical Fine Arts (CCRT / TTD)",
+      "Hindu Succession Act 1956, Hindu Marriage Act 1955 & HAMA 1956 (India Code Bare Acts)",
+      "AP Charitable & Hindu Religious Institutions Act 30/1987: Sec 29 (EO), Sec 57 (Funds), Sec 75-86 (Encroachments)",
+      "AP Rights in Land & Pattadar Pass Books Act 1971 & Meebhoomi Land Records"
+    ],
+    "examRecallTip": "Flash-memorize the 7 Kandas of Ramayana, 18 Parvas of Mahabharata, 12 Skandhas of Bhagavatam, 18 Mahapuranas, Alwars/Nayanars, and EXACT Section numbers of AP Act 30/1987 (Sec 29 Duties of EO, Sec 57 Budget/Allocation, Sec 82-86 Lease/Encroachment).",
+    "freeLearningResources": [
+      { "label": "Endowment Officer Grade 3 Act 30/87 & Philosophy", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=APPSC+Endowment+Officer+Paper+2+Act+30+1987+classes" },
+      { "label": "SVBC / TTD Hindu Dharma Archives", "type": "Portal", "url": "https://www.tirumala.org/" }
+    ]
+  },
+  {
+    "id": "src_ethics_arc_law",
+    "title": "2nd ARC 4th Report (Ethics in Governance) & e-PG Pathshala",
+    "authorOrBody": "Administrative Reforms Commission (GoI) & INFLIBNET e-PG Pathshala",
+    "category": "Government Portal & University Courseware",
+    "authority": "Official Government Commission Report & UGC University Repository",
+    "subject": "Ethics & Law",
+    "url": "https://darpg.gov.in/",
+    "officialComplementUrl": "https://epgp.inflibnet.ac.in/",
+    "exams": ["group1", "aswo_bc_welfare"],
+    "chapters": [
+      "2nd ARC 4th Report: Ethics in Governance, Citizen Charters, RTI & Code of Conduct",
+      "Basic Knowledge of Laws: BNS/BNSS/BSA Overview, RTI Act 2005, Consumer Protection & Cyber Laws"
+    ],
+    "examRecallTip": "Quote Nolan Committee's 7 Principles of Public Life + 2nd ARC 4th Report recommendations directly in Group-I Paper-III Ethics answers.",
+    "freeLearningResources": [
+      { "label": "Ethics & Governance Case Studies (YouTube)", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Ethics+in+Governance+2nd+ARC+Nolan+Principles+revision" }
+    ]
+  }
+]

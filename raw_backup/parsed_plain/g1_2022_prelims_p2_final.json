@@ -1,0 +1,722 @@
+[
+  {
+    "qNo": 1,
+    "stem": "There are nine 2-digit consecutive odd numbers. If 59 is the mean of the first five such numbers, then what is the mean of all the nine numbers ?",
+    "finalAnswerText": "63",
+    "isDeleted": false
+  },
+  {
+    "qNo": 2,
+    "stem": "Latha went to the market to buy some vegetables. While leaving her house she checked her wallet and got to know that she had some hundred-rupee notes and some twenty-rupee notes. After shopping she had the same number of hundred-rupee notes as she originally had twenty-rupee notes and the same number of twenty-rupee notes as she originally had hundred-rupee notes. If the remaining money was one-third of what she initially had while stepping out of her house, find the initial ratio of the number of hundred-rupee notes and twenty-rupee notes.",
+    "finalAnswerText": "7 : 1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 3,
+    "stem": "In a class, Raghu got the 11 th rank and he was 31 st from the bottom of the list of boys passed. Three boys did not take the examination and one failed. What is the total strength of the class ? 45 63 7 : 1 ఎెంత్ ?",
+    "finalAnswerText": "45",
+    "isDeleted": false
+  },
+  {
+    "qNo": 4,
+    "stem": "124 chocolates were left when the total chocolates in a box were divided equally among 403 students. How many chocolates would remain if the chocolates from the same box are distributed equally among 31 students ?",
+    "finalAnswerText": "0",
+    "isDeleted": false
+  },
+  {
+    "qNo": 5,
+    "stem": "A shopkeeper has three cloth pieces of lengths 7 m, 3 m 85 cm and 12 m 95 cm respectively. He measures each of the three cloth pieces with a rod at his disposal and finds that the length of each cloth piece is an integral multiple of the length of the rod. What can be the maximum length of the rod ?",
+    "finalAnswerText": "35 cm",
+    "isDeleted": false
+  },
+  {
+    "qNo": 6,
+    "stem": "100 students were to participate in school games. 60 students participated in game 1, while 50 students participated in game 2. 10 students did not come on time, so they were disqualified. How many students participated in only one of the games ? 70 0 35 సెం . మీ",
+    "finalAnswerText": "70",
+    "isDeleted": false
+  },
+  {
+    "qNo": 7,
+    "stem": "In a rural market there are two types of vendors, X and Y. 70 percent of the vendors are X, and 60% of the X earn < 50,000 or more in a month. Total number of vendors who earn < 50,000 or more per month in the rural market is 48 percent of the total vendors. What percentage of Y earn less than < 50,000 ?",
+    "finalAnswerText": "80%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 8,
+    "stem": "Select the missing numbers from the given alternatives. 17 12 11 47 43 ? 4 5 6",
+    "finalAnswerText": "55, 49",
+    "isDeleted": false
+  },
+  {
+    "qNo": 9,
+    "stem": "If we listed all numbers from 100 to 10,000, how many times would the digit 5 be printed ? 3980 80% 17 12 11 47 43 ? 4 5 6 55, 49",
+    "finalAnswerText": "3980",
+    "isDeleted": false
+  },
+  {
+    "qNo": 10,
+    "stem": "A businessman wants to make some profit by selling a certain item. He thinks about several methods to make profit. Which of the following would maximize his profit ?",
+    "finalAnswerText": "II only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 11,
+    "stem": "Find the wrong term in the given series. 7, 12, 40, 222, 1742, 17390, 208608",
+    "finalAnswerText": "1742",
+    "isDeleted": false
+  },
+  {
+    "qNo": 12,
+    "stem": "Excluding stoppages, the speed of a bus is 84 kmph and including stoppages, it is 70 kmph. For how many minutes does the bus stop per hour ? 10 minutes 7, 12, 40, 222, 1742, 17390, 208608",
+    "finalAnswerText": "1742",
+    "isDeleted": false
+  },
+  {
+    "qNo": 13,
+    "stem": "Consider the following pattern of numbers : 2 + 4 + 6 = 14 12 + 7 + 3 = 22 17 + 5 + 8 = 18 9 + 7 + 1 = # Which number will come in place of the # ?",
+    "finalAnswerText": "11",
+    "isDeleted": false
+  },
+  {
+    "qNo": 14,
+    "stem": "A child made a big cube by joining 64 smaller red cubes. He then painted the faces of the big cube in yellow colour, except one face. His teacher came and dismantled all the cubes and asked him to count the number of cubes whose two faces are yellow. If the child answered correctly, then how many cubes did he count ?",
+    "finalAnswerText": "20",
+    "isDeleted": false
+  },
+  {
+    "qNo": 15,
+    "stem": "In a school sports competition, 40% students participated in shooting, 35% students participated in wrestling, 32% students participated in boxing, 9% students participated in shooting and wrestling, 11% students participated in boxing and wrestling, 8% students participated in shooting and boxing and 5% students participated in all the three sports. If 64 students did not participate in any sport, then find the total number of students in the school. 400 2 + 4 + 6 = 14 12 + 7 + 3 = 22 17 + 5 + 8 = 18 9 + 7 + 1 = # 11 20",
+    "finalAnswerText": "400",
+    "isDeleted": false
+  },
+  {
+    "qNo": 16,
+    "stem": "The calendar for the year 2009 will be the same for the year :",
+    "finalAnswerText": "QUESTION DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 17,
+    "stem": "What can be the maximum sum of Saturdays and Sundays in a normal year ?",
+    "finalAnswerText": "105",
+    "isDeleted": false
+  },
+  {
+    "qNo": 18,
+    "stem": "If in a particular non-leap year, the month of June had 5 Mondays, then that year must have started with which one of the following days ?",
+    "finalAnswerText": "None of the above",
+    "isDeleted": false
+  },
+  {
+    "qNo": 19,
+    "stem": "How many pairs of positive integers m, n satisfy the following equation : m 1 + n 4 = 12 1 , where n is an odd integer less than 60 ?",
+    "finalAnswerText": "3",
+    "isDeleted": false
+  },
+  {
+    "qNo": 20,
+    "stem": "If x = – 0.5, then which of the following has the smallest value ? x 1 105 m 1 + n 4 = 12 1 , 3 x",
+    "finalAnswerText": "1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 21,
+    "stem": "Two liquids A and B are in the ratio 5 : 1 in container 1 and 1 : 3 in container 2. In what ratio should the contents of the two containers be mixed so as to obtain a mixture of A and B in the ratio 2 : 1 ?",
+    "finalAnswerText": "5 : 2",
+    "isDeleted": false
+  },
+  {
+    "qNo": 22,
+    "stem": "There are 6 members A, B, C, D, E and F in a family who are spread across 3 generations. There are two couples in the family and no one from the third generation is married. E is the wife of C. F and B are a couple and the only people belonging to their generation. There are 4 male members in the family. Which of the following must be true ? There is no female in the third",
+    "finalAnswerText": "generation.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 23,
+    "stem": "Let N be the greatest number that will divide 6360, 7420 and 9540, leaving the same remainder in each case. Then the sum of the digits of N is : 7 5 : 2",
+    "finalAnswerText": "7",
+    "isDeleted": false
+  },
+  {
+    "qNo": 24,
+    "stem": "What is the number of triangles in the figure given below ?",
+    "finalAnswerText": "14",
+    "isDeleted": false
+  },
+  {
+    "qNo": 25,
+    "stem": "The circumference of the front wheel of a cart is 30 feet and that of the back wheel is 36 feet. What is the distance travelled by the cart, when the front wheel has done five more revolutions than the rear wheel ?",
+    "finalAnswerText": "900 feet",
+    "isDeleted": false
+  },
+  {
+    "qNo": 26,
+    "stem": "Ramesh wants to plant 372 tomato plants, 558 chilli plants and 1116 onion plants in equal rows. Also, he wants to make distinct rows of each plant, i.e. every row should have only one kind of plant. What are the minimum number of rows that are required ? 11 ఎెంత్ ? 14",
+    "finalAnswerText": "11",
+    "isDeleted": false
+  },
+  {
+    "qNo": 27,
+    "stem": "The total number of integers between 400 and 600, each of which, either begins with 5 or ends with 5 but not both, is",
+    "finalAnswerText": "100",
+    "isDeleted": false
+  },
+  {
+    "qNo": 28,
+    "stem": "A shopkeeper is selling his goods at 40% discount, but is still able to make 20% profit on the list price. By what percentage does he mark up his goods ?",
+    "finalAnswerText": "100%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 29,
+    "stem": "Anand and Rishi are the two biggest competitors of chess. The probability of Rishi losing a game against Anand is 75%. What is the probability that Anand loses at least one out of the four games played between them ? 256 175 100 100% 256",
+    "finalAnswerText": "175",
+    "isDeleted": false
+  },
+  {
+    "qNo": 30,
+    "stem": "A tank has eight pipes, some of which fill the tank and the rest empty the tank. Each inlet pipe fills the tank in 8 hours while each outlet pipe empties it in 6 hours. If all the pipes are kept open when the tank is full, it takes 6 hours to drain the tank. How many pipes are inlet pipes ?",
+    "finalAnswerText": "Four",
+    "isDeleted": false
+  },
+  {
+    "qNo": 31,
+    "stem": "Ajeet and Sujeet go for shopping in a mall. They use an escalator to move between various floors. The escalator moves at a constant speed. Ajeet takes nine steps for every five of Sujeet’s steps. Ajeet takes 30 steps to reach the top of the escalator, while Sujeet takes 20 steps to reach the top. If the escalator was turned off, how many steps would they have to take to walk up ?",
+    "finalAnswerText": "80 steps",
+    "isDeleted": false
+  },
+  {
+    "qNo": 32,
+    "stem": "A beats B by 15 seconds in a 200 m race, B beats C by 25 seconds in a 500 m race, C beats D by 32 seconds in an 800 m race and D beats E by 35 seconds in a 1 km race. What must be the speed of A in order to beat E by 800 m in a 2 km race ? 3·33 m/s",
+    "finalAnswerText": "3 . 33 మీ / స",
+    "isDeleted": false
+  },
+  {
+    "qNo": 33,
+    "stem": "5 persons will live in a tent. If each person requires 16 m 2 of floor area and 100 m 3 space for air, then the height of the cone of smallest size to accommodate these persons would be",
+    "finalAnswerText": "18·75 m",
+    "isDeleted": false
+  },
+  {
+    "qNo": 34,
+    "stem": "A 5 × 5 × 5 cube is formed using 1 × 1 × 1 cubes. If we add another layer of such 1 × 1 × 1 cubes in the 5 × 5 × 5 cube, then what will be the number of 1 × 1 × 1 cubes in the newly formed cube ?",
+    "finalAnswerText": "Question deleted",
+    "isDeleted": true
+  },
+  {
+    "qNo": 35,
+    "stem": "A change-making machine contains one-rupee, two-rupee and five-rupee coins. The total number of coins is 300. The amount is < 960. If the number of one-rupee coins and two-rupee coins are interchanged, the value comes down by < 40. The total number of five-rupee coins is 140 16 మీ 2 3 18 . 75 మీ",
+    "finalAnswerText": "140",
+    "isDeleted": false
+  },
+  {
+    "qNo": 36,
+    "stem": "P, Q, R and S are four statements. Relation between these statements is as follows : I. If P is true, then Q must be true. II. If Q is true, then R must be true. III. If S is true, then either Q is false or R is false. Which of the following must be true ?",
+    "finalAnswerText": "If P is true, then S is false",
+    "isDeleted": false
+  },
+  {
+    "qNo": 37,
+    "stem": "A decorative lamp has 2 brown, 3 green and 4 white bulbs. What is the probability of lighting three bulbs such that at least one bulb that glows is white ? 42 37 42",
+    "finalAnswerText": "37",
+    "isDeleted": false
+  },
+  {
+    "qNo": 38,
+    "stem": "In a college, 25% students play football. A student who does not play football, plays cricket. Every cricket player wears a cap. Which of the following conclusions cannot be made from the above data ? I. 25% of the students do not wear caps. II. No cricketer plays football. Select the correct answer using the code given below :",
+    "finalAnswerText": "Both I & II",
+    "isDeleted": false
+  },
+  {
+    "qNo": 39,
+    "stem": "The total number of students in a class is 400. The ratio of number of students who like Arts and the ones who like Science is 3 : 5. The number of students who like Science is more than the ones who like Arts by how much ?",
+    "finalAnswerText": "100",
+    "isDeleted": false
+  },
+  {
+    "qNo": 40,
+    "stem": "English alphabets A to Z are numbered with the first 26 consecutive prime numbers. If PQR = 519 and UVW = 705, then what is JKL equal to ? 291 ఎెంత్ ? 100",
+    "finalAnswerText": "291",
+    "isDeleted": false
+  },
+  {
+    "qNo": 41,
+    "stem": "Pranav sold two books at the same price. On one book he made a profit of 10% while on the other, he incurred a loss of 10%. In this case, which of the following statements is correct ?",
+    "finalAnswerText": "He suffers a loss of 1%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 42,
+    "stem": "In the following question, select the number which can replace the question mark (?) from the given alternatives :",
+    "finalAnswerText": "2197",
+    "isDeleted": false
+  },
+  {
+    "qNo": 43,
+    "stem": "Kranthi is facing west. She then turns 45 degrees in the clockwise direction and then another 180 degrees in the same direction and then 270 degrees in the anti-clockwise direction. Which direction is she facing now ? South-west",
+    "finalAnswerText": "2197",
+    "isDeleted": false
+  },
+  {
+    "qNo": 44,
+    "stem": "A watch loses 90 seconds in an hour and the watch owner adjusts the time lost by the watch in one day at the end of 48 hours. After how many days will the watch show the correct time before the watch owner adjusts the time ?",
+    "finalAnswerText": "40 days",
+    "isDeleted": false
+  },
+  {
+    "qNo": 45,
+    "stem": "The figure below shows the opened-up version of a cube with dots on each face : Which of these cubes (I and II) show the correct position of the dots ? Select the correct answer using the code given below :",
+    "finalAnswerText": "Both I and II",
+    "isDeleted": false
+  },
+  {
+    "qNo": 46,
+    "stem": "There are 6 tasks and 6 people. Task 1 cannot be assigned either to person 1 or to person 2; task 2 must be assigned to either person 3 or person 4. Every person is to be assigned one task. In how many ways can the assignment be done ?",
+    "finalAnswerText": "144",
+    "isDeleted": false
+  },
+  {
+    "qNo": 47,
+    "stem": "In a row of 40 girls, when Ankitha was shifted to her left by four places, her number from the left end of the row becomes 10. What was the number of Kanchana from the right end of the row if Kanchana was three places to the right of Ankitha’s original position ?",
+    "finalAnswerText": "24",
+    "isDeleted": false
+  },
+  {
+    "qNo": 48,
+    "stem": "Vaccination drive for Covid-19 is carried out in a village of 1000 people. The first person that comes for vaccination is placed in Group A, the next two in Group B, the next 3 in Group C, the next 4 in Group D, and the next 5 in Group E. After the 5 th member of Group E, the pattern repeats, starting from 1 member in Group A and so on. The last beneficiary to be vaccinated belongs to Group D 144",
+    "finalAnswerText": "24",
+    "isDeleted": false
+  },
+  {
+    "qNo": 49,
+    "stem": "Ramesh said to his daughter, “I am four times as old as you now. Five years from now, I will be thrice as old as you.” His daughter asked him, “Ten years from now, how many times my age would you be ?” What would Ramesh’s answer be ?",
+    "finalAnswerText": "2·5 times",
+    "isDeleted": false
+  },
+  {
+    "qNo": 50,
+    "stem": "In a badminton tournament between schools A and B, school A won 50% of the matches played in the first three weeks. At the end of the tournament, its success rate was 75%. If 6 matches were played in the first three weeks and school A won all its matches played after that, how many matches did the tournament have ?",
+    "finalAnswerText": "12",
+    "isDeleted": false
+  },
+  {
+    "qNo": 51,
+    "stem": "The ratio of jobs done by 30 girls to the job done by 25 boys, in the same time period is 5 : 6. If 9 girls and 10 boys can finish a job in 40/13 days, then how many girls are required to complete the job in 6 days ? 12 12",
+    "finalAnswerText": "12",
+    "isDeleted": false
+  },
+  {
+    "qNo": 52,
+    "stem": "In a community of 175 persons, 40 read The Hindu, 50 read The Indian Express. What is the range of people reading both the papers ?",
+    "finalAnswerText": "Question Deleted",
+    "isDeleted": true
+  },
+  {
+    "qNo": 53,
+    "stem": "There are two different ways of going from city A to city B. There are 3 different ways of going from city B to city C. There are two different ways of going from city C that are not passing through city B. How many different ways of going from city A to city C are there ?",
+    "finalAnswerText": "6",
+    "isDeleted": false
+  },
+  {
+    "qNo": 54,
+    "stem": "Meher purchases 3 apples, 7 bananas and 1 lemon for < 285. Rohan buys 4 apples, 5 bananas and 1 lemon for < 245. How much does Harish pay if he buys 1 apple, 11 bananas and 1 lemon ? < 365 ఎెంత్ ? 6",
+    "finalAnswerText": "< 365",
+    "isDeleted": false
+  },
+  {
+    "qNo": 55,
+    "stem": "The Compound interest on a certain sum for 2 years is < 1,512 and Simple interest is < 1,440. If the sum is invested such that the Simple interest is < 2,592 and the number of years is equal to the rate of interest per annum, then find the rate ?",
+    "finalAnswerText": "6%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 56,
+    "stem": "You are an officer - in - charge for providing food facilities to the survivors of a cyclone affected area. Despite your best possible efforts, people level allegations against you that you are making money out of the funds sanctioned for relief. You would ... Let an enquiry be set up to look into the",
+    "finalAnswerText": "matter",
+    "isDeleted": false
+  },
+  {
+    "qNo": 57,
+    "stem": "As a citizen, you have some work in Grama Sachivalayam and have submitted an application for the same. The official there calls you repeatedly and without directly asking you, sends out feelers for a bribe. You want to get your work done. You would ... Verbally c omplain to the higher officials about the feelers and ask for help",
+    "finalAnswerText": "6%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 58,
+    "stem": "You have been made responsible to procure medical items at a short notice to be used for an area affected by a pandemic. On finding the price mentioned by the suppliers, you found that the lowe st price quoted is approximately five times more than the approved rate of the Government. You would ...",
+    "finalAnswerText": "Accept the lowest price",
+    "isDeleted": false
+  },
+  {
+    "qNo": 59,
+    "stem": "You are handling a time - bound project. Suddenly, you m e et with an accident. Your immediate superior insists that you complete the task. You would ... Suggest an alternate person to your",
+    "finalAnswerText": "superior who can handle the project .",
+    "isDeleted": false
+  },
+  {
+    "qNo": 60,
+    "stem": "You have differences of opinion regarding the project report prepared by your subordinate. The report has to be submitted immediately. The subordinate is ju stifying the information given in the report. You would … Update and correct the report on your own మీరు ... Part B (i)",
+    "finalAnswerText": "Science and Technology",
+    "isDeleted": false
+  },
+  {
+    "qNo": 61,
+    "stem": "Consider the following statements regarding India’s Anti-Satellite Missile test : I. The test successfully destroyed a live satellite in Low Earth Orbit. II. The test was done in the upper atmosphere to ensure that there is no space debris. III. India is the fourth country in the world to have this kind of missile system. Which of the statements given above is/are correct ?",
+    "finalAnswerText": "I and III only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 62,
+    "stem": "Recently, NITI Aayog approved a proposal to conduct a study on the use of facial recognition technology in India. In the context of facial recognition technology, consider the following statements : I. A National Automated Facial Recognition System (NAFRS) is being developed by the National Informatics Centre, under the Ministry of Electronics and Information Technology. II. The biggest demerit of facial recognition technology is its limitation in identifying people in real-time and not in photos and videos. Which of the statements given above is/are correct ?",
+    "finalAnswerText": "Neither I nor II",
+    "isDeleted": false
+  },
+  {
+    "qNo": 63,
+    "stem": "Consider the following statements regarding ExoMars : I. Its rover will be the first mission to combine the capability to move across the surface and to study Mars at depth. II. ExoMars is a joint programme of the European Space Agency (ESA) and the Russian Space Agency – Roscosmos. Which of the statements given above is/are correct ?",
+    "finalAnswerText": "Neither I nor II",
+    "isDeleted": false
+  },
+  {
+    "qNo": 64,
+    "stem": "Consider the following statements regarding Fast Breeder Reactors : I. Fast Breeder Reactors are designed to breed more fuel than they consume. II. In this reactor, Plutonium-239 undergoes fission to produce energy, while the Uranium-238 present in the fuel transmutes to additional Plutonium-239. III. It is a part of stage 1 of India’s Nuclear power programme. Which of the statements given above is/are correct ?",
+    "finalAnswerText": "I and II only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 65,
+    "stem": "Consider the following statements about International Nitrogen Initiative (INI) : I. It is set up under sponsorship of the Scientific Committee on Problems of the Environment (SCOPE) and United Nations Environment Programme (UNEP). II. Its key objective is to optimize nitrogen’s beneficial role in sustainable food production. Which of the statements given above is/are correct ?",
+    "finalAnswerText": "II only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 66,
+    "stem": "Consider the following statements regarding the Nationally Determined Contributions Transport Initiative for Asia (NDCTIA) : I. It is an ASEAN initiative that aims to facilitate a paradigm shift to zero emission transport across Asia. II. The Indian component of the initiative is implemented by the Ministry of Environment, Forest and Climate Change in partnership with the Ministry of Road Transport and Highways. Which of the statements given above is/are correct ? Neither I nor II",
+    "finalAnswerText": "ASEAN చొరవ .",
+    "isDeleted": false
+  },
+  {
+    "qNo": 67,
+    "stem": "Consider the following statements regarding the Indian Renewable Energy Development Agency Limited (IREDA) : I. It is a Navratna Enterprise of Government of India. II. It aims to give financial support to schemes for generating electricity through new and renewable sources and conserving energy through energy efficiency. III. It works directly under the administrative control of the Ministry of New and Renewable Energy (MNRE). Which of the statements given above is/are correct ?",
+    "finalAnswerText": "II and III only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 68,
+    "stem": "The Renewables Integration in India 2021 report was launched by which of the following institutions ? NITI Aayog and International Energy Agency",
+    "finalAnswerText": "సెంసన .",
+    "isDeleted": false
+  },
+  {
+    "qNo": 69,
+    "stem": "Consider the following statements with reference to the enrichment of Uranium : I. Uranium enrichment refers to increasing the percentage of U-238 (the fissile isotope) through the process of isotope separation. II. Weapons-grade Uranium has to be enriched to a maximum of 20 percent of the fissile isotope. Which of the statements given above is/are correct ?",
+    "finalAnswerText": "Neither I nor II",
+    "isDeleted": false
+  },
+  {
+    "qNo": 70,
+    "stem": "With reference to Digital Embossing Technology, consider the following statements : I. It is a printing technology that does not use chemicals, solvents and also emits no pollutants. II. It can be used to produce braille maps for the visually challenged. III. It was introduced in India recently by the National Atlas & Thematic Mapping Organisation (NATMO) functioning as the Attached Office of the Department of Science & Technology. Which of the statements given above is/are correct ? I, II and III",
+    "finalAnswerText": "I, II మరియు III",
+    "isDeleted": false
+  },
+  {
+    "qNo": 71,
+    "stem": "With reference to ISRO’s upcoming mission ‘‘Shukrayaan-I”, consider the following statements : I. Shukrayaan is India’s first mission to Saturn to study the planet’s surface and atmosphere. II. The satellite is planned to be launched onboard the GSLV Mk III rocket. Which of the statements given above is/are correct ?",
+    "finalAnswerText": "None of the above",
+    "isDeleted": false
+  },
+  {
+    "qNo": 72,
+    "stem": "With reference to RFID Technology, consider the following statements : I. Passive RFID tags are powered by an internal circuit and utilize it to send response to the reader. II. Semi-passive RFID tags comprise an internal circuit with power source but rely on radio waves received from the reader to transmit the response. III. Active RFID tags acquire their power from the readers’ incoming radio waves. IV. RFID Technology can scan a tag as long as it is within frequency range and it does not have any line-of-sight limitations. Which of the statements given above are correct ? II and IV only",
+    "finalAnswerText": "లేవు .",
+    "isDeleted": false
+  },
+  {
+    "qNo": 73,
+    "stem": "Consider the following statements : I. Dark Reserve is a public or private land with a distinguished nocturnal environment and starry nights that has been developed responsibly to prevent light pollution. II. World’s 1 st International Dark Sky Reserve is Mont-Megantic, located in Russia. III. The International Dark-Sky Association (IDSA) is a EU-based non-profit organisation that designates sites as international dark sky places. IV. The Department of Science & Technology (DST) has announced the setting up of India’s 1 st Dark-Sky Reserve in Himachal Pradesh. Which of the statements given above are correct ?",
+    "finalAnswerText": "None of the above",
+    "isDeleted": false
+  },
+  {
+    "qNo": 74,
+    "stem": "Consider the following statements with reference to Sampurnanand Telescope : I. It is located at Aryabhatta Research Institute of Observational Sciences (ARIES), Ladakh. II. It has completed 50 years of operations. III. It has been extensively used for optical observations of comets, star forming regions and star clusters. Which of the statements given above are correct ?",
+    "finalAnswerText": "II and III only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 75,
+    "stem": "Consider the following statements with reference to Dirty Bomb : I. It is a bomb that contains radioactive material, such as uranium, which is scattered through the air when its conventional explosive detonates. II. It creates city-flattening atomic explosion and less toxic waste. III. Manufacturing dirty bombs is costlier than nuclear weapons. Which of the statements given above are incorrect ?",
+    "finalAnswerText": "II and III only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 76,
+    "stem": "Consider the following statements with reference to “Gaganyaan” : I. Gaganyaan is an Indian crewed orbital spacecraft intended to be the formative spacecraft of the Indian Human Spaceflight Programme. II. ISRO announced Vyommitra, a Male Robot who will accompany other astronauts in the mission. III. The crewed vehicle is planned to be launched on ISRO’s GSLV Mk II. IV. Defence Research and Development Organisation (DRDO) will provide support for critical human-centric systems and technologies in this mission. Which of the statements given above are correct ?",
+    "finalAnswerText": "I and IV only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 77,
+    "stem": "Consider the following statements with reference to “Small satellite launch vehicle” designed by ISRO : I. It can place a 500 kg payload at a height of 500 km in the Low Earth Orbit (LEO). II. It has two solid motor stages with a lift off mass of 100 tonnes. III. It is shorter in length than the PSLV and GSLV. IV. Unlike the PSLV and GSLV, it can be assembled both vertically and horizontally. Which of the statements given above are correct ?",
+    "finalAnswerText": "I, III and IV only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 78,
+    "stem": "Consider the following statements with reference to “International Space Station” : I. It is a multinational collaborative project between five participating space agencies i.e., NASA (USA), Roscosmos (Russia), ESA (Europe), JAXA (Japan) and ISRO (India). II. It is the only active modular space station (habitable artificial satellite) in the Low Earth Orbit (LEO). III. It has been functional since 1998. IV. The ownership and use of the space station are established by intergovernmental treaties and agreements. Which of the statements given above are correct ? Question Deleted",
+    "finalAnswerText": "అనగా , NASA (USA), Roscosmos ( రషాయ ),",
+    "isDeleted": false
+  },
+  {
+    "qNo": 79,
+    "stem": "Which of the following Schemes/Programmes are launched with the objective of reversing India’s brain drain to brain gain ? I. VAJRA Scheme II. Ramanujan Fellowship Programme III. INSPIRE Scheme IV. ASEAN – India Research Training Fellowship Scheme Select the correct answer from below :",
+    "finalAnswerText": "I, II and III only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 80,
+    "stem": "Indian Council for Medical Research (ICMR) developed the strategic plan and Vision 2030 document based on the following : I. Strengthen health research capacity in the country II. Leverage traditional medicine III. Well aligned with the National Health Policy NHP-2017 Select the correct answer from below : I, II and III",
+    "finalAnswerText": "I, II మరియు III",
+    "isDeleted": false
+  },
+  {
+    "qNo": 81,
+    "stem": "A joint programme of DRDO and ISRO, developed highly potent Anti-Satellite Weapons (ASAT) under Mission Shakti. I. ASAT is a missile-based system to attack moving satellites. II. India, using ASAT Missile, destroyed a live satellite in Low Earth Orbit. III. ASAT missile is capable of shooting down targets moving at a speed of 50 km per second at an altitude as high as 2000 km. Which of the statements regarding ASAT are true ?",
+    "finalAnswerText": "I and II only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 82,
+    "stem": "Which of the following events has delayed the commissioning of the Kudankulam Nuclear Power Plant ? I. Disintegration of the USSR II. India’s economic crisis of 1991 III. Protests by Civil Society Select the correct answer from below :",
+    "finalAnswerText": "I and III only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 83,
+    "stem": "With reference to a mega project pertaining to Nuclear Fusion research that is being built in Southern France, International Thermonuclear Experimental Reactor (ITER), consider the following statements : I. It was designed to demonstrate the scientific and technological feasibility of fusion power for peaceful use. II. Institute of Plasma Research (IPR), Gandhinagar is the Nodal agency for the project ITER. III. ADITYA is a medium size Tokamak fusion reactor installed at IPR, Gandhinagar as part of ITER. IV. EU, India, China, Japan, South Korea, Russia and US are the members of ITER. Which of the statements given above are correct ?",
+    "finalAnswerText": "I, II, III and IV",
+    "isDeleted": false
+  },
+  {
+    "qNo": 84,
+    "stem": "With reference to “Blockchain Technology”, consider the following statements : I. It is a public ledger that everyone can inspect, but no single user controls. II. The structure and design of blockchain is such that all the data in it are about cryptocurrency only. III. Applications that depend on basic features of blockchain can be developed without anybody’s permission. Which of the statements given above is/are correct ? I and III only",
+    "finalAnswerText": "I, II, III మరియు IV",
+    "isDeleted": false
+  },
+  {
+    "qNo": 85,
+    "stem": "In India 3D-Printed Cornea and 3D-Printed Liver Tissue were developed respectively by L.V. Prasad Eye Institute and",
+    "finalAnswerText": "Pandorum Technologies",
+    "isDeleted": false
+  },
+  {
+    "qNo": 86,
+    "stem": "In the reduced or microgravity of Space, the astronauts’ faces become red and bloated due to the blood and cerebrospinal fluid shifting towards the head causing them to have round, puffy faces and thinner legs. This phenomenon is known as",
+    "finalAnswerText": "Charlie Brown Effect",
+    "isDeleted": false
+  },
+  {
+    "qNo": 87,
+    "stem": "Identify the incorrect statement about the e-Governance programmes in India. KHAJANE is an e-Governance project for the computerized delivery of land",
+    "finalAnswerText": "records to farmers of Karnataka.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 88,
+    "stem": "“Cheetahs have been reintroduced in India.” Which of the following connected to the above statement are correct ? I. Cheetahs will help in the restoration of open forest and grassland system. II. Project Cheetah is the world’s first i nter - c ontinental large wild c arnivore t ranslocation project . III. Out of 8 Namibian wild Cheetahs reintroduced into Kuno National Park, 5 are male and 3 are female. IV. The Cheetahs indigenous to India that went extinct, are African Cheetahs. V. Author of “The End of a Trail – The Cheetah in India” is Divyabhanusinh.",
+    "finalAnswerText": "I, II and V",
+    "isDeleted": false
+  },
+  {
+    "qNo": 89,
+    "stem": "A fermentation process that uses ultrasound to safely generate Xylitol from Sugarcane bagasse is created by",
+    "finalAnswerText": "Indian Institute of Technology, Guwahati",
+    "isDeleted": false
+  },
+  {
+    "qNo": 90,
+    "stem": "Identify the incorrect statement about Hydrogen Fuel Cell Bus developed in India : I. India’s first indigenously developed Hydrogen Fuel Cell Bus was developed by Veera Vahana Company. II. The fuel cell employed in the Hydrogen-powered Bus will combine Hydrogen and Carbon dioxide to create electricity. III. The effluent from the hydrogen-powered Bus is water and heat instead of smoke. I and II Part B (ii) Current E vents o f Regional, National And",
+    "finalAnswerText": "International Importance",
+    "isDeleted": false
+  },
+  {
+    "qNo": 91,
+    "stem": "Pick out the correct matches from the following statements regarding externally-aided projects in Andhra Pradesh : I. Andhra Pradesh Integrated Irrigation and Agriculture Transformation Project is aided by the World Bank. II. Andhra Pradesh Community Managed Natural Farming (APCNF) is aided by Japan International Co-operation Agency (JICA). III. Andhra Pradesh Irrigation and Livelihood Improvement Project Phase-3 is aided by KfW – German Bank.",
+    "finalAnswerText": "Only I is correct",
+    "isDeleted": false
+  },
+  {
+    "qNo": 92,
+    "stem": "Which of the following statements are correct regarding status of Andhra Pradesh Aquaculture ? I. ‘YSR Matsyakara Bharosa’ relief is provided to marine fishermen families during fishing ban period. II. Andhra Pradesh Fisheries University is to be established in East Godavari District. III. The Diesel Oil Subsidy for fishermen boats is associated with exemption of sales tax on HSD oil. IV. The Government has enhanced the financial benefit to deceased fishermen (while fishing) family from < 5 lakhs to < 10 lakhs.",
+    "finalAnswerText": "Only I, III and IV are correct",
+    "isDeleted": false
+  },
+  {
+    "qNo": 93,
+    "stem": "Which of the following statements are correct about Visakhapatnam-Chennai Industrial Corridor Development Program (VCICDP) ? I. It is partly funded by loan from Asian Development Bank (ADB). II. It is aligned with the Golden Quadrilateral and covers more than 800 km of the State of Andhra Pradesh’s coastline. III. It is a node - centric development platform comprising four nodes . IV. Donakonda is recognized as one of the nodes.",
+    "finalAnswerText": "Only I, II and IV are correct",
+    "isDeleted": false
+  },
+  {
+    "qNo": 94,
+    "stem": "Which of the following statements are correct about the Sea Ports in the State of Andhra Pradesh ? I. GoAP has recently declared Krishnapatnam Port as a Major Port. II. Kakinada SEZ Port is being converted from captive port to commercial port through Swiss Challenge Approach. III. GoAP has declared Nakkapalli Port as a Minor Port. IV. Vodarevu Port is being developed on Build, Own, Operate and Transfer (BOOT) basis. Only II, III and IV are correct",
+    "finalAnswerText": "ఉెంది .",
+    "isDeleted": false
+  },
+  {
+    "qNo": 95,
+    "stem": "Which of the following minorities have been allotted special budget cover (2021 – 22) by the Government of Andhra Pradesh ?",
+    "finalAnswerText": "Dudekula",
+    "isDeleted": false
+  },
+  {
+    "qNo": 96,
+    "stem": "Which of the following statements are valid regarding the initiatives taken by the Andhra Pradesh Government in Women Development and Child Welfare Department ? I. Government in collaboration with PRATHAM organization is building the capacitites of supervisors and anganwadi workers. II. Government in collaboration with UK CATAPULT organization is extending support for funding the YSR Thalli Bidda Express. III. ‘YSR Sampoorna Poshana Plus +’ scheme provides nutritional support to pregnant women and lactating mothers in all the mandals except the 77 Scheduled and Tribals sub-mandals. IV. Poshan Abhiyaan is implemented in the State by a 50% external aid from IBRD.",
+    "finalAnswerText": "Only I and IV are correct",
+    "isDeleted": false
+  },
+  {
+    "qNo": 97,
+    "stem": "Which of the following statements regarding the investments in Andhra Pradesh at World Economic Forum (WEF) 2022 is incorrect ? Government of Andhra Pradesh signed an MOU with ACE Urban Developers for setting up a Pumps and Compressor manufacturing unit at Mega Industrial Park at Kopparthy, YSR Kadapa",
+    "finalAnswerText": "district.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 98,
+    "stem": "In the recent times which of the following bird had mass mortality at Telineelapuram Important Bird Area (IBA) of Srikakulam district ?",
+    "finalAnswerText": "Pelecanus Philippensis",
+    "isDeleted": false
+  },
+  {
+    "qNo": 99,
+    "stem": "Which of the following statements are correct with regard to Swachh Survekshan Awards 2022 ? I. Visakhapatnam was awarded ‘Top Impact Creator’ under Million Plus City category. II. Tirupati Municipal Corporation won the first rank in ‘Safaimitra Suraksha Seher’. III. Salur was awarded for innovation and best practices under South zone for towns with 50,000 to one lakh population. IV. Pulivendula was awarded for innovation and best practices under South zone for towns with 25,000 to 50,000 population. V. Vijayawada Municipal Corporation was awarded as cleanest capital.",
+    "finalAnswerText": "I, II and V",
+    "isDeleted": false
+  },
+  {
+    "qNo": 100,
+    "stem": "Consider the following statements : I. Andhra Pradesh Official Language (Amendment) Act, 2022 Bill was introduced in the Andhra Pradesh Legislative Assembly on 23rd March, 2022. II. Urdu language, as the second official language in all the districts of Andhra Pradesh came into force on 25 th April, 2022. III. Urdu language was already the second official language in Nellore, Anantapur, Guntur, Chittoor and Kadapa of United Andhra Pradesh. Which of the above statements is/are incorrect ? II only",
+    "finalAnswerText": "I, II, మరియు V",
+    "isDeleted": false
+  },
+  {
+    "qNo": 101,
+    "stem": "Match the following List I with List II with regard to Arjuna Awards 2022 : Name of Sportsperson Discipline a. Sushila Devi i. Shooting b. Omprakash Mitharwal ii. Weightlifting c. Vikas Thakur iii. Para Badminton d. Tarun Dhillon iv. Deaf Badminton e. Jerlin Anika J. v. Judo",
+    "finalAnswerText": "a–v, b–i, c–ii, d–iii, e–iv",
+    "isDeleted": false
+  },
+  {
+    "qNo": 102,
+    "stem": "Identify the correct statements about the Prime Minister’s Development Initiative for North East Region (PM-DevINE). I. It was announced in the Union Budget 2022 – 23 to address developmental gaps in the North Eastern Region (NER). II. PM-DevINE is an addition to the quantum of resources available for the development of the North Eastern Region and will not be a substitute for existing Central and State Schemes. III. It enables livelihood activities for the youth and women of North Eastern Region. IV. PM-DevINE will fund infrastructure convergently, in the spirit of PM Gati Shakti. All of the above",
+    "finalAnswerText": "a–v, b–i, c–ii, d–iii, e–iv",
+    "isDeleted": false
+  },
+  {
+    "qNo": 103,
+    "stem": "Consider the following statements, with reference to e-RUPI : I. It is a seamless one-time payment mechanism. II. It is powered by NPCI (National Payments Corporation of India). III. It was developed with the support of DFS (Department of Financial Services) and NHA (National Health Authority). IV. It was launched in the year 2020. Which of the statements given above are correct ?",
+    "finalAnswerText": "I, II and III only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 104,
+    "stem": "Consider the following statements with respect to the “Satkosia Tiger Reserve” : I. It is a Tiger Reserve located in Odisha. II. It comprises two adjoining Sanctuaries of Central Odisha, named the Satkosia Gorge Sanctuary and the Debrigarh Sanctuary. III. It is located in the Eastern Ghats where Mahanadi river flows through a deep gorge. Which of the statements given above are correct ?",
+    "finalAnswerText": "I and III only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 105,
+    "stem": "Consider the following statements with reference to the “Crimson Rose Butterfly” : I. It is categorised as ‘Endangered’ as per the IUCN Red List. II. It is most common in the Himalayan regions, like Himachal Pradesh and Uttarakhand. Which of the statements given above is/are correct ?",
+    "finalAnswerText": "Neither I nor II",
+    "isDeleted": false
+  },
+  {
+    "qNo": 106,
+    "stem": "Consider the following statements with reference to the Prevention of Money Laundering Act, 2002 : I. The Act empowers authorities like the Director to attach property believed to be “proceeds of crime”. II. Offences under Part A of the Schedule deal with trans-border crimes and reflect the dedication to tackle money laundering across the global boundaries. III. The Act and the Rules notified thereunder came into force with effect from 2005. IV. The Act has provided for an Appellate Tribunal and Special Court to conduct the trial of the offences of money laundering. Which of the statements given above are correct ?",
+    "finalAnswerText": "I, III and IV only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 107,
+    "stem": "Consider the following statements with reference to Vande Bharat Express : I. It is semi-high speed electric multiple unit train operated by Indian Railways. II. The first Vande Bharat train was manufactured by Integral Coach Factory, Chennai. III. It can achieve maximum speed of 250 kmph, reducing journey time. IV. It was previously known as Train 18. Which of the statements given above are correct ?",
+    "finalAnswerText": "I, II and IV only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 108,
+    "stem": "Consider the following statements about “Vikram-S” : I. It is India’s first privately built rocket. II. It is a single stage suborbital space launch vehicle. III. The mission for the rocket launch has been named as “Prarambh”, meaning beginning. IV. It was developed by space tech startup Agnikul Cosmos. Which of the statements given above are correct ? I, II and III only",
+    "finalAnswerText": "రైలు .",
+    "isDeleted": false
+  },
+  {
+    "qNo": 109,
+    "stem": "Consider the following statements about “National War Memorial” : I. It was inaugurated in 2021. II. The eternal flame of Amar Jawan Jyoti underneath India Gate was put out and merged with another eternal flame at the National War Memorial. III. It was built to commemorate all the soldiers who have laid down their lives in the various battles, wars, operations and conflicts of Independent India. IV. The architecture of the memorial is based on four concentric circles. Which of the statements given above are correct ?",
+    "finalAnswerText": "II, III and IV only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 110,
+    "stem": "Recently, the Prime Minister of India led tributes to freedom fighter Velu Nachiyar on her 292 nd birth anniversary. With reference to Rani Velu Nachiyar, which of the following statements is/are correct ? I. She was the first queen to wage a war against the East India Company. II. She formed an alliance with Tipu Sultan against the British in 1780. Select the correct answer using the code given below :",
+    "finalAnswerText": "I only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 111,
+    "stem": "I2U2 is a new partnership between . Israel, India, United Arab Emirates and",
+    "finalAnswerText": "United States of America.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 112,
+    "stem": "Identify the names of Ramon Magsaysay 2022 Awardees from the following : I. Sotheara Chhim II. Bernadette J. Madrid III. Tan Soo Heong IV. Gary Bencheghib V. Tadashi Hattori",
+    "finalAnswerText": "I, II, IV and V",
+    "isDeleted": false
+  },
+  {
+    "qNo": 113,
+    "stem": "Consider the following statements with reference to Agr iculture Orientation Index (AOI) : I. It is published by The International Food Policy Research Institute . II. It measures the country ’ s progress towards SDG - 2 (End h unger, achieve food security and improved nutrition). III. It is calculated as the percent age of the Government ’ s expenditure on agriculture, divided by the share of agriculture in the GDP . Which of the statements given above are correct ? II and III o nly",
+    "finalAnswerText": "I, II, IV మరియు V",
+    "isDeleted": false
+  },
+  {
+    "qNo": 114,
+    "stem": "Which of the following statements is correct with reference to the Society for Worldwide Interbank F inancial Telecommunication (SWIFT) ? I. SWIFT is a global member - owned cooperative that is headquartered in Switzerland. II. SWIFT was founded in 1991. III. SWIFT is a payment network. IV. SWIFT has the authority to impose sanctions on the banks. Which of the statements given above are correct ?",
+    "finalAnswerText": "None of the above",
+    "isDeleted": false
+  },
+  {
+    "qNo": 115,
+    "stem": "Consider the following statements with reference to China ’ s Chang’e 5 lunar probe : I. It is named after the Chinese Moon goddess . II. It is China ’ s first attempt at a sample - return mission. III. It will be the first probe to bring back material from the Moon, since NASA ’ s Luna 24 mission. Which of the statements given above are correct ?",
+    "finalAnswerText": "I and II only",
+    "isDeleted": false
+  },
+  {
+    "qNo": 116,
+    "stem": "Consider the following statements with reference to Conference of P arties (COP27) : I. COP27 was held in Sharm e l - Sheikh, Egypt . II. COP27 reiterated the goal set by the Paris A greement at COP21 which was to keep global warming from rising more than 1 . 5 degrees Celsius from the 2000s . III. The previous Conference of P arties (COP26) was held in Glasgow, Sc otland . IV. COP27 reached agreement to provide “loss and damage” funding for vulnerable countries hit hard by climate disasters . Which of the statements given above are correct ?",
+    "finalAnswerText": "I , III and IV o nly",
+    "isDeleted": false
+  },
+  {
+    "qNo": 117,
+    "stem": "Consider the following statements with reference to Ma ngrove Alliance for Climate (MAC) : I. The launch of Mangrove Alliance for Climate (MAC) is spearheaded by United Arab Emirates in partnership with Indonesia . II. Australia, Japan, United States, Canada, Sri L anka and India are members of MAC . III. It was launched at the Conference of Parties (COP27) summit. IV. It is an intergovernmental alliance with no binding targets. Which of the statements given above are correct ?",
+    "finalAnswerText": "I , III and IV o nly",
+    "isDeleted": false
+  },
+  {
+    "qNo": 118,
+    "stem": "Consider the following statements wit h reference to G20 summit : I. The two - day G20 summit was held in Bali, Indonesia in 2022 . II. “Recover Together, Recover Stronger” is the theme for India’s G20 presidency . III. “One Earth, One Family, One Future” is the theme for Indonesia’s G20 presiden cy . IV. “Data for D evelopment” will be the integral part of overall theme of India’s G20 presidency. Which of the statements given above are correct ?",
+    "finalAnswerText": "I and IV o nly",
+    "isDeleted": false
+  },
+  {
+    "qNo": 119,
+    "stem": "Kiev city is located on which of the following rivers ?",
+    "finalAnswerText": "Dnieper",
+    "isDeleted": false
+  },
+  {
+    "qNo": 120,
+    "stem": "Consider the followi ng statements with reference to GloLitter Partnerships Project : I. It is an initiative of the United Nations Environment Programme (UNEP). II. It aims to reduce marine litter, especially plastic litter from all the sources. Which of the statements given above is/are correct ?",
+    "finalAnswerText": "Neither I nor II",
+    "isDeleted": false
+  }
+]

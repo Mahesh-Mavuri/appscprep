@@ -1,0 +1,902 @@
+[
+  {
+    "qNo": 1,
+    "stem": "Which team won the 2017 – 18 La Liga season ?",
+    "finalAnswerText": "FC Barcelona",
+    "isDeleted": false
+  },
+  {
+    "qNo": 2,
+    "stem": "With which sports brand did P.V. Sindhu sign a record endorsement deal in the year 2019 ?",
+    "finalAnswerText": "Li Ning",
+    "isDeleted": false
+  },
+  {
+    "qNo": 3,
+    "stem": "Who was the designer of the Indian National Flag ?",
+    "finalAnswerText": "Pingali Venkayya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 4,
+    "stem": "The 2018 Nobel Peace Prize winner Nadia Murad belongs to which country ?",
+    "finalAnswerText": "Iraq",
+    "isDeleted": false
+  },
+  {
+    "qNo": 5,
+    "stem": "In which of the following years, did the Indian National Blind Cricket Team win the World Cup ? 2018",
+    "finalAnswerText": "2018",
+    "isDeleted": false
+  },
+  {
+    "qNo": 6,
+    "stem": "Which female cricketer became the first player in the world to cross the 2000 runs mark in T20 International Cricket ?",
+    "finalAnswerText": "Mithali Raj",
+    "isDeleted": false
+  },
+  {
+    "qNo": 7,
+    "stem": "Which city is going to host the 2019 G20 Summit ?",
+    "finalAnswerText": "Osaka",
+    "isDeleted": false
+  },
+  {
+    "qNo": 8,
+    "stem": "On which date is ‘ World Environment Day ’ celebrated ?",
+    "finalAnswerText": "5 th June",
+    "isDeleted": false
+  },
+  {
+    "qNo": 9,
+    "stem": "Which movie won the Oscar for the Best Film in 2018 ?",
+    "finalAnswerText": "The Shape of Water",
+    "isDeleted": false
+  },
+  {
+    "qNo": 10,
+    "stem": "Which company makes the fighter aircraft ‘ Rafale ’ ? Dassault Aviation",
+    "finalAnswerText": "5 జూన్",
+    "isDeleted": false
+  },
+  {
+    "qNo": 11,
+    "stem": "What is the SI unit of inductance ?",
+    "finalAnswerText": "Henry",
+    "isDeleted": false
+  },
+  {
+    "qNo": 12,
+    "stem": "Researchers of which institute have created a ‘ metamaterial ’ that can protect soldiers from detection by enemy Radars ?",
+    "finalAnswerText": "Indian Institute of Technology, Kanpur",
+    "isDeleted": false
+  },
+  {
+    "qNo": 13,
+    "stem": "In Computer Terminology, MPEG stands for",
+    "finalAnswerText": "Moving Picture Experts Group",
+    "isDeleted": false
+  },
+  {
+    "qNo": 14,
+    "stem": "A study of mapping the sea floor is known as",
+    "finalAnswerText": "Bathymetry",
+    "isDeleted": false
+  },
+  {
+    "qNo": 15,
+    "stem": "Susan Wojcicki is the CEO of which of the following companies ? YouTube",
+    "finalAnswerText": "హెనీర",
+    "isDeleted": false
+  },
+  {
+    "qNo": 16,
+    "stem": "What represents the frequency of occurrence of specific phenomena that lies within a specific range of values, arranged in consecutive and fixed intervals ?",
+    "finalAnswerText": "Histogram",
+    "isDeleted": false
+  },
+  {
+    "qNo": 17,
+    "stem": "DIMM, an Information Technology term, refers to which of the following ?",
+    "finalAnswerText": "Dual In-line Memory Module",
+    "isDeleted": false
+  },
+  {
+    "qNo": 18,
+    "stem": "Match List I with List II and select answers from the codes given below : List I Scientist List II Invention a. Galileo Galilei I. Telephone b. Thomas Alva Edison II. Cathode Ray Tube c. Alexander Graham Bell III. Telescope d. Karl Ferdinand Braun IV. Electric Light Bulb Codes : a b c d III IV I II కోడు ల : a b c d",
+    "finalAnswerText": "III IV I II",
+    "isDeleted": false
+  },
+  {
+    "qNo": 19,
+    "stem": "Which was the first unmanned spacecraft to land on the moon ?",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 20,
+    "stem": "In Electronic Terminology, ‘ LED ’ stands for",
+    "finalAnswerText": "Light Emitting Diode",
+    "isDeleted": false
+  },
+  {
+    "qNo": 21,
+    "stem": "In which year did the first Common Effluent Treatment Plant (CETP) of India commence in Andhra Pradesh to cater to the needs of the small- scale industries ?",
+    "finalAnswerText": "1989",
+    "isDeleted": false
+  },
+  {
+    "qNo": 22,
+    "stem": "Which e-governance initiative in Andhra Pradesh is a public grievance redressal system ?",
+    "finalAnswerText": "Prajavani",
+    "isDeleted": false
+  },
+  {
+    "qNo": 23,
+    "stem": "Which Smart City in India has become the first to run on 100% renewable energy during the day time ? Diu 1989",
+    "finalAnswerText": "దియు",
+    "isDeleted": false
+  },
+  {
+    "qNo": 24,
+    "stem": "Which State in India is set to establish India ’ s first ‘ Justice City ’ ?",
+    "finalAnswerText": "Andhra Pradesh",
+    "isDeleted": false
+  },
+  {
+    "qNo": 25,
+    "stem": "Who propounded the concept of ‘ Soft Power ’ in International Relations ?",
+    "finalAnswerText": "Joseph Nye",
+    "isDeleted": false
+  },
+  {
+    "qNo": 26,
+    "stem": "Excise duty is levied on which of the following ?",
+    "finalAnswerText": "Production of goods",
+    "isDeleted": false
+  },
+  {
+    "qNo": 27,
+    "stem": "According to a World Bank Report, India has recently surpassed France to become the _______ largest economy in the world.",
+    "finalAnswerText": "Sixth",
+    "isDeleted": false
+  },
+  {
+    "qNo": 28,
+    "stem": "Where is the ‘ International Tsunami Information Centre ’ located ? Honolulu",
+    "finalAnswerText": "ఆరవది",
+    "isDeleted": false
+  },
+  {
+    "qNo": 29,
+    "stem": "Which out of the following ‘ does not ’ lead to flooding ?",
+    "finalAnswerText": "Biological disaster",
+    "isDeleted": false
+  },
+  {
+    "qNo": 30,
+    "stem": "If the deficiency of a particular year ’ s rainfall exceeds 50% of normal, it is termed as",
+    "finalAnswerText": "Severe drought",
+    "isDeleted": false
+  },
+  {
+    "qNo": 31,
+    "stem": "In which year did the Parliament of India enact the Environment Protection Act ?",
+    "finalAnswerText": "1986",
+    "isDeleted": false
+  },
+  {
+    "qNo": 32,
+    "stem": "_______ is the State animal of Andhra Pradesh.",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 33,
+    "stem": "_______, with an elevation of 8,586 metres, is the highest peak in India. Kanchenjunga",
+    "finalAnswerText": "1986",
+    "isDeleted": false
+  },
+  {
+    "qNo": 34,
+    "stem": "‘ Arwah ’ caves known for its limestone formations and fossils are located in which State of India ?",
+    "finalAnswerText": "Meghalaya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 35,
+    "stem": "Which Indian river is known as ‘ Tsangpo ’ ?",
+    "finalAnswerText": "Brahmaputra",
+    "isDeleted": false
+  },
+  {
+    "qNo": 36,
+    "stem": "Which of the following States in India is not crossed by the Tropic of Cancer ?",
+    "finalAnswerText": "Odisha",
+    "isDeleted": false
+  },
+  {
+    "qNo": 37,
+    "stem": " C = 9 5  (  F – 32) If  C = 25, what is the value of  F ?",
+    "finalAnswerText": "77",
+    "isDeleted": false
+  },
+  {
+    "qNo": 38,
+    "stem": "Find the number of triangles in the given figure : 24 లేదు ? 37.  C = 9 5  (  F – 32) 77 24 Direction for Q. No. 39 – 41. The bar graph, given below, shows the number of tickets sold by 6 students A, B, C, D, E and F during a fair. Observe",
+    "finalAnswerText": "the graph and answer the questions based on it.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 39,
+    "stem": "The total number of tickets sold by B, D, E and F is",
+    "finalAnswerText": "53",
+    "isDeleted": false
+  },
+  {
+    "qNo": 40,
+    "stem": "The average number of tickets sold equals",
+    "finalAnswerText": "14·83",
+    "isDeleted": false
+  },
+  {
+    "qNo": 41,
+    "stem": "The second highest number of tickets are sold by C 53 14·83",
+    "finalAnswerText": "C",
+    "isDeleted": false
+  },
+  {
+    "qNo": 42,
+    "stem": "For a moderately skewed distribution, what is the empirical relationship between Mean, Median and Mode ?",
+    "finalAnswerText": "Mean – Mode = 3(Mean – Median)",
+    "isDeleted": false
+  },
+  {
+    "qNo": 43,
+    "stem": "In a class of 56 students, 1/4 are in Team Gold and 3/14 are in Team Silver. Out of the remaining, 1/3 are in Team Bronze and the rest in Team Platinum. How many students are there in Team Platinum ?",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 44,
+    "stem": "Which of the following is true in relation to workforce in India ? Total male workforce was around",
+    "finalAnswerText": "332 million in the year 2011.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 45,
+    "stem": "In Andhra Pradesh, the revenue actually received through stamp duty and registration fee in 2016 – 17 was ₹ . 3,476 crore",
+    "finalAnswerText": ".",
+    "isDeleted": false
+  },
+  {
+    "qNo": 46,
+    "stem": "How many nodes were taken up for master planning under Japan International Cooperation Agency assistance for Chennai-Bengaluru Industrial Corridor ?",
+    "finalAnswerText": "Three nodes",
+    "isDeleted": false
+  },
+  {
+    "qNo": 47,
+    "stem": "The right to recover the deferred taxes accrued to the State where the industrial unit is located is as per",
+    "finalAnswerText": "None of the above",
+    "isDeleted": false
+  },
+  {
+    "qNo": 48,
+    "stem": "The Andhra Pradesh Bifurcation Act 2014, Section 31 deals with",
+    "finalAnswerText": "High Court",
+    "isDeleted": false
+  },
+  {
+    "qNo": 49,
+    "stem": "According to which Section of the Andhra Pradesh Bifurcation Act, are backward districts of the State to be funded by Special Package of Central Government ?",
+    "finalAnswerText": "Section 46 (3)",
+    "isDeleted": false
+  },
+  {
+    "qNo": 50,
+    "stem": "What is the communication system that links the Secretariat and District Administration ? (1) APSWAN SECTION B SOCIAL AND CULTURAL HISTORY OF ANDHRA",
+    "finalAnswerText": "PRADESH AND INDIAN CONSTITUTION",
+    "isDeleted": false
+  },
+  {
+    "qNo": 51,
+    "stem": "How many members are there in the Legislative Council of Andhra Pradesh ?",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 52,
+    "stem": "Out of the following terms, which one has not been used in the Preamble of the Indian Constitution ?",
+    "finalAnswerText": "Freedom",
+    "isDeleted": false
+  },
+  {
+    "qNo": 53,
+    "stem": "Articles 5 – 11 of the Indian Constitution deals with",
+    "finalAnswerText": "Citizenship",
+    "isDeleted": false
+  },
+  {
+    "qNo": 54,
+    "stem": "“ ...all persons are equally entitled to freedom of conscience and the right freely to profess, practice and propagate religion ” is mentioned in which Article ? Article 25 (1) లేదు ?",
+    "finalAnswerText": "సేవచఛ",
+    "isDeleted": false
+  },
+  {
+    "qNo": 55,
+    "stem": "Which Article of the Indian Constitution contains provision for “ Promotion of Educational and Economic Interests of Scheduled Castes, Scheduled Tribes and other Weaker Sections ” ?",
+    "finalAnswerText": "Article 46",
+    "isDeleted": false
+  },
+  {
+    "qNo": 56,
+    "stem": "The Preamble of Indian Constitution declares India as",
+    "finalAnswerText": "None of the above",
+    "isDeleted": false
+  },
+  {
+    "qNo": 57,
+    "stem": "All the work of Government of India is done in the name of",
+    "finalAnswerText": "The President of India",
+    "isDeleted": false
+  },
+  {
+    "qNo": 58,
+    "stem": "Which of the items below does not fall in the State list ?",
+    "finalAnswerText": "Higher education",
+    "isDeleted": false
+  },
+  {
+    "qNo": 59,
+    "stem": "According to which Article of the Indian Constitution, ‘ No person shall be prosecuted and punished for the same offence more than once ’ ?",
+    "finalAnswerText": "Article 20",
+    "isDeleted": false
+  },
+  {
+    "qNo": 60,
+    "stem": "Which of the following is/are among the fundamental duties of citizens in the Indian Constitution ? (i) To uphold and protect the Sovereignty, Unity and Integrity of India. (ii) To protect the weaker sections from social injustice. (iii) To value and preserve the rich heritage of our composite culture. (iv) To promote harmony and the spirit of common brotherhood amongst all the people of India. Select the correct answer from the given code :",
+    "finalAnswerText": "(i), (iii) and (iv)",
+    "isDeleted": false
+  },
+  {
+    "qNo": 61,
+    "stem": "Which of the following statement/statements is/are correct ? A. The President can nominate 02 members from the Anglo-Indian Community if not adequately represented in the Lok Sabha. B. The Governor can nominate 02 members from the Anglo-Indian Community if not adequately represented in the Legislative Assembly. Select the correct answer from the given code : Only A",
+    "finalAnswerText": "(i), (iii) మర్సయు (iv)",
+    "isDeleted": false
+  },
+  {
+    "qNo": 62,
+    "stem": "According to Article 67, the resolution for removing the Vice-President of India can be moved first only in",
+    "finalAnswerText": "The Rajya Sabha",
+    "isDeleted": false
+  },
+  {
+    "qNo": 63,
+    "stem": "Which of the following is correct about the Rajya Sabha ?",
+    "finalAnswerText": "The Rajya Sabha is not subject to dissolution",
+    "isDeleted": false
+  },
+  {
+    "qNo": 64,
+    "stem": "Who is considered the highest Law Officer of India ?",
+    "finalAnswerText": "Attorney General",
+    "isDeleted": false
+  },
+  {
+    "qNo": 65,
+    "stem": "The President of India cannot proclaim National Emergency under Article 352 in the entire country or in any part of it, on the ground of",
+    "finalAnswerText": "Internal Disturbance",
+    "isDeleted": false
+  },
+  {
+    "qNo": 66,
+    "stem": "Who of the following is empowered to dissolve the Legislative Assembly of a State ?",
+    "finalAnswerText": "The Governor",
+    "isDeleted": false
+  },
+  {
+    "qNo": 67,
+    "stem": "The Parliament is empowered to make any law for the whole or any part of India for the sake of implementing international treatise",
+    "finalAnswerText": "Without the consent of any State",
+    "isDeleted": false
+  },
+  {
+    "qNo": 68,
+    "stem": "All revenues received by the Union Government by ways of taxes and other receipts for the conduct of Government business are credited to",
+    "finalAnswerText": "The Consolidated Fund of India",
+    "isDeleted": false
+  },
+  {
+    "qNo": 69,
+    "stem": "Which is the oldest land mass in Andhra Pradesh ?",
+    "finalAnswerText": "Cuddapah Basin",
+    "isDeleted": false
+  },
+  {
+    "qNo": 70,
+    "stem": "Which of the following stupas in Andhra Pradesh is the biggest ? Amaravathi",
+    "finalAnswerText": "ఏది ?",
+    "isDeleted": false
+  },
+  {
+    "qNo": 71,
+    "stem": "Which literary work is of utmost importance for the social and cultural history of Satavahanas ?",
+    "finalAnswerText": "Gathasaptasati of Hala",
+    "isDeleted": false
+  },
+  {
+    "qNo": 72,
+    "stem": "Polavaram project was initially envisaged with the name Ramapada Sagar by",
+    "finalAnswerText": "Sir Sonti Venkata Ramamurthy",
+    "isDeleted": false
+  },
+  {
+    "qNo": 73,
+    "stem": "Which is the biggest canal of Andhra Pradesh that gained commercial importance ?",
+    "finalAnswerText": "Buckingham Canal",
+    "isDeleted": false
+  },
+  {
+    "qNo": 74,
+    "stem": "Who translated into Telugu the ‘ Ganitasarasangraha ’ of Mahaviracharya ?",
+    "finalAnswerText": "Pavuluri Mallana",
+    "isDeleted": false
+  },
+  {
+    "qNo": 75,
+    "stem": "Which inscription proved that Pallavas replaced the Ikshvakus of Vijayapuri ? The Manchikallu inscription of Pallava",
+    "finalAnswerText": "Simhavarman",
+    "isDeleted": false
+  },
+  {
+    "qNo": 76,
+    "stem": "Nannaya Bhatta was assisted by Narayana Bhatta in translating the Mahabharata. The evidence to this fact was",
+    "finalAnswerText": "Nandampudi Grant",
+    "isDeleted": false
+  },
+  {
+    "qNo": 77,
+    "stem": "Which Dynasty of Andhra issued iron coins with a thin coating of copper ?",
+    "finalAnswerText": "Vishnukundins",
+    "isDeleted": false
+  },
+  {
+    "qNo": 78,
+    "stem": "The credit for establishing Telugu in Andhradesa goes to",
+    "finalAnswerText": "Eastern Chalukyas",
+    "isDeleted": false
+  },
+  {
+    "qNo": 79,
+    "stem": "Brahmanical cave temples of Mogalrajapuram and Undavalli are assigned to",
+    "finalAnswerText": "Vishnukundins",
+    "isDeleted": false
+  },
+  {
+    "qNo": 80,
+    "stem": "Which religion in Andhra served as lubricant to the process of upward social mobility in medieval times ?",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 81,
+    "stem": "Under which dynasty in Andhra, the non-Brahmanisation of religion and politics was culminated ?",
+    "finalAnswerText": "Kakatiyas",
+    "isDeleted": false
+  },
+  {
+    "qNo": 82,
+    "stem": "The Velamas who were intruders into the economic life of Palnadu dominated by the Reddis were defeated and driven out in the",
+    "finalAnswerText": "Battle of Karempudi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 83,
+    "stem": "The dance sculptures found in the Ramappa temple at Palampet were said to have been based on the principles found in the following work on the art of dance :",
+    "finalAnswerText": "Jayapa ’ s Nritta Ratnavali",
+    "isDeleted": false
+  },
+  {
+    "qNo": 84,
+    "stem": "Name the Reddi King who levied tax on delivery of a child (Puriti Pannu).",
+    "finalAnswerText": "Racha Vema",
+    "isDeleted": false
+  },
+  {
+    "qNo": 85,
+    "stem": "Who was the composer of “ Subhadra Kalyanam ’’ ?",
+    "finalAnswerText": "Tallapaka Thimmakka",
+    "isDeleted": false
+  },
+  {
+    "qNo": 86,
+    "stem": "Who was the pioneer composer of kriti form of Carnatic music ?",
+    "finalAnswerText": "Thyagaraya",
+    "isDeleted": false
+  },
+  {
+    "qNo": 87,
+    "stem": "To the delight of public, besides Yakshagana, what was the other form of art available for entertainment in rural Andhra under Vijayanagara rule ? Shadow play known as Bommalata",
+    "finalAnswerText": "ఎవరు ?",
+    "isDeleted": false
+  },
+  {
+    "qNo": 88,
+    "stem": "Ghatika Yantra was a time measuring device under the Reddy ’ s rule. What was it called ?",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 89,
+    "stem": "What was the important part in coastal Andhra where the ship building activity flourished during 16 th and 17 th centuries ?",
+    "finalAnswerText": "Narsapur",
+    "isDeleted": false
+  },
+  {
+    "qNo": 90,
+    "stem": "Who was the negotiator between British resident of East India Company at Machilipatnam and Nizam Ali Khan of Hyderabad for the lease of the Northern Circars to the company ?",
+    "finalAnswerText": "Kandregula Jogipantulu",
+    "isDeleted": false
+  },
+  {
+    "qNo": 91,
+    "stem": "The Battle of Padmanabham (1794) decided the fate of",
+    "finalAnswerText": "Vijaya Rama Raju, the ruler of Vizianagaram",
+    "isDeleted": false
+  },
+  {
+    "qNo": 92,
+    "stem": "Of all the famines that affected South India, which was the most serious one ?",
+    "finalAnswerText": "1833 Guntur",
+    "isDeleted": false
+  },
+  {
+    "qNo": 93,
+    "stem": "What was the term ‘ Gentoo ’ referred to in 19 th century ?",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 94,
+    "stem": "Who translated the Bible into Telugu (1746 – 47) ?",
+    "finalAnswerText": "Benjamin Schultze",
+    "isDeleted": false
+  },
+  {
+    "qNo": 95,
+    "stem": "Who was the pioneer of the Kisan Movement in Andhra ?",
+    "finalAnswerText": "N.G. Ranga",
+    "isDeleted": false
+  },
+  {
+    "qNo": 96,
+    "stem": "The earliest Prarthana Samaj in Andhra was established in 1878 by",
+    "finalAnswerText": "Veeresalingam",
+    "isDeleted": false
+  },
+  {
+    "qNo": 97,
+    "stem": "The Telugu Desam Party was founded by N.T. Rama Rao during the Chief Ministership of",
+    "finalAnswerText": "Bhavanam Venkatram",
+    "isDeleted": false
+  },
+  {
+    "qNo": 98,
+    "stem": "Name one famous dance performer of Kuravanji.",
+    "finalAnswerText": "Rukmini Arundale",
+    "isDeleted": false
+  },
+  {
+    "qNo": 99,
+    "stem": "The United State of Andhra Pradesh took its birth only after",
+    "finalAnswerText": "Gentlemen ’ s Agreement on February 20, 1956.",
+    "isDeleted": false
+  },
+  {
+    "qNo": 100,
+    "stem": "The Jai Andhra Movement 1972 – 73 finally ended with The Six – Point Formula proposed by the Central Government SECTION C",
+    "finalAnswerText": "PLANNING AND ECONOMY",
+    "isDeleted": false
+  },
+  {
+    "qNo": 101,
+    "stem": "Which among the following is the poorest state in India as per Global Multidimensional Poverty Index 2018 ?",
+    "finalAnswerText": "Bihar",
+    "isDeleted": false
+  },
+  {
+    "qNo": 102,
+    "stem": "According to Global Multidimensional Poverty Index 2018, how many millions of people moved out of poverty in India between 2005 – 06 and 2015 – 16 ?",
+    "finalAnswerText": "271",
+    "isDeleted": false
+  },
+  {
+    "qNo": 103,
+    "stem": "In which year, Mahatma Gandhi National Rural Employment Guarantee Act (MNREGA) was enacted ?",
+    "finalAnswerText": "2005",
+    "isDeleted": false
+  },
+  {
+    "qNo": 104,
+    "stem": "Among the Millennium Development Goals, which target set for 2015 was achieved by India ? Eradicating Extreme Poverty and Hunger 271",
+    "finalAnswerText": "2005",
+    "isDeleted": false
+  },
+  {
+    "qNo": 105,
+    "stem": "Out of 8 Millennium Development Goals, how many goals are directly related to health ?",
+    "finalAnswerText": "3",
+    "isDeleted": false
+  },
+  {
+    "qNo": 106,
+    "stem": "The Sustainable Development Goals India Index 2018 is based on how many main goals ?",
+    "finalAnswerText": "17",
+    "isDeleted": false
+  },
+  {
+    "qNo": 107,
+    "stem": "Which two States are the front runners in the achievement of Sustainable Development Goals in 2018 ?",
+    "finalAnswerText": "Kerala and Himachal Pradesh",
+    "isDeleted": false
+  },
+  {
+    "qNo": 108,
+    "stem": "Which of the following sectors attracted highest Foreign Direct Investment (FDI) during the last decade ?",
+    "finalAnswerText": "Telecom",
+    "isDeleted": false
+  },
+  {
+    "qNo": 109,
+    "stem": "Economic reforms towards liberalization were introduced in the year (1) 1991 3 17",
+    "finalAnswerText": "1991",
+    "isDeleted": false
+  },
+  {
+    "qNo": 110,
+    "stem": "‘ License – Permit – Quota Raj ’ was abolished in which year ?",
+    "finalAnswerText": "1991",
+    "isDeleted": false
+  },
+  {
+    "qNo": 111,
+    "stem": "Insolvency and Bankruptcy Code came into force from",
+    "finalAnswerText": "2016",
+    "isDeleted": false
+  },
+  {
+    "qNo": 112,
+    "stem": "In which year was Swaminathan Commission constituted for agriculture ?",
+    "finalAnswerText": "2004",
+    "isDeleted": false
+  },
+  {
+    "qNo": 113,
+    "stem": "‘ Mudra ’ scheme is aimed at financing which of the following category of industries ?",
+    "finalAnswerText": "Micro and small enterprises",
+    "isDeleted": false
+  },
+  {
+    "qNo": 114,
+    "stem": "When was the Competition Act enacted ? 2002 1991 2016 2004",
+    "finalAnswerText": "2002",
+    "isDeleted": false
+  },
+  {
+    "qNo": 115,
+    "stem": "During which period India experienced population explosion ?",
+    "finalAnswerText": "1951 – 81",
+    "isDeleted": false
+  },
+  {
+    "qNo": 116,
+    "stem": "Which of the following States has highest proportion of Hindus in its population as per 2011 Census ?",
+    "finalAnswerText": "Himachal Pradesh",
+    "isDeleted": false
+  },
+  {
+    "qNo": 117,
+    "stem": "‘ Demographic Dividend ’ refers to an increase in the population in the age group of",
+    "finalAnswerText": "15 – 59 years",
+    "isDeleted": false
+  },
+  {
+    "qNo": 118,
+    "stem": "Child mortality implies children dying before their",
+    "finalAnswerText": "5 th birthday",
+    "isDeleted": false
+  },
+  {
+    "qNo": 119,
+    "stem": "What proportion of the area is covered by forest in India as of 2017 ? 24·39% (1) 1951 – 81",
+    "finalAnswerText": "24·39%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 120,
+    "stem": "Demonetization was implemented in which year ?",
+    "finalAnswerText": "2016",
+    "isDeleted": false
+  },
+  {
+    "qNo": 121,
+    "stem": "The Statutory Liquidity Ratio (SLR) according to the recent RBI review (2019) is",
+    "finalAnswerText": "19·25",
+    "isDeleted": false
+  },
+  {
+    "qNo": 122,
+    "stem": "Repo Rate is the rate at which",
+    "finalAnswerText": "RBI lends money to the commercial banks",
+    "isDeleted": false
+  },
+  {
+    "qNo": 123,
+    "stem": "Which of the following is not a tax ? SAT 2016 19·25",
+    "finalAnswerText": "SAT",
+    "isDeleted": false
+  },
+  {
+    "qNo": 124,
+    "stem": "Development expenditure does not include expenditure on",
+    "finalAnswerText": "Defence",
+    "isDeleted": false
+  },
+  {
+    "qNo": 125,
+    "stem": "Who is the Chairman of the 14 th Finance Commission ?",
+    "finalAnswerText": "Y.V.Reddy",
+    "isDeleted": false
+  },
+  {
+    "qNo": 126,
+    "stem": "Inflation would have most adverse effects on which of the following ?",
+    "finalAnswerText": "Creditors",
+    "isDeleted": false
+  },
+  {
+    "qNo": 127,
+    "stem": "Which of the following taxes replaced a number of indirect taxes ? Goods and Services Tax",
+    "finalAnswerText": "రక్షణ",
+    "isDeleted": false
+  },
+  {
+    "qNo": 128,
+    "stem": "The main difference between GDP and GNP is",
+    "finalAnswerText": "Net foreign income from abroad",
+    "isDeleted": false
+  },
+  {
+    "qNo": 129,
+    "stem": "Between 2016 – 17 and 2017 – 18, India ’ s per capita income (at current prices) increased by what percent ?",
+    "finalAnswerText": "8·6",
+    "isDeleted": false
+  },
+  {
+    "qNo": 130,
+    "stem": "Between 1990 and 2017, India ’ s Human Development Index (HDI) value increased by nearly",
+    "finalAnswerText": "50 percent",
+    "isDeleted": false
+  },
+  {
+    "qNo": 131,
+    "stem": "Between 2017 and 2018, how many ranks did India climb in ‘ ease of doing business ’ ? 23 తేడా ? 8·6 50 శాతిం",
+    "finalAnswerText": "23",
+    "isDeleted": false
+  },
+  {
+    "qNo": 132,
+    "stem": "National Income refers to Current market value of all final goods and",
+    "finalAnswerText": "services produced in a year",
+    "isDeleted": false
+  },
+  {
+    "qNo": 133,
+    "stem": "The primary inflation measure is",
+    "finalAnswerText": "Wholesale Price Index",
+    "isDeleted": false
+  },
+  {
+    "qNo": 134,
+    "stem": "Indian Economy is",
+    "finalAnswerText": "Mixed",
+    "isDeleted": false
+  },
+  {
+    "qNo": 135,
+    "stem": "In 2017 – 18, what was the sectoral share of the services sector to the GDP at current prices ? 54·4%",
+    "finalAnswerText": "54·4%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 136,
+    "stem": "According to 2011 Census, the child sex ratio (0 – 6 years) in Andhra Pradesh is",
+    "finalAnswerText": "940",
+    "isDeleted": false
+  },
+  {
+    "qNo": 137,
+    "stem": "“ Pedarikampaigelupu ” portal of Andhra Pradesh Government is the common platform for",
+    "finalAnswerText": "Welfare Corporations",
+    "isDeleted": false
+  },
+  {
+    "qNo": 138,
+    "stem": "‘ NTR Videsa Vidya Adarana ’ scheme of Andhra Pradesh Government is meant for students of which category/(ies) ?",
+    "finalAnswerText": "Backward Classes",
+    "isDeleted": false
+  },
+  {
+    "qNo": 139,
+    "stem": "What is the flagship programme launched by Andhra Pradesh Government for the welfare of artisans ? Adarana 940",
+    "finalAnswerText": "ఆదరణ",
+    "isDeleted": false
+  },
+  {
+    "qNo": 140,
+    "stem": "‘ Pasupu Kumkuma ’ is meant for providing one-time financial assistance to",
+    "finalAnswerText": "Self-Help Group (SHG) members",
+    "isDeleted": false
+  },
+  {
+    "qNo": 141,
+    "stem": "The smart common platform created for all scholarships and education related schemes of Andhra Pradesh Government is labelled as",
+    "finalAnswerText": "Jnanabhumi",
+    "isDeleted": false
+  },
+  {
+    "qNo": 142,
+    "stem": "Under Chandranna Pelli Kanuka, the amount of marriage incentive announced for SC inter-caste marriage is (in <)",
+    "finalAnswerText": "75,000",
+    "isDeleted": false
+  },
+  {
+    "qNo": 143,
+    "stem": "In Andhra Pradesh, what is the percentage of net area sown to the total geographical area of the State as of 2017 – 18 ? 37·29% 75,000",
+    "finalAnswerText": "37·29%",
+    "isDeleted": false
+  },
+  {
+    "qNo": 144,
+    "stem": "How many SEZs (Special Economic Zones) does the Andhra Pradesh State have ?",
+    "finalAnswerText": "19",
+    "isDeleted": false
+  },
+  {
+    "qNo": 145,
+    "stem": "Name the acronym of the Andhra Pradesh Government ’ s strategy to transform the economy.",
+    "finalAnswerText": "VIADUCT",
+    "isDeleted": false
+  },
+  {
+    "qNo": 146,
+    "stem": "In terms of per capita income at current prices, the rank of Andhra Pradesh in India in 2017 – 18 is",
+    "finalAnswerText": "DELETED",
+    "isDeleted": true
+  },
+  {
+    "qNo": 147,
+    "stem": "In terms of rank on GSDP growth rates (2017 – 18), Andhra Pradesh ’ s position in India is 1 19 (1) VIADUCT ఉింది ?",
+    "finalAnswerText": "1",
+    "isDeleted": false
+  },
+  {
+    "qNo": 148,
+    "stem": "Best performing district in Andhra Pradesh in terms of Gross Domestic District Product (at current prices) in 2017 – 18 is",
+    "finalAnswerText": "Krishna",
+    "isDeleted": false
+  },
+  {
+    "qNo": 149,
+    "stem": "According to the white paper released by State Government, how many assurances in the main sections of the Andhra Pradesh Reorganisation Act, 2014 are fully implemented ?",
+    "finalAnswerText": "0",
+    "isDeleted": false
+  },
+  {
+    "qNo": 150,
+    "stem": "Andhra Pradesh ranks first in how many centrally sponsored and central schemes in 2018 – 19 (upto November 2018) ? DELETED",
+    "finalAnswerText": "0",
+    "isDeleted": false
+  }
+]

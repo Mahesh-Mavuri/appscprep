@@ -1,0 +1,3142 @@
+[
+  {
+    "qNo": 1,
+    "qId": "44100984207",
+    "page": 1,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In a series RC circuit connected to a DC voltage source, what happens to the current after a very long time (steady state)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "It reaches a maximum value.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "It becomes zero.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "It oscillates.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "It remains constant at a non-zero value.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "It becomes zero."
+  },
+  {
+    "qNo": 2,
+    "qId": "44100984219",
+    "page": 1,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The power triangle in AC circuits relates to the ___________",
+    "options": [
+      {
+        "num": "1",
+        "text": "V oltage, current, and impedance",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T rue power , reactive power , and apparent power",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Resistance, reactance, and impedance",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Phase angle, power factor , and frequency",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "T rue power , reactive power , and apparent power"
+  },
+  {
+    "qNo": 3,
+    "qId": "44100984250",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A voltage-controlled voltage source (VCVS) with a gain of 2 means:",
+    "options": [
+      {
+        "num": "1",
+        "text": "the output voltage is twice the controlling voltage",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "the output current is twice the controlling voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "the output voltage is half the controlling voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "the output current is half the controlling voltage",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "the output voltage is twice the controlling voltage"
+  },
+  {
+    "qNo": 4,
+    "qId": "44100985341",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A voltage source of 12 V with an internal resistance of 3 Ω is converted into a current source. What is the value of the current source and the parallel resistance?",
+    "options": [
+      {
+        "num": "1",
+        "text": "4 A, 3 Ω",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "12 A, 3 Ω",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "36 A, 3 Ω",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "4 A, 3 Ω"
+  },
+  {
+    "qNo": 5,
+    "qId": "44100993213",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In a practical parallel resonant circuit, the coil has some internal resistance. This resistance:",
+    "options": [
+      {
+        "num": "1",
+        "text": "increases the Q-factor",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "decreases the Q-factor",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "does not af fect the Q-factor",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "makes the Q-factor infinite",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "decreases the Q-factor"
+  },
+  {
+    "qNo": 6,
+    "qId": "44100993809",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following two-port network parameters can be used when the input and output terminals are open?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Z-parameters",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Y -parameters",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "T -parameters",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "H-parameters",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Z-parameters"
+  },
+  {
+    "qNo": 7,
+    "qId": "44100997258",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): Mutual inductance can exist between two coils even when they are not physically touching each other . Reason (R): Mutual inductance arises due to the magnetic field created by the current in one coil that links with the second coil, which doesn’ t require physical contact between the coils.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Assertion and Reason are correct, and the Reason is the correct explanation for the Assertion.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both Assertion and Reason are correct, but the Reason is not the correct explanation for the Assertion.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assertion is correct, but the Reason is incorrect.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion is incorrect, but the Reason is correct.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Assertion and Reason are correct, and the Reason is the correct explanation for the Assertion."
+  },
+  {
+    "qNo": 8,
+    "qId": "44100993341",
+    "page": 2,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A parallel RLC circuit has a resistance (R) of 10 kΩ, an inductance (L) of 5 mH, and a capacitance (C) of 200 pF . Calculate the Q-factor .",
+    "options": [
+      {
+        "num": "1",
+        "text": "2",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "2"
+  },
+  {
+    "qNo": 9,
+    "qId": "44100993508",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A series RLC circuit has a resistance of 5 Ω, an inductance of 3.143 mH, and a capacitance of 50 μF . This circuit is powered with an AC source of 12 V R M S at frequency of 60 Hz. What is the bandwidth of the circuit in kHz?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1.5",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "0.25",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2.5",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "0.25"
+  },
+  {
+    "qNo": 10,
+    "qId": "44100997239",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following Source and Load Conditions in Column - I with the Load Condition for Maximum Power T ransfer in Column - II. Source and Load Conditions Load Condition for Maximum Power T ransfer P . A purely resistive source with a variable resistive load. A. Load reactance is the negative of the source reactance, and load resistance is zero. Q. A source with a complex impedance, and a variable resistive load. B. Load resistance equals the magnitude of the source impedance. R. A source with a complex impedance, and a variable complex load. C. Load resistance equals the source resistance. S. A source with only a reactive impedance, connected to a variable reactive load. D. Load impedance is the conjugate of the source impedance.",
+    "options": [
+      {
+        "num": "1",
+        "text": "P - C, Q - B, R - D, S - A",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "P - A, Q - C, R - D, S - B",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "P - A, Q - B, R - C, S - D",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "P - B, Q - C , R - D, S - A Question Number : 1 1 Question Id : 44100984235 Question T ype : MCQ Corr ect Marks : 2 W r ong Marks : 0.66 A circuit has two resistors, R1 and R2, connected in parallel. If R1 = 5 Ω and the equivalent resistance of the parallel combination is 2 Ω, what is the value of R2?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "3.33 Ω",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "6.67 Ω",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "10 Ω",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "15 Ω",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "P - C, Q - B, R - D, S - A"
+  },
+  {
+    "qNo": 12,
+    "qId": "44100993799",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A nonlinear two-port network contains a device whose output current is related to the input voltage by I o u t = V i n 2 . If V i n = 2 + 0.5 sin(ωt), what is the average value of the current I o u t over one cycle?",
+    "options": [
+      {
+        "num": "1",
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "4.125",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "4.5",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "5.25",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "4.125"
+  },
+  {
+    "qNo": 13,
+    "qId": "441009126128",
+    "page": 3,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In electromagnetic theory , Poisson's equation is represented as ___________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 14,
+    "qId": "441009126343",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The main dif ference between diamagnetic and paramagnetic materials is that _____.",
+    "options": [
+      {
+        "num": "1",
+        "text": "diamagnetic materials have positive magnetic susceptibility while paramagnetic materials have negative magnetic susceptibility",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "diamagnetic materials have negative magnetic susceptibility while paramagnetic materials have positive magnetic susceptibility",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "diamagnetic materials have zero magnetic susceptibility while paramagnetic materials have positive magnetic susceptibility",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "diamagnetic materials and paramagnetic materials both have positive susceptibility",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "diamagnetic materials have negative magnetic susceptibility while paramagnetic materials have positive magnetic susceptibility"
+  },
+  {
+    "qNo": 15,
+    "qId": "441009144886",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): The direction of the EM wave propagation can be determined from the Poynting vector . Reason (R): The electric field vector alone can tell us about the direction in which the electromagnetic ener gy is propagating.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is true, but R is false."
+  },
+  {
+    "qNo": 16,
+    "qId": "441009144989",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): Maxwell coined the concept of displacement current density to explain the EM wave propagation. Reason (R): The Ampere’ s law is inconsistent with the continuity equation for EM waves and failed to explain the cases of time-varying electric fields.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation of A."
+  },
+  {
+    "qNo": 17,
+    "qId": "441009146108",
+    "page": 4,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following: Properties of the dielectric materials Description/Definition A. Dielectric Strength 1. measures how lossy the dielectric material is. B. Relative Permittivity 2. measures the magnetic losses in dielectric material. C. Polarization 3. measures the maximum electric field a dielectric can withstand without breakdown. D. Magnetic Permeability 4. measures how much electrical energy the dielectric material can store in an electric field. E. Loss tangent 5. measure of electric dipole moment per unit volume",
+    "options": [
+      {
+        "num": "1",
+        "text": "A - 1, B - 2, C - 3, D - 4, E - 5",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A - 3, B - 4, C - 5, D - 2, E - 1",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A - 3, B - 4, C - 1, D - 2, E - 5",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A - 5, B - 3, C - 4, D - 1, E - 2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A - 3, B - 4, C - 5, D - 2, E - 1"
+  },
+  {
+    "qNo": 18,
+    "qId": "441009129327",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following represents the pair of Maxwell's equations for static fields?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 19,
+    "qId": "441009129482",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following types of transmission line has the lowest loss for high-frequency signal transmission?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Co-axial cable",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Microstrip line",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "W aveguide",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "T wisted pair cable",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "W aveguide"
+  },
+  {
+    "qNo": 20,
+    "qId": "441009129736",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In electromagnetic theory , the relationship between the permeability (µ 0 ) and the magnetisation (M) of the magnetic materials is given by __________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 21,
+    "qId": "441009135669",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In the maxwell's equation , what does the term represent?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Conduction current density",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Displacement current density",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Magnetic flux",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Magnetic field intensity",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Displacement current density"
+  },
+  {
+    "qNo": 22,
+    "qId": "441009135677",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In electromagnetic wave propagation, the electric field intensity (E) and magnetic field intensity (H) obey the relationship E − H = E + H. Which of the following statements is true about E and H?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The E and H fields are parallel.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The E and H fields are perpendicular .",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The E and H fields have equal magnitude and opposite direction.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The E and H fields do not exist.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The E and H fields are perpendicular ."
+  },
+  {
+    "qNo": 23,
+    "qId": "441009136942",
+    "page": 5,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 For a lossless transmission line, the voltage equation can be represented as _______. What does V 0 + and V 0 - respectively represent?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 24,
+    "qId": "441009146246",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following: T ransmission Line type Frequency Range and Uses A. T wisted Pair 1. Radio frequency and TV transmissions (up to GHz) B. W aveguide 2. High-speed data transmission using light wave (in THz) C. Coaxial Cable 3. Low-frequency data transmission (telephone, Ethernet) D. Optical Fiber 4. Compact RF circuits on PCB E. Microstrip Line 5. Microwave frequencies above 2 GHz",
+    "options": [
+      {
+        "num": "1",
+        "text": "A - 1, B - 3, C - 2, D - 4, E - 5",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A - 3, B - 5, C - 1, D - 2, E - 4",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A - 1, B - 5, C - 3, D - 2, E - 4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A - 5, B - 4, C - 3, D - 2, E - 1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A - 3, B - 5, C - 1, D - 2, E - 4"
+  },
+  {
+    "qNo": 25,
+    "qId": "44100996739",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following columns. T ype of error Reason or meaning a. Gross error i) Uncertain behaviour of variation in a parameter which cannot be directly defined b. Systematic error ii) Shortcoming of an instrument c. Random error iii) Misreading of the instrument",
+    "options": [
+      {
+        "num": "1",
+        "text": "a-ii, b-iii, c-i",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "a-ii, b-i, c-iii",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a-iii, b-ii, c-i",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "a-iii, b-i, c-ii",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "a-iii, b-ii, c-i"
+  },
+  {
+    "qNo": 26,
+    "qId": "441009100357",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Deflection torque needs to be balanced by a restoring torque to bring the pointer back to origin when _________________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "no current is flowing",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "maximum current is flowing",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "coil is moderately ener gised",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "AC current flows in the circuit",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "no current is flowing"
+  },
+  {
+    "qNo": 27,
+    "qId": "441009100384",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify the correct statement related to limiting error in measuring instruments.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Smaller the limiting error , the more accurate the instrument.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Smaller the limiting error , the less accurate the instrument.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Lar ger the limiting error , the more accurate the instrument.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Accuracy of instrument is independent of limiting error for a measuring instrument.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Smaller the limiting error , the more accurate the instrument."
+  },
+  {
+    "qNo": 28,
+    "qId": "441009100410",
+    "page": 6,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 T o minimise random error , we have to _________________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "increase the number of readings only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "use statical means to obtain the best approximation of the true value only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "increase the number of readings and use statical means to obtain the best approximation of the true value",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "decrease the number of readings only",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "increase the number of readings and use statical means to obtain the best approximation of the true value"
+  },
+  {
+    "qNo": 29,
+    "qId": "441009100429",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A thermometer that reads 1°C when placed in a standard ice-water mixture would have a static calibration error of _________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "+1°C",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "−1°C",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "+0.1°C",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "−0.1°C",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "+1°C"
+  },
+  {
+    "qNo": 30,
+    "qId": "441009100437",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify the correct statement related to single phase ener gy meter (SPEM).",
+    "options": [
+      {
+        "num": "1",
+        "text": "Measures total ener gy consumption over time, typically in kilowatt (kW)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Measures total ener gy consumption over time, typically in kilowatt-hour (kWh)",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Measures instantaneous power , typically in kilowatt (kW)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Measures instantaneous voltage only , typically in kilovolts (kV)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Measures total ener gy consumption over time, typically in kilowatt-hour (kWh)"
+  },
+  {
+    "qNo": 31,
+    "qId": "441009100470",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 If the DVM shows 0.0001 V as the least significant digit on a low voltage range, its sensitivity is _________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "10 µV/Div",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1000 µV/Div",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "100 µV/Div",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "1 µV/Div",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "100 µV/Div"
+  },
+  {
+    "qNo": 32,
+    "qId": "441009100398",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following factors DOES NOT af fect the reproducibility of a measurement?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Dif ferent operators performing the same measurement with the same instrument",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Environmental conditions",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The operator ’ s knowledge about instrument handling",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Accuracy and measurement scale of the instrument",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Accuracy and measurement scale of the instrument"
+  },
+  {
+    "qNo": 33,
+    "qId": "441009100453",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The ___________ deflection of the electron beam on the CRO screen is directly proportional to the voltage applied to the _________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "vertical; X-plate",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "vertical; Y -plate",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "horizontal; X-plate",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "horizontal; Y -plate",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "vertical; Y -plate"
+  },
+  {
+    "qNo": 34,
+    "qId": "441009100460",
+    "page": 7,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 T o measure phase dif ference in CRO using Lissajous Figures, we apply two sine waves __________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "simultaneously to horizontal deflection plate only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "simultaneously to vertical deflection plate only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "simultaneously to horizontal deflection plate and vertical deflection plate",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "simultaneously to a single current probe of CRO",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "simultaneously to horizontal deflection plate and vertical deflection plate"
+  },
+  {
+    "qNo": 35,
+    "qId": "44100996763",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R). Assertion: T o measure the time period of an AC signal using a Cathode Ray Oscilloscope (CRO), the Display screen horizontal X-axis and the T ime per Division knob is used. Reason: The horizontal X-axis of a CRO represents time and the T ime per Division knob allows the user to adjust the time scale to measure the time period of the signal.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Assertion and Reason are correct, and Reason is the correct explanation for the Assertion.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both Assertion and Reason are correct, but Reason is not the correct explanation for the Assertion.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assertion is correct, but Reason is incorrect.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion is incorrect, but Reason is correct.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Assertion and Reason are correct, and Reason is the correct explanation for the Assertion."
+  },
+  {
+    "qNo": 36,
+    "qId": "44100996777",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R). Assertion: T o measure phase dif ference using Lissajous figures, two sine waves are simultaneously applied to the horizontal deflection plate and the vertical deflection plate of an oscilloscope. Reason: Lissajous figures are formed when two sine waves with a known phase dif ference are applied to the horizontal and vertical deflection plates, allowing the phase dif ference to be measured based on the resulting pattern.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Assertion and Reason are correct, and Reason is the correct explanation for the Assertion.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both Assertion and Reason are correct, but Reason is not the correct explanation for the Assertion.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assertion is correct, but Reason is incorrect.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion is incorrect, but Reason is correct.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Assertion and Reason are correct, and Reason is the correct explanation for the Assertion."
+  },
+  {
+    "qNo": 37,
+    "qId": "441009100350",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify the correct type of electrostatic voltmeter that firstly converts the AC signal to DC using diode circuits.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Electrostatic voltmeter",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Digital voltmeter",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Rectifier type voltmeter",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Direct voltage voltmeter",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Rectifier type voltmeter"
+  },
+  {
+    "qNo": 38,
+    "qId": "441009100467",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 If the deflection sensitivity of the CRO in the vertical direction is 0.02 m/V , how much will the screen deflect for a vertical input signal of 4V?",
+    "options": [
+      {
+        "num": "1",
+        "text": "0.04 m",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "0.06 m",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "0.08 m",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "0.1 m",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "0.08 m"
+  },
+  {
+    "qNo": 39,
+    "qId": "44100997091",
+    "page": 8,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In this question, a statement is given followed by two conclusions numbered I and II. W ith respect to the statement and the conclusions, select the correct option. Statement: A closed loop control system uses concept of feedback. Conclusions: I. Closed loop control system is able to adapt to the changes or variations due to external parameter or noise due to impact of feedback. II. Due to error control mechanism in closed loop system, closed loop system is more stable than open loop control system.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I is true.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II is true.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both conclusions I and II are true.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both conclusions I and II are false.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both conclusions I and II are true."
+  },
+  {
+    "qNo": 40,
+    "qId": "441009971",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify the correct statement related to the frequency dependent behaviour of the control system. Statement: A frequency dependent behaviour of the control system can be interpreted using it log magnitude and frequency plot. Conclusions: I. At high frequencies, if the magnitude typically drops of f, it is indicating the system’ s ability to attenuate higher -frequency signals. II. Poles of the system controls the roll of f factor in Bode plot.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I is true.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II is true.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both conclusions I and II are true.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both conclusions I and II are false.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both conclusions I and II are true."
+  },
+  {
+    "qNo": 41,
+    "qId": "441009100487",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 If negative feedback is applied to an open loop system, then _____________ .",
+    "options": [
+      {
+        "num": "1",
+        "text": "closed loop gain is greater than open loop gain",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "closed loop gain is equal to open loop gain",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "closed loop gain is less than open loop gain",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "closed loop gain becomes infinite",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "closed loop gain is less than open loop gain"
+  },
+  {
+    "qNo": 42,
+    "qId": "441009100524",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In control system, the bandwidth of a second-order system is ________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "dependent on natural frequency only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "dependent on damping factor only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "dependent on both natural frequency and damping factor",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "independent of natural frequency and damping factor",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "dependent on both natural frequency and damping factor"
+  },
+  {
+    "qNo": 43,
+    "qId": "44100997147",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following with respect to root locus in control system. Root locus parameter Significance or use a) Number of branches of root locus i) Angle at which root locus approaches a zero b) Angle of departure ii) Depends on number of poles c) Angle of arrival iii) Angle at which root locus leaves the pole",
+    "options": [
+      {
+        "num": "1",
+        "text": "a-i, b-ii, c-iii",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "a-i , b-iii, c-ii",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a-ii , b-iii, c-i",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "a-iii , b-ii, c-i",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "a-ii , b-iii, c-i"
+  },
+  {
+    "qNo": 44,
+    "qId": "44100997169",
+    "page": 9,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following with respect to system type and its ess dependency . System type Steady state error parameter dependency T ype 0 V elocity Error Constant T ype 1 Position Error Constant T ype 2 Acceleration Error Constant",
+    "options": [
+      {
+        "num": "1",
+        "text": "a-i, b-ii, c-iii",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "a-i , b-iii, c-ii",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a-ii , b-iii, c-i",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "a-ii , b-i, c-iii",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "a-ii , b-i, c-iii"
+  },
+  {
+    "qNo": 45,
+    "qId": "441009100534",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 For resonant peak of the second order control system to be finite, the damping factor Zeta should be ______________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "greater than zero but less than one",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "less than zero",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "exactly zero",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "exactly infinite",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "greater than zero but less than one"
+  },
+  {
+    "qNo": 46,
+    "qId": "441009100553",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify the correct statement related to the root locus of the transfer function represented by the given equation. G(s) = 2/(s+4)",
+    "options": [
+      {
+        "num": "1",
+        "text": "The root locus is a straight line starting at s = −4 and moves along the real axis towards −∞.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "The root locus is a straight line starting at s = −4 and moves along the real axis towards ∞.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The root locus is a straight line starting at s = −2 and moves along the real axis towards −∞.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The root locus is a straight line starting at s = −2 and moves along the real axis towards ∞.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The root locus is a straight line starting at s = −4 and moves along the real axis towards −∞."
+  },
+  {
+    "qNo": 47,
+    "qId": "441009100575",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Determine the current flowing through the circuit for a first order control system having a series RC network excited by an impulse input.",
+    "options": [
+      {
+        "num": "1",
+        "text": "I(s) = R / ( 1+ s.RC)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "I(s) = { s RC} / ( 1+ s.RC)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "I(s) = { 1+R} / ( 1+ s.RC)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "I(s) = { s C} / ( 1+ s.RC)",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "I(s) = { s C} / ( 1+ s.RC)"
+  },
+  {
+    "qNo": 48,
+    "qId": "441009100591",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Consider a first order open loop control system having transfer function H(s) = 5/(s+2). Determine the final value of the system output for a step input.",
+    "options": [
+      {
+        "num": "1",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1.5",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "2.5",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "2.5"
+  },
+  {
+    "qNo": 49,
+    "qId": "44100997141",
+    "page": 10,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): Signal Flow Graphs is useful for handling big and complicated control system compared to traditional block diagrams. Reason (R): The output and input of the control system can be related using the Mason’ s Gain formula.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Assertion and Reason are correct, and the Reason is the correct explanation for the Assertion.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both Assertion and Reason are correct, but the Reason is not the correct explanation for the Assertion.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assertion is correct, but Reason is incorrect.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion is incorrect, but Reason is correct.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Assertion and Reason are correct, and the Reason is the correct explanation for the Assertion."
+  },
+  {
+    "qNo": 50,
+    "qId": "441009100563",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify the type of filter represented by H(s)= 1 / [ s+5].",
+    "options": [
+      {
+        "num": "1",
+        "text": "Low pass filter",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "High pass filter",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Bandpass filter",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "All pass filter",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Low pass filter"
+  },
+  {
+    "qNo": 51,
+    "qId": "441009100568",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify the necessary condition for the transfer function to represent an All Pass Filter .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Poles are real and zeros are complex.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Poles are complex and zeros are real.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both poles and zeros are real.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Poles and zeros are conjugate reciprocals of each other .",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Poles and zeros are conjugate reciprocals of each other ."
+  },
+  {
+    "qNo": 52,
+    "qId": "441009100587",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Determine the damped frequency “ωd” as for a second order control system excited by an impulse input if the natural frequency is 2 rad/sec and damping factor is Zeta = 1/ (square root of 2).",
+    "options": [
+      {
+        "num": "1",
+        "text": "4 rad/sec",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1.732 rad/sec",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2 rad/sec",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1.414 rad/sec",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "1.414 rad/sec"
+  },
+  {
+    "qNo": 53,
+    "qId": "441009100593",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Identify the correct statement related to the peak overshoot in second order response of the control system.",
+    "options": [
+      {
+        "num": "1",
+        "text": "The peak overshoot is independent of the damping factor zeta.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The peak overshoot increases as the damping factor zeta increases.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The peak overshoot decreases as the damping factor zeta increases.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "The peak overshoot decreases as the damping factor zeta decreases.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The peak overshoot decreases as the damping factor zeta increases."
+  },
+  {
+    "qNo": 54,
+    "qId": "441009159494",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 How many clock cycles does the 8085 microprocessor take to execute the instruction MOV A, M?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Four",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Three",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Seven",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "T en",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Seven"
+  },
+  {
+    "qNo": 55,
+    "qId": "441009188456",
+    "page": 11,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): A Schmitt T rigger provides better noise immunity than a normal comparator . Reason (R): A Schmitt T rigger uses hysteresis to reject small unwanted voltage fluctuations.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation of A"
+  },
+  {
+    "qNo": 101,
+    "qId": "4410091",
+    "page": 19,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusions carefully and select the correct option. Statement : A reluctance motor works by inducing non-permanent magnetic poles on the rotor . Conclusion: I. The rotor of a reluctance motor does not require a separate excitation source. II. The torque in a reluctance motor is generated due to variations in magnetic reluctance.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both conclusions I and II are correct.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion I is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only conclusion II is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither conclusion I nor II is correct.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both conclusions I and II are correct."
+  },
+  {
+    "qNo": 57,
+    "qId": "441009159463",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the necessary condition for an oscillator to produce sustained oscillations as per Barkhausen's criteria?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Input voltage must be zero",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Loop gain must be equal to one",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Load resistance must be infinite",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Output voltage must be negative",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Loop gain must be equal to one"
+  },
+  {
+    "qNo": 58,
+    "qId": "441009188484",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): Successive Approximation ADC is faster than a counter -type ADC. Reason (R): It uses binary search algorithm to find the digital equivalent of the analog input.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation of A"
+  },
+  {
+    "qNo": 59,
+    "qId": "44100986893",
+    "page": 12,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following parameters can be determined using the circle diagram of an induction motor?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only power factor",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only torque",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Power factor , torque, ef ficiency , and slip",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Only speed and slip",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Power factor , torque, ef ficiency , and slip"
+  },
+  {
+    "qNo": 68,
+    "qId": "441009127859",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Statement: A transformer operates on the principle of electromagnetic induction. When an alternating voltage is applied to the primary winding, an alternating current produces an alternating flux in the core. This flux links both the primary and secondary windings, inducing an EMF in both. In a core-type transformer , the windings are placed on separate limbs, while in a shell-type transformer , the windings are sandwiched together . Conclusions: I. The induced EMF in the secondary winding occurs due to mutual induction. II. The shell-type transformer has windings placed on dif ferent limbs for better ef ficiency .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion I is correct",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion II is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both I and II are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both I and II are incorrect",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only Conclusion I is correct"
+  },
+  {
+    "qNo": 88,
+    "qId": "441009131",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement(s) and conclusions carefully . Assuming that the information given in the statement(s) is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s). Statement : In the armature or rheostatic control method, a variable resistance is inserted in series with the armature to reduce the voltage across it, thereby controlling the speed of the motor . Conclusions : I. Increasing the controller resistance decreases the armature speed. II. For a given load with constant torque, the speed is approximately proportional to the voltage across the armature.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Conclusion I and Conclusion II are correct.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion I is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only Conclusion II is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither Conclusion I nor Conclusion II is correct.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Conclusion I and Conclusion II are correct."
+  },
+  {
+    "qNo": 70,
+    "qId": "44100983870",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following statements is correct regarding the speed control of a slip ring induction motor by adding external resistance to the rotor circuit?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Increasing external rotor resistance decreases the starting torque.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Adding external resistance to the rotor increases the synchronous speed of the motor .",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The torque is inversely proportional to the external rotor resistance under normal running conditions.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The speed of the motor decreases as external rotor resistance increases.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The speed of the motor decreases as external rotor resistance increases."
+  },
+  {
+    "qNo": 71,
+    "qId": "44100983884",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which parameter must be changed to control the synchronous speed of an induction motor?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Rotor resistance",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Number of stator poles",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Slip",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Power factor",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Number of stator poles"
+  },
+  {
+    "qNo": 72,
+    "qId": "44100986875",
+    "page": 14,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In an autotransformer starting method, what is the typical voltage range applied to the motor during starting?",
+    "options": [
+      {
+        "num": "1",
+        "text": "25% to 40% of the line voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "40% to 55% of the line voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "65% to 80% of the line voltage",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "85% to 100% of the line voltage",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "65% to 80% of the line voltage"
+  },
+  {
+    "qNo": 73,
+    "qId": "44100986878",
+    "page": 15,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The fluxes produced by a 3-phase stator winding are given by . What is the phase dif ference between the fluxes in each phase?",
+    "options": [
+      {
+        "num": "1",
+        "text": "30°",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "60°",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "90°",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "120°",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "120°"
+  },
+  {
+    "qNo": 86,
+    "qId": "441009127875",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Statement: A stepper motor rotates its output shaft in discrete angular steps, with each step occurring in response to a command pulse. The total rotation angle depends on the number of pulses supplied. This feature makes stepper motors suitable for open-loop position control since no feedback is required. Conclusions: 1. Stepper motors are well-suited for applications where precise positioning is required. 2. Stepper motors do not require a feedback mechanism for position control in open-loop systems.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Conclusion 1 and Conclusion 2 are correct",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion 1 is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only Conclusion 2 is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither Conclusion 1 nor Conclusion 2 is correct",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Conclusion 1 and Conclusion 2 are correct"
+  },
+  {
+    "qNo": 87,
+    "qId": "441009131098",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the Speed Control Methods of DC Motors with their Descriptions: Speed Control Methods Descriptions P . Flux Control Method A. Can reach up to 6 : 1 Q. Shunt Field Rheostat B. Speed control by adjusting shunt field current R. Speed Control Ratio (Interpolar) C. Small size due to low power dissipation",
+    "options": [
+      {
+        "num": "1",
+        "text": "P - B, Q - C, R - A",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "P -C, Q - A, R - B",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "P - A, Q - B, R - C",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "P - B, Q - A, R - C",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "P - B, Q - C, R - A"
+  },
+  {
+    "qNo": 89,
+    "qId": "441009150407",
+    "page": 17,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Statement: The core of a single-phase transformer is usually made of silicon steel to reduce eddy current losses. Conclusion: Eddy current losses are minimised by using a material with high resistivity . Which of the following is the correct inference?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Statement and Conclusion are correct.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Statement is correct but Conclusion is incorrect.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement is incorrect but Conclusion is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both Statement and Conclusion are incorrect.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Statement and Conclusion are correct."
+  },
+  {
+    "qNo": 90,
+    "qId": "44100986880",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The fluxes produced by a balanced 3-phase system are given by What is the resultant flux at any instant? Where Φ x , Φ y , Φ z , are three phases; Φ m = Maximum flux",
+    "options": [
+      {
+        "num": "1",
+        "text": "Φ m",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1.5Φ m",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "2Φ m",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Zero",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1.5Φ m"
+  },
+  {
+    "qNo": 91,
+    "qId": "44100986890",
+    "page": 18,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 An induction motor has a standstill rotor reactance of 0.6 Ω per phase. If maximum torque is required at a slip of 0.1, what should be the rotor resistance per phase?",
+    "options": [
+      {
+        "num": "1",
+        "text": "0.06 Ω",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "0.1 Ω",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "0.3 Ω",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "0.6 Ω",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "0.06 Ω"
+  },
+  {
+    "qNo": 102,
+    "qId": "441009127500",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the DC motor conditions with their corresponding equations. Condition Equation P . Maximum Power Condition A. I a R a = V/2 = E b Q. Maximum Ef ficiency Condition B. η = output power / Input power R. Ef ficiency C. Armature copper losses = Constant losses",
+    "options": [
+      {
+        "num": "1",
+        "text": "P-A, Q-C, R-B",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "P-B, Q-C, R-A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "P-C, Q-A, R-B",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "P-A, Q-B, R-C",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "P-A, Q-C, R-B"
+  },
+  {
+    "qNo": 103,
+    "qId": "441009127863",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the transformer components with their functions: Component Function P . Primary Winding A. Provides a path for magnetic flux Q. Secondary winding B. Produces alternating flux R. Core C. Induces EMF and supplies load current",
+    "options": [
+      {
+        "num": "1",
+        "text": "P-B, Q-C, R-A",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "P-A, Q-C, R-B",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "P-C, Q-A, R-B",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "P-B, Q-A, R-C",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "P-B, Q-C, R-A"
+  },
+  {
+    "qNo": 104,
+    "qId": "441009127878",
+    "page": 20,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Assertion (A): Salient pole alternators are used in low- and medium-speed engine-driven applications. Reason (R): Salient pole alternators have a lar ge number of projecting poles, are characterized by lar ge diameters and short axial lengths, and have laminated pole-shoes to minimize eddy current losses.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Assertion (A) and Reason (R) are correct, and (R) is the correct explanation of (A)",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both Assertion (A) and Reason (R) are correct, but (R) is not the correct explanation of (A)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Assertion (A) is correct, but Reason (R) is incorrect",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Assertion (A) is incorrect, but Reason (R) is correct",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Assertion (A) and Reason (R) are correct, and (R) is the correct explanation of (A)"
+  },
+  {
+    "qNo": 106,
+    "qId": "441009131567",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following types of power plants with their characteristics: Power Plants Characteristics P . Base Load Plant A. Supplies power during peak demand Q. Peak Load Plant B. Supplies constant power to the grid R. Run-of-River Plant (without pondage) C. Can act as a base load plant but with low firm capacity",
+    "options": [
+      {
+        "num": "1",
+        "text": "P - A, Q - B, R - C",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "P - B, Q - A, R - C",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "P - C, Q - A, R - B",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "P - B, Q - C, R - A",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "P - B, Q - A, R - C"
+  },
+  {
+    "qNo": 107,
+    "qId": "441009149955",
+    "page": 21,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Read the given statement and conclusions carefully . Assuming that the information given in the statement is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusion(s) logically follow(s) from the statement. Statement: In a power system, under abnormal frequency conditions, the load control centre instructs specific power stations to control their output without considering economic loading. Conclusions: I. Frequency control has higher priority than economic dispatch in certain situations. II. All generating stations must always operate at the most economical point, even during frequency deviations.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion I follows.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion II follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Conclusions I and II follow .",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither Conclusion I nor II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only Conclusion I follows."
+  },
+  {
+    "qNo": 120,
+    "qId": "441009152482",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the expression for the velocity of propagation of travelling waves on an overhead transmission line?",
+    "options": [
+      {
+        "num": "1",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": ""
+  },
+  {
+    "qNo": 121,
+    "qId": "44100979574",
+    "page": 23,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In a three-phase-to-ground fault at the generator terminals, which symmetrical component(s) are present?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Positive sequence only",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Negative sequence only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Zero sequence only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Positive, negative, and zero sequences",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Positive sequence only"
+  },
+  {
+    "qNo": 122,
+    "qId": "44100979609",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 How does a single line-to-ground (SLG) fault af fect the transmission line voltages?",
+    "options": [
+      {
+        "num": "1",
+        "text": "All three phase voltages remain the same",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only the faulted phase voltage decreases significantly",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "All three phase voltages decrease equally",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The faulted phase voltage increases due to reflected currents",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only the faulted phase voltage decreases significantly"
+  },
+  {
+    "qNo": 123,
+    "qId": "44100979642",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which of the following factors improves the steady-state stability limit of a power system?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Increasing transmission line reactance",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Reducing system voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Using series capacitors in transmission lines",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Reducing generator excitation",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Using series capacitors in transmission lines"
+  },
+  {
+    "qNo": 134,
+    "qId": "441009151",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the Arc Quenching T echniques in ACB (Column A) with their Purpose (Column B). Column A – T echniques Column B – Purpose A. Increasing Arc V oltage 1. Makes arc dif ficult to sustain B. Cooling Arc Plasma 2. Helps extinguish the arc quicker C. Reducing T ransition V oltage 3. Increases voltage needed to maintain arc D. Air Blasting 4. Forces arc to move and elongate",
+    "options": [
+      {
+        "num": "1",
+        "text": "A-1, B-3, C-2, D-4",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A-2, B-1, C-4, D-3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A-3, B-2, C-1, D-4",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A-4, B-3, C-2, D-1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A-3, B-2, C-1, D-4"
+  },
+  {
+    "qNo": 125,
+    "qId": "441009151246",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). A. Relays are used in switchgear protection to safeguard transmission and substation equipment. R. Equipment like transformers, CT s, PT s and lightning arrestors are costly and require continuous protection.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation of A."
+  },
+  {
+    "qNo": 126,
+    "qId": "441009151567",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A statement is given followed by two conclusions. Identify which of the given conclusions follow(s) from the statement. Statement: Miniature Circuit Breaker (MCB) is an electromechanical device that protects an electrical circuit from short circuit and overload by switching of f automatically when the current exceeds a set limit. Conclusions: I: MCBs ensure the safety of electrical wiring and connected appliances. II: MCBs must be manually turned of f during overload conditions.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion I follows.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion II follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Conclusions I and II follow .",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither Conclusion I nor II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only Conclusion I follows."
+  },
+  {
+    "qNo": 127,
+    "qId": "441009151574",
+    "page": 24,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). A. Distance relays are used to protect dif ferent sections of a transmission line by measuring impedance. R. Impedance is proportional to the length of the transmission line, and distance relays operate only for faults within a preset reach point.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation of A."
+  },
+  {
+    "qNo": 128,
+    "qId": "441009152223",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In a vacuum circuit breaker , how is the moving contact connected to the housing while ensuring the vacuum remains sealed?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Through a ceramic insulating rod",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "By using a flexible copper conductor",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Through a vacuum-sealed metallic bellows",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "By using an electromagnetic drive mechanism",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Through a vacuum-sealed metallic bellows"
+  },
+  {
+    "qNo": 129,
+    "qId": "441009152272",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Why is the moulded case of a circuit breaker made from thermosetting powders?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T o reduce the cost of the circuit breaker",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T o allow easy reshaping after manufacturing",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "T o provide high mechanical and dielectric strength with long-term durability",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "T o increase the flexibility of internal components",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "T o provide high mechanical and dielectric strength with long-term durability"
+  },
+  {
+    "qNo": 130,
+    "qId": "441009152283",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In transformer dif ferential protection, how are current transformer (CT) connections and ratios selected to ensure stability under normal and through-fault conditions?",
+    "options": [
+      {
+        "num": "1",
+        "text": "CT s are connected in delta at both ends to avoid zero-sequence currents.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "CT s are connected randomly with identical ratios at both ends.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "CT s are connected in star and delta with appropriate ratios to balance pilot wire currents.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "CT s are connected in series to increase relay sensitivity .",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "CT s are connected in star and delta with appropriate ratios to balance pilot wire currents."
+  },
+  {
+    "qNo": 131,
+    "qId": "441009152371",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the primary function of a sur ge arrester in a power system?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T o open the circuit during faults",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T o regulate voltage under normal conditions",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "T o dischar ge overvoltage sur ges to earth without interrupting power",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "T o divert load current during overloads",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "T o dischar ge overvoltage sur ges to earth without interrupting power"
+  },
+  {
+    "qNo": 132,
+    "qId": "441009152425",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 The voltage at which a sur ge arrester sparks over due to a lightning or switching sur ge is called:",
+    "options": [
+      {
+        "num": "1",
+        "text": "breakdown voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "rated voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "impulse sparkover voltage",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "peak operating voltage",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "impulse sparkover voltage"
+  },
+  {
+    "qNo": 133,
+    "qId": "441009152460",
+    "page": 25,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In an impedance relay , the relay operates when the ratio of voltage to current (V/I) is:",
+    "options": [
+      {
+        "num": "1",
+        "text": "greater than the relay setting value Z N",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "equal to the rated impedance of the line",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "less than the relay setting value Z N",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "greater than the fault impedance",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "less than the relay setting value Z N"
+  },
+  {
+    "qNo": 135,
+    "qId": "441009151235",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A statement is given followed by two conclusions. Identify which of the given conclusions follow(s) from the statement. Statement: Current-operated ELCBs trip when the vector sum of currents in all conductors is not zero. Conclusions: 1. Current-operated ELCBs can detect leakage to earth. 2. ELCBs operate only when both phase and neutral currents are zero.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion 1 follows.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion 2 follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Conclusions 1 and 2 follow .",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither Conclusion 1 nor 2 follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only Conclusion 1 follows."
+  },
+  {
+    "qNo": 136,
+    "qId": "441009151274",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 A statement is given followed by two conclusions. Identify which of the given conclusions follow(s) from the statement. Statement: Conductance of a material is represented by G and is calculated using G = 1/R. Conclusions: 1. If resistance is zero, conductance will be infinite. 2. Conductance can never be negative.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion 1 follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion 2 follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Conclusions 1 and 2 follow .",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither Conclusion 1 nor 2 follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both Conclusions 1 and 2 follow ."
+  },
+  {
+    "qNo": 137,
+    "qId": "441009151296",
+    "page": 26,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). A. The Gauss-Seidel method is an iterative technique used for solving load flow problems. R. The Gauss-Seidel method conver ges faster than the Newton-Raphson method for lar ge power systems.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is true, but R is false."
+  },
+  {
+    "qNo": 138,
+    "qId": "441009151318",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Match the following columns. Column A Column B A. Cause of electric shock 1. Flow of electric current through body B. Leakage current 2. Due to leakage current to earth C. RCCB 3. Detects leakage and trips circuit D. Excessive electricity billings 4. Small current (in mA) not detected by MCB",
+    "options": [
+      {
+        "num": "1",
+        "text": "A–1, B–4, C–3, D–2",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A–2, B–1, C–3, D–4",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A–1, B–2, C–4, D–3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A–4, B–3, C–1, D–2",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A–1, B–4, C–3, D–2"
+  },
+  {
+    "qNo": 139,
+    "qId": "441009152382",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the standard impulse wave used to represent switching sur ges in high voltage testing?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1.2/50 µs",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "10/1000 µs",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "250/2500 µs",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "0.7/70 µs",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "250/2500 µs"
+  },
+  {
+    "qNo": 140,
+    "qId": "44100979677",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the primary industrial application of dielectric heating?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Metal smelting",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Drying of non-conductive materials like wood and textiles",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Induction heating for metal hardening",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "W elding of ferromagnetic materials",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Drying of non-conductive materials like wood and textiles"
+  },
+  {
+    "qNo": 141,
+    "qId": "44100979690",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the fundamental principle behind dielectric heating?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Heat is generated due to eddy currents in the material.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Heat is produced due to hysteresis loss in ferromagnetic materials.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "High-frequency electric fields cause molecular polarisation and frictional heating.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Heat is transferred through conduction from heated electrodes.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "High-frequency electric fields cause molecular polarisation and frictional heating."
+  },
+  {
+    "qNo": 142,
+    "qId": "44100979698",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Why is induction heating preferred for metal melting in foundries?",
+    "options": [
+      {
+        "num": "1",
+        "text": "It provides direct contact heating for rapid melting.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "It allows precise temperature control and cleaner operations.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "It is the cheapest method for melting all types of materials.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "It only works for non-ferrous metals.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "It allows precise temperature control and cleaner operations."
+  },
+  {
+    "qNo": 143,
+    "qId": "441009152819",
+    "page": 27,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In intermittent load applications, a flywheel is mounted on the shaft of a compound DC motor primarily to:",
+    "options": [
+      {
+        "num": "1",
+        "text": "increase the motor speed during no-load conditions",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "improve the power factor of the motor",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "equalise load and reduce the size of the motor required",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "decrease the inertia of the rotating parts",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "equalise load and reduce the size of the motor required"
+  },
+  {
+    "qNo": 144,
+    "qId": "441009152869",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 In stator voltage control of high-slip induction motors, reducing stator voltage results in a reduced speed. For the same current, why does the motor develop lower torque?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Because torque is directly proportional to stator frequency",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Because torque is proportional to the square of stator voltage",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Because current becomes inversely proportional to voltage",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Because rotor resistance increases with reduced voltage",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Because torque is proportional to the square of stator voltage"
+  },
+  {
+    "qNo": 145,
+    "qId": "44100998654",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What are the values of the variables ‘a’, ‘b’, and ‘c’ after the execution of the following code snippet of C language? in t a = 1 , b = 2, c; c = a + + +b; b = a+ + + c;",
+    "options": [
+      {
+        "num": "1",
+        "text": "a = 2, b = 5, c = 4",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "a = 1, b = 5, c = 4",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "a = 1, b = 4, c = 4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "a = 2, b = 4, c = 4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "a = 2, b = 5, c = 4"
+  },
+  {
+    "qNo": 146,
+    "qId": "44100998759",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Which operator has the highest precedence in C language?",
+    "options": [
+      {
+        "num": "1",
+        "text": "*",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "+",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "( )",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "&&",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "( )"
+  },
+  {
+    "qNo": 147,
+    "qId": "44100998804",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the purpose of typedef in C language?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T o define macros",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T o create new data types",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "T o allocate memory dynamically",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "T o declare global variables",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "T o create new data types"
+  },
+  {
+    "qNo": 148,
+    "qId": "44100998817",
+    "page": 28,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 What is the output of the following C language program? #include <s t dio.h> in t main() { in t a = 4, b = 2, c = 8; prin tf(\"%d\", a + b * c / b - c); r e turn 0; }",
+    "options": [
+      {
+        "num": "1",
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "18",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "12",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "4"
+  },
+  {
+    "qNo": 149,
+    "qId": "44100998881",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): Every pointer (declared local inside a function) is by default initialised to NULL value if it is NOT explicitly assigned or initialised to an address. Reason (R): A NULL pointer is explicitly assigned NULL, whereas an uninitialised pointer contains a garbage value.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is false, but R is true.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both A and R are false.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is false, but R is true."
+  },
+  {
+    "qNo": 150,
+    "qId": "441009128101",
+    "page": 29,
+    "stem": "Corr ect Marks : 2 W r ong Marks : 0.66 Select the option that is correct regarding the following two statements labelled Assertion (A) and Reason (R). Assertion (A): Every pointer is by default initialised to NULL value if it is NOT explicitly assigned or initialised to an address. Reason (R): A NULL pointer is explicitly assigned NULL, whereas an uninitialised pointer contains a garbage value.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is false, but R is true.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both A and R are false.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is false, but R is true."
+  }
+]

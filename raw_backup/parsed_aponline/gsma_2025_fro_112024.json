@@ -1,0 +1,4102 @@
+[
+  {
+    "qNo": 1,
+    "qId": "441009290",
+    "page": 2,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 A, B, C, D, L, M, N and O are sitting around a square table facing the centre of the table. Some of them are sitting at the corners while some are sitting at the exact centre of the sides. Only three people sit between D and A. D sits at the centre of one of the sides. N sits second to the left of A. O sits second to the right of C. B sits at one of the corners and is not an immediate neighbour of A. Only three people sit between O and L. B is not an immediate neighbour of M. Who sits fourth to the left of M?",
+    "options": [
+      {
+        "num": "1",
+        "text": "A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "C",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "L",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "N",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "N"
+  },
+  {
+    "qNo": 2,
+    "qId": "441009293",
+    "page": 2,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 J, K, L, S, T and U each scored dif ferent marks. Only two people have scored less than J. K has scored immediately more than S. Only two people have scored between S and T . L has scored more than U. No one has scored less than T . How many people have scored more than U?",
+    "options": [
+      {
+        "num": "1",
+        "text": "One",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T wo",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Three",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Four",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Four"
+  },
+  {
+    "qNo": 3,
+    "qId": "44100974",
+    "page": 3,
+    "stem": "Corr ect Marks : 1 W r ong Marks : 0.33 In a certain code language, A ¥ B means ‘A is the father of B’, A ≠ B means ‘A is the brother of B’, A ₹ B means ‘A is the daughter of B’, A £ B means ‘A is the wife of B’. Based on the above, how is T related to R if ‘T £ I ≠ G ₹ E ¥ R’?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Father's sister",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Brother's wife",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Father's brother's wife",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Brother's wife's mother",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Brother's wife"
+  },
+  {
+    "qNo": 4,
+    "qId": "441009297",
+    "page": 4,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 HOLD is related to KQOF in a certain way based on the English alphabetical order . In the same way , TWXL is related to WY AN. T o which of the following options is CCGR related, following the same logic?",
+    "options": [
+      {
+        "num": "1",
+        "text": "FEJT",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "FJFR",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "FTRE",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "DESW",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "FEJT"
+  },
+  {
+    "qNo": 5,
+    "qId": "441009307",
+    "page": 4,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Read the given statements and conclusions carefully . Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All pencils are rods. All pencils are trays. All bats are trays. Conclusions: (I): All bats are rods. (II): Some trays are rods.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion (I) follows",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion (II) follows",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Neither conclusion (I) nor (II) follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both conclusions (I) and (II) follow",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only conclusion (II) follows"
+  },
+  {
+    "qNo": 6,
+    "qId": "4410097569",
+    "page": 5,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 If the mode of a dataset is 85, and the mean is 55, then which of the following statements is true?",
+    "options": [
+      {
+        "num": "1",
+        "text": "The median of the dataset is 65, and the dataset is positively skewed.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The median of the dataset is 65, and the dataset is negatively skewed.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The median of the dataset is 45, and the dataset is negatively skewed.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The median of the dataset is 45, and the dataset is positively skewed.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The median of the dataset is 65, and the dataset is negatively skewed."
+  },
+  {
+    "qNo": 7,
+    "qId": "4410098362",
+    "page": 6,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Considering the following statements, which of the given options is correct? Statement I: If two buses leave a station at the same time and operate at dif ferent regular intervals (frequencies), the time when they will meet again is the LCM of their frequencies. Statement II: The LCM of two or more numbers is always greater than the lar gest number in the set.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Statements I and II are true.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both Statements I and II are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement I is true, but Statement II is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Statement I is false, but Statement II is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Statement I is true, but Statement II is false."
+  },
+  {
+    "qNo": 8,
+    "qId": "4410098357",
+    "page": 6,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 A group of students conducted a survey of 22 households in a neighbourhood, which resulted in the following frequency table showing the number of family members per household. Family Size 1-3 3-5 5-7 7-9 9-1 1 Number of Families 4 6 7 2 3 What is the mode of this data? ((Give your answer correct to 2 decimal places)",
+    "options": [
+      {
+        "num": "1",
+        "text": "5.33",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "4.66",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "3.33",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "3.01",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "5.33"
+  },
+  {
+    "qNo": 9,
+    "qId": "4410099186",
+    "page": 7,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 A cuboid has sides in the ratio 16 : 9 : 12. A cube has volume equal to the cuboid. The ratio of their surface areas is ______.",
+    "options": [
+      {
+        "num": "1",
+        "text": "36 : 35",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "35 : 34",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "34 : 33",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "37 : 36",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "37 : 36"
+  },
+  {
+    "qNo": 10,
+    "qId": "4410099187",
+    "page": 7,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 A cone with volume cubic units is made having curved surface area square units. On the basis of the given information, which of the following statements is/are correct? Statement 1: The flat surface area of the cone is less than square units. Statement 2: The diameter and the slant length are in the ratio .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Statement 1 is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Statement 2 is correct.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Both the Statements are correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "None of the Statements is correct.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only Statement 2 is correct."
+  },
+  {
+    "qNo": 12,
+    "qId": "4410098435",
+    "page": 9,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 A cylindrical water tank has an internal diameter of 2.8 metres and a height of 5 metres. The tank is filled with water up to 80% of its capacity . Due to a leak, water is being drained at a constant rate of 250 litres per hour . Based on this, the following statements are made: Statement I: The water currently stored in the tank is 24,640 litres. Statement II: The time it takes to drain all the water from the tank is 98.56 hours. (Consider π = 22/7) Which of the following is true regarding these statements?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both Statements I and II are true.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both Statements I and II are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement I is true, but Statement II is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Statement I is false, but Statement II is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both Statements I and II are true."
+  },
+  {
+    "qNo": 41,
+    "qId": "4410091",
+    "page": 27,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements regarding Andhra Pradesh during colonial rule are correct? 1. The British annexed the Northern Circars region from the French in the late 18 t h century and brought it under the Madras Presidency . 2. The 1857 Revolt had no significant impact in Andhra Pradesh, as there were no major uprisings in the region. 3. The Non-Cooperation Movement and Civil Disobedience Movement saw active participation from leaders and people in Andhra Pradesh. 4. The Andhra Mahasabha played a crucial role in mobilising people against British rule and later contributed to the formation of the Andhra State.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1 and 3",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only 2 and 4",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only 1, 3, and 4",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "All 1, 2, 3 and 4 Note: For this question, ambiguity is found in question/answer . Candidate will get full marks for this question if any of the corr ect options ar e chosen.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Only 1, 3, and 4"
+  },
+  {
+    "qNo": 14,
+    "qId": "4410099184",
+    "page": 10,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 The roots of the equation are and . On the basis of the given information, which of the following statements is/are true? Statement 1: The roots are equal if . Statement 2: The roots are if .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Statement 1 is true.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only Statement 2 is true.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both the Statements are true.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "None of the Statements is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only Statement 1 is true."
+  },
+  {
+    "qNo": 15,
+    "qId": "44100914424",
+    "page": 11,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about Nafithromycin is/are correct? 1: Nafithromycin was of ficially launched on 20 November 2024 by Union Minister Dr . Jitendra Singh. 2: It was developed by Sun Pharma with support from the Indian Council of Medical Research (ICMR). 3: It is marketed as 'Miqnaf' and is used to treat Community-Acquired Bacterial Pneumonia (CABP) caused by drug-resistant bacteria.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only 1 and 3",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Only 3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1, 2 and 3",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only 1 and 3"
+  },
+  {
+    "qNo": 16,
+    "qId": "44100915520",
+    "page": 12,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 In December 2024, where was India's first successful gene therapy for Hemophilia A conducted by the Centre for Stem Cell Research (CSCR)?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Christian Medical College, V ellore",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "All India Institute of Medical Sciences, New Delhi",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "T ata Memorial Hospital, Mumbai",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Post Graduate Institute of Medical Education and Research, Chandigarh",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Christian Medical College, V ellore"
+  },
+  {
+    "qNo": 17,
+    "qId": "44100915382",
+    "page": 12,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about DRDO's Air Independent Propulsion (AIP) system is correct?",
+    "options": [
+      {
+        "num": "1",
+        "text": "It is being developed in partnership with a Russian defence firm and the Government of India.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The system enables submarines to remain submer ged for extended durations without surfacing.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "The incumbent Prime Minister of India inaugurated the steel-cutting event for its production at L&T Hazira in December 2024.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "DRDO's Air Independent Propulsion (AIP) system is designed for nuclear -powered submarines to enhance their endurance.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The system enables submarines to remain submer ged for extended durations without surfacing."
+  },
+  {
+    "qNo": 18,
+    "qId": "44100915566",
+    "page": 13,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Who is the manufacturer of India's first indigenous HPV vaccine, Cervavac?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Serum Institute of India",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Biological E",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Cadila Healthcare",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Panacea Biotec",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Serum Institute of India"
+  },
+  {
+    "qNo": 19,
+    "qId": "44100920437",
+    "page": 13,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements is/are correct? 1. Padma Shri was awarded to OP Bhardwaj and Devendra Jhajharia in the sports category . 2. Padma Bhushan was awarded to Satyapal Singh for his contributions to Indian hockey .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1 is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only 2 is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both 1 and 2 are correct",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both 1 and 2 are incorrect",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Both 1 and 2 are incorrect"
+  },
+  {
+    "qNo": 20,
+    "qId": "4410092041",
+    "page": 14,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about RMBS Development Company Limited (RDCL) is/are correct? 1: The Reserve Bank of India (RBI) has granted a Certificate of Registration to it to commence operations in January 2025. 2: It was established by the National Housing Bank (NHB).",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1 is correct",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only 2 in correct",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both 1 and 2 are correct",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both 1 and 2 are incorrect",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both 1 and 2 are correct"
+  },
+  {
+    "qNo": 21,
+    "qId": "44100912409",
+    "page": 14,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following two statements and select the correct option. Statement I: The axial skeleton consists of the skull, vertebral column, rib cage and sternum, providing structural support and protection to vital or gans. Statement II: The tibia is the longest and strongest bone in the human body , located in the upper arm.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement I is true, but statement II is false.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Statement I is false, but statement II is true.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both statement I and statement II are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both statement I and statement II are true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Statement I is true, but statement II is false."
+  },
+  {
+    "qNo": 22,
+    "qId": "44100912464",
+    "page": 15,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following two statements and select the correct option. Statement I: The Haber process is an industrial method used to produce ammonia by reacting nitrogen and hydrogen gases under high temperature and pressure in the presence of an iron catalyst. Statement II: The Contact process is an important industrial method used to manufacture sulphuric acid, which involves the catalytic oxidation of sulphur dioxide to sulphur trioxide using vanadium pentoxide (V₂O₅) as a catalyst.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement I is true, but statement II is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statement I is false, but statement II is true.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both statement I and statement II are true.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both statement I and statement II are false.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both statement I and statement II are true."
+  },
+  {
+    "qNo": 23,
+    "qId": "44100912480",
+    "page": 16,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following two statements and select the correct option. Statement I: In a given medium, the speed of sound remains constant regardless of temperature changes. Statement II: Sound waves are longitudinal waves, meaning the particles of the medium vibrate parallel to the direction of wave propagation.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement I is true, but statement II is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statement I is false, but statement II is true.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Both Statement I and statement II are true.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both Statement I and statement II are false.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Statement I is false, but statement II is true."
+  },
+  {
+    "qNo": 24,
+    "qId": "44100924564",
+    "page": 16,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which city in India recorded the highest percentage reduction in PM₁₀ concentrations between the fiscal years 2017-18 and 2023-24, as per the Ministry of Environment, Forest and Climate Change?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Bareilly",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Firozabad",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V aranasi",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Dehradun",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "V aranasi"
+  },
+  {
+    "qNo": 25,
+    "qId": "44100924578",
+    "page": 17,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Where was the 2 n d AIIMS Oncology Conclave 2025 inaugurated?",
+    "options": [
+      {
+        "num": "1",
+        "text": "AIIMS Delhi",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "AIIMS Bhubaneswar",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "AIIMS Jhajjar (NCI)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "AIIMS Bhopal",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "AIIMS Jhajjar (NCI)"
+  },
+  {
+    "qNo": 26,
+    "qId": "44100924580",
+    "page": 17,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which scheme reflects the Government of India's commitment to eliminating manual cleaning of sewers and septic tanks as of January 2025?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Swachh Bharat Mission",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "NAMASTE Scheme",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Atal Mission for Rejuvenation and Urban T ransformation",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "PMA Y Scheme",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "NAMASTE Scheme"
+  },
+  {
+    "qNo": 27,
+    "qId": "44100920584",
+    "page": 18,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements are correct regarding the Padma A wards as of January 2025? 1. Any Indian National can receive the Padma A wards. 2. Non-Resident Indians (NRIs) and Overseas Citizens of India (OCIs) are eligible for Padma A wards. 3. Foreign nationals are barred from receiving Padma A wards.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1 and 2",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1, 2 and 3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only 2 and 3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Only 1 and 3",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only 1 and 2"
+  },
+  {
+    "qNo": 28,
+    "qId": "44100920523",
+    "page": 19,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 As per the announcement in the Union Budget 2025-26, what is the revised Foreign Direct Investment (FDI) limit for the insurance sector , subject to the condition that the entire premium is invested in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "74%",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "90%",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "100%",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "80%",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "100%"
+  },
+  {
+    "qNo": 29,
+    "qId": "44100920851",
+    "page": 19,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match the following books with their respective authors. Books Authors 1) Dalai Lama’ s Secret to Happiness A) Dr . Dinesh Shahra 2) Because of This: A History of the Indo-Pak Air W ar B) Air Marshal V ikram Singh (Retd) 3) Silent W eapons, Deadly Secrets: Unveiling the Bioweapons Arms Race C) Dr . Mrinmayee Bhushan",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-A, 2-B, 3-C",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1-B, 2-A, 3-C",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1-A, 2-C, 3-B",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-C, 2-B, 3-A",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1-A, 2-B, 3-C"
+  },
+  {
+    "qNo": 30,
+    "qId": "4410099697",
+    "page": 20,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following events brought Saraswathi Malluvalasa of Andhra Pradesh into the limelight for her sustainability ef forts?",
+    "options": [
+      {
+        "num": "1",
+        "text": "COP 28",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Sustaina India 2025",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Green India Summit",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Climate Action Forum 2024",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Sustaina India 2025"
+  },
+  {
+    "qNo": 31,
+    "qId": "4410099743",
+    "page": 21,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements about the NTR V aidya Seva Scheme Model of Andhra Pradesh and select the correct option. Statement 1: The new insurance model will provide health coverage of up to ₹25 lakh per family annually . Statement 2: Both public and private insurers will be utilised under this model to ensure broader health coverage for families.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Statement 1 is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Statement 2 is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Statement 1 and Statement 2 are correct.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both Statement 1 and Statement 2 are incorrect.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both Statement 1 and Statement 2 are correct."
+  },
+  {
+    "qNo": 32,
+    "qId": "4410099762",
+    "page": 21,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Consider the following statements regarding the AP Municipal Laws Amendment Bill, 2024 and select the correct option. Statement 1: The Bill was introduced by Municipal Minister P Narayana and passed without debate in the Assembly , reversing the 1994 legislation that barred individuals with more than two children from contesting urban local body elections. Statement 2: The new legislation aims to address the state's declining fertility rate and encourage population growth, as highlighted by Chief Minister N Chandrababu Naidu.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Statement 1 is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Statement 2 is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Statement 1 and Statement 2 are correct.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both Statement 1 and Statement 2 are incorrect.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both Statement 1 and Statement 2 are correct."
+  },
+  {
+    "qNo": 33,
+    "qId": "44100910245",
+    "page": 22,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements regarding Andhra Pradesh’ s role in ener gy conservation during the National Ener gy Conservation W eek (14-20 December 2024) are correct? Statements: 1. Andhra Pradesh’ s School Education Department has collaborated with the Special Chief Secretary of Ener gy to involve students in ener gy conservation programmes. 2. A Statewide short video competition, titled ‘Bright Ideas and Brighter Future’, has been introduced for students of classes 8 to 10 to promote awareness on ener gy conservation. 3. The National Ener gy Conservation W eek, observed from 14 to 20 December 2024, focuses on climate change mitigation, reducing GHG emissions, and promoting localised ener gy ef ficiency solutions.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1 and 2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only 2 and 3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only 1 and 3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1, 2 and 3",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "1, 2 and 3"
+  },
+  {
+    "qNo": 34,
+    "qId": "4410098278",
+    "page": 23,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Birsa Munda, an Indian tribal independence activist and folk hero, led a tribal religious millenarian movement in which of the following present-day states?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Chhattisgarh",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Jharkhand",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Odisha",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Madhya Pradesh",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Jharkhand"
+  },
+  {
+    "qNo": 35,
+    "qId": "4410098290",
+    "page": 23,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Who founded the Satyashodhak Samaj, an or ganisation dedicated to the upliftment of lower castes and social equality?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Swami V ivekananda",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Jyotiba Phule",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Dr . BR Ambedkar",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "MG Ranade",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Jyotiba Phule"
+  },
+  {
+    "qNo": 36,
+    "qId": "4410098316",
+    "page": 24,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Read the following statements carefully and identify the correct one(s). Statement I: Bal Gangadhar T ilak was a nationalist leader who founded the Indian Home Rule League in 1914 and served as its president. Statement II: In 1916, T ilak played a key role in concluding the Lucknow Pact with Mohammed Ali Jinnah, which aimed at fostering Hindu-Muslim unity in the nationalist movement.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement I is true, but Statement II is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statement I is false, but Statement II is true.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Both statements are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both statements are true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Statement I is false, but Statement II is true."
+  },
+  {
+    "qNo": 37,
+    "qId": "4410098303",
+    "page": 24,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Read the following statements carefully and identify the correct one(s). Statement I: The T amar Revolt was a series of uprisings by the Oraon tribes of T amar , India, against the British government from 1789 to 1832. Statement II: The revolt was led by Bhola Nath Sahay and other tribal leaders.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement I is true, but Statement II is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statement I is false, but Statement II is true.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both statements are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both statements are true.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Both statements are true."
+  },
+  {
+    "qNo": 38,
+    "qId": "4410098418",
+    "page": 25,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Read the given statements carefully and identify the correct ones. Statements: I: The Indian Rebellion of 1857 was a widespread, but an unsuccessful uprising against British rule in India. II: The rebellion began in Meerut by Indian troops (sepoys) serving in the British East India Company and later spread to cities like Delhi, Agra, Kanpur , and Lucknow . III: W estern historians have traditionally referred to the rebellion as the 'Indian Mutiny' or the 'Sepoy Mutiny', while in India, it is often called the 'First W ar of Independence'.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Statement I is true, but statements II and III are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Statement II is false, but statements I and III are true.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "All the statements are false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "All the statements are true.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "All the statements are true."
+  },
+  {
+    "qNo": 39,
+    "qId": "4410098474",
+    "page": 26,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match the Leaders/Movements of the Extremist Phase in Column A with their corresponding details in Column B. Column A (Leaders/Movements) Column B (Details) 1. Partition of Bengal (1905) A. Annulled in 191 1 due to mass protests 2. Bal Gangadhar T ilak B. 'Swaraj is my birthright' slogan 3. Surat Split (1907) C. Division between Moderates and Extremists 4. Lala Lajpat Rai D. Led protests against the Punjab repressions 5. Home Rule Movement (1916) E. Led by T ilak and Annie Besant",
+    "options": [
+      {
+        "num": "1",
+        "text": "1 → A, 2 → B, 3 → C, 4 → D, 5 → E",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1 → B, 2 → A, 3 → C, 4 → D, 5 → E",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1 → A, 2 → B, 3 → C, 4 → E, 5 → D",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1 → A, 2 → C, 3 → B, 4 → D, 5 → E",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1 → A, 2 → B, 3 → C, 4 → D, 5 → E"
+  },
+  {
+    "qNo": 49,
+    "qId": "44100910107",
+    "page": 33,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following islands is situated in the midst of the Krishna River at V ijayawada, which is considered as one of the lar gest river islands in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Diviseema Island",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Bhavani Island",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Konaseema Island",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V enadu Island",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Bhavani Island"
+  },
+  {
+    "qNo": 50,
+    "qId": "44100910259",
+    "page": 33,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements regarding the ‘ICAR-CTRI Sulakshana’ is/are correct? A. It is a high yielding tobacco variety grown in black soils and southern light soils of Andhra Pradesh. B. It was developed by Indian Council of Agricultural Research and Central T obacco Research Institute located at W arangal.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only A",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only B",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both A and B",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither A nor B",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only A"
+  },
+  {
+    "qNo": 51,
+    "qId": "44100910285",
+    "page": 34,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about ‘Red Soil’ found in Andhra Pradesh are correct? A Red soils occupy more than 60% of the state area. B There are six sub-groups of the soil, of which red sandy soil covers most part of the state. C Red soils are generally deficient in or ganic matter . D The moisture holding capacity of red soils is poor .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only A and B",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only A, C and D",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only A, B and C",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A, B, C and D",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A, B, C and D"
+  },
+  {
+    "qNo": 52,
+    "qId": "44100910371",
+    "page": 35,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match the following types of Red Soils found in Andhra Pradesh with their approx. percentage of area covering in the state. A Loamy Sub-Soils (i) 12% B Red Loamy Soils (ii) 9% C Deep Red Loamy Soils (iii) 3% D Red Soils W ith Clay Base (iv) 30%",
+    "options": [
+      {
+        "num": "1",
+        "text": "A – ii, B – i, C – iv , D – iii",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A – iv , B – ii, C – iii, D – i",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A – ii, B – i, C – iii, D – iv",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A – ii, B – iii, C – iv , D – i",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "A – iv , B – ii, C – iii, D – i"
+  },
+  {
+    "qNo": 53,
+    "qId": "44100910442",
+    "page": 35,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R). A – As of January 2025, Andhra Pradesh has got two solar power plants located at Anantapur and W est Godavari districts. R – Solar power plants are also called non-conventional power systems.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A and R are false.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Both A and R are true, but R is not the correct explanation of A."
+  },
+  {
+    "qNo": 54,
+    "qId": "44100932893",
+    "page": 36,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Having its Principal Bench located at New Delhi, the Armed Forces T ribunal (AFT) DOES NOT have a Regional Bench located at which place of the following, as of January 2025?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Jabalpur",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Guwahati",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Bhopal",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Jaipur",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Bhopal"
+  },
+  {
+    "qNo": 55,
+    "qId": "44100932926",
+    "page": 37,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about the ‘The Election Commission of India’ is/are correct? A. It is a constitutional body set-up as per provisions of Article 324 of Part XV of the Indian Constitution. B. Chief Election Commissioner and Election Commissioners of India have a tenure of six years or up to the age of 65 years, whichever is earlier .",
+    "options": [
+      {
+        "num": "1",
+        "text": "A only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "B only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both A and B",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither A nor B",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both A and B"
+  },
+  {
+    "qNo": 56,
+    "qId": "44100932933",
+    "page": 37,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements is/are correct about the ‘Directive Principles of State Policy’ of India as per the Indian Constitution? A . Article 39A under the Directive Principles of State Policy of the Indian Constitution provides directions regarding equal justice and free legal aid to citizens of India. B. Article 39A was inserted through the Constitution (Forty-Second Amendment) Act of 1976.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "B only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both A and B",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither A nor B",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both A and B"
+  },
+  {
+    "qNo": 57,
+    "qId": "44100933032",
+    "page": 38,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about ‘Co-Operative Societies’ as per the Constitution of India are correct? A. Part related to Co-Operative Societies was added vide the Constitution (Ninety-seventh Amendment) Act of 201 1. B. The account of every co-operative society shall be audited within six months of the close of the financial year . C. Every co-operative society shall file returns within two months of the close of every financial year to the authority designated by the State Government. D. The term of of fice of elected members of the board of Co-Operative Societies and its of fice bearers shall be six years from the date of election.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A and B only",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "A and C only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A and D only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A, B, C and D",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A and B only"
+  },
+  {
+    "qNo": 58,
+    "qId": "44100933046",
+    "page": 39,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 T wo statements are given, labelled Assertion (A) and Reason (R). Select the correct option based on the given statements. Assertion (A): Subject to the provisions of the Constitution of India, Parliament may make laws for the whole or any part of the territory of India and the Legislature of a State may make laws for the whole or any part of the State. Reason (R): No law made by Parliament shall be deemed to be invalid on the ground that it would have extra-territorial operation.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true and R is the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true but R is not the correct explanation of A",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false but R is true",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Both A and R are true but R is not the correct explanation of A"
+  },
+  {
+    "qNo": 59,
+    "qId": "4410098635",
+    "page": 39,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 According to British economist Angus Maddison, India's share of the world income declined from 27% in 1700 AD to _________ in 1950.",
+    "options": [
+      {
+        "num": "1",
+        "text": "5%",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "4%",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "3%",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "2%",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "3%"
+  },
+  {
+    "qNo": 60,
+    "qId": "4410098625",
+    "page": 40,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 What was the primary objective of introducing the Goods and Services T ax (GST) in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T o increase the number of indirect taxes imposed on businesses",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "T o replace the complex and fragmented tax structure with a unified system",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "T o introduce a new tax only for manufacturers",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "T o eliminate direct taxes like income tax",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "T o replace the complex and fragmented tax structure with a unified system"
+  },
+  {
+    "qNo": 61,
+    "qId": "4410098596",
+    "page": 40,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 According to the 2023-2024 Human Development Report (HDR), what is India's rank on the Human Development Index (HDI) out of 193 countries based on the HDI value score of 2022?",
+    "options": [
+      {
+        "num": "1",
+        "text": "128 t h",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "134 t h",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "140 t h",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "145 t h",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "134 t h"
+  },
+  {
+    "qNo": 62,
+    "qId": "4410098661",
+    "page": 41,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Read the following statements carefully and identify the correct option. Statement I: In his speech, Seven Ages of India’ s Monetary Policy , delivered on 24 January 2020 at St. Stephen's College, University of Delhi, Shaktikanta Das, Governor of the Reserve Bank of India, highlighted that the Multiple Indicator Approach was ef fectively utilised between 1998-99 and 2008-09, contributing to stable macroeconomic outcomes in India. Statement II: In his speech, Seven Ages of India’ s Monetary Policy , delivered on 24 January 2020 at St. Stephen's College, University of Delhi, Shaktikanta Das, Governor of the Reserve Bank of India, highlighted that between 1998-99 and 2008-09, India's average domestic growth rate increased to 6.4%, while WPI-based inflation eased to 5.4%.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Statement I is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Statement II is correct.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Statement I and Statement II are correct.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both Statement I and Statement II are incorrect.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both Statement I and Statement II are correct."
+  },
+  {
+    "qNo": 63,
+    "qId": "4410099258",
+    "page": 42,
+    "stem": "Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements are true regarding India's entry into globalisation? Statement I: India began the process of globalisation with major liberalisation measures initiated in 1991. Statement II: Some liberalisation steps were taken in the 1980s, but they were limited and accompanied by government controls. Statement III: Foreign Institutional Investment (FII) inflows into India started in the 1980s as part of early globalisation ef forts.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Statement I and Statement II are true.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only Statement II and Statement III are true.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only Statement I and Statement III are true.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "All three statements are true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only Statement I and Statement II are true."
+  },
+  {
+    "qNo": 64,
+    "qId": "44100920290",
+    "page": 42,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following best describes renewable resources?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Resources that can be depleted with continued use",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Resources that can be replaced naturally over time or are inexhaustible",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Resources that require human intervention to regenerate",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Resources that cannot be used by living or ganisms",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Resources that can be replaced naturally over time or are inexhaustible"
+  },
+  {
+    "qNo": 65,
+    "qId": "44100920495",
+    "page": 43,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements is/are correct? Statement I: The Ministry of Environment and Forests (MoEF) was established in 1985, marking a significant step in India’ s commitment to sustainable development and environmental governance. Statement II: The National Environment Policy , along with the W ater (Prevention and Control of Pollution) Act and the Air (Prevention and Control of Pollution) Act, has provided a robust regulatory framework, ensuring flawless enforcement and public compliance across all sectors.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both statements are correct, and Statement II is the correct explanation of Statement I.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both statements are correct, but Statement II is not the correct explanation of Statement I.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statement I is correct, but Statement II is incorrect.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Statement I is incorrect, but Statement II is correct.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Statement I is correct, but Statement II is incorrect."
+  },
+  {
+    "qNo": 66,
+    "qId": "44100920524",
+    "page": 44,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about the 2030 Agenda for Sustainable Development is/are correct? 1. It was adopted by 150 UN member states. 2. It consists of 17 Sustainable Development Goals (SDGs). 3. It legally binds all countries to follow a single development model.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only 2",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Only 3",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both 1 and 3",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Only 2"
+  },
+  {
+    "qNo": 67,
+    "qId": "44100921910",
+    "page": 44,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements regarding the European Green Deal are correct? 1. It aims to achieve net-zero greenhouse gas emissions in the EU by 2050. 2. The 'Farm to Fork' strategy is a key component, promoting sustainable food systems. 3. The Green Deal focuses only on reducing carbon emissions and does not cover biodiversity protection. 4. The initiative includes a circular economy action plan to promote resource ef ficiency .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1, 2, and 3",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only 2, 3, and 4",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only 1, 2 and 4",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Only 1, 3, and 4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Only 1, 2 and 4"
+  },
+  {
+    "qNo": 68,
+    "qId": "4410092191",
+    "page": 45,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements regarding the Montreal Protocol are correct? 1. The Montreal Protocol was signed in 1987. 2. It is an international agreement aimed at phasing out substances that deplete the ozone layer . 3. The Montreal Protocol is a part of the Kyoto Protocol. 4. The treaty was ratified by all countries, making it the first universally ratified environmental agreement.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only 1, 2, and 3",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only 2, 3, and 4",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only 1, 2 and 4",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Only 1, 3, and 4",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Only 1, 2 and 4"
+  },
+  {
+    "qNo": 69,
+    "qId": "44100910680",
+    "page": 46,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Under which year's Disaster Management Act did the National Institute of Disaster Management (NIDM) achieve the status of a statutory or ganisation and become responsible for planning and promoting training and research in the area of disaster management in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "1995",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1999",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "2005",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "201 1",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "2005"
+  },
+  {
+    "qNo": 70,
+    "qId": "44100910806",
+    "page": 46,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 As per Cyclone Hazard Prone Districts of India Report 2010 by the National Disaster Management Authority and India Meteorological Department, which of the following statements about ‘V ulnerable Districts for Cyclone W ind’ in Andhra Pradesh are correct? (A) East Godavari is a V ery High (VH) vulnerable district for cyclone wind. (B) Krishna is a High (H) vulnerable district for cyclone wind. (C) Guntur is a V ery High (VH) vulnerable district for cyclone wind. (D) W est Godavari is a High (H) vulnerable district for cyclone wind.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A and B only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A and C only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A, C and D only",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "A, B, C and D",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A, C and D only"
+  },
+  {
+    "qNo": 71,
+    "qId": "44100910810",
+    "page": 47,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about Cyclones in Andhra Pradesh (AP) are correct, as per the Andhra Pradesh Flood Hazard Atlas of 2021? (A) AP with its coastline of 974 km is more vulnerable to cyclones compared to other disasters. (B) AP is at risk of at least one cyclone each year on an average. (C) Cyclones with moderate to severe intensity occur every two to three years, which results in huge damage to the state. (D) Maximum number of cyclones hit the state during the months of October and November .",
+    "options": [
+      {
+        "num": "1",
+        "text": "A and B only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A, B and C only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A, C and D only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A, B, C and D",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A, B, C and D"
+  },
+  {
+    "qNo": 72,
+    "qId": "44100910736",
+    "page": 48,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about the InSAR (Interferometric Synthetic Aperture Radar) technique is/are correct? (A). This is a technique for mapping ground deformation using radar images of the Earth's surface. (B). By this techniques, images of the Earth's surface are collected from stationary satellites.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A only",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "B only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both A and B",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither A nor B",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "A only"
+  },
+  {
+    "qNo": 73,
+    "qId": "44100910757",
+    "page": 48,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about flood season patterns of Andhra Pradesh is/are correct? (A). As the State gets contributions from both South-W est as well as North-East Monsoons, the period of flood season extends from 1 June to 31 October in Northern Coastal Andhra Pradesh, Godavari and Krishna. (B). South of Krishna, the flood season further extends up to 31 December every year .",
+    "options": [
+      {
+        "num": "1",
+        "text": "A only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "B only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both A and B",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Neither A nor B",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both A and B"
+  },
+  {
+    "qNo": 74,
+    "qId": "44100910813",
+    "page": 49,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements about the National Institute of Disaster Management (NIDM) southern campus are correct? (A) In pursuance of the Andhra Pradesh Reor ganisation Act 2014, NIDM established its southern campus in Krishna District of Andhra Pradesh. (B) Honourable V ice-President of India, M V enkaiah Naidu, laid the foundation stone of the southern campus building of the National Institute of Disaster Management (NIDM). (C) The foundation stone of the southern campus building of the NIDM was laid in 2018. (D) The Union Home Minister inaugurated the new building of the southern campus of the National Institute of Disaster Management (NIDM) in January 2025.",
+    "options": [
+      {
+        "num": "1",
+        "text": "A and B only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "A, B and C only",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A, C and D only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A, B, C and D",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A, B, C and D"
+  },
+  {
+    "qNo": 75,
+    "qId": "44100910781",
+    "page": 50,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following matches about disasters and their nodal agencies for forecast in India are correct? (A). Cyclone - Indian Meteorological Department (B). Floods - Central W ater Commission (C). Landslides - Geological Survey of India (D). T sunami - Indian National Centre for Oceanic Information Services",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only A and B",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only B, C and D",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Only A, B and C",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A, B, C and D",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A, B, C and D"
+  },
+  {
+    "qNo": 76,
+    "qId": "44100926669",
+    "page": 51,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following is a primary cause of riverine flooding in low lying areas?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T sunami",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Earthquake",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Prolonged heavy rainfall",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Deforestation",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Prolonged heavy rainfall"
+  },
+  {
+    "qNo": 77,
+    "qId": "44100955997",
+    "page": 51,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following options is correct for the given assertion and reason? Assertion (A): India is actively promoting the use of renewable ener gy sources such as wind, hydro, solar , geothermal, bio, and tidal power to supplement fossil fuel-based electricity generation. Reason (R): Renewable ener gy sources are sustainable and environmentally friendly unlike non- renewable sources like coal, oil, and natural gas, which are finite and contribute to environmental pollution.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "(A) is true, but (R) is false",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "(A) is false, but (R) is true",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+  },
+  {
+    "qNo": 78,
+    "qId": "44100926687",
+    "page": 51,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 W asteland refers to land with what percentage of productivity?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Less than 20%",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Less than 25%",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Less than 30%",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Less than 35%",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Less than 20%"
+  },
+  {
+    "qNo": 79,
+    "qId": "44100926699",
+    "page": 52,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following options is correct for the given Assertion and Reason? Assertion (A): Soil erosion is mostly af fected by rainfall intensity . Reason (R): T otal annual rainfall also af fects soil erosion more than rainfall intensity .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both A and R are false",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A is true but R is false"
+  },
+  {
+    "qNo": 80,
+    "qId": "44100932735",
+    "page": 52,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 In which of the following species is axile placentation commonly observed?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Delonix regia",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Libidibia coriaria",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Hibiscus sabdarif fa",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Jacaranda mimosifolia",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Hibiscus sabdarif fa"
+  },
+  {
+    "qNo": 81,
+    "qId": "44100914577",
+    "page": 52,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following species possesses a corymb inflorescence?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Mangifera indica",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Gliricidia sepium",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "T ectona grandis",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Delonix regia",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Delonix regia"
+  },
+  {
+    "qNo": 82,
+    "qId": "44100932754",
+    "page": 52,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following mechanisms help prevent cavitation in the xylem?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Negative pressure inside the vessels and the pores",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "End walls of the vessels and the pores",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Decreased root pressure",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Presence of epithem cells",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "End walls of the vessels and the pores"
+  },
+  {
+    "qNo": 83,
+    "qId": "44100932743",
+    "page": 53,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Cleistogamy is observed in which of the following species?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Quisqualis",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Nycthanthes",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V iola",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Cosmos",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "V iola"
+  },
+  {
+    "qNo": 84,
+    "qId": "44100926785",
+    "page": 53,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following options is correct regarding the Assertion (A) and Reason (R)? Assertion (A): In estuaries, halophytic plants are adapted to deal with salt water spray and salt water on their roots. Reason (R): In some halophytes, filters in the roots remove the salt from the water that the plant absorbs.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true, and R is the correct explanation of A.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true, but R is not the correct explanation of A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true, but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false, but R is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both A and R are true, and R is the correct explanation of A."
+  },
+  {
+    "qNo": 85,
+    "qId": "44100932780",
+    "page": 53,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Into how many provinces is the biogeographic zone of the Deccan Peninsula divided?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Five",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Six",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Seven",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Eight",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Five"
+  },
+  {
+    "qNo": 86,
+    "qId": "44100948244",
+    "page": 53,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match the following. 1. Keystone species a. Controls mussel populations in intertidal zones 2. Pisaster ochraceus b. Influenced by foundation and keystone species 3. Community structure c. Or ganisms whose presence maintains ecosystem structure and biodiversity 4. Succession d. Predictable appearance of plant species after disturbances",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-c; 2-a; 3-b; 4-d",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "1-a; 2-b; 3-d; 4-c",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1-c; 2-d; 3-b; 4-a",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-b; 2-c; 3-d; 4-a",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "1-c; 2-a; 3-b; 4-d"
+  },
+  {
+    "qNo": 87,
+    "qId": "44100936906",
+    "page": 54,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match column A with column B Column A Column B i. Climate - colouration a. Jordon's rule ii. T emperature - vertebrae b. Bergman's rule iii T emperature - body size c. Gloger's rule iv . Shorebirds d. Rensch's rule",
+    "options": [
+      {
+        "num": "1",
+        "text": "i-b, ii-a, iii-d, iv-c",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "i-c, ii-a, iii-d, iv-b",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "i-b, ii-d, iii-a, iv-c",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "i-c, ii-a, iii-b, iv-d",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "i-c, ii-a, iii-b, iv-d"
+  },
+  {
+    "qNo": 88,
+    "qId": "44100948535",
+    "page": 54,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Read the Assertion (A) and Reason (R) carefully , and select the correct option. (A): Parthenium hysterophorus are considered the second lar gest threat to biodiversity . (R): Invasive species are a threat to biodiversity .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both (A) and (R) are true, and (R) is the correct explanation for (A).",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Both (A) and (R) are true, but (R) is not the correct explanation for (A).",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "(A) is true, but (R) is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "(A) is false, but (R) is true.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Both (A) and (R) are true, and (R) is the correct explanation for (A)."
+  },
+  {
+    "qNo": 89,
+    "qId": "44100914658",
+    "page": 54,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 What type of chemical weathering occurs when interlayer potassium in muscovite is replaced by hydronium ion to form vermiculite?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Reduction",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Oxidation",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Hydrolysis",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Hydration",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Hydrolysis"
+  },
+  {
+    "qNo": 90,
+    "qId": "44100948472",
+    "page": 55,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 What is rill erosion?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Erosion caused by strong winds removing topsoil",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "The deep cutting of valleys due to continuous water flow",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The displacement of soil by landslides causing heavy losses of nutrients",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Erosion that forms small, shallow channels on the soil surface",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Erosion that forms small, shallow channels on the soil surface"
+  },
+  {
+    "qNo": 91,
+    "qId": "44100948485",
+    "page": 55,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match the columns and select the correct option from the following. 1. Leaching a. Replaces sodium with calcium in soil 2. Gypsum (CaSO₄·2H₂O) b. Enhances microbial activity and improves soil fertility 3. Acid-forming chemicals c. Process of removing excess soluble salts by applying water 4. Green manuring d. Helps neutralise alkalinity and improve soil structure",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-d; 2-c; 3-a; 4-b",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1-c; 2-a; 3-d; 4-b",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1-c; 2-b; 3-a; 4-d",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-a; 2-b; 3-c; 4-d",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1-c; 2-a; 3-d; 4-b"
+  },
+  {
+    "qNo": 92,
+    "qId": "44100942725",
+    "page": 55,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 T wo statements are given labelled as Assertion (A) and Reason (R). Select the correct option based on the given statements. Assertion (A): Felsic rocks contain relatively high amounts of iron, magnesium, and calcium. Reason (R): Olivine and Pyroxene are dark in colour .",
+    "options": [
+      {
+        "num": "1",
+        "text": "Both A and R are true and R is the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Both A and R are true but R is not the correct explanation of A.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "A is true but R is false.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "A is false but R is true.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A is false but R is true."
+  },
+  {
+    "qNo": 93,
+    "qId": "44100932827",
+    "page": 55,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Identify a mineral from the phyllosilicate class.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Albite",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Muscovite",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Hornblende",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Augite",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Muscovite"
+  },
+  {
+    "qNo": 94,
+    "qId": "44100914690",
+    "page": 56,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 What is the term used for the process in which minerals crystallise from magma?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Chilled reaction series",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Plagioclase reaction series",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Bowen reaction series",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Black reaction series",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Bowen reaction series"
+  },
+  {
+    "qNo": 95,
+    "qId": "44100948514",
+    "page": 56,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 What is the key objective of the Integrated W atershed Management Programme (IWMP) in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Enhancing agricultural productivity and water conservation",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Promoting urban expansion in rural areas",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Replacing natural vegetation with commercial industries",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Extracting groundwater for industrial use",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Enhancing agricultural productivity and water conservation"
+  },
+  {
+    "qNo": 96,
+    "qId": "44100922588",
+    "page": 56,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 What is the name of the graph that represents whether the percentage of time specified mean daily dischar ges are equalled or exceeded?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Mean daily curve",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Flow duration curve",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Mean dischar ge curve",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Flow frequency curve",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Flow duration curve"
+  },
+  {
+    "qNo": 97,
+    "qId": "44100948510",
+    "page": 56,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following is one of the major benefits of using crop rotation in soil conservation?",
+    "options": [
+      {
+        "num": "1",
+        "text": "It depletes soil nutrients and increases erosion.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "It improves soil fertility , reduces pests, and prevents soil degradation.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "It leads to continuous monocropping, maximising soil health.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "It causes soil compaction and reduces water infiltration.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "It improves soil fertility , reduces pests, and prevents soil degradation."
+  },
+  {
+    "qNo": 98,
+    "qId": "44100926925",
+    "page": 57,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 The main source of cadmium contamination that led to Itai-Itai disease in Japan was:",
+    "options": [
+      {
+        "num": "1",
+        "text": "consumption of contaminated seafood",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "air pollution from factories",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "pesticide use in agriculture specially pesticide contaminated water applied in rice fields",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "industrial wastewater from mining activities for irrigation of rice",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "industrial wastewater from mining activities for irrigation of rice"
+  },
+  {
+    "qNo": 99,
+    "qId": "44100922610",
+    "page": 57,
+    "stem": ": Y es Corr ect Marks : 1 W r ong Marks : 0.33 Who is known as the Father of Community-led W atershed Development in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Hermann Bacher",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Mridula Ramesh",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "JVS Murty",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Marie Kurz",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Hermann Bacher"
+  },
+  {
+    "qNo": 100,
+    "qId": "44100934064",
+    "page": 57,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What was the cause of the Minamata epidemic?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Lead poisoning",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Cadmium poisoning",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Mercury poisoning",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Arsenic poisoning",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Mercury poisoning"
+  },
+  {
+    "qNo": 101,
+    "qId": "44100922712",
+    "page": 57,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Craib's thinning refers to __________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "thinning aimed on evenly spaced selected stems called alpha stems which are retained until maturity",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "thinning aimed at putting as high a proportion as possible of the total potential increment of the area on the retained stems",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "thinning done in a regular crop in anticipation of suppression",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "thinning directed toward the dominant trees in a regular crop",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "thinning done in a regular crop in anticipation of suppression"
+  },
+  {
+    "qNo": 102,
+    "qId": "44100926394",
+    "page": 58,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Cylindrocladium scoparium is responsible for causing dieback in which plant species?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Exbucklandia populnea",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Fraxinus micrantha",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Gmelina arbor ea",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Eucalyptus ter eticornis",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Eucalyptus ter eticornis"
+  },
+  {
+    "qNo": 103,
+    "qId": "44100948538",
+    "page": 58,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match the following or ganic amendments with their descriptions. 1. Animal manure a. Consists of decomposed plant and animal waste, which improves soil or ganic matter and microbial activity 2. Compost b. Freshly grown crops that are incorporated into the soil to improve fertility and nutrient availability 3. Crop residue c. Animal-derived waste such as dung and urine, which provides essential nutrients for soil and crops 4. Green manure crops d. Remains of harvested crops that can be incorporated into the soil to enhance or ganic matter content",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-a; 2-b; 3-c; 4-d",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1-c; 2-a; 3-d; 4-b",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1-d; 2-a; 3-c; 4-b",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-c; 2-b; 3-a; 4-d",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1-c; 2-a; 3-d; 4-b"
+  },
+  {
+    "qNo": 104,
+    "qId": "44100936930",
+    "page": 58,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match column A with column B Column A Column B i. Recalcitrant seed a. V achellia nilotica ii. Orthodox seed b. Shorea robusta iii. V ivipary c. T ectona grandis iv . Stump planting d. Rhizophora mucronata",
+    "options": [
+      {
+        "num": "1",
+        "text": "i-b, ii-d, iii-a, iv-c",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "i-b, ii-a, iii-d, iv-c",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "i-c, ii-a, iii-b, iv-d",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "i-d, ii-a, iii-b, iv-c",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "i-b, ii-a, iii-d, iv-c"
+  },
+  {
+    "qNo": 105,
+    "qId": "44100946030",
+    "page": 58,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Read the given statement and conclusions carefully . Decide which of the given conclusions follow(s) from the statement. Statement: Orienting nursery beds in a north-south direction in cold regions is beneficial. Conclusion: I: It will facilitate early thawing by the morning sun. II: It will ensure easy lifting and transplanting.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion I follows",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Neither conclusion I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Both conclusions I and II follow",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only conclusion I follows"
+  },
+  {
+    "qNo": 106,
+    "qId": "44100934073",
+    "page": 59,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What percentage of India's total geographical area is currently under agroforestry practices, according to the GROW report by NITI Aayog?",
+    "options": [
+      {
+        "num": "1",
+        "text": "10.45%",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "12.67%",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "8.65%",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "9.25%",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "8.65%"
+  },
+  {
+    "qNo": 107,
+    "qId": "44100936638",
+    "page": 59,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following ecological pyramids is inverted?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Pyramid of Biomass in a Forest Ecosystem",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Pyramid of Ener gy in a Pond Ecosystem",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Pyramid of Numbers in a Parasitic Food chain",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Pyramid of Numbers in Grassland Ecosystem",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Pyramid of Numbers in a Parasitic Food chain"
+  },
+  {
+    "qNo": 108,
+    "qId": "44100936640",
+    "page": 59,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What percentage of the world's forests are made up of plantations?",
+    "options": [
+      {
+        "num": "1",
+        "text": "3%",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "4%",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "5%",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "6%",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "3%"
+  },
+  {
+    "qNo": 109,
+    "qId": "44100936645",
+    "page": 60,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What does total primary production ef ficiency measure?",
+    "options": [
+      {
+        "num": "1",
+        "text": "It measures heterotrophic respiration.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "It measures the solar ener gy captured and used in photosynthesis.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "It measures autotrophic respiration.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "It measures stored biomass. Question Number : 1 10 Question Id : 44100948579 Question T ype : MCQ Display Question Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 The Keoladeo Ghana National Park is situated in the State of ___________.",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Andra Pradesh",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Uttar Pradesh",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Rajasthan",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Sikkim Question Number : 1 1 1 Question Id : 44100948584 Question T ype : MCQ Display Question Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What does succession describe in an ecological community?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "The gradual change in species composition over time after a disturbance",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "The seasonal migration of species",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "The daily movement of or ganisms within an ecosystem",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "The complete extinction of species in an area Question Number : 1 12 Question Id : 44100936650 Question T ype : MCQ Display Question Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 How much additional carbon sink is India tar geting through forest and tree cover expansion by 2030 as per the Nationally Determined Contribution (NDC)?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "4.0 to 5.0 billion tonnes of CO 2 equivalent",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "2.5 to 3.0 billion tonnes of CO 2 equivalent",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1.5 to 2.0 billion tonnes of CO 2 equivalent",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "5.5 to 8.0 billion tonnes of CO 2 equivalent Question Number : 1 13 Question Id : 4410094861 1 Question T ype : MCQ Display Question Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 In sandal, spike disease is caused by:",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Bacteria",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "MLO",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "V irus",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Fungi Question Number : 1 14 Question Id : 44100948628 Question T ype : MCQ Display Question Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Under which Section of the Indian Forest Act, 1927 is trespassing in a reserved forest punishable?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Section 25",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Section 26",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Section 35",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Section 70 Question Number : 1 15 Question Id : 44100936957 Question T ype : MCQ Display Question Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match column A with column B Column A Column B i. Sehimia-Dichanthium a. Alpine region ii. Phragmitis-Saccharum b. Marshy locality iii. Deschampsia-Deyeuxia c. Black soils iv . Bothriochloa d. High rainfall paddy fields",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "i-c, ii-b, iii-a, iv-d",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "i-a, ii-d, iii-b, iv-c",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "i-c, ii-a, iii-b, iv-d",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "i-a, ii-b, iii-c, iv-d Question Number : 1 16 Question Id : 44100936656 Question T ype : MCQ Display Question Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What grazing management practice involves moving livestock through six or more paddocks in sequence several times during the season?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Management intensive grazing",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Rotational grazing",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Leader -follower grazing",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Forward creep grazing Question Number : 1 17 Question Id : 44100945333 Question T ype : MCQ Display Question Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 W ood neither gaining or losing moisture content is called: Note: For this question, discrepancy is found in question/answer . So,this question is ignored for all candidates.",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "fibre saturation point",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "water vapour sorption",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "equilibrium moisture",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "dimensional stability Question Number : 1 18 Question Id : 44100949332 Question T ype : MCQ Display Question Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which tree is commonly known as Axlewood?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Acacia nilotica",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Anogeissus latifolia",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Dalber gia sissoo",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Azadirachta indica Question Number : 1 19 Question Id : 44100949318 Question T ype : MCQ Display Question Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What is the term for water contained within the cell wall of wood?",
+        "isCorrect": false
+      },
+      {
+        "num": "1",
+        "text": "Free water",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Capillary water",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Hygroscopic water",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Bound water",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "It measures the solar ener gy captured and used in photosynthesis."
+  },
+  {
+    "qNo": 120,
+    "qId": "44100926480",
+    "page": 62,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which type of snake bite leads to neuroparalytic symptoms?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Krait",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Python",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Russell viper",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Saw-scaled viper",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Krait"
+  },
+  {
+    "qNo": 121,
+    "qId": "44100949361",
+    "page": 63,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match the following Bird Species with Their Migration Patterns. 1. Bar -headed Goose a. W inter visitor to Indian wetlands, migrating from Siberia 2. Amur Falcon b. Migrates from Mongolia to regions in Rajasthan and Gujarat 3. Siberian Crane c. Migrate to North East India on their enroute to Southern Africa 4. Demoiselle Crane d. High-altitude migration over the Himalayas",
+    "options": [
+      {
+        "num": "1",
+        "text": "1-d; 2-b; 3-c; 4-a",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1-d; 2-c; 3-a; 4-b",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1-a; 2-d; 3-b; 4-c",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1-b; 2-a; 3-d; 4-c",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1-d; 2-c; 3-a; 4-b"
+  },
+  {
+    "qNo": 122,
+    "qId": "44100936694",
+    "page": 63,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following bird species has a casque?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Alexandrine parakeet",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Great hornbill",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "White-browed fantail",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Chukar",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Great hornbill"
+  },
+  {
+    "qNo": 123,
+    "qId": "44100949346",
+    "page": 63,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following is the first bird sanctuary established in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Nal Sarovar Bird Sanctuary",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Bharatpur Bird Sanctuary",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Sultanpur Bird Sanctuary",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "V edanthangal Bird Sanctuary",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "V edanthangal Bird Sanctuary"
+  },
+  {
+    "qNo": 124,
+    "qId": "44100947908",
+    "page": 63,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match Column A with Column B. Column A Column B 1. Bar headed Goose a. Aquila clanga 2. Black necked Crane b. Grus nigricollis 3. Common Raven c. W orld's highest flying bird 4. Golgen Eagle d. Corvus corax Note: For this question, discrepancy is found in question/answer . So,this question is ignored for all candidates.",
+    "options": [
+      {
+        "num": "1",
+        "text": "1.-(c); 2.- (b); 3.-(d); 4.-(a)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1.-(b); 2.- (c); 3.-(d); 4.-(a)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "1.-(a); 2.- (b); 3.-(d); 4.-(c)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1.-(c); 2.- (d); 3.-(b); 4.-(a)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": null,
+    "correctText": null
+  },
+  {
+    "qNo": 125,
+    "qId": "44100949370",
+    "page": 64,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Local necrosis, ecchymosis, blistering, painful swelling and compartment syndrome are symptoms of the bite of which snake?",
+    "options": [
+      {
+        "num": "1",
+        "text": "V iper",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Sea Snake",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Rat Snake",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Flat T ailed Sea Snake",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "V iper"
+  },
+  {
+    "qNo": 126,
+    "qId": "44100928660",
+    "page": 64,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Supersedure in apiculture refers to ________.",
+    "options": [
+      {
+        "num": "1",
+        "text": "a honeybee colony naturally replacing their existing queen bee",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "laying of eggs by queen honeybee",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "feeding of royal jelly by nurse bees",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "a collection of polled in corbicula",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "a honeybee colony naturally replacing their existing queen bee"
+  },
+  {
+    "qNo": 127,
+    "qId": "44100928662",
+    "page": 64,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 In which of the following arthropods is the first pair of legs on the cranial segment modified into pincer - like forcipules?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Millipedes",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Cicadas",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Centipedes",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "W asps",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Centipedes"
+  },
+  {
+    "qNo": 128,
+    "qId": "44100928677",
+    "page": 65,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What does Schedule IV of the W ild Life (Protection) Amendment Act, 2022, include?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Protected plant species",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Highest-level protected species of animals",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "V ermins",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Species listed under CITES",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Species listed under CITES"
+  },
+  {
+    "qNo": 129,
+    "qId": "44100928674",
+    "page": 65,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following statements is NOT true with respect to the National Forest Policy , 1988?",
+    "options": [
+      {
+        "num": "1",
+        "text": "At least two-third of the country's land should be under forest or tree cover .",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Mobilising a massive people's movement, including women, to achieve these goals and reduce pressure on forests.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Connecting protected areas with corridors is crucial to maintaining genetic continuity in separated wildlife populations.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Fuel-ef ficient chulhas as a measure of conservation of fuelwood need to be popularised in rural areas.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "At least two-third of the country's land should be under forest or tree cover ."
+  },
+  {
+    "qNo": 130,
+    "qId": "44100928682",
+    "page": 65,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 In which landmark judgment did the Supreme Court uphold the Public T rust Doctrine in India?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Gaurav Bansal vs. Union of India",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "MC Mehta vs. Kamal Nath",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "TN Godavarman Thirumulpad vs. Union Of India And Ors",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Ratlam Municipality vs. V ardicharan",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "MC Mehta vs. Kamal Nath"
+  },
+  {
+    "qNo": 131,
+    "qId": "44100949393",
+    "page": 65,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What event in the 1980s led to the migration of elephants into the Palamaner region of Andhra Pradesh?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Construction of a new wildlife sanctuary",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Introduction of elephants for tourism purposes",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Deforestation in Andhra Pradesh",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Drought conditions in Hosur -Dharmapuri reserve forest and Banner ghatta National Park",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Drought conditions in Hosur -Dharmapuri reserve forest and Banner ghatta National Park"
+  },
+  {
+    "qNo": 132,
+    "qId": "44100936792",
+    "page": 66,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What does Section 28 of the Andhra Pradesh Forest Act, 1967, state?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Power to issue notification reserving tree",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Power to close forest against pasture",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Power to declare protected forest to cease to be protected forest",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Power to declare reserved forest as no longer reserved",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Power to declare protected forest to cease to be protected forest"
+  },
+  {
+    "qNo": 133,
+    "qId": "44100922628",
+    "page": 66,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 How many quadrats of 20 x 20 square metres can be taken from an area of 20 hectares if the sampling intensity is 1%?",
+    "options": [
+      {
+        "num": "1",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "5",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "5"
+  },
+  {
+    "qNo": 134,
+    "qId": "44100942618",
+    "page": 66,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which sampling technique is commonly used to capture birds and bats for ecological research?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Mist netting",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Dipnet",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Creel survey",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Seines",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Mist netting"
+  },
+  {
+    "qNo": 135,
+    "qId": "44100922632",
+    "page": 66,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What is the term used to refer to the population value of a characteristic?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Probabilty",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Estimate",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Statistics",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Parameter",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Parameter"
+  },
+  {
+    "qNo": 136,
+    "qId": "44100936860",
+    "page": 66,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What is the term for the ratio between the mid diameter and the diameter at breast height?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Form height",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Form quotient",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "Normal form factor",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Absolute form factor",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Form quotient"
+  },
+  {
+    "qNo": 137,
+    "qId": "44100929456",
+    "page": 67,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 The first Indian Forest Act was drafted in the year:",
+    "options": [
+      {
+        "num": "1",
+        "text": "1857",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "1865",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "text": "1900",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "1958",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "1865"
+  },
+  {
+    "qNo": 138,
+    "qId": "44100936865",
+    "page": 67,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Who developed regression analysis?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Karl Pearson",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Charles Edward Spearman",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Francis Galton",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Thomas Bayes",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Francis Galton"
+  },
+  {
+    "qNo": 139,
+    "qId": "44100922643",
+    "page": 67,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Compute the geometric mean of 4, 9.",
+    "options": [
+      {
+        "num": "1",
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "6",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "8",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "6"
+  },
+  {
+    "qNo": 140,
+    "qId": "44100930721",
+    "page": 67,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 A statement is given followed by two conclusions numbered I and II. Decide which of the given conclusions logically follow(s) from the statements. Statement: The National Disaster Management Plan 2019 aligns India's disaster management framework with the Sendai Framework for Disaster Risk Reduction (SFDRR) 2015–2030. Conclusions: 1: India's disaster management strategies are synchronised with international disaster risk reduction frameworks. 2: The National Disaster Management Plan 2019 ensures complete protection from all disasters in India.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only conclusion 1 follows.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Only conclusion 2 follows.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both conclusions 1 and 2 follow .",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Neither conclusion 1 nor 2 follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Only conclusion 1 follows."
+  },
+  {
+    "qNo": 141,
+    "qId": "44100949447",
+    "page": 68,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What are the potential health ef fects of increased exposure to ultraviolet (UV) radiation from ozone layer depletion on humans?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Eye cataracts and skin cancer",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Respiratory infections",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Hearing loss",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Digestive disorders",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Eye cataracts and skin cancer"
+  },
+  {
+    "qNo": 142,
+    "qId": "44100922667",
+    "page": 68,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What is the CPCB's specified MPN/100 ml for total coliform bacteria in a designated drinking water source that under goes disinfection but not conventional treatment?",
+    "options": [
+      {
+        "num": "1",
+        "text": "< 50",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "51-70",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "71-100",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "101-125",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "< 50"
+  },
+  {
+    "qNo": 143,
+    "qId": "44100939324",
+    "page": 68,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Match column A with column B Column A Column B i. Bhopal Gas tragedy a. 1986 ii. Chernobyl disaster b. 1952 iii. Great Smog of London c. 1976 iv . Seveso disaster d. 1984",
+    "options": [
+      {
+        "num": "1",
+        "text": "i-a, ii-b, iii-c, iv-d",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "i-b, ii-a, iii-c, iv-d",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "i-d, ii-a, iii-b, iv-c",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "i-a, ii-d, iii-b, iv-c",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "i-d, ii-a, iii-b, iv-c"
+  },
+  {
+    "qNo": 144,
+    "qId": "44100922673",
+    "page": 69,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following is NOT a rolled-fill method for constructing an earthen dam?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Homogenous embankment",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Zoned embankment",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Diaphragm type embankment",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Hydraulic type embankment",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Hydraulic type embankment"
+  },
+  {
+    "qNo": 145,
+    "qId": "44100949977",
+    "page": 69,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the given options is correct for the following statement and conclusions? Statement: The W ater Prevention and Control of Pollution Act (1974) empowers State Governments to restrict the application of the Act to certain areas after consultation with the State Board. Conclusion 1: State Governments have the authority to designate specific areas where the Act's provisions will apply , allowing for tar geted water pollution control measures. Conclusion 2: The ef fectiveness of water pollution control measures may vary between regions, depending on the areas designated by the State Government for the application of the Act.",
+    "options": [
+      {
+        "num": "1",
+        "text": "Only Conclusion 1 follows the Statement.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Only Conclusion 2 follows the Statement.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Both Conclusions 1 and 2 follow the Statement.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Both the Statement and Conclusions are incorrect.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Both Conclusions 1 and 2 follow the Statement."
+  },
+  {
+    "qNo": 146,
+    "qId": "44100942631",
+    "page": 69,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What substance is added to water to dissolve shellac and create a water -based varnish?",
+    "options": [
+      {
+        "num": "1",
+        "text": "T urpentine",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Spirit",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Borax",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "V egetable oil",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Borax"
+  },
+  {
+    "qNo": 147,
+    "qId": "44100953561",
+    "page": 69,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following is NOT the advantage of dumpy level over the wye level?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Simpler construction with fewer movable parts",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Fewer adjustments to be made",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Adjustment tested with greater rapidity and ease",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Longer life of the adjustments",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Adjustment tested with greater rapidity and ease"
+  },
+  {
+    "qNo": 148,
+    "qId": "44100936892",
+    "page": 70,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which of the following instruments is NOT used for setting out gradient?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Clinometer",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "text": "Ghat tracer",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Prismatic compass",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Dumpy level",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Prismatic compass"
+  },
+  {
+    "qNo": 149,
+    "qId": "44100952001",
+    "page": 70,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 What is a characteristic feature of a first-degree burn?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Minor epithelial damage, presence of redness",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Partial thickness burn and scalds, may be painful",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Full thickness burn",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "text": "Causes deep tissue necrosis",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Minor epithelial damage, presence of redness"
+  },
+  {
+    "qNo": 150,
+    "qId": "44100936888",
+    "page": 70,
+    "stem": "Number : Y es Corr ect Marks : 1 W r ong Marks : 0.33 Which type of concrete paint among the following is used for areas with high chemical exposure?",
+    "options": [
+      {
+        "num": "1",
+        "text": "Epoxy Paint",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "text": "Acrylic Latex Paint",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "text": "Polyurethane Coatings",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "text": "Polyurea Coatings Note: For this question, ambiguity is found in question/answer . Candidate will get full marks for this question if any of the corr ect options ar e chosen.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Epoxy Paint"
+  }
+]

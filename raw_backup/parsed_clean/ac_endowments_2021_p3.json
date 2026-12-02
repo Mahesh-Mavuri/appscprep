@@ -1,0 +1,5102 @@
+[
+  {
+    "qNo": 1,
+    "qId": "827788151",
+    "page": 2,
+    "stem": "According to Section 1 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Act is applicable to all of the following, EXCEPT:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788601",
+        "text": "public charitable institutions",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788602",
+        "text": "endowment",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788603",
+        "text": "Wakf under Wakf Act 1954",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788604",
+        "text": "registered endowment",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Wakf under Wakf Act 1954"
+  },
+  {
+    "qNo": 2,
+    "qId": "827788152",
+    "page": 3,
+    "stem": "Under the Andhra Pradesh Hindu Religious Endowment Act, 1987, the expression ‘public charitable institutions and endowments’ shall include every charitable institution or endowment the administration of which is for the time being vested in any department of Government, or Civil Court, Zilla Praja Parishad, Municipality or other local authority, or any company, society, organisation, institution or:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788605",
+        "text": "another organisation",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788606",
+        "text": "another person",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788607",
+        "text": "another authority",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788608",
+        "text": "another body",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "another person"
+  },
+  {
+    "qNo": 3,
+    "qId": "827788153",
+    "page": 3,
+    "stem": "Under the Andhra Pradesh Hindu Religious Endowment Act, 1987, ‘Archaka’ includes a Pujari, Panda, an Archakatvam Mirasidar or another person, who ______ or conducts any archana, puja or other ritual.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788609",
+        "text": "organises",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788610",
+        "text": "carries out",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788611",
+        "text": "performs",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788612",
+        "text": "personally performs",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "personally performs"
+  },
+  {
+    "qNo": 4,
+    "qId": "827788154",
+    "page": 4,
+    "stem": "Tirumala Tirupathi Devasthanam’s Board is constituted by the Government under which of the following Sections of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788613",
+        "text": "Section 96",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788614",
+        "text": "Section 92",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788615",
+        "text": "Section 85",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788616",
+        "text": "Section 65",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Section 96"
+  },
+  {
+    "qNo": 5,
+    "qId": "827788155",
+    "page": 4,
+    "stem": "According to the Andhra Pradesh Hindu Religious Endowment Act, 1987, all of the following are included within the term charitable purpose, EXCEPT:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788617",
+        "text": "relief of poverty or distress",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788618",
+        "text": "advancement of object for the utility or welfare of a Hindu religious community only",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788619",
+        "text": "medical relief",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788620",
+        "text": "education",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "advancement of object for the utility or welfare of a Hindu religious community only"
+  },
+  {
+    "qNo": 6,
+    "qId": "827788156",
+    "page": 4,
+    "stem": "As defined under the Andhra Pradesh Hindu Religious Endowment Act, 1987, Schedule of Articles and other requirements of worship or offering in connection with the daily dhupa, deepa, naivedyam is called:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788621",
+        "text": "prasaad",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788622",
+        "text": "donations",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788623",
+        "text": "dittam",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788624",
+        "text": "chadhawa",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "dittam"
+  },
+  {
+    "qNo": 7,
+    "qId": "827788157",
+    "page": 5,
+    "stem": "Court, as defined under the Andhra Pradesh Hindu Religious Endowment Act, 1987, in relation to a charitable or religious institution or endowment situated within the limits of the Municipal Corporation of Hyderabad means which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788625",
+        "text": "High Court of Andhra Pradesh",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788626",
+        "text": "The City Civil Court, Hyderabad",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788627",
+        "text": "District Court Hyderabad",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788628",
+        "text": "District Tribunal, Hyderabad",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The City Civil Court, Hyderabad"
+  },
+  {
+    "qNo": 8,
+    "qId": "827788158",
+    "page": 5,
+    "stem": "According to the Andhra Pradesh Hindu Religious Endowment Act, 1987, ‘Dharmadayam’ means any amount charged, according to custom or usage of any business or trade or the agreement between the parties relating to any transaction or otherwise from any party to the said transactions, as being intended to be used for _______ purpose.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788629",
+        "text": "public",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788630",
+        "text": "welfare",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788631",
+        "text": "a charitable or a religious",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788632",
+        "text": "development",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "a charitable or a religious"
+  },
+  {
+    "qNo": 9,
+    "qId": "827788159",
+    "page": 6,
+    "stem": "Under the Andhra Pradesh Hindu Religious Endowment Act, 1987, a math, temple or specific endowment and including a Brindavan, Samadhi or any other institution established or maintained for a religious purpose is called:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788633",
+        "text": "religious institution",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788634",
+        "text": "charitable institution",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788635",
+        "text": "public institution",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788636",
+        "text": "specific endowment",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "religious institution"
+  },
+  {
+    "qNo": 10,
+    "qId": "827788160",
+    "page": 6,
+    "stem": "The Commissioner, the Additional Commissioner and every Regional Joint Commissioner who is appointed under Section 3 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, shall be of Hindu religion and shall cease to exercise those powers and perform those functions under which of the following circumstances?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788637",
+        "text": "When he adopts another religion",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788638",
+        "text": "When he ceases to profess the Hindu religion",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788639",
+        "text": "When he changes his domicile",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788640",
+        "text": "When he is declared mentally ill",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "When he ceases to profess the Hindu religion"
+  },
+  {
+    "qNo": 11,
+    "qId": "827788161",
+    "page": 7,
+    "stem": "Under Section 4 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, a person who is eligible for appointment as Commissioner should have completed the age of:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788641",
+        "text": "twenty five years",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788642",
+        "text": "thirty five years",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788643",
+        "text": "forty years",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788644",
+        "text": "forty five years",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "forty five years"
+  },
+  {
+    "qNo": 12,
+    "qId": "827788162",
+    "page": 7,
+    "stem": "Under Section 5 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, a state is to be divided into regions, divisions and sub-divisions for the purposes of this Act. Each such sub- division shall be in the charge by whom among of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788645",
+        "text": "Additional Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788646",
+        "text": "Deputy Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788647",
+        "text": "Assistant Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788648",
+        "text": "Joint Commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Assistant Commissioner"
+  },
+  {
+    "qNo": 13,
+    "qId": "827788163",
+    "page": 7,
+    "stem": "Publication of list of charitable and religious institutions and endowments on the basis of income under the Andhra Pradesh Hindu Religious Endowment Act, 1987, is done under which of the following Sections?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788649",
+        "text": "Section 6",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788650",
+        "text": "Section 9",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788651",
+        "text": "Section 10",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788652",
+        "text": "Section 11",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Section 6"
+  },
+  {
+    "qNo": 14,
+    "qId": "827788164",
+    "page": 8,
+    "stem": "According to Section 7 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Commissioner shall be ______ and shall have perpetual succession and common seal and may sue or be sued in his corporate name.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788653",
+        "text": "an individual",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788654",
+        "text": "a legal person",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788655",
+        "text": "a corporate sole",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788656",
+        "text": "an officer",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "a corporate sole"
+  },
+  {
+    "qNo": 15,
+    "qId": "827788165",
+    "page": 8,
+    "stem": "As publication of list of charitable and religious institutions is required, who is competent to fix-up parameters for the purpose of publication of new Institutions from time to time under the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788657",
+        "text": "The religious institutions themselves",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788658",
+        "text": "The Regional Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788659",
+        "text": "The Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788660",
+        "text": "The Government",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The Commissioner"
+  },
+  {
+    "qNo": 16,
+    "qId": "827788166",
+    "page": 9,
+    "stem": "According to Section 8 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the administration of all charitable and Hindu religious institutions and endowments shall be under the general superintendence and control of the _______ and such superintendence and control shall include the power to pass any order which may be deemed necessary to ensure that such institutions and endowments are properly administered.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788661",
+        "text": "Deputy Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788662",
+        "text": "Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788663",
+        "text": "Additional Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788664",
+        "text": "Joint Commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Commissioner"
+  },
+  {
+    "qNo": 17,
+    "qId": "827788167",
+    "page": 9,
+    "stem": "Powers and functions of the Regional Joint Commissioner are provided under which of the following Provisions of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788665",
+        "text": "Section 10",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788666",
+        "text": "Section 7",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788667",
+        "text": "Section 9",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788668",
+        "text": "Section 13",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Section 9"
+  },
+  {
+    "qNo": 18,
+    "qId": "827788168",
+    "page": 9,
+    "stem": "A Deputy Commissioner can exercise power with respect to which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788669",
+        "text": "Such institutions or endowments as are included in the list published under Clause (b) of Section 6.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788670",
+        "text": "Such institutions or endowments as are included in the list published under Clause (d) of Section 5.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788671",
+        "text": "Such institutions or endowments as are included in the list published under Clause (b) of Section 8.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788672",
+        "text": "Such institutions or endowments as are included in the list published under Clause (c) of Section 10.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Such institutions or endowments as are included in the list published under Clause (b) of Section 6."
+  },
+  {
+    "qNo": 19,
+    "qId": "827788169",
+    "page": 10,
+    "stem": "Every Assistant Commissioner shall, within the _______ in his charge, exercise the powers under Section 11 of the Andhra Pradesh Hindu Religious Endowment Act, 1987.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788673",
+        "text": "state",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788674",
+        "text": "division",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788675",
+        "text": "sub-division",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788676",
+        "text": "region",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "sub-division"
+  },
+  {
+    "qNo": 20,
+    "qId": "827788170",
+    "page": 10,
+    "stem": "Section 12 deals with which of the following under the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788677",
+        "text": "Qualifications for appointment of Commissioner.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788678",
+        "text": "Power of Commissioner to publish records.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788679",
+        "text": "The Commissioner shall be a corporate sole.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788680",
+        "text": "Powers of Commissioner etc., to enter and inspect institutions and endowments.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Powers of Commissioner etc., to enter and inspect institutions and endowments."
+  },
+  {
+    "qNo": 21,
+    "qId": "827788171",
+    "page": 11,
+    "stem": "As per the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Commissioner, the Additional Commissioner, a Regional Joint Commissioner, or any other person authorised by the Commissioner in this behalf, may inspect any charitable or religious institution or endowment, only after having due regard to which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788681",
+        "text": "Religious practices and usages of the institutions",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788682",
+        "text": "Income of the Institution",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788683",
+        "text": "The region in which they are located",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788684",
+        "text": "The structure of the religious institution",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Religious practices and usages of the institutions"
+  },
+  {
+    "qNo": 22,
+    "qId": "827788172",
+    "page": 11,
+    "stem": "In case of any religious institution or endowment or place of worship, the person so inspecting or authorised to inspect shall be _______ as provided under the Andhra Pradesh Hindu Religious Endowment Act, 1987.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788685",
+        "text": "a member of the regional community",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788686",
+        "text": "a Hindu",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788687",
+        "text": "a person belonging to that religion only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788688",
+        "text": "an archaka of the Institution",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "a Hindu"
+  },
+  {
+    "qNo": 23,
+    "qId": "827788173",
+    "page": 12,
+    "stem": "Under Section 13 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Commissioner shall prepare a code of conduct for the trustees, archakas and other office holders, servants and employees and for the persons visiting a religious institution or endowment. Any person violating the code of conduct so prepared shall be liable for which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788689",
+        "text": "Penalty of ₹10,000",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788690",
+        "text": "Penalty of ₹5,000",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788691",
+        "text": "To be evicted from the premises of the institution or endowment.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788692",
+        "text": "To be discarded from the community",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "To be evicted from the premises of the institution or endowment."
+  },
+  {
+    "qNo": 24,
+    "qId": "827788174",
+    "page": 12,
+    "stem": "All properties belonging to charitable or religious institution shall vest in who among the following, according to the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788693",
+        "text": "The Trustees",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788694",
+        "text": "The archaka",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788695",
+        "text": "The Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788696",
+        "text": "The charitable or religious institution or the endowment",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The charitable or religious institution or the endowment"
+  },
+  {
+    "qNo": 25,
+    "qId": "827788175",
+    "page": 12,
+    "stem": "Under Section 15 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, where the income for the institution exceeds ₹20 crore (Rupees Twenty Crore) per annum, the Government shall constitute a Board of Trustees consisting of how many people?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788697",
+        "text": "Thirteen",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788698",
+        "text": "Fifteen",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788699",
+        "text": "Ten",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788700",
+        "text": "Twelve",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Fifteen"
+  },
+  {
+    "qNo": 26,
+    "qId": "827788176",
+    "page": 13,
+    "stem": "According to Section 15 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, where the Board of Trustees is NOT constituted for any reason, who shall discharge the functions of the Board of Trustees till a new Board of Trustees is constituted?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788701",
+        "text": "The recognised founder or member of the founder’s family",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788702",
+        "text": "The archaka",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788703",
+        "text": "The pradhana archaka",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788704",
+        "text": "An ex-trustee",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The recognised founder or member of the founder’s family"
+  },
+  {
+    "qNo": 27,
+    "qId": "827788177",
+    "page": 13,
+    "stem": "Abolition of hereditary trustees has been done by which of the following Sections under the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788705",
+        "text": "Section 19",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788706",
+        "text": "Section 18",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788707",
+        "text": "Section 16",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788708",
+        "text": "Section 9",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Section 16"
+  },
+  {
+    "qNo": 28,
+    "qId": "827788178",
+    "page": 14,
+    "stem": "According to Section 17 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, every trustee appointed under Section 15 shall hold office for a term of _____ from the date of taking oath of office and secrecy.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788709",
+        "text": "1 year",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788710",
+        "text": "2 years",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788711",
+        "text": "3 years",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788712",
+        "text": "5 years",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "2 years"
+  },
+  {
+    "qNo": 29,
+    "qId": "827788179",
+    "page": 14,
+    "stem": "Section 18 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, provides for:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788713",
+        "text": "tenure of trustees",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788714",
+        "text": "terms of service of trustees",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788715",
+        "text": "removal of trustees",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788716",
+        "text": "qualifications for trusteeship",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "qualifications for trusteeship"
+  },
+  {
+    "qNo": 30,
+    "qId": "827788180",
+    "page": 14,
+    "stem": "Which of the following is NOT a qualification for being appointed as a trustee of charitable or religious institution or endowment under the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788717",
+        "text": "Faith in Hindu deities",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788718",
+        "text": "Faith in God",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788719",
+        "text": "If he possesses good conduct",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788720",
+        "text": "He has sufficient time and interest to attend to the affairs of the institution",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Faith in Hindu deities"
+  },
+  {
+    "qNo": 31,
+    "qId": "827788181",
+    "page": 15,
+    "stem": "According to the Andhra Pradesh Hindu Religious Endowment Act, 1987, in the case of charitable and religious institutions or endowments for which a Board of Trustees is constituted under Section 15, the members of the Board of Trustees shall within such period not exceeding ______ appoint a Chairman.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788721",
+        "text": "thirty days",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788722",
+        "text": "sixty days",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788723",
+        "text": "ninety days",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788724",
+        "text": "twenty days",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "sixty days"
+  },
+  {
+    "qNo": 32,
+    "qId": "827788182",
+    "page": 15,
+    "stem": "What is the meaning of ‘ordinary meeting’ under Section 21 explanation (i) of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788725",
+        "text": "Meeting to appoint the officers of the board of trustees.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788726",
+        "text": "Meeting held to carry out day-to-day affairs.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788727",
+        "text": "A meeting held after giving a notice of at least three days before the day of the meeting.",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788728",
+        "text": "A meeting held after giving a notice of at least one month before the day of the meeting.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "A meeting held after giving a notice of at least three days before the day of the meeting."
+  },
+  {
+    "qNo": 33,
+    "qId": "827788183",
+    "page": 16,
+    "stem": "A trustee under Section 23 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, is prohibited from spending funds for which of the following purposes of the charitable or religious institution or endowment?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788729",
+        "text": "For meeting any costs, charges or expenses incurred by him in any suit.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788730",
+        "text": "For any construction related to the Institution.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788731",
+        "text": "For meeting day-to-day expenses.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788732",
+        "text": "For meeting the annual activities of trust or endowment.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "For meeting any costs, charges or expenses incurred by him in any suit."
+  },
+  {
+    "qNo": 34,
+    "qId": "827788184",
+    "page": 16,
+    "stem": "According to Section 24 (4) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, it shall be competent for the Commissioner with the approval of the _____ to frame bye-laws for the constitution and functioning of the Bhaktha Samajams.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788733",
+        "text": "Gyan Parishad",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788734",
+        "text": "Dharmika Parishad",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788735",
+        "text": "Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788736",
+        "text": "Deputy Commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Dharmika Parishad"
+  },
+  {
+    "qNo": 35,
+    "qId": "827788185",
+    "page": 17,
+    "stem": "For Fixation of Dittam, the proposal is to be made by Trustees within a period of _______ from the date of commencement of the Andhra Pradesh Hindu Religious Endowment Act, 1987, or the date of founding of the religious institution or endowment.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788737",
+        "text": "120 days",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788738",
+        "text": "60 days",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788739",
+        "text": "90 days",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788740",
+        "text": "30 days",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "90 days"
+  },
+  {
+    "qNo": 36,
+    "qId": "827788186",
+    "page": 17,
+    "stem": "Acts of trustees or Board of Trustees not to be invalidated by informality, vacancy etc., has been laid down in which of the following Sections of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788741",
+        "text": "Section 12",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788742",
+        "text": "Section 26",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788743",
+        "text": "Section 27",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788744",
+        "text": "Section 37",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Section 27"
+  },
+  {
+    "qNo": 37,
+    "qId": "827788187",
+    "page": 17,
+    "stem": "Any usage or practice relating to the succession to any office or service or post of Peddajeeyangar, Chinna Jeeyangar, a Mirasidar or an Archaka or Pujari has been declared as ____ under Section 34 of the Andhra Pradesh Hindu Religious Endowment Act, 1987.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788745",
+        "text": "valid",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788746",
+        "text": "void",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788747",
+        "text": "invalid",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788748",
+        "text": "irrelevant",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "void"
+  },
+  {
+    "qNo": 38,
+    "qId": "827788188",
+    "page": 18,
+    "stem": "Under Section 36 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, a person shall be qualified for being appointed as or for being an Archaka of a religious institution or endowment if:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788749",
+        "text": "he belongs to the founding family",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788750",
+        "text": "he is of Hindu religion",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788751",
+        "text": "he practices Sapthavyasanams",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788752",
+        "text": "he has passed the archaka examination recognised by the Commissioner",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "he has passed the archaka examination recognised by the Commissioner"
+  },
+  {
+    "qNo": 39,
+    "qId": "827788189",
+    "page": 18,
+    "stem": "Under Section 39 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, who has the power to transfer any office holder or servant attached to a charitable or religious institution or endowment?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788753",
+        "text": "The Government",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788754",
+        "text": "The Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788755",
+        "text": "An appropriate authority",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788756",
+        "text": "The Board of Trustees",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The Commissioner"
+  },
+  {
+    "qNo": 40,
+    "qId": "827788190",
+    "page": 19,
+    "stem": "Under Section 43 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the application for Registration of Charitable and Religious Institutions and Endowments is to be made to which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788757",
+        "text": "Assistant Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788758",
+        "text": "Joint Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788759",
+        "text": "Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788760",
+        "text": "The Government",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Assistant Commissioner"
+  },
+  {
+    "qNo": 41,
+    "qId": "827788191",
+    "page": 19,
+    "stem": "Under Section 43 (3) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, no application for registration shall be necessary in the case of any institution or endowment that was duly registered and entered in the book of endowments, before the commencement of this Act, under which of the following Acts?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788761",
+        "text": "Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act, 1967",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788762",
+        "text": "Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act, 1973",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788763",
+        "text": "Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act, 1954",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788764",
+        "text": "Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act, 1966",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Act, 1966"
+  },
+  {
+    "qNo": 42,
+    "qId": "827788192",
+    "page": 20,
+    "stem": "Where any trustee fails to report the alteration, omissions or additions or to send the certificate of registration as required in Sub-section 43 of the Andhra Pradesh Hindu Religious Endowment Act, 1987(10), he is liable for which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788765",
+        "text": "He shall be punishable with fine which may extend to ten thousand rupees.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788766",
+        "text": "He shall be punishable with fine which may extend to one thousand rupees.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788767",
+        "text": "He shall be punishable with fine which may extend to three thousand rupees.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788768",
+        "text": "He shall be punishable with fine which may extend to five thousand rupees.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "He shall be punishable with fine which may extend to one thousand rupees."
+  },
+  {
+    "qNo": 43,
+    "qId": "827788193",
+    "page": 20,
+    "stem": "According to Section 45 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, when a person is aggrieved by any entry in the register maintained under Section 43, he may apply to the which of the following for modification of the entry?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788769",
+        "text": "Endowments Tribunal",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788770",
+        "text": "The Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788771",
+        "text": "The Civil Court",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788772",
+        "text": "The Municipality",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Endowments Tribunal"
+  },
+  {
+    "qNo": 44,
+    "qId": "827788194",
+    "page": 21,
+    "stem": "As provided under Section 45 (3) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, where any such application relates to the right claimed by the applicant in respect of such entry or omission, the Endowments Tribunal shall enquire into and decide the question as if it were a dispute within the meaning of ______ and the provisions of Chapter XII shall apply.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788773",
+        "text": "Section 80",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788774",
+        "text": "Section 87",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788775",
+        "text": "Section 90",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788776",
+        "text": "Section 86",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 87"
+  },
+  {
+    "qNo": 45,
+    "qId": "827788195",
+    "page": 21,
+    "stem": "Under Section 44 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, if the Trustees fail to register an institution even after notice of the Commissioner, he may himself get the institution registered and recover the cost incurred for such registration from which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788777",
+        "text": "The funds of such institution or endowment",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788778",
+        "text": "The trustees",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788779",
+        "text": "The income of such institution or endowment",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788780",
+        "text": "The members of the Institution",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The funds of such institution or endowment"
+  },
+  {
+    "qNo": 46,
+    "qId": "827788196",
+    "page": 21,
+    "stem": "As per the Andhra Pradesh Hindu Religious Endowment Act, 1987, copies of an extract from endowment register is certified under which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788781",
+        "text": "Section 75 of the Indian Evidence Act, 1872",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788782",
+        "text": "Section 72 of the Indian Evidence Act, 1872",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788783",
+        "text": "Section 76 of the Indian Evidence Act, 1872",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788784",
+        "text": "Section 70 of the Indian Evidence Act, 1872",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Section 76 of the Indian Evidence Act, 1872"
+  },
+  {
+    "qNo": 47,
+    "qId": "827788197",
+    "page": 22,
+    "stem": "According to Section 43 (7) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the register shall be divided into ______ parts.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788785",
+        "text": "six",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788786",
+        "text": "three",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788787",
+        "text": "four",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788788",
+        "text": "two",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "two"
+  },
+  {
+    "qNo": 48,
+    "qId": "827788198",
+    "page": 22,
+    "stem": "A Certificate of Registration is granted by the Asst. Commissioner under which of the following Sections of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788789",
+        "text": "Section 32 (5)",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788790",
+        "text": "Section 43 (5)",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788791",
+        "text": "Section 45 (2)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788792",
+        "text": "Section 46 (7)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 43 (5)"
+  },
+  {
+    "qNo": 49,
+    "qId": "827788199",
+    "page": 23,
+    "stem": "‘Mathadhipathi’ as defined under Section 47 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, means:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788793",
+        "text": "head of the math",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788794",
+        "text": "the one who performs the rites",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788795",
+        "text": "any person in whom the administration and management of a math or specific endowment attached to a math are vested",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788796",
+        "text": "the head of management in the institution",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "any person in whom the administration and management of a math or specific endowment attached to a math are vested"
+  },
+  {
+    "qNo": 50,
+    "qId": "827788200",
+    "page": 23,
+    "stem": "As per the Andhra Pradesh Hindu Religious Endowment Act, 1987, the mathadhipathi of every math shall submit to the Commissioner within a period of _____ from the date of commencement of this Act, or the date of founding of such math or specific endowment, proposals for fixing the dittam in the math and the amounts to be spent therefor.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788797",
+        "text": "60 days",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788798",
+        "text": "90 days",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788799",
+        "text": "50 days",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788800",
+        "text": "80 days",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "90 days"
+  },
+  {
+    "qNo": 51,
+    "qId": "827788201",
+    "page": 23,
+    "stem": "As per the Andhra Pradesh Hindu Religious Endowment Act, 1987, where the mathadhipathi is making a proposal for fixation of dittam he is required to publish such proposal:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788801",
+        "text": "in any electronic media",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788802",
+        "text": "through local announcement in the area",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788803",
+        "text": "in local newspapers",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788804",
+        "text": "on the premises of the math or specific endowment",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "on the premises of the math or specific endowment"
+  },
+  {
+    "qNo": 52,
+    "qId": "827788202",
+    "page": 24,
+    "stem": "The mathadhipathi, according to the Andhra Pradesh Hindu Religious Endowment Act, 1987, shall maintain accounts of receipts of padakanukas or other personal gifts of the property and shall be entitled to spend at his discretion for any purpose that is:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788805",
+        "text": "permissible to the math",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788806",
+        "text": "connected with the objects of the math and propagation of Hindu Dharma",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788807",
+        "text": "permitted by Hindu religion",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788808",
+        "text": "sanctioned by the members",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "connected with the objects of the math and propagation of Hindu Dharma"
+  },
+  {
+    "qNo": 53,
+    "qId": "827788203",
+    "page": 24,
+    "stem": "Section 50 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, deals with:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788809",
+        "text": "dittam",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788810",
+        "text": "gifts and donations",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788811",
+        "text": "maintenance of the math",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788812",
+        "text": "padakanukas and other gifts",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "padakanukas and other gifts"
+  },
+  {
+    "qNo": 54,
+    "qId": "827788204",
+    "page": 25,
+    "stem": "According to the Andhra Pradesh Hindu Religious Endowment Act, 1987, any padakanuka or other personal gift which remains undisposed during the lifetime of the mathadhipathi shall devolve on the math as its:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788813",
+        "text": "asset",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788814",
+        "text": "gifts",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788815",
+        "text": "donations",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788816",
+        "text": "property",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "asset"
+  },
+  {
+    "qNo": 55,
+    "qId": "827788205",
+    "page": 25,
+    "stem": "Which of the following can initiate sui motto proceedings for removal of mathadhipathi, under Section 51 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788817",
+        "text": "The Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788818",
+        "text": "The Dharmika Parishad",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788819",
+        "text": "The Board of Trustees",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788820",
+        "text": "The Asst. Commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The Dharmika Parishad"
+  },
+  {
+    "qNo": 56,
+    "qId": "827788206",
+    "page": 25,
+    "stem": "According to the Andhra Pradesh Hindu Religious Endowment Act, 1987, in the case of a math or specific endowment attached thereto whose annual income exceeds rupees one lakh, the order of removal passed against the mathadhipathi shall NOT take effect unless it is:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788821",
+        "text": "confirmed by the members of the math",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788822",
+        "text": "confirmed by the Board",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788823",
+        "text": "confirmed by the Government",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788824",
+        "text": "confirmed by the trustees",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "confirmed by the Government"
+  },
+  {
+    "qNo": 57,
+    "qId": "827788207",
+    "page": 26,
+    "stem": "Any mathadhipathi or trustee aggrieved by an order passed by the Dharmika Parishad under Section 51(2) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, may appeal to the High Court against such order within how many days?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788825",
+        "text": "Sixty days",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788826",
+        "text": "Ninety days",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788827",
+        "text": "Thirty days",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788828",
+        "text": "Four months",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Ninety days"
+  },
+  {
+    "qNo": 58,
+    "qId": "827788208",
+    "page": 26,
+    "stem": "All _____ of the dharmadayam shall vest in the person charging or collecting the same as a trustee, according to Section 56 of the Andhra Pradesh Hindu Religious Endowment Act, 1987.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788829",
+        "text": "assets",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788830",
+        "text": "sums",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788831",
+        "text": "properties",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788832",
+        "text": "donations",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "sums"
+  },
+  {
+    "qNo": 59,
+    "qId": "827788209",
+    "page": 27,
+    "stem": "As per Section 56 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, by which date is the trustee required to furnish in respect of every financial year the particulars of the amounts charged or collected to the Commissioner?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788833",
+        "text": "Before the 15 th of July of every year",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788834",
+        "text": "Before the 15 th of June of every year",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788835",
+        "text": "Before the 15 th of May of every year",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788836",
+        "text": "Before the 15 th of April of every year",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Before the 15 th of May of every year"
+  },
+  {
+    "qNo": 60,
+    "qId": "827788210",
+    "page": 27,
+    "stem": "Where any person charging or collecting sums fails to submit accounts u/s 56 (5) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Commissioner shall require the person to furnish the accounts within a specified period and if the person fails to furnish accounts, he shall be punishable with which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788837",
+        "text": "Fine which may extend to one thousand rupees.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788838",
+        "text": "Fine which may extend to five thousand rupees.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788839",
+        "text": "Fine which may extend to two thousand rupees.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788840",
+        "text": "Fine which may extend to ten thousand rupees.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Fine which may extend to one thousand rupees."
+  },
+  {
+    "qNo": 61,
+    "qId": "827788211",
+    "page": 28,
+    "stem": "The provisions for budget, accounts and audit are provided in which chapter of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788841",
+        "text": "Chapter V",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788842",
+        "text": "Chapter IV",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788843",
+        "text": "Chapter VII",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788844",
+        "text": "Chapter X",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Chapter VII"
+  },
+  {
+    "qNo": 62,
+    "qId": "827788212",
+    "page": 28,
+    "stem": "According to Section 57 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the trustee of every charitable or religious institution or endowment shall _______ the close of every financial year, submit in such form as may be specified by the Commissioner, a budget.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788845",
+        "text": "120 days before",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788846",
+        "text": "60 days before",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788847",
+        "text": "30 days before",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788848",
+        "text": "90 days before",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "90 days before"
+  },
+  {
+    "qNo": 63,
+    "qId": "827788213",
+    "page": 28,
+    "stem": "According to the Andhra Pradesh Hindu Religious Endowment Act, 1987, every budget shall make an adequate provision for which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788849",
+        "text": "The due maintenance of the objects of Hindu religion.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788850",
+        "text": "The due maintenance of the objects of the institution or endowment.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788851",
+        "text": "The due maintenance of the objects of the members.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788852",
+        "text": "The due maintenance of the principles of the founders.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The due maintenance of the objects of the institution or endowment."
+  },
+  {
+    "qNo": 64,
+    "qId": "827788214",
+    "page": 29,
+    "stem": "Who is required to keep regular accounts of all receipts and disbursements under Section 58 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788853",
+        "text": "Mathadhipati",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788854",
+        "text": "The Asst. Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788855",
+        "text": "The Executive Officer",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788856",
+        "text": "The Deputy Commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The Executive Officer"
+  },
+  {
+    "qNo": 65,
+    "qId": "827788215",
+    "page": 29,
+    "stem": "‘The auditor, after completing the audit for any financial year shall send a report to the Commissioner/Asst. Commissioner or Deputy Commissioner as the case may be’. This requirement is laid down in which of the following Provisions of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788857",
+        "text": "Section 56",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788858",
+        "text": "Section 59",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788859",
+        "text": "Section 61",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788860",
+        "text": "Section 62",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 59"
+  },
+  {
+    "qNo": 66,
+    "qId": "827788216",
+    "page": 30,
+    "stem": "According to Section 60 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the auditor shall specify in his report all cases of ______, illegal or improper expenditure or of failure to recover moneys or other property due to the charitable or religious institution.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788861",
+        "text": "regular",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788862",
+        "text": "inappropriate",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788863",
+        "text": "irregular",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788864",
+        "text": "illicit",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "irregular"
+  },
+  {
+    "qNo": 67,
+    "qId": "827788217",
+    "page": 30,
+    "stem": "Under which of the following Provisions of the Andhra Pradesh Hindu Religious Endowment Act, 1987, is the order of surcharge passed?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788865",
+        "text": "Section 61 (2)",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788866",
+        "text": "Section 60 (1)",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788867",
+        "text": "Section 63 (3)",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788868",
+        "text": "Section 56 (2)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Section 61 (2)"
+  },
+  {
+    "qNo": 68,
+    "qId": "827788218",
+    "page": 30,
+    "stem": "With reference to Section 61 (5) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, an order of _____ against a trustee or other person shall not bar a suit for accounts against him except in respect of the matter finally dealt with by such order.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788869",
+        "text": "conviction",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788870",
+        "text": "acquittal",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788871",
+        "text": "surcharge",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788872",
+        "text": "interim relief",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "surcharge"
+  },
+  {
+    "qNo": 69,
+    "qId": "827788219",
+    "page": 31,
+    "stem": "According to Section 62 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, where the Commissioner either suo motu or on a report made by the Deputy Commissioner, or any other officer has reason to believe that the trustee or any other person was guilty of illegal expenditure, he may do which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788873",
+        "text": "Institute such criminal proceedings as may be necessary",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788874",
+        "text": "Institute such civil proceedings as may be necessary",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788875",
+        "text": "Impose monetary penalty",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788876",
+        "text": "Remove him from office with immediate effect",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Institute such criminal proceedings as may be necessary"
+  },
+  {
+    "qNo": 70,
+    "qId": "827788220",
+    "page": 31,
+    "stem": "As per Section 63 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Government shall specify the ______ for the purpose of carrying out the Audit referred to in clauses (a) and (b) of",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788877",
+        "text": "institution",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788878",
+        "text": "officer",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788879",
+        "text": "person",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788880",
+        "text": "agency",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "agency"
+  },
+  {
+    "qNo": 71,
+    "qId": "827788221",
+    "page": 32,
+    "stem": "Under Section 64 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, who has duty to give all assistance and facilities to auditors?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788881",
+        "text": "Executive officer",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788882",
+        "text": "Trustees",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788883",
+        "text": "Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788884",
+        "text": "Mathadheesh",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Trustees"
+  },
+  {
+    "qNo": 72,
+    "qId": "827788222",
+    "page": 32,
+    "stem": "As provided in Section 57 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, salaries of the religious and secular establishment shall NOT exceed ____ of its annual income calculated under Section 65.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788885",
+        "text": "forty per cent",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788886",
+        "text": "twenty per cent",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788887",
+        "text": "thirty per cent",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788888",
+        "text": "ten per cent",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "thirty per cent"
+  },
+  {
+    "qNo": 73,
+    "qId": "827788223",
+    "page": 32,
+    "stem": "Liability of an institution or endowment or Dharmadayam to pay annual contribution is laid down in which of the following Sections of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788889",
+        "text": "Section 76",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788890",
+        "text": "Section 65",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788891",
+        "text": "Section 83",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788892",
+        "text": "Section 64",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 65"
+  },
+  {
+    "qNo": 74,
+    "qId": "827788224",
+    "page": 33,
+    "stem": "According to Section 65 (2) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, Tirupathi Devasthanams shall be liable to pay to the Government annually from the income derived by it, a contribution of _____ per cent of such annual income or rupees fifty lakhs in lumpsum, whichever is higher.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788893",
+        "text": "seven",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788894",
+        "text": "six",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788895",
+        "text": "five",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788896",
+        "text": "three",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "seven"
+  },
+  {
+    "qNo": 75,
+    "qId": "827788225",
+    "page": 33,
+    "stem": "Under Section 65 (4) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, every institution or endowment shall pay to the Government annually for meeting the cost of ________ such further sum of one and half per cent of its annual income.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788897",
+        "text": "maintenance",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788898",
+        "text": "facilities rendered",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788899",
+        "text": "the visiting officer",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788900",
+        "text": "auditing its accounts",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "auditing its accounts"
+  },
+  {
+    "qNo": 76,
+    "qId": "827788226",
+    "page": 34,
+    "stem": "Section 65-A of the Andhra Pradesh Hindu Religious Endowment Act, 1987, deals with:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788901",
+        "text": "duty of the trustee to give all assistance and facilities to auditors",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788902",
+        "text": "assessment of contribution on the trustee",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788903",
+        "text": "liability of the institution or endowment to pay costs, etc.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788904",
+        "text": "archakas, other office holders and servants’ salaries",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "archakas, other office holders and servants’ salaries"
+  },
+  {
+    "qNo": 77,
+    "qId": "827788227",
+    "page": 34,
+    "stem": "A fund shall be created and vested _____ for the purpose of payment of salaries and other emoluments to all such archakas, office holders and servants of charitable and Hindu Religious Institutions under the Andhra Pradesh Hindu Religious Endowment Act, 1987.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788905",
+        "text": "with the Deputy Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788906",
+        "text": "with the Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788907",
+        "text": "with the Government",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788908",
+        "text": "with the charitable fund",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "with the Commissioner"
+  },
+  {
+    "qNo": 78,
+    "qId": "827788228",
+    "page": 35,
+    "stem": "The Order of assessment passed under Section 66 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, shall subject to the provisions of Sections 90 and 91, be binding on who among the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788909",
+        "text": "On the trustee",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788910",
+        "text": "On the members",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788911",
+        "text": "On the financial head",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788912",
+        "text": "On the institution itself",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "On the trustee"
+  },
+  {
+    "qNo": 79,
+    "qId": "827788229",
+    "page": 35,
+    "stem": "According to Section 66 (2) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the commissioner shall not impose any contribution for more than ______ immediately preceding the year in which a notice of assessment is issued under Sub-section (1).",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788913",
+        "text": "four years",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788914",
+        "text": "two years",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788915",
+        "text": "three years",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788916",
+        "text": "five years",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "three years"
+  },
+  {
+    "qNo": 80,
+    "qId": "827788230",
+    "page": 35,
+    "stem": "According to Section 67 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, all costs, charges and expenses incurred by the Government, under any of the provisions of the Andhra Pradesh Hindu Religious Endowment Act, 1987, ________ to any legal proceedings in respect of any charitable institution shall be payable out of the funds of such institution.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788917",
+        "text": "as a party",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788918",
+        "text": "as a respondent",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788919",
+        "text": "as a petitioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788920",
+        "text": "as a defendant",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "as a party"
+  },
+  {
+    "qNo": 81,
+    "qId": "827788231",
+    "page": 36,
+    "stem": "According to Section 68 (1) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the trustee of a charitable or religious institution or endowment or Dharmadayam may, within fifteen days, from the date of receipt of a notice, _____, in writing which may relate either to his liability to pay or the quantum of the amount specified in the notice.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788921",
+        "text": "challenge",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788922",
+        "text": "prefer an appeal",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788923",
+        "text": "prefer his objection",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788924",
+        "text": "question",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "prefer his objection"
+  },
+  {
+    "qNo": 82,
+    "qId": "827788232",
+    "page": 36,
+    "stem": "Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Administration Fund established under Section 69 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, shall vest in _______.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788925",
+        "text": "the Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788926",
+        "text": "the trustees",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788927",
+        "text": "the endowment manager",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788928",
+        "text": "the Government",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "the Commissioner"
+  },
+  {
+    "qNo": 83,
+    "qId": "827788233",
+    "page": 37,
+    "stem": "The cost of publication of journals, and other literature relating to Hindu religion or charitable or religious institutions shall be paid out of which of the following to the government under Section 69 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788929",
+        "text": "Donations of the Institutions",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788930",
+        "text": "Miscellaneous fund",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788931",
+        "text": "Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Administration Fund",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788932",
+        "text": "Trustees fund",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Andhra Pradesh Charitable and Hindu Religious Institutions and Endowments Administration Fund"
+  },
+  {
+    "qNo": 84,
+    "qId": "827788234",
+    "page": 37,
+    "stem": "The common good fund is established under which of the following Sections of Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788933",
+        "text": "Section 86",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788934",
+        "text": "Section 73",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788935",
+        "text": "Section 76",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788936",
+        "text": "Section 70",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Section 70"
+  },
+  {
+    "qNo": 85,
+    "qId": "827788235",
+    "page": 38,
+    "stem": "Under which Chapter of the Andhra Pradesh Hindu Religious Endowment Act, 1987, is utilisation of surplus funds done?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788937",
+        "text": "Chapter VII",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788938",
+        "text": "Chapter V",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788939",
+        "text": "Chapter IX",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788940",
+        "text": "Chapter VIII",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Chapter IX"
+  },
+  {
+    "qNo": 86,
+    "qId": "827788236",
+    "page": 38,
+    "stem": "Propagation of the religious tenets of the institution or endowment can be done out of which of the following funds under Section 72 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788941",
+        "text": "Endowment fund",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788942",
+        "text": "Surplus fund",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788943",
+        "text": "Administrative fund",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788944",
+        "text": "Miscellaneous fund",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Surplus fund"
+  },
+  {
+    "qNo": 87,
+    "qId": "827788237",
+    "page": 38,
+    "stem": "According to Section 72 (2) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, a trustee of a math or a specific endowment attached is not prohibited from utilising such surplus for any other purpose consistent with the _____ of the math.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788945",
+        "text": "ideals",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788946",
+        "text": "principles",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788947",
+        "text": "tenets",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788948",
+        "text": "objectives",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "tenets"
+  },
+  {
+    "qNo": 88,
+    "qId": "827788238",
+    "page": 39,
+    "stem": "The trustee of a charitable Institution may perform marriage out of the surplus fund under Section 72 (3) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, for which of the following people?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788949",
+        "text": "People designated as poor by the Government",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788950",
+        "text": "A person below poverty line as identified by the Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788951",
+        "text": "A needy person",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788952",
+        "text": "A needy person of the Hindu religion",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "A needy person of the Hindu religion"
+  },
+  {
+    "qNo": 89,
+    "qId": "827788239",
+    "page": 39,
+    "stem": "An enquiry in the prescribed manner to ascertain its properties and funds is done for which of the following Institutions under Section 73 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788953",
+        "text": "Charitable or religious institutions that have ceased to exist.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788954",
+        "text": "The institutions for which application for registration is received.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788955",
+        "text": "Institutions that own property of more than 50 lakh.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788956",
+        "text": "Institutions whose income is more than 50 lakh per annum.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Charitable or religious institutions that have ceased to exist."
+  },
+  {
+    "qNo": 90,
+    "qId": "827788240",
+    "page": 40,
+    "stem": "Every order made under Sub-section (1) or Sub-section (2) of Section 73 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, be binding on which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788957",
+        "text": "The government",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788958",
+        "text": "The institution",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788959",
+        "text": "The parties concerned",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788960",
+        "text": "The trustees",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The parties concerned"
+  },
+  {
+    "qNo": 91,
+    "qId": "827788241",
+    "page": 40,
+    "stem": "Under Section 74 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, where the Commissioner is of the opinion that the carrying out of such intention or object of the Institutions is not expedient in public interest, the Commissioner may direct the property or money belonging to the charitable institution to be applied for which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788961",
+        "text": "Any other religious purpose",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788962",
+        "text": "Any other public purpose",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788963",
+        "text": "Any other welfare purpose",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788964",
+        "text": "Any other charitable purpose",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Any other charitable purpose"
+  },
+  {
+    "qNo": 92,
+    "qId": "827788242",
+    "page": 40,
+    "stem": "After holding an enquiry in the prescribed manner, where any building or other place that was being used for religious worship, ceased to be used for that purpose, which of the following orders may be passed under Section 73 (2) (a) of the Andhra Pradesh Hindu religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788965",
+        "text": "Lease out the property to other institutions.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788966",
+        "text": "Direct the recovery of such building or place from any person who may be in possession.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788967",
+        "text": "The government may confiscate the place.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788968",
+        "text": "The government may construct another institution with same objects under the Andhra Pradesh Hindu Religious Endowment Act, 1987.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Direct the recovery of such building or place from any person who may be in possession."
+  },
+  {
+    "qNo": 93,
+    "qId": "827788243",
+    "page": 41,
+    "stem": "Section 75 of the Andhra Pradesh Hindu religious endowment Act, 1987, declares which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788969",
+        "text": "Lease, sale of inams to be void in certain cases.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788970",
+        "text": "Lease of inams.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788971",
+        "text": "Sale of inams.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788972",
+        "text": "Transfer of inam land.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Lease, sale of inams to be void in certain cases."
+  },
+  {
+    "qNo": 94,
+    "qId": "827788244",
+    "page": 41,
+    "stem": "Which of the following shall apply for the sale of any inam land as provided under Section 75 (3) of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788973",
+        "text": "Clause (c) of Sub-section (1) of Section 81",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788974",
+        "text": "Clause (c) of Sub-section (1) of Section 80",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788975",
+        "text": "Clause (c) of Sub-section (1) of Section 82",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788976",
+        "text": "Clause (c) of Sub-section (1) of Section 85",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Clause (c) of Sub-section (1) of Section 80"
+  },
+  {
+    "qNo": 95,
+    "qId": "827788245",
+    "page": 42,
+    "stem": "No ______ in respect of the inam land shall transfer any such land and no person shall acquire any such land either by purchase, gift, lease, mortgage, exchange or otherwise as provided under Section 76 (2) of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788977",
+        "text": "ryotwari patta holder",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "827788978",
+        "text": "person",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788979",
+        "text": "owner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788980",
+        "text": "holder",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "ryotwari patta holder"
+  },
+  {
+    "qNo": 96,
+    "qId": "827788246",
+    "page": 42,
+    "stem": "If the holder of the inam has affected a transaction which is null and void under Section 75 which of the following shall be the consequence as provided under Section 77 (1) of the Andhra Pradesh Hindu religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788981",
+        "text": "The Revenue Divisional Officer may order its confiscation.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788982",
+        "text": "The Revenue Divisional Officer may resume the inam land.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788983",
+        "text": "The holder has no title.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788984",
+        "text": "The holder can transfer the land further.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The Revenue Divisional Officer may resume the inam land."
+  },
+  {
+    "qNo": 97,
+    "qId": "827788247",
+    "page": 43,
+    "stem": "Any person aggrieved by an order of the Revenue Divisional Officer under Sub-section (1) of Section 77 may appeal to who among the following under Section 78 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788985",
+        "text": "The Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788986",
+        "text": "The District Magistrate",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788987",
+        "text": "The District Collector",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "827788988",
+        "text": "The Deputy Commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The District Collector"
+  },
+  {
+    "qNo": 98,
+    "qId": "827788248",
+    "page": 43,
+    "stem": "The order of the Revenue Divisional Officer under Sub-section (1) of Section 77 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, where no appeal is preferred, shall be final and shall not be liable to be _______ in any court of law.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788989",
+        "text": "contested",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788990",
+        "text": "questioned in any court of law",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788991",
+        "text": "challenged",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788992",
+        "text": "set aside",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "questioned in any court of law"
+  },
+  {
+    "qNo": 99,
+    "qId": "827788249",
+    "page": 43,
+    "stem": "Under Section 79 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Commissioner shall not accord sanction for the purchase of immovable property unless he considers that such property:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788993",
+        "text": "price is reasonable",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788994",
+        "text": "is needed for purpose of the institution",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "827788995",
+        "text": "is urgently required",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "827788996",
+        "text": "is necessary or beneficial to the institution or endowment and that the price proposed to be paid therefor is not excessive",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "is necessary or beneficial to the institution or endowment and that the price proposed to be paid therefor is not excessive"
+  },
+  {
+    "qNo": 100,
+    "qId": "827788250",
+    "page": 44,
+    "stem": "Every sale of any immovable property sanctioned by the Commissioner under Section 80 (1) (b) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, shall be affected by which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "827788997",
+        "text": "Auction only",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "827788998",
+        "text": "Tender-cum-public auction",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "827788999",
+        "text": "Tender only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881000",
+        "text": "Tender or auction",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Tender-cum-public auction"
+  },
+  {
+    "qNo": 101,
+    "qId": "827788251",
+    "page": 44,
+    "stem": "The suo motu action on complaint against an encroacher can be initiated under which of the following Sections of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881001",
+        "text": "Section 78",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881002",
+        "text": "Section 91",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881003",
+        "text": "Section 65",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881004",
+        "text": "Section 83",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Section 83"
+  },
+  {
+    "qNo": 102,
+    "qId": "827788252",
+    "page": 45,
+    "stem": "As provided under the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Assistant Commissioner shall report the fact of encroachment together with relevant particulars to which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881005",
+        "text": "Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881006",
+        "text": "Endowment’s Tribunal",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881007",
+        "text": "The local court",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881008",
+        "text": "The religious tribunal",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Endowment’s Tribunal"
+  },
+  {
+    "qNo": 103,
+    "qId": "827788253",
+    "page": 45,
+    "stem": "Under the Andhra Pradesh Hindu Religious Endowment Act, 1987, a valid order of eviction shall be in writing and shall:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881009",
+        "text": "be served on the encroacher in person",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881010",
+        "text": "state the appropriate forum of appeal",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881011",
+        "text": "contain the grounds on which the order has been passed",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881012",
+        "text": "be executed by the encroacher",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "contain the grounds on which the order has been passed"
+  },
+  {
+    "qNo": 104,
+    "qId": "827788254",
+    "page": 45,
+    "stem": "Under Section 84 (2) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, on which of the following grounds can appeal be made to the High Court?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881013",
+        "text": "The charitable or religious institution or endowment has no title to the land, building or space.",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881014",
+        "text": "The encroacher has been unlawfully removed.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881015",
+        "text": "The authority that passed order has no jurisdiction.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881016",
+        "text": "The authority has exceeded the jurisdiction.",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The charitable or religious institution or endowment has no title to the land, building or space."
+  },
+  {
+    "qNo": 105,
+    "qId": "827788255",
+    "page": 46,
+    "stem": "Section 85 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, deals with which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881017",
+        "text": "Encroachment by members",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881018",
+        "text": "Encroachment by a group of persons on land belonging to charitable and religious institutions and their eviction",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881019",
+        "text": "Wrongful title to property",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881020",
+        "text": "Appointment of trustees",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Encroachment by a group of persons on land belonging to charitable and religious institutions and their eviction"
+  },
+  {
+    "qNo": 106,
+    "qId": "827788256",
+    "page": 46,
+    "stem": "What is the presumption drawn under Section 85 (2) of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881021",
+        "text": "That the title of property is with the other party.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881022",
+        "text": "That the encroacher is a group of persons.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881023",
+        "text": "That the Asst. Commissioner has jurisdiction over the issue.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881024",
+        "text": "The property is of the charitable or religious institution or endowment until the contrary is proved.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The property is of the charitable or religious institution or endowment until the contrary is proved."
+  },
+  {
+    "qNo": 107,
+    "qId": "827788257",
+    "page": 47,
+    "stem": "The order of tribunal under Section 85 (3) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, shall be:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881025",
+        "text": "binding",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881026",
+        "text": "final and shall not be questioned in any court",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881027",
+        "text": "binding on the parties only",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881028",
+        "text": "not to be questioned before any court",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "final and shall not be questioned in any court"
+  },
+  {
+    "qNo": 108,
+    "qId": "827788258",
+    "page": 47,
+    "stem": "Whether an institution or endowment is a charitable institution or endowment can be inquired under which of the following Sections of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881029",
+        "text": "Section 89",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881030",
+        "text": "Section 86",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881031",
+        "text": "Section 87 (1) (a)",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881032",
+        "text": "Section 96 (3)",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Section 87 (1) (a)"
+  },
+  {
+    "qNo": 109,
+    "qId": "827788259",
+    "page": 48,
+    "stem": "Until the constitution of the Endowments Tribunal who could enquire into and decide the disputes referred to in Sub-section (1) of Section 87 of Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881033",
+        "text": "Additional Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881034",
+        "text": "Assistant Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881035",
+        "text": "Deputy Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881036",
+        "text": "Commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Deputy Commissioner"
+  },
+  {
+    "qNo": 110,
+    "qId": "827788260",
+    "page": 48,
+    "stem": "Which of the following is a trustee not permitted to compromise on, under Section 89 (1) of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881037",
+        "text": "Suit",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881038",
+        "text": "Litigation",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881039",
+        "text": "Matter",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881040",
+        "text": "Dispute",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Suit"
+  },
+  {
+    "qNo": 111,
+    "qId": "827788261",
+    "page": 48,
+    "stem": "The Commissioner shall before passing an order take into consideration the recommendations of who among the following under Section 89 (2) of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881041",
+        "text": "Committee of the four officers",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881042",
+        "text": "Committee of the five officers",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881043",
+        "text": "Committee of the two officers",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881044",
+        "text": "Committee of the three officers",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Committee of the three officers"
+  },
+  {
+    "qNo": 112,
+    "qId": "827788262",
+    "page": 49,
+    "stem": "Section 90 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, provides for:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881045",
+        "text": "review",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881046",
+        "text": "appeal in certain cases",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881047",
+        "text": "revision",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881048",
+        "text": "compromise",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "appeal in certain cases"
+  },
+  {
+    "qNo": 113,
+    "qId": "827788263",
+    "page": 49,
+    "stem": "As provided under Section 91 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, for a case that has been decided by the District Court in an appeal under Section 88 of the Act which of the following remedies is available?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881049",
+        "text": "Appeal lies to a higher court",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881050",
+        "text": "Appeal lies to the Supreme Court",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881051",
+        "text": "The High Court may review",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881052",
+        "text": "The High Court may exercise revision",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The High Court may exercise revision"
+  },
+  {
+    "qNo": 114,
+    "qId": "827788264",
+    "page": 50,
+    "stem": "Under Section 92 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Commissioner may call for and examine the record of any Deputy Commissioner or Assistant Commissioner, or of any other officer subordinate to him of a charitable or religious institution or endowment, EXCEPT:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881053",
+        "text": "a math or a specific endowment attached to a math",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881054",
+        "text": "a trust",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881055",
+        "text": "a committee",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881056",
+        "text": "a non-governmental organisation",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "a math or a specific endowment attached to a math"
+  },
+  {
+    "qNo": 115,
+    "qId": "827788265",
+    "page": 50,
+    "stem": "Who may stay the execution of any decision or order of the nature referred to in Section 92 (1) pending the exercise of his powers under the said sub-section in respect thereof as provided under Section 92 (3) of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881057",
+        "text": "The Mathadheesh",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881058",
+        "text": "The Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881059",
+        "text": "The Asst. Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881060",
+        "text": "The Deputy Commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The Commissioner"
+  },
+  {
+    "qNo": 116,
+    "qId": "827788266",
+    "page": 50,
+    "stem": "The ________ may either suo motu or on an application call for and examine the record of the Commissioner or any Deputy Commissioner under Section 93 (1) Andhra Pradesh Hindu Religious Endowment Act, 1987.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881061",
+        "text": "executive officer",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881062",
+        "text": "account officer",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881063",
+        "text": "Government",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881064",
+        "text": "administrative officer",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Government"
+  },
+  {
+    "qNo": 117,
+    "qId": "827788267",
+    "page": 51,
+    "stem": "Section 91 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, provides for:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881065",
+        "text": "revision by the Supreme Court",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881066",
+        "text": "review by the High Court",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881067",
+        "text": "revision by the High Court",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881068",
+        "text": "review by the Supreme Court",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "revision by the High Court"
+  },
+  {
+    "qNo": 118,
+    "qId": "827788268",
+    "page": 51,
+    "stem": "As provided under Section 94 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Government may either suo motu , or on an application from any person interested made within ______ days of the passing of an order under Section 93, review the order.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881069",
+        "text": "fifteen",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881070",
+        "text": "thirty",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881071",
+        "text": "sixty",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881072",
+        "text": "ninety",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "ninety"
+  },
+  {
+    "qNo": 119,
+    "qId": "827788269",
+    "page": 52,
+    "stem": "The review by the Government under Section 94 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, can be done on all of the following, EXCEPT:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881073",
+        "text": "ignorance of relevant fact",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881074",
+        "text": "ignorance of any material fact",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881075",
+        "text": "mistake of fact",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881076",
+        "text": "mistake of law",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "ignorance of relevant fact"
+  },
+  {
+    "qNo": 120,
+    "qId": "827788270",
+    "page": 52,
+    "stem": "The Board for the Tirumala Tirupathi Devasthanams called ‘the Tirumala Tirupathi Devasthanams Board’ shall be constituted by who among the following under Section 95 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881077",
+        "text": "The Governor of the State",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881078",
+        "text": "The Government",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881079",
+        "text": "The Trustees of TTD",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881080",
+        "text": "The Executive Council of the Tirumala Tirupathi Devasthanams",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The Government"
+  },
+  {
+    "qNo": 121,
+    "qId": "827788271",
+    "page": 52,
+    "stem": "The ‘Tirumala Tirupathi Devasthanams Board’ shall consist of not more than _____ members including the Chairman as provided under Section 96 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, and shall be appointed by the Government.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881081",
+        "text": "fifteen",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881082",
+        "text": "ten",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881083",
+        "text": "twenty",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881084",
+        "text": "twenty-nine",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "twenty-nine"
+  },
+  {
+    "qNo": 122,
+    "qId": "827788272",
+    "page": 53,
+    "stem": "Who shall be the ex-officio chairman of the Tirumala Tirupathi Devasthanams Management Committee, according to Section 97 A of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881085",
+        "text": "Chief Minister of the State",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881086",
+        "text": "Executive Officer",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881087",
+        "text": "Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881088",
+        "text": "Chairman of the Board",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Chairman of the Board"
+  },
+  {
+    "qNo": 123,
+    "qId": "827788273",
+    "page": 53,
+    "stem": "Powers and functions of committee are provided under which of the following Sections of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881089",
+        "text": "Section 101",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881090",
+        "text": "Section 98 A",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881091",
+        "text": "Section 97 B",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881092",
+        "text": "Section 99",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Section 97 B"
+  },
+  {
+    "qNo": 124,
+    "qId": "827788274",
+    "page": 54,
+    "stem": "With reference to Section 99 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, member of the Board or Committee other than ex-officio members shall hold office for a period of _____ subject to the pleasure of the Government from the date of appointment by the Government.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881093",
+        "text": "two years",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881094",
+        "text": "one year",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881095",
+        "text": "four years",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881096",
+        "text": "three years",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "two years"
+  },
+  {
+    "qNo": 125,
+    "qId": "827788275",
+    "page": 54,
+    "stem": "As provided under Section 100 of Andhra Pradesh Hindu Religious Endowment Act, 1987, the Chairman or member shall receive all of the following payments, EXCEPT:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881097",
+        "text": "honorarium",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881098",
+        "text": "salary",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881099",
+        "text": "compensatory allowance",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881100",
+        "text": "conveyance allowances",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "salary"
+  },
+  {
+    "qNo": 126,
+    "qId": "827788276",
+    "page": 54,
+    "stem": "As per Section 101 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Chairman or any member, other than an ex-officio member may resign his office as the Chairman or member by giving notice in writing to who among the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881101",
+        "text": "Head of the institution",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881102",
+        "text": "Founder",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881103",
+        "text": "Trustee",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881104",
+        "text": "Executive officer",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "Executive officer"
+  },
+  {
+    "qNo": 127,
+    "qId": "827788277",
+    "page": 55,
+    "stem": "Who can suspend or remove the Chairman or a member under Section 103 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881105",
+        "text": "The Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881106",
+        "text": "Executive Officer",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881107",
+        "text": "Trustees of the Institution",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881108",
+        "text": "The Government",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The Government"
+  },
+  {
+    "qNo": 128,
+    "qId": "827788278",
+    "page": 55,
+    "stem": "Casual vacancy in the office of the Chairman or member may arise for all of the following reasons under Section 104 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, EXCEPT:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881109",
+        "text": "absence from duty for more than 2 years",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881110",
+        "text": "ceases to be such member",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881111",
+        "text": "resignation",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881112",
+        "text": "removal",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "absence from duty for more than 2 years"
+  },
+  {
+    "qNo": 129,
+    "qId": "827788279",
+    "page": 56,
+    "stem": "On whose recommendation can the Government dissolve the Board or the Committee under Section 105 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881113",
+        "text": "Chairman",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881114",
+        "text": "Executive officer",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881115",
+        "text": "The Commissioner",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881116",
+        "text": "The Asst. Commissioner",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The Commissioner"
+  },
+  {
+    "qNo": 130,
+    "qId": "827788280",
+    "page": 56,
+    "stem": "Every officer appointed under Section 106 (1) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, shall be a person:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881117",
+        "text": "having domicile of Andhra Pradesh",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881118",
+        "text": "of sound mental health",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881119",
+        "text": "of good moral character",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881120",
+        "text": "professing the Hindu religion",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "professing the Hindu religion"
+  },
+  {
+    "qNo": 131,
+    "qId": "827788281",
+    "page": 56,
+    "stem": "A person to be appointed as Executive Officer under Section 107 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, should be holding or have held a post of:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881121",
+        "text": "District Collector",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881122",
+        "text": "District Magistrate",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881123",
+        "text": "civil servant",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881124",
+        "text": "judicial officer",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "District Collector"
+  },
+  {
+    "qNo": 132,
+    "qId": "827788282",
+    "page": 57,
+    "stem": "As per Section 109 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Chief Administrative Officer of the Tirumala Tirupathi Devasthanams shall be subjected to the guidance and control of which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881125",
+        "text": "The Board",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881126",
+        "text": "The Committee",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881127",
+        "text": "The Executive Officer",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881128",
+        "text": "Chairman of the Board",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The Committee"
+  },
+  {
+    "qNo": 133,
+    "qId": "827788283",
+    "page": 57,
+    "stem": "Extraordinary powers of the Executive Officer can be performed for which of the following functions under Section 110 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881129",
+        "text": "Works necessary for the preservation of the properties of the Tirumala-Tirupathi Devasthanams",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881130",
+        "text": "Construction of new temples",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881131",
+        "text": "Purchase of new property",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881132",
+        "text": "Regulation of fee for the pilgrims",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Works necessary for the preservation of the properties of the Tirumala-Tirupathi Devasthanams"
+  },
+  {
+    "qNo": 134,
+    "qId": "827788284",
+    "page": 58,
+    "stem": "As provided under Section 111 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Tirumala Tirupathi Devasthanams shall have its own funds, the corpus of which shall include all of the following amounts received by it, EXCEPT:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881133",
+        "text": "donations",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881134",
+        "text": "gifts",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881135",
+        "text": "foreign contributions",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881136",
+        "text": "offerings",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "foreign contributions"
+  },
+  {
+    "qNo": 135,
+    "qId": "827788285",
+    "page": 58,
+    "stem": "As per under Section 112 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Hindu Dharma Prachara Parishad was established and it led to abolition of which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881137",
+        "text": "Venkateswara Sishtacharya Vidya Samstha",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881138",
+        "text": "Hindu Dharma Rakshana Samstha under Tirumala Tirupati Devasthanams Act, 1979",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881139",
+        "text": "The District Council for Hindus",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881140",
+        "text": "Hindu religion saviours",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Hindu Dharma Rakshana Samstha under Tirumala Tirupati Devasthanams Act, 1979"
+  },
+  {
+    "qNo": 136,
+    "qId": "827788286",
+    "page": 58,
+    "stem": "As per Section 116 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, who shall in each financial year, not later than the 15th of January of the said year, frame and place before the committee, the Budget showing the probable receipts and expenditure during the following financial year?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881141",
+        "text": "The head of the board",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881142",
+        "text": "Chairman of the committee",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881143",
+        "text": "The Executive Officer",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881144",
+        "text": "The Chief Administrative Officer",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "The Executive Officer"
+  },
+  {
+    "qNo": 137,
+    "qId": "827788287",
+    "page": 59,
+    "stem": "The Commissioner shall have the which of the following powers under Section 132 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881145",
+        "text": "To incur emergency expenditure",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881146",
+        "text": "To transfer proceedings",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881147",
+        "text": "To allow remission of taxes",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881148",
+        "text": "To adjudicate disputes",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "To transfer proceedings"
+  },
+  {
+    "qNo": 138,
+    "qId": "827788288",
+    "page": 59,
+    "stem": "Section 133 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, provides for which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881149",
+        "text": "Duty of trustees, etc., to handover charge to the successor",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881150",
+        "text": "Annual inspection",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881151",
+        "text": "Cost of proceedings",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881152",
+        "text": "Acts of the Board or Committee not to be invalidated by informality vacancy",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Duty of trustees, etc., to handover charge to the successor"
+  },
+  {
+    "qNo": 139,
+    "qId": "827788289",
+    "page": 60,
+    "stem": "As provided under Section 135 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Government may dissolve the Board of Trustees for which of the following reasons?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881153",
+        "text": "Any member has taken another office of profit.",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881154",
+        "text": "Any member of the board has ceased to profess the Hindu religion.",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881155",
+        "text": "The Board is alleged of fraud.",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881156",
+        "text": "The Board of Trustees has failed to perform its functions.",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The Board of Trustees has failed to perform its functions."
+  },
+  {
+    "qNo": 140,
+    "qId": "827788290",
+    "page": 60,
+    "stem": "The specified authority appointed in case of dissolution of the board may function for how long as provided under Section 137 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881157",
+        "text": "Not exceeding six months",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881158",
+        "text": "Not exceeding three years",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881159",
+        "text": "Not exceeding one year",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881160",
+        "text": "Not exceeding two years",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "Not exceeding one year"
+  },
+  {
+    "qNo": 141,
+    "qId": "827788291",
+    "page": 60,
+    "stem": "The power to enter and inspect has not been provided to which of the following officers under Section 139 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881161",
+        "text": "The Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881162",
+        "text": "The Additional Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881163",
+        "text": "The Deputy Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881164",
+        "text": "The District Commissioner",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The District Commissioner"
+  },
+  {
+    "qNo": 142,
+    "qId": "827788292",
+    "page": 61,
+    "stem": "Unless the court is satisfied that a copy of the will has been forwarded to the authorities as provided under Section 140 (2) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the court will NOT do which of the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881165",
+        "text": "Issue a probate",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881166",
+        "text": "Adjudicate any dispute related to the will",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881167",
+        "text": "Appoint an executor",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881168",
+        "text": "Charge a fee",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "Issue a probate"
+  },
+  {
+    "qNo": 143,
+    "qId": "827788293",
+    "page": 61,
+    "stem": "Under which Section of the Andhra Pradesh Hindu Religious Endowment Act, 1987, has it been provided that the property of a charitable or religious institution or endowment is not to vest under the law of limitation after commencement of this Act?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881169",
+        "text": "Section 151",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881170",
+        "text": "Section 143",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881171",
+        "text": "Section 156",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881172",
+        "text": "Section 142",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "Section 143"
+  },
+  {
+    "qNo": 144,
+    "qId": "827788294",
+    "page": 62,
+    "stem": "When can the Commissioner order amalgamation of religious Institutions under Section 145 of the Andhra Pradesh Hindu Religious Endowment Act, 1987?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881173",
+        "text": "When the religious institution is not capable of maintaining out of its funds",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881174",
+        "text": "When the members of the Institution is less than 100",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881175",
+        "text": "When the annual donations and gifts fall below 100 lakh",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881176",
+        "text": "When the board of the institution is dissolved",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "When the religious institution is not capable of maintaining out of its funds"
+  },
+  {
+    "qNo": 145,
+    "qId": "827788295",
+    "page": 62,
+    "stem": "Under Section 146 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, who can provide for the Constitution of a Renovation Committee?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881177",
+        "text": "The Board",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881178",
+        "text": "The Commissioner",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881179",
+        "text": "The Institution itself",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881180",
+        "text": "The Government",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "The Government"
+  },
+  {
+    "qNo": 146,
+    "qId": "827788296",
+    "page": 63,
+    "stem": "No offence punishable under Section 147 (1) of Andhra Pradesh Hindu Religious Endowment Act, 1987, shall be enquired into or tried by any Court inferior to that of:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881181",
+        "text": "district judge",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881182",
+        "text": "chief judicial magistrate",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881183",
+        "text": "magistrate of the first class",
+        "isCorrect": true
+      },
+      {
+        "num": "4",
+        "optId": "8277881184",
+        "text": "executive magistrate",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "3",
+    "correctText": "magistrate of the first class"
+  },
+  {
+    "qNo": 147,
+    "qId": "827788297",
+    "page": 63,
+    "stem": "According to Section 147 (5) the fine imposed under Section 147 (1) of the Andhra Pradesh Hindu Religious Endowment Act, 1987, shall be paid by who among the following?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881185",
+        "text": "The trustee out of their own fund",
+        "isCorrect": true
+      },
+      {
+        "num": "2",
+        "optId": "8277881186",
+        "text": "The trustee from the fund of the institution",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881187",
+        "text": "The Board",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881188",
+        "text": "The Committee",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "1",
+    "correctText": "The trustee out of their own fund"
+  },
+  {
+    "qNo": 148,
+    "qId": "827788298",
+    "page": 63,
+    "stem": "Under Section 148 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the Revenue Divisional Officer within whose jurisdiction any property of the trustee or other person from whom an amount is recoverable can recover the same by way of:",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881189",
+        "text": "claim",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881190",
+        "text": "surcharge",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881191",
+        "text": "charge",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881192",
+        "text": "tax",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "surcharge"
+  },
+  {
+    "qNo": 149,
+    "qId": "827788299",
+    "page": 64,
+    "stem": "When an enquiry is being conducted under Section 149 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, the provisions of the Indian Evidence Act, 1872, and __________, shall apply to such inquiries and appeals.",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881193",
+        "text": "the Limitation Act, 1963",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881194",
+        "text": "the Criminal Procedure Code, 1973",
+        "isCorrect": false
+      },
+      {
+        "num": "3",
+        "optId": "8277881195",
+        "text": "the Code of Civil Procedure, 1907",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881196",
+        "text": "the Indian Oaths Act, 1969",
+        "isCorrect": true
+      }
+    ],
+    "correctOption": "4",
+    "correctText": "the Indian Oaths Act, 1969"
+  },
+  {
+    "qNo": 150,
+    "qId": "827788300",
+    "page": 64,
+    "stem": "Section 158 of the Andhra Pradesh Hindu Religious Endowment Act, 1987, confers validation for which of the following reasons?",
+    "options": [
+      {
+        "num": "1",
+        "optId": "8277881197",
+        "text": "No consideration",
+        "isCorrect": false
+      },
+      {
+        "num": "2",
+        "optId": "8277881198",
+        "text": "The persons or objects for the benefit of whom or which it is created are unascertained or unascertainable.",
+        "isCorrect": true
+      },
+      {
+        "num": "3",
+        "optId": "8277881199",
+        "text": "Consideration is unlawful",
+        "isCorrect": false
+      },
+      {
+        "num": "4",
+        "optId": "8277881200",
+        "text": "Object is against the Hindu religion",
+        "isCorrect": false
+      }
+    ],
+    "correctOption": "2",
+    "correctText": "The persons or objects for the benefit of whom or which it is created are unascertained or unascertainable."
+  }
+]

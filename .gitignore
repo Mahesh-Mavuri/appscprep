@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+public/vault.enc.json
+raw_backup/pdfs/
+raw_backup/rendered/
+raw_backup/ocr_tmp/
+raw_backup/ocr_images/
+raw_backup/extracted_text/
+*.log
+*.traineddata
+.DS_Store
+Thumbs.db
