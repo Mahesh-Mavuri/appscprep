@@ -18,10 +18,12 @@ import {
 import {
   getPaperUnits,
   getQuestionUnitIds,
+  getStageBucket,
   getUnitId,
   matchSourcesForUnit,
   resolveReferenceUrls,
 } from '../lib/constants';
+import MultiSelectFilter from './MultiSelectFilter';
 
 /**
  * Portal-level Reference Hierarchy:
@@ -46,7 +48,9 @@ export default function ReferencesView({
   const [selectedExamId, setSelectedExamId] = useState(
     exams[0]?.id || 'group1'
   );
-  const [selectedSubject, setSelectedSubject] = useState('__ALL__');
+  const [stageBucket, setStageBucket] = useState('all'); // all | prelims | mains
+  const [selectedSubjects, setSelectedSubjects] = useState([]);
+  const [selectedUnitIds, setSelectedUnitIds] = useState([]);
   const [statusFilter, setStatusFilter] = useState('all'); // all | pending | prepared
   const [searchTerm, setSearchTerm] = useState('');
 
@@ -59,7 +63,7 @@ export default function ReferencesView({
     [progress?.revised]
   );
 
-  // Build topic-level PYQ stats & deduplicated PYQ reference citations (primary + overlapping relatedUnitIds)
+  // Build topic-level PYQ stats, citations & recurring concepts (primary + overlapping relatedUnitIds)
   const pyqByUnit = useMemo(() => {
     const map = new Map();
     for (const q of questions) {
@@ -73,6 +77,8 @@ export default function ReferencesView({
             repeated: 0,
             byExam: {},
             citationsMap: new Map(),
+            conceptsMap: new Map(),
+            lineItems: [],
           });
         }
         const entry = map.get(uid);
@@ -98,6 +104,18 @@ export default function ReferencesView({
           }
           entry.citationsMap.get(key).count += 1;
         }
+        if (q.topic) {
+          const tk = q.topic.trim();
+          if (!entry.conceptsMap.has(tk)) {
+            entry.conceptsMap.set(tk, { topic: tk, count: 0, years: new Set() });
+          }
+          const c = entry.conceptsMap.get(tk);
+          c.count += 1;
+          if (q.year) c.years.add(q.year);
+        }
+        if (entry.lineItems.length < 180) {
+          entry.lineItems.push(`${q.questionText || ''} ${q.topic || ''}`.toLowerCase());
+        }
       }
     }
     return map;
@@ -112,6 +130,12 @@ export default function ReferencesView({
       let examMappedPyqs = 0;
 
       for (const paper of exam.papers || []) {
+        if (
+          stageBucket !== 'all' &&
+          getStageBucket(paper.stage, paper.name) !== stageBucket
+        ) {
+          continue;
+        }
         const units = getPaperUnits(paper, commonUnits);
         for (const u of units) {
           const uid = getUnitId(u);
@@ -127,6 +151,8 @@ export default function ReferencesView({
               pyqCount: 0,
               revisedPyqCount: 0,
               matchedSourcesMap: new Map(),
+              chaptersMap: new Map(),
+              conceptsMap: new Map(),
             });
           }
           const subBucket = subjectMap.get(subj);
@@ -141,6 +167,8 @@ export default function ReferencesView({
             repeated: 0,
             byExam: {},
             citationsMap: new Map(),
+            conceptsMap: new Map(),
+            lineItems: [],
           };
           const topicSources = matchSourcesForUnit(u, exam.id, sources);
           for (const s of topicSources) {
@@ -150,6 +178,45 @@ export default function ReferencesView({
           const topCitations = Array.from(uStats.citationsMap.values())
             .sort((a, b) => b.count - a.count)
             .slice(0, 6);
+          const topConcepts = Array.from(uStats.conceptsMap.values())
+            .sort((a, b) => b.count - a.count)
+            .slice(0, 8);
+
+          for (const c of topCitations) {
+            if (c.sourceChapter) {
+              subBucket.chaptersMap.set(
+                c.sourceChapter,
+                (subBucket.chaptersMap.get(c.sourceChapter) || 0) + c.count
+              );
+            }
+          }
+          for (const tc of topConcepts) {
+            if (!subBucket.conceptsMap.has(tc.topic)) {
+              subBucket.conceptsMap.set(tc.topic, {
+                topic: tc.topic,
+                count: 0,
+                years: new Set(),
+              });
+            }
+            const agg = subBucket.conceptsMap.get(tc.topic);
+            agg.count += tc.count;
+            for (const y of tc.years) agg.years.add(y);
+          }
+
+          const rawPoints = u.detailedPoints || (u.fullText ? [u.fullText] : []);
+          const clauseHits = rawPoints.map((pt) => {
+            const kws = String(pt || '')
+              .toLowerCase()
+              .replace(/[^a-z0-9]+/g, ' ')
+              .split(' ')
+              .filter((w) => w.length >= 5);
+            if (kws.length === 0 || !uStats.lineItems?.length) return 0;
+            let hits = 0;
+            for (const itemHay of uStats.lineItems) {
+              if (kws.some((kw) => itemHay.includes(kw))) hits++;
+            }
+            return hits;
+          });
 
           subBucket.topics.push({
             unitId: uid,
@@ -159,10 +226,12 @@ export default function ReferencesView({
             paperName: paper.name,
             stage: paper.stage,
             isCommonGsma: Boolean(u.isCommonGsma),
-            detailedPoints: u.detailedPoints || (u.fullText ? [u.fullText] : []),
+            detailedPoints: rawPoints,
+            clauseHits,
             isPrepared,
             pyqStats: uStats,
             citations: topCitations,
+            concepts: topConcepts,
             matchedSources: topicSources,
           });
 
@@ -182,6 +251,12 @@ export default function ReferencesView({
         papers: Array.from(sb.papers),
         stages: Array.from(sb.stages),
         matchedSources: Array.from(sb.matchedSourcesMap.values()),
+        topChapters: Array.from(sb.chaptersMap.entries())
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 5),
+        topConcepts: Array.from(sb.conceptsMap.values())
+          .sort((a, b) => b.count - a.count)
+          .slice(0, 8),
         pct: sb.topics.length
           ? Math.round((sb.preparedCount / sb.topics.length) * 100)
           : 0,
@@ -198,7 +273,7 @@ export default function ReferencesView({
         mappedPyqs: examMappedPyqs,
       };
     });
-  }, [exams, commonUnits, completedSet, pyqByUnit, sources]);
+  }, [exams, commonUnits, completedSet, pyqByUnit, sources, stageBucket]);
 
   const activeExamNode = useMemo(
     () => hierarchy.find((h) => h.exam.id === selectedExamId) || hierarchy[0],
@@ -207,9 +282,24 @@ export default function ReferencesView({
 
   const activeSubjectNodes = useMemo(() => {
     if (!activeExamNode) return [];
-    if (selectedSubject === '__ALL__') return activeExamNode.subjects;
-    return activeExamNode.subjects.filter((s) => s.subject === selectedSubject);
-  }, [activeExamNode, selectedSubject]);
+    if (selectedSubjects.length === 0) return activeExamNode.subjects;
+    const set = new Set(selectedSubjects);
+    return activeExamNode.subjects.filter((s) => set.has(s.subject));
+  }, [activeExamNode, selectedSubjects]);
+
+  const cascadingTopicOptions = useMemo(() => {
+    const out = [];
+    for (const s of activeSubjectNodes) {
+      for (const t of s.topics) {
+        out.push({
+          value: t.unitId,
+          label: `${t.title}`,
+          count: t.pyqStats.total,
+        });
+      }
+    }
+    return out;
+  }, [activeSubjectNodes]);
 
   const kw = searchTerm.trim().toLowerCase();
 
@@ -232,8 +322,25 @@ export default function ReferencesView({
 
   function handleSelectExam(examId) {
     setSelectedExamId(examId);
-    setSelectedSubject('__ALL__');
+    setSelectedSubjects([]);
+    setSelectedUnitIds([]);
     setSearchTerm('');
+  }
+
+  function handleSelectStageBucket(nextBucket) {
+    setStageBucket(nextBucket);
+    setSelectedSubjects([]);
+    setSelectedUnitIds([]);
+  }
+
+  function toggleSubjectCard(subj) {
+    setSelectedSubjects((prev) => {
+      const set = new Set(prev);
+      if (set.has(subj)) set.delete(subj);
+      else set.add(subj);
+      return Array.from(set);
+    });
+    setSelectedUnitIds([]);
   }
 
   return (
@@ -313,21 +420,57 @@ export default function ReferencesView({
             Level 1: {activeExamNode.exam.shortName}
           </span>
           <ChevronRight size={14} className="muted" />
+          <span className="badge">
+            Stage: {stageBucket === 'all' ? 'All (Prelims + Mains)' : stageBucket === 'prelims' ? 'Prelims / Screening / Paper-I' : 'Mains / Core Papers'}
+          </span>
+          <ChevronRight size={14} className="muted" />
           <button
             type="button"
             className="badge badge-info"
             style={{ cursor: 'pointer', border: 'none' }}
-            onClick={() => setSelectedSubject('__ALL__')}
+            onClick={() => {
+              setSelectedSubjects([]);
+              setSelectedUnitIds([]);
+            }}
           >
             Level 2:{' '}
-            {selectedSubject === '__ALL__'
+            {selectedSubjects.length === 0
               ? `All ${activeExamNode.subjects.length} Subjects`
-              : selectedSubject}
+              : `${selectedSubjects.length} Subject(s)`}
           </button>
           <ChevronRight size={14} className="muted" />
           <span className="badge">Level 3: Topic References &amp; Tracker</span>
         </div>
       )}
+
+      {/* Prelims vs Mains Stage Segregation Pill Bar */}
+      <div
+        style={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          gap: 6,
+          marginBottom: 14,
+        }}
+      >
+        <span className="xs muted" style={{ fontWeight: 700, marginRight: 4 }}>
+          Stage Segregation:
+        </span>
+        {[
+          { id: 'all', label: 'All Stages (Prelims + Mains)' },
+          { id: 'prelims', label: 'Prelims / Screening / Paper-I' },
+          { id: 'mains', label: 'Mains / Core Papers II–V' },
+        ].map((b) => (
+          <button
+            key={b.id}
+            type="button"
+            className={`btn btn-sm ${stageBucket === b.id ? 'btn-primary' : ''}`}
+            onClick={() => handleSelectStageBucket(b.id)}
+          >
+            {b.label}
+          </button>
+        ))}
+      </div>
 
       {/* LEVEL 1: EXAM LEVEL */}
       <div style={{ marginBottom: 18 }}>
@@ -379,13 +522,12 @@ export default function ReferencesView({
                     {node.exam.shortName}
                   </strong>
                   <span
-                    className={`badge ${
-                      node.pct === 100
+                    className={`badge ${node.pct === 100
                         ? 'badge-success'
                         : node.pct > 0
-                        ? 'badge-primary'
-                        : ''
-                    }`}
+                          ? 'badge-primary'
+                          : ''
+                      }`}
                   >
                     {node.pct}%
                   </span>
@@ -447,11 +589,14 @@ export default function ReferencesView({
               Level 2 &mdash; Subjects in {activeExamNode.exam.shortName} (
               {activeExamNode.subjects.length})
             </div>
-            {selectedSubject !== '__ALL__' && (
+            {selectedSubjects.length > 0 && (
               <button
                 type="button"
                 className="btn btn-sm"
-                onClick={() => setSelectedSubject('__ALL__')}
+                onClick={() => {
+                  setSelectedSubjects([]);
+                  setSelectedUnitIds([]);
+                }}
               >
                 Show All Subjects
               </button>
@@ -466,14 +611,12 @@ export default function ReferencesView({
             }}
           >
             {activeExamNode.subjects.map((sub) => {
-              const isSelected = selectedSubject === sub.subject;
+              const isSelected = selectedSubjects.includes(sub.subject);
               return (
                 <button
                   key={sub.subject}
                   type="button"
-                  onClick={() =>
-                    setSelectedSubject(isSelected ? '__ALL__' : sub.subject)
-                  }
+                  onClick={() => toggleSubjectCard(sub.subject)}
                   className="card card-pad"
                   style={{
                     textAlign: 'left',
@@ -499,13 +642,12 @@ export default function ReferencesView({
                       {sub.subject}
                     </strong>
                     <span
-                      className={`badge ${
-                        sub.pct === 100
+                      className={`badge ${sub.pct === 100
                           ? 'badge-success'
                           : sub.pct > 0
-                          ? 'badge-info'
-                          : ''
-                      }`}
+                            ? 'badge-info'
+                            : ''
+                        }`}
                     >
                       {sub.preparedCount}/{sub.topics.length}
                     </span>
@@ -574,20 +716,26 @@ export default function ReferencesView({
                 />
               </div>
 
-              <select
-                className="select"
-                value={selectedSubject}
-                onChange={(e) => setSelectedSubject(e.target.value)}
-              >
-                <option value="__ALL__">
-                  All Subjects in {activeExamNode.exam.shortName}
-                </option>
-                {activeExamNode.subjects.map((s) => (
-                  <option key={s.subject} value={s.subject}>
-                    {s.subject} ({s.preparedCount}/{s.topics.length})
-                  </option>
-                ))}
-              </select>
+              <MultiSelectFilter
+                options={activeExamNode.subjects.map((s) => ({
+                  value: s.subject,
+                  label: `${s.subject} (${s.preparedCount}/${s.topics.length})`,
+                  count: s.pyqCount,
+                }))}
+                selected={selectedSubjects}
+                onChange={(vals) => {
+                  setSelectedSubjects(vals);
+                  setSelectedUnitIds([]);
+                }}
+                placeholder={`Subjects in ${activeExamNode.exam.shortName}`}
+              />
+
+              <MultiSelectFilter
+                options={cascadingTopicOptions}
+                selected={selectedUnitIds}
+                onChange={setSelectedUnitIds}
+                placeholder="Topics / Units"
+              />
 
               <select
                 className="select"
@@ -604,6 +752,7 @@ export default function ReferencesView({
           <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
             {activeSubjectNodes.map((subNode) => {
               const filteredTopics = subNode.topics.filter((t) => {
+                if (selectedUnitIds.length > 0 && !selectedUnitIds.includes(t.unitId)) return false;
                 if (statusFilter === 'pending' && t.isPrepared) return false;
                 if (statusFilter === 'prepared' && !t.isPrepared) return false;
                 if (kw) {
@@ -698,6 +847,55 @@ export default function ReferencesView({
                     )}
                   </div>
 
+                  {/* Subject-Level Consolidated Chapters & Previous Concepts Covered */}
+                  {(subNode.topChapters?.length > 0 || subNode.topConcepts?.length > 0) && (
+                    <div
+                      style={{
+                        padding: '10px 12px',
+                        borderRadius: 10,
+                        background: 'var(--bg-subtle)',
+                        border: '1px solid var(--border)',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: 6,
+                      }}
+                    >
+                      <div className="xs muted" style={{ fontWeight: 700, textTransform: 'uppercase' }}>
+                        Subject Consolidation &mdash; Priority Chapters &amp; Previous Concepts Tested
+                      </div>
+                      {subNode.topChapters?.length > 0 && (
+                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5 }}>
+                          {subNode.topChapters.map(([ch, cnt]) => (
+                            <span key={ch} className="badge badge-primary" style={{ fontSize: '0.73rem' }}>
+                              {ch} ({cnt} PYQs)
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                      {subNode.topConcepts?.length > 0 && (
+                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5 }}>
+                          {subNode.topConcepts.map((c) => (
+                            <button
+                              key={c.topic}
+                              type="button"
+                              className="badge"
+                              style={{ cursor: 'pointer', fontSize: '0.72rem' }}
+                              onClick={() =>
+                                onSelectUnitForPyqs?.(
+                                  activeExamNode.exam.id,
+                                  'all',
+                                  c.topic
+                                )
+                              }
+                            >
+                              {c.topic} ({Array.from(c.years).sort((a, b) => b - a).slice(0, 2).join(', ')}) · {c.count}
+                            </button>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  )}
+
                   {/* Topic Level Cards inside this Subject */}
                   <div
                     style={{
@@ -712,11 +910,10 @@ export default function ReferencesView({
                         style={{
                           padding: 14,
                           borderRadius: 12,
-                          border: `1px solid ${
-                            topic.isPrepared
+                          border: `1px solid ${topic.isPrepared
                               ? 'var(--success)'
                               : 'var(--border)'
-                          }`,
+                            }`,
                           background: 'var(--bg-subtle)',
                           display: 'flex',
                           flexDirection: 'column',
@@ -771,15 +968,14 @@ export default function ReferencesView({
 
                           <button
                             type="button"
-                            className={`btn btn-sm ${
-                              topic.isPrepared ? 'btn-primary' : ''
-                            }`}
+                            className={`btn btn-sm ${topic.isPrepared ? 'btn-primary' : ''
+                              }`}
                             style={
                               topic.isPrepared
                                 ? {
-                                    background: 'var(--success)',
-                                    borderColor: 'var(--success)',
-                                  }
+                                  background: 'var(--success)',
+                                  borderColor: 'var(--success)',
+                                }
                                 : undefined
                             }
                             onClick={() => onToggleUnitCompleted?.(topic.unitId)}
@@ -819,9 +1015,47 @@ export default function ReferencesView({
                               style={{ marginTop: 0, marginBottom: 0 }}
                             >
                               {topic.detailedPoints.map((pt, i) => (
-                                <li key={i}>{pt}</li>
+                                <li key={i}>
+                                  {pt}{' '}
+                                  {topic.clauseHits?.[i] > 0 && (
+                                    <span className="badge badge-info" style={{ fontSize: '0.68rem', padding: '0 6px' }}>
+                                      {topic.clauseHits[i]} PYQ{topic.clauseHits[i] === 1 ? '' : 's'} matched
+                                    </span>
+                                  )}
+                                </li>
                               ))}
                             </ul>
+                          </div>
+                        )}
+
+                        {/* Previously Covered Concepts in This Topic */}
+                        {topic.concepts?.length > 0 && (
+                          <div>
+                            <div
+                              className="xs muted"
+                              style={{ fontWeight: 700, marginBottom: 5 }}
+                            >
+                              Previous Concepts Covered in PYQs:
+                            </div>
+                            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                              {topic.concepts.map((c) => (
+                                <button
+                                  key={c.topic}
+                                  type="button"
+                                  className="badge"
+                                  style={{ cursor: 'pointer', fontSize: '0.72rem' }}
+                                  onClick={() =>
+                                    onSelectUnitForPyqs?.(
+                                      activeExamNode.exam.id,
+                                      topic.unitId,
+                                      c.topic
+                                    )
+                                  }
+                                >
+                                  {c.topic} ({Array.from(c.years).sort((a, b) => b - a).slice(0, 2).join(', ')}) · {c.count}
+                                </button>
+                              ))}
+                            </div>
                           </div>
                         )}
 
@@ -1003,6 +1237,47 @@ export default function ReferencesView({
                                     })()}
                                   </div>
                                 </div>
+
+                                {Array.isArray(src.chapterLinks) &&
+                                  src.chapterLinks.length > 0 && (
+                                    <div
+                                      style={{
+                                        display: 'flex',
+                                        flexWrap: 'wrap',
+                                        gap: 6,
+                                      }}
+                                    >
+                                      {src.chapterLinks.map((cl, cIdx) => {
+                                        const cRes = resolveReferenceUrls(
+                                          { id: cl.driveHint || src.id, title: cl.label, url: cl.url },
+                                          driveConfig,
+                                          cl.url
+                                        );
+                                        if (!cRes.primaryUrl) return null;
+                                        return (
+                                          <a
+                                            key={cIdx}
+                                            href={cRes.primaryUrl}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="btn btn-sm"
+                                            style={{
+                                              textDecoration: 'none',
+                                              fontSize: '0.73rem',
+                                              padding: '3px 8px',
+                                              ...(cRes.isDrivePrimary
+                                                ? { borderColor: 'var(--success)', color: 'var(--success)' }
+                                                : {}),
+                                            }}
+                                          >
+                                            <BookOpen size={11} />
+                                            {cl.label}
+                                            <ExternalLink size={10} />
+                                          </a>
+                                        );
+                                      })}
+                                    </div>
+                                  )}
 
                                 {Array.isArray(src.chapters) &&
                                   src.chapters.length > 0 && (

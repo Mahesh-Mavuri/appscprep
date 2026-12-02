@@ -6,6 +6,8 @@
 
 const SHEETS_CFG_KEY_PREFIX = 'appscprep_sheets_cfg_';
 const DRIVE_CFG_KEY_PREFIX = 'appscprep_drive_cfg_';
+export const DEFAULT_DRIVE_FOLDER_URL =
+  'https://drive.google.com/drive/folders/1IpiPVmAK-LeccowG35di8IPGtPpFCWu1?usp=sharing';
 
 export function loadSheetsConfig(username) {
   const empty = { webAppUrl: '', syncKey: '', autoSync: true, lastSyncedAt: null };
@@ -32,8 +34,8 @@ export function saveSheetsConfig(username, cfg) {
 
 export function loadDriveConfig(username) {
   const empty = {
-    folderUrl: '',
-    driveOnlyMode: false,
+    folderUrl: DEFAULT_DRIVE_FOLDER_URL,
+    driveOnlyMode: true,
     sourceMappings: {},
     folders: [],
     files: [],

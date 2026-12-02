@@ -426,13 +426,14 @@ export default function App() {
             progress={progress}
             driveConfig={driveConfig}
             onToggleUnitCompleted={handleToggleUnitCompleted}
-            onSelectUnitForPyqs={(examId, syllabusUnitId) => {
+            onSelectUnitForPyqs={(examId, syllabusUnitId, searchQuery = '') => {
               setExplorerPreset({
                 resetOthers: true,
                 filters: {
                   examId: examId || 'all',
                   includeOverlap: true,
                   syllabusUnitId,
+                  ...(searchQuery ? { search: searchQuery } : {}),
                 },
               });
               setActiveTab('explorer');
@@ -483,13 +484,14 @@ export default function App() {
             driveConfig={driveConfig}
             focusSourceId={sourceFocusId}
             onClearFocus={() => setSourceFocusId(null)}
-            onSelectSourceForPyqs={(sourceId, examId = 'all') => {
+            onSelectSourceForPyqs={(sourceId, examId = 'all', searchQuery = '') => {
               setExplorerPreset({
                 resetOthers: true,
                 filters: {
                   sourceId,
                   examId: examId || 'all',
                   includeOverlap: true,
+                  ...(searchQuery ? { search: searchQuery } : {}),
                 },
               });
               setActiveTab('explorer');

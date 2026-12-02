@@ -10,6 +10,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { EXAMS, getExamShortName, resolveReferenceUrls } from '../lib/constants';
+import MultiSelectFilter from './MultiSelectFilter';
 
 export default function SourcesView({
   sources,
@@ -20,16 +21,16 @@ export default function SourcesView({
   onSelectSourceForPyqs,
 }) {
   const [search, setSearch] = useState('');
-  const [examFilter, setExamFilter] = useState('all');
-  const [subjectFilter, setSubjectFilter] = useState('all');
+  const [examFilters, setExamFilters] = useState([]);
+  const [subjectFilters, setSubjectFilters] = useState([]);
   const [highlightedId, setHighlightedId] = useState(null);
 
   useEffect(() => {
     if (!focusSourceId) return;
     setHighlightedId(focusSourceId);
     setSearch('');
-    setExamFilter('all');
-    setSubjectFilter('all');
+    setExamFilters([]);
+    setSubjectFilters([]);
     setTimeout(() => {
       const el = document.getElementById(`source-card-${focusSourceId}`);
       if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -37,41 +38,73 @@ export default function SourcesView({
     onClearFocus?.();
   }, [focusSourceId, onClearFocus]);
 
+  // Cascading: Subject options derive strictly from sources belonging to selected Exams
   const subjectOptions = useMemo(() => {
     const set = new Set();
     sources.forEach((s) => {
+      if (
+        examFilters.length > 0 &&
+        !(Array.isArray(s.exams) && examFilters.some((id) => s.exams.includes(id)))
+      ) {
+        return;
+      }
       if (s.subject) set.add(s.subject);
     });
     return Array.from(set).sort();
-  }, [sources]);
+  }, [sources, examFilters]);
 
-  // Precompute live PYQ counts per sourceId and per (sourceId, examId)
+  // Precompute live PYQ counts, exact chapters tested & recurring concepts per sourceId
   const pyqCountBySource = useMemo(() => {
     const map = new Map();
     for (const q of questions) {
       if (!q.sourceId) continue;
+      if (
+        examFilters.length > 0 &&
+        !examFilters.includes(q.examId) &&
+        !(Array.isArray(q.examCrossRefs) && examFilters.some((id) => q.examCrossRefs.includes(id)))
+      ) {
+        continue;
+      }
       if (!map.has(q.sourceId)) {
-        map.set(q.sourceId, { total: 0, byExam: {} });
+        map.set(q.sourceId, {
+          total: 0,
+          byExam: {},
+          chaptersMap: new Map(),
+          conceptsMap: new Map(),
+        });
       }
       const entry = map.get(q.sourceId);
       entry.total += 1;
       if (q.examId) {
         entry.byExam[q.examId] = (entry.byExam[q.examId] || 0) + 1;
       }
+      if (q.sourceChapter) {
+        const ck = q.sourceChapter.trim();
+        entry.chaptersMap.set(ck, (entry.chaptersMap.get(ck) || 0) + 1);
+      }
+      if (q.topic) {
+        const tk = q.topic.trim();
+        if (!entry.conceptsMap.has(tk)) {
+          entry.conceptsMap.set(tk, { topic: tk, count: 0, years: new Set() });
+        }
+        const c = entry.conceptsMap.get(tk);
+        c.count += 1;
+        if (q.year) c.years.add(q.year);
+      }
     }
     return map;
-  }, [questions]);
+  }, [questions, examFilters]);
 
   const filteredSources = useMemo(() => {
     const kw = search.trim().toLowerCase();
     return sources.filter((src) => {
       if (
-        examFilter !== 'all' &&
-        !(Array.isArray(src.exams) && src.exams.includes(examFilter))
+        examFilters.length > 0 &&
+        !(Array.isArray(src.exams) && examFilters.some((id) => src.exams.includes(id)))
       ) {
         return false;
       }
-      if (subjectFilter !== 'all' && src.subject !== subjectFilter) {
+      if (subjectFilters.length > 0 && !subjectFilters.includes(src.subject)) {
         return false;
       }
       if (kw) {
@@ -92,7 +125,7 @@ export default function SourcesView({
       }
       return true;
     });
-  }, [sources, search, examFilter, subjectFilter]);
+  }, [sources, search, examFilters, subjectFilters]);
 
   return (
     <div>
@@ -136,31 +169,22 @@ export default function SourcesView({
             />
           </div>
 
-          <select
-            className="select"
-            value={examFilter}
-            onChange={(e) => setExamFilter(e.target.value)}
-          >
-            <option value="all">All Exams</option>
-            {EXAMS.map((ex) => (
-              <option key={ex.id} value={ex.id}>
-                {ex.shortName}
-              </option>
-            ))}
-          </select>
+          <MultiSelectFilter
+            options={EXAMS.map((ex) => ({ value: ex.id, label: ex.shortName }))}
+            selected={examFilters}
+            onChange={(vals) => {
+              setExamFilters(vals);
+              setSubjectFilters([]);
+            }}
+            placeholder="All Exams"
+          />
 
-          <select
-            className="select"
-            value={subjectFilter}
-            onChange={(e) => setSubjectFilter(e.target.value)}
-          >
-            <option value="all">All Subjects</option>
-            {subjectOptions.map((sub) => (
-              <option key={sub} value={sub}>
-                {sub}
-              </option>
-            ))}
-          </select>
+          <MultiSelectFilter
+            options={subjectOptions.map((sub) => ({ value: sub, label: sub }))}
+            selected={subjectFilters}
+            onChange={setSubjectFilters}
+            placeholder="Subjects"
+          />
         </div>
       </div>
 
@@ -238,6 +262,106 @@ export default function SourcesView({
                         <li key={idx}>{ch}</li>
                       ))}
                     </ul>
+                  </div>
+                )}
+
+                {Array.isArray(src.chapterLinks) && src.chapterLinks.length > 0 && (
+                  <div
+                    style={{
+                      display: 'flex',
+                      flexWrap: 'wrap',
+                      gap: 6,
+                      marginBottom: 10,
+                    }}
+                  >
+                    {src.chapterLinks.map((cl, cIdx) => {
+                      const cRes = resolveReferenceUrls(
+                        { id: cl.driveHint || src.id, title: cl.label, url: cl.url },
+                        driveConfig,
+                        cl.url
+                      );
+                      if (!cRes.primaryUrl) return null;
+                      return (
+                        <a
+                          key={cIdx}
+                          href={cRes.primaryUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn btn-sm"
+                          style={{
+                            textDecoration: 'none',
+                            fontSize: '0.74rem',
+                            padding: '4px 8px',
+                            ...(cRes.isDrivePrimary
+                              ? { borderColor: 'var(--success)', color: 'var(--success)' }
+                              : {}),
+                          }}
+                        >
+                          <BookOpen size={11} />
+                          {cl.label}
+                          <ExternalLink size={11} />
+                        </a>
+                      );
+                    })}
+                  </div>
+                )}
+
+                {stats.chaptersMap?.size > 0 && (
+                  <div
+                    style={{
+                      padding: '8px 10px',
+                      borderRadius: 8,
+                      background: 'var(--bg-subtle)',
+                      border: '1px solid var(--border)',
+                      marginBottom: 8,
+                    }}
+                  >
+                    <div
+                      className="xs"
+                      style={{
+                        fontWeight: 700,
+                        textTransform: 'uppercase',
+                        color: 'var(--text-muted)',
+                        marginBottom: 4,
+                      }}
+                    >
+                      High-Yield Chapters &amp; Previous Concepts Asked ({stats.total} PYQs)
+                    </div>
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5, marginBottom: 6 }}>
+                      {Array.from(stats.chaptersMap.entries())
+                        .sort((a, b) => b[1] - a[1])
+                        .slice(0, 4)
+                        .map(([ch, cnt]) => (
+                          <span key={ch} className="badge badge-primary" style={{ fontSize: '0.73rem' }}>
+                            {ch} ({cnt})
+                          </span>
+                        ))}
+                    </div>
+                    {stats.conceptsMap?.size > 0 && (
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5 }}>
+                        {Array.from(stats.conceptsMap.values())
+                          .sort((a, b) => b.count - a.count)
+                          .slice(0, 6)
+                          .map((c) => (
+                            <button
+                              key={c.topic}
+                              type="button"
+                              className="badge"
+                              style={{ cursor: 'pointer', fontSize: '0.72rem' }}
+                              title={`Click to view ${c.count} PYQs on "${c.topic}"`}
+                              onClick={() =>
+                                onSelectSourceForPyqs(
+                                  src.id,
+                                  examFilters[0] || 'all',
+                                  c.topic
+                                )
+                              }
+                            >
+                              {c.topic} ({Array.from(c.years).sort((a, b) => b - a).slice(0, 2).join(', ')}) · {c.count}
+                            </button>
+                          ))}
+                      </div>
+                    )}
                   </div>
                 )}
 
@@ -405,7 +529,7 @@ export default function SourcesView({
                 <button
                   type="button"
                   className={`btn btn-sm ${stats.total > 0 ? 'btn-primary' : ''}`}
-                  onClick={() => onSelectSourceForPyqs(src.id, examFilter)}
+                  onClick={() => onSelectSourceForPyqs(src.id, examFilters[0] || 'all')}
                 >
                   <BookOpen size={14} />
                   View {stats.total} mapped PYQs

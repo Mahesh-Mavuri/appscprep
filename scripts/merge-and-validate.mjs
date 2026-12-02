@@ -81,57 +81,103 @@ function buildSyllabusMatchers() {
 }
 
 /**
- * Links every APPSC question across all exams and syllabus units sharing that topic
- * so topic-wise exploration surfaces overlapping questions from every notification.
+ * Strictly recomputes cross-exam overlaps (`examCrossRefs`) and `relatedUnitIds` from
+ * `data/syllabus.json` without keeping false legacy cross-exam broadcasts.
  */
 function annotateCrossSyllabusCoverage(questions) {
   const unitEntries = buildSyllabusMatchers();
   if (unitEntries.length === 0) return;
+
+  const isTrulyCommonGsmaStage = (stage = '', unitId = '') => {
+    if (String(unitId || '').startsWith('GSMA-')) return true;
+    const s = String(stage || '').toLowerCase();
+    if (/paper[-\s]?(ii|iii|iv|v)\b/.test(s) || /\bmains\b/.test(s) || /\bpart[-\s]?b\b/.test(s)) {
+      return false;
+    }
+    return /\b(prelims|screening|part[-\s]?a|common\s+10)\b/.test(s) || /\bpaper[-\s]?i\b/.test(s);
+  };
 
   for (const q of questions) {
     if (q.sourceUrl && URL_REPLACEMENTS.has(q.sourceUrl)) {
       q.sourceUrl = URL_REPLACEMENTS.get(q.sourceUrl);
     }
 
+    const uid = String(q.syllabusUnitId || '');
+    const isExamExclusiveUnit =
+      uid.startsWith('aee-') ||
+      uid.startsWith('eo-') ||
+      uid.startsWith('ipo-') ||
+      /parva|agama|vaikhanasa|pancharatra|endowment|act 30\/1987|transformers|alternator|circuit breaker|synchronous motor/i.test(
+        `${q.questionText || ''} ${q.topic || ''} ${q.paper || ''}`
+      );
+
+    // Wipe stale cross-refs so non-overlapping Paper-II/III items (like EO Mahabharata Parvas or AEE Machines) never leak onto wrong exams
+    const relSet = new Set();
+    const crossSet = new Set();
+
     const qBucket = normalizeSubjectBucket(`${q.subject || ''} ${q.topic || ''} ${q.syllabusUnitTitle || ''}`);
-    const qTokens = new Set(extractUnitTokens(`${q.questionText || ''} ${q.topic || ''} ${q.syllabusUnitTitle || ''} ${q.answerExplanation || ''}`));
+    const qTokens = new Set(extractUnitTokens(`${q.questionText || ''} ${q.topic || ''} ${q.syllabusUnitTitle || ''}`));
 
     const matches = [];
-    for (const ue of unitEntries) {
-      if (ue.unitId === q.syllabusUnitId) continue;
-      if (ue.bucket !== qBucket && !(ue.bucket === 'history' && qBucket === 'welfare_society') && !(ue.bucket === 'polity' && qBucket === 'welfare_society')) {
-        continue;
-      }
-      let overlap = 0;
-      for (const t of ue.tokens) {
-        if (qTokens.has(t)) overlap++;
-      }
-      if (overlap >= 2) {
-        matches.push({ unitId: ue.unitId, appliesToExams: ue.appliesToExams, overlap });
+    if (!isExamExclusiveUnit) {
+      for (const ue of unitEntries) {
+        if (ue.unitId === uid) continue;
+        if (ue.unitId.startsWith('aee-') || ue.unitId.startsWith('eo-') || ue.unitId.startsWith('ipo-')) {
+          continue;
+        }
+        if (
+          ue.bucket !== qBucket &&
+          !(ue.bucket === 'history' && qBucket === 'welfare_society') &&
+          !(ue.bucket === 'polity' && qBucket === 'welfare_society')
+        ) {
+          continue;
+        }
+        let overlap = 0;
+        for (const t of ue.tokens) {
+          if (qTokens.has(t)) overlap++;
+        }
+        if (overlap >= 3) {
+          matches.push({ unitId: ue.unitId, appliesToExams: ue.appliesToExams, overlap });
+        }
       }
     }
 
     matches.sort((a, b) => b.overlap - a.overlap);
-    const topMatches = matches.slice(0, 6);
-    const relSet = new Set(Array.isArray(q.relatedUnitIds) ? q.relatedUnitIds : []);
-    const crossSet = new Set(Array.isArray(q.examCrossRefs) ? q.examCrossRefs : []);
-
-    for (const m of topMatches) {
+    for (const m of matches.slice(0, 4)) {
       relSet.add(m.unitId);
       for (const exId of m.appliesToExams) {
         if (exId !== q.examId) crossSet.add(exId);
       }
     }
 
-    // Ensure Common GSMA units also project to all exams using Common Paper-I
-    if ((q.syllabusUnitId && q.syllabusUnitId.startsWith('GSMA-')) || q.stage?.toLowerCase().includes('paper-i')) {
+    if (isTrulyCommonGsmaStage(q.stage, uid) && !isExamExclusiveUnit) {
       for (const exId of ['group1', 'group2', 'aee_electrical', 'ipo', 'aswo_bc_welfare', 'eo_grade3']) {
         if (exId !== q.examId) crossSet.add(exId);
       }
     }
 
+    // Group-I & Group-II share AP History / Economy / Constitution with ASWO Paper-II/III (NOT AEE/IPO/EO)
+    if (q.examId === 'aswo_bc_welfare' && (uid.startsWith('welf-p2-') || uid.startsWith('welf-p3-'))) {
+      crossSet.add('group1');
+      crossSet.add('group2');
+    } else if (q.examId === 'group2' && (uid.startsWith('g2-m1-') || uid.startsWith('g2-m2-') || uid.startsWith('g2-p-'))) {
+      crossSet.add('group1');
+      if (qBucket === 'history' || qBucket === 'polity' || qBucket === 'welfare_society') {
+        crossSet.add('aswo_bc_welfare');
+      }
+    }
+
     if (relSet.size > 0) q.relatedUnitIds = Array.from(relSet);
-    if (crossSet.size > 0) q.examCrossRefs = Array.from(crossSet);
+    else delete q.relatedUnitIds;
+
+    if (crossSet.size > 0) {
+      q.examCrossRefs = Array.from(crossSet);
+    } else {
+      q.examCrossRefs = [];
+      if (isExamExclusiveUnit) {
+        q.overlapNote = `Exam-specific syllabus (${EXAM_SHORT[q.examId] || q.examId} ${q.stage || ''}).`;
+      }
+    }
   }
 }
 

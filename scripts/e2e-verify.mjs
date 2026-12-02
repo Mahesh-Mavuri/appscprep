@@ -73,6 +73,24 @@ async function runViewportChecks(browser, viewport, label) {
     await page.waitForTimeout(200);
   }
 
+  // 3b. Verify Prelims/Mains stage segregation & strict cascading multi-select Subject filtering
+  await page.locator('button:visible:has-text("Mains / Core Papers")').first().click();
+  await page.waitForTimeout(250);
+  await page.locator('.tabs-scroll button:visible:has-text("AEE Electrical")').first().click();
+  await page.waitForTimeout(250);
+  await page.locator('button:visible:has-text("Filters")').first().click();
+  await page.waitForTimeout(250);
+  const subjBtn = page.locator('button:visible:has-text("All Subjects")').first();
+  await subjBtn.click();
+  await page.waitForTimeout(200);
+  const cascadeTxt = await page.textContent('body');
+  if (/Hindu Philosophy/i.test(cascadeTxt)) {
+    throw new Error(`[${label}] Cascading filter failed: AEE Electrical Mains showed Hindu Philosophy subject!`);
+  }
+  await page.locator('.tabs-scroll button:visible:has-text("All Exams")').first().click();
+  await page.locator('button:visible:has-text("All Stages")').first().click();
+  await page.waitForTimeout(200);
+
   // 4. Test Learning Paths view (Exam -> Subject -> Topic roadmap + Overlap)
   await page.locator(`button:visible:has-text("${isMobile ? 'Paths' : 'Learning Paths'}")`).first().click();
   await page.waitForTimeout(400);
@@ -81,12 +99,12 @@ async function runViewportChecks(browser, viewport, label) {
     throw new Error(`[${label}] Learning Paths view did not render roadmap/overlaps`);
   }
 
-  // 4b. Test Portal-Level References Hierarchy (Exam -> Subject -> Topic + Topic Progress Toggle)
+  // 4b. Test Portal-Level References Hierarchy (Exam -> Stage -> Subject Consolidation -> Topic & Progress Toggle)
   await page.locator(`button:visible:has-text("${isMobile ? 'Refs' : 'References'}")`).first().click();
   await page.waitForTimeout(400);
   const refsTxt = await page.textContent('body');
-  if (!/Level 1/i.test(refsTxt) || !/Level 2/i.test(refsTxt) || !/Mark Topic Prepared/i.test(refsTxt)) {
-    throw new Error(`[${label}] References 3-tier hierarchy or topic tracker not rendered`);
+  if (!/Level 1/i.test(refsTxt) || !/Level 2/i.test(refsTxt) || !/Stage Segregation/i.test(refsTxt) || !/Mark Topic Prepared/i.test(refsTxt)) {
+    throw new Error(`[${label}] References 3-tier hierarchy, Prelims/Mains stage toggle, or topic tracker not rendered`);
   }
   await page.locator('button:visible:has-text("Mark Topic Prepared")').first().click();
   await page.waitForTimeout(250);
@@ -110,12 +128,12 @@ async function runViewportChecks(browser, viewport, label) {
     throw new Error(`[${label}] AEE view should NOT contain Civil Engineering Soil Mechanics!`);
   }
 
-  // 6. Test Sources & Chapters view (Authoritative Portals + Free Resources)
+  // 6. Test Sources & Chapters view (Authoritative Portals + High-Yield Chapters/Concepts)
   await page.locator('button:visible:has-text("Sources")').first().click();
   await page.waitForTimeout(400);
   const srcText = await page.textContent('body');
-  if (!/NPTEL|NCERT|India Code|Endowments/i.test(srcText)) {
-    throw new Error(`[${label}] Authoritative gov/institution sources missing`);
+  if (!/NPTEL|NCERT|India Code|Endowments/i.test(srcText) || !/High-Yield Chapters/i.test(srcText)) {
+    throw new Error(`[${label}] Authoritative sources or chapter/concept consolidation missing`);
   }
 
   // 7. Test Preparedness & Weightage Tracker view

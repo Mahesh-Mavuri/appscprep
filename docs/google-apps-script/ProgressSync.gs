@@ -55,7 +55,7 @@ function handleRequest_(params, body) {
   }
 
   if (action === 'listDriveFiles') {
-    var folderId = ((body && body.folderId) || params.folderId || props.getProperty('DRIVE_FOLDER_ID') || '').trim();
+    var folderId = ((body && body.folderId) || params.folderId || props.getProperty('DRIVE_FOLDER_ID') || '1IpiPVmAK-LeccowG35di8IPGtPpFCWu1').trim();
     if (!folderId) {
       return outputResponse_({ ok: false, error: 'Missing Google Drive folderId (or DRIVE_FOLDER_ID Script Property).' }, callback);
     }
@@ -151,6 +151,65 @@ function handleRequest_(params, body) {
   }
 
   return outputResponse_({ ok: false, error: 'Unsupported action: ' + action }, callback);
+}
+
+/**
+ * Optional one-click setup in Apps Script Editor:
+ * Creates organized subfolders inside APPSC_Reference_Books (1IpiPVmAK-LeccowG35di8IPGtPpFCWu1)
+ * and fetches public official Constitution / statutory PDFs directly into your Drive.
+ */
+function setupAppscDriveLibrary() {
+  var props = PropertiesService.getScriptProperties();
+  var folderId = props.getProperty('DRIVE_FOLDER_ID') || '1IpiPVmAK-LeccowG35di8IPGtPpFCWu1';
+  var root = DriveApp.getFolderById(folderId);
+  var subNames = [
+    '01_NCERT_Books',
+    '02_AP_History_Culture',
+    '03_Polity_Bare_Acts',
+    '04_Economy_Surveys',
+    '05_AEE_Electrical',
+    '06_IPO_Management',
+    '07_ASWO_Welfare_Acts',
+    '08_EO_Endowments_Act30',
+    '09_Science_ISRO_NDMA',
+    '10_Mental_Ability_Ethics',
+  ];
+  var created = {};
+  for (var i = 0; i < subNames.length; i++) {
+    var existing = root.getFoldersByName(subNames[i]);
+    created[subNames[i]] = existing.hasNext() ? existing.next() : root.createFolder(subNames[i]);
+  }
+  var seedPdfs = [
+    {
+      folder: '03_Polity_Bare_Acts',
+      name: 'Constitution_of_India_Official.pdf',
+      url: 'https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf',
+    },
+    {
+      folder: '07_ASWO_Welfare_Acts',
+      name: 'SC_ST_Prevention_of_Atrocities_Act_1989.pdf',
+      url: 'https://www.indiacode.nic.in/bitstream/123456789/15338/1/scheduled_castes_and_the_scheduled_tribes.pdf',
+    },
+    {
+      folder: '10_Mental_Ability_Ethics',
+      name: '2nd_ARC_4th_Report_Ethics_in_Governance.pdf',
+      url: 'https://darpg.gov.in/sites/default/files/ethics4.pdf',
+    },
+  ];
+  for (var j = 0; j < seedPdfs.length; j++) {
+    var item = seedPdfs[j];
+    var f = created[item.folder];
+    if (f.getFilesByName(item.name).hasNext()) continue;
+    try {
+      var resp = UrlFetchApp.fetch(item.url, { followRedirects: true, muteHttpExceptions: true });
+      if (resp.getResponseCode() === 200) {
+        var blob = resp.getBlob().setName(item.name);
+        f.createFile(blob);
+      }
+    } catch (e) {
+      Logger.log('Skipped seed ' + item.name + ': ' + e.message);
+    }
+  }
 }
 
 function collectDriveTree_(folder, prefix, depth, files, folders) {

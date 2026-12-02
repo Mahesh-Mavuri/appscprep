@@ -19,10 +19,12 @@ import {
   getExamShortName,
   getPaperUnits,
   getQuestionUnitIds,
+  getStageBucket,
   getUnitId,
   matchSourcesForUnit,
   resolveReferenceUrls,
 } from '../lib/constants';
+import MultiSelectFilter from './MultiSelectFilter';
 
 export default function SyllabusView({
   syllabus,
@@ -42,8 +44,9 @@ export default function SyllabusView({
   const [activeExamTab, setActiveExamTab] = useState(
     exams[0]?.id || 'common_gsma'
   );
-  const [stageFilter, setStageFilter] = useState('all');
-  const [subjectFilter, setSubjectFilter] = useState('all');
+  const [stageBucket, setStageBucket] = useState('all'); // all | prelims | mains
+  const [stageFilters, setStageFilters] = useState([]);
+  const [subjectFilters, setSubjectFilters] = useState([]);
   const [searchTerm, setSearchTerm] = useState('');
   const [highlightedUnitId, setHighlightedUnitId] = useState(null);
 
@@ -55,8 +58,9 @@ export default function SyllabusView({
           ? 'common_gsma'
           : focusTarget.examId
       );
-      setStageFilter('all');
-      setSubjectFilter('all');
+      setStageBucket('all');
+      setStageFilters([]);
+      setSubjectFilters([]);
     }
     if (focusTarget.unitId) {
       setHighlightedUnitId(focusTarget.unitId);
@@ -108,7 +112,7 @@ export default function SyllabusView({
     [exams, activeExamTab]
   );
 
-  // Dynamic stages & subjects for active exam
+  // Dynamic stages & subjects for active exam + stageBucket + selected stages
   const { stageOptions, subjectOptions, examProgressStats } = useMemo(() => {
     if (!activeExam) {
       return {
@@ -124,12 +128,20 @@ export default function SyllabusView({
     let totalUnits = 0;
     let doneUnits = 0;
     for (const p of activeExam.papers || []) {
-      if (p.stage) stages.add(p.stage);
+      const bucketOk =
+        stageBucket === 'all' ||
+        getStageBucket(p.stage, p.name) === stageBucket;
+      if (bucketOk && p.stage) stages.add(p.stage);
+      const stageOk =
+        bucketOk &&
+        (stageFilters.length === 0 || stageFilters.includes(p.stage));
       const pUnits = getPaperUnits(p, commonGsmaUnits);
       for (const u of pUnits) {
-        if (u.subject) subs.add(u.subject);
-        totalUnits++;
-        if (completedSet.has(getUnitId(u))) doneUnits++;
+        if (stageOk && u.subject) subs.add(u.subject);
+        if (bucketOk) {
+          totalUnits++;
+          if (completedSet.has(getUnitId(u))) doneUnits++;
+        }
       }
     }
     return {
@@ -137,7 +149,7 @@ export default function SyllabusView({
       subjectOptions: Array.from(subs).sort(),
       examProgressStats: { totalUnits, completedUnits: doneUnits },
     };
-  }, [activeExam, commonGsmaUnits, completedSet]);
+  }, [activeExam, commonGsmaUnits, completedSet, stageBucket, stageFilters]);
 
   function findSourcesForUnit(unit, examId) {
     return matchSourcesForUnit(unit, examId, sources);
@@ -146,7 +158,9 @@ export default function SyllabusView({
   const kw = searchTerm.trim().toLowerCase();
 
   function unitMatchesSearch(unit) {
-    if (subjectFilter !== 'all' && unit.subject !== subjectFilter) return false;
+    if (subjectFilters.length > 0 && !subjectFilters.includes(unit.subject)) {
+      return false;
+    }
     if (!kw) return true;
     const text = [
       unit.id,
@@ -208,8 +222,9 @@ export default function SyllabusView({
             className={`tab-btn ${activeExamTab === ex.id ? 'active' : ''}`}
             onClick={() => {
               setActiveExamTab(ex.id);
-              setStageFilter('all');
-              setSubjectFilter('all');
+              setStageBucket('all');
+              setStageFilters([]);
+              setSubjectFilters([]);
               setHighlightedUnitId(null);
             }}
           >
@@ -221,8 +236,9 @@ export default function SyllabusView({
           className={`tab-btn ${activeExamTab === 'common_gsma' ? 'active' : ''}`}
           onClick={() => {
             setActiveExamTab('common_gsma');
-            setStageFilter('all');
-            setSubjectFilter('all');
+            setStageBucket('all');
+            setStageFilters([]);
+            setSubjectFilters([]);
             setHighlightedUnitId(null);
           }}
         >
@@ -230,7 +246,7 @@ export default function SyllabusView({
         </button>
       </div>
 
-      {/* Stage + Subject Filter Bar */}
+      {/* Stage + Subject Multi-Select Filter Bar */}
       <div className="card card-pad" style={{ marginBottom: 14 }}>
         <div
           style={{
@@ -241,36 +257,52 @@ export default function SyllabusView({
             justifyContent: 'space-between',
           }}
         >
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, flex: '1 1 260px' }}>
-            {stageOptions.length > 0 && (
-              <select
-                className="select"
-                style={{ width: 'auto', minWidth: 165 }}
-                value={stageFilter}
-                onChange={(e) => setStageFilter(e.target.value)}
-              >
-                <option value="all">All Stages (Prelims + Mains)</option>
-                {stageOptions.map((st) => (
-                  <option key={st} value={st}>
-                    {st}
-                  </option>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, flex: '1 1 320px', alignItems: 'center' }}>
+            {activeExam && (
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                {[
+                  { id: 'all', label: 'All Stages' },
+                  { id: 'prelims', label: 'Prelims / Paper-I' },
+                  { id: 'mains', label: 'Mains / Core Papers' },
+                ].map((b) => (
+                  <button
+                    key={b.id}
+                    type="button"
+                    className={`btn btn-sm ${stageBucket === b.id ? 'btn-primary' : ''}`}
+                    onClick={() => {
+                      setStageBucket(b.id);
+                      setStageFilters([]);
+                      setSubjectFilters([]);
+                    }}
+                  >
+                    {b.label}
+                  </button>
                 ))}
-              </select>
+              </div>
             )}
 
-            <select
-              className="select"
-              style={{ width: 'auto', minWidth: 185 }}
-              value={subjectFilter}
-              onChange={(e) => setSubjectFilter(e.target.value)}
-            >
-              <option value="all">All Subjects ({subjectOptions.length})</option>
-              {subjectOptions.map((sub) => (
-                <option key={sub} value={sub}>
-                  {sub}
-                </option>
-              ))}
-            </select>
+            {stageOptions.length > 0 && (
+              <div style={{ minWidth: 185 }}>
+                <MultiSelectFilter
+                  options={stageOptions.map((st) => ({ value: st, label: st }))}
+                  selected={stageFilters}
+                  onChange={(vals) => {
+                    setStageFilters(vals);
+                    setSubjectFilters([]);
+                  }}
+                  placeholder="Specific Stages"
+                />
+              </div>
+            )}
+
+            <div style={{ minWidth: 200 }}>
+              <MultiSelectFilter
+                options={subjectOptions.map((sub) => ({ value: sub, label: sub }))}
+                selected={subjectFilters}
+                onChange={setSubjectFilters}
+                placeholder="Subjects"
+              />
+            </div>
           </div>
 
           <div style={{ minWidth: 190 }}>
@@ -380,11 +412,16 @@ export default function SyllabusView({
 
           {/* Papers & Units */}
           {(activeExam.papers || [])
-            .filter((p) => stageFilter === 'all' || p.stage === stageFilter)
+            .filter(
+              (p) =>
+                (stageBucket === 'all' ||
+                  getStageBucket(p.stage, p.name) === stageBucket) &&
+                (stageFilters.length === 0 || stageFilters.includes(p.stage))
+            )
             .map((paper) => {
               const paperUnits = getPaperUnits(paper, commonGsmaUnits);
               const filteredUnits = paperUnits.filter(unitMatchesSearch);
-              if ((kw || subjectFilter !== 'all') && filteredUnits.length === 0) return null;
+              if ((kw || subjectFilters.length > 0) && filteredUnits.length === 0) return null;
 
               const doneInPaper = paperUnits.filter((u) => completedSet.has(getUnitId(u))).length;
 

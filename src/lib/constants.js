@@ -132,18 +132,34 @@ export function buildSyllabusIndex(syllabus) {
 }
 
 /**
- * Matches a question against an explicit unitId, optionally including
+ * Classifies an exam paper or question stage consistently into
+ * 'prelims' (Prelims / Screening / Paper-I GSMA / Part-A) vs 'mains' (Mains / Paper-II & III / Part-B).
+ */
+export function getStageBucket(stageStr = '', paperStr = '') {
+  const s = `${stageStr || ''} ${paperStr || ''}`.toLowerCase();
+  if (s.includes('prelim')) return 'prelims';
+  if (s.includes('screen') && !s.includes('part-b')) return 'prelims';
+  if ((s.includes('paper-i') || s.includes('paper i')) && !s.includes('paper-ii') && !s.includes('paper-iii') && !s.includes('mains')) {
+    return 'prelims';
+  }
+  if (s.includes('part-a') || s.includes('common 10')) return 'prelims';
+  return 'mains';
+}
+
+/**
+ * Matches a question against an explicit unitId (or array of unitIds), optionally including
  * overlapping syllabus units in `relatedUnitIds`.
  */
-export function matchesUnit(question, unitId, includeOverlap = true) {
-  if (!unitId || unitId === 'all') return true;
-  if (question.syllabusUnitId === unitId) return true;
-  if (
-    includeOverlap &&
-    Array.isArray(question.relatedUnitIds) &&
-    question.relatedUnitIds.includes(unitId)
-  ) {
-    return true;
+export function matchesUnit(question, unitIdOrList, includeOverlap = true) {
+  const list = Array.isArray(unitIdOrList)
+    ? unitIdOrList
+    : !unitIdOrList || unitIdOrList === 'all'
+    ? []
+    : [unitIdOrList];
+  if (list.length === 0) return true;
+  if (list.includes(question.syllabusUnitId)) return true;
+  if (includeOverlap && Array.isArray(question.relatedUnitIds)) {
+    return question.relatedUnitIds.some((rid) => list.includes(rid));
   }
   return false;
 }
@@ -270,17 +286,18 @@ export function matchSourcesForUnit(unit, examId, sources = []) {
 }
 
 /**
- * Checks whether a question belongs to an exam directly or via `examCrossRefs`.
+ * Checks whether a question belongs to one or more examIds directly or via `examCrossRefs`.
  */
-export function matchesExam(question, examId, includeOverlap = false) {
-  if (!examId || examId === 'all') return true;
-  if (question.examId === examId) return true;
-  if (
-    includeOverlap &&
-    Array.isArray(question.examCrossRefs) &&
-    question.examCrossRefs.includes(examId)
-  ) {
-    return true;
+export function matchesExam(question, examIdOrList, includeOverlap = false) {
+  const list = Array.isArray(examIdOrList)
+    ? examIdOrList
+    : !examIdOrList || examIdOrList === 'all'
+    ? []
+    : [examIdOrList];
+  if (list.length === 0) return true;
+  if (list.includes(question.examId)) return true;
+  if (includeOverlap && Array.isArray(question.examCrossRefs)) {
+    return question.examCrossRefs.some((id) => list.includes(id));
   }
   return false;
 }

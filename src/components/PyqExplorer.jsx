@@ -30,27 +30,65 @@ import {
   buildSyllabusIndex,
   getExamShortName,
   getOptionLetter,
+  getStageBucket,
   matchesExam,
   matchesUnit,
   resolveReferenceUrls,
 } from '../lib/constants';
+import MultiSelectFilter from './MultiSelectFilter';
 
 const DEFAULT_FILTERS = {
   search: '',
-  examId: 'all',
+  examIds: [],
   includeOverlap: true,
-  stage: 'all',
-  subject: 'all',
-  syllabusUnitId: 'all',
+  stageBucket: 'all', // all | prelims | mains
+  stages: [],
+  subjects: [],
+  syllabusUnitIds: [],
   clauseSearch: '',
-  sourceId: 'all',
+  sourceIds: [],
   yearFrom: YEAR_MIN,
   yearTo: YEAR_MAX,
-  keyStatus: 'all',
-  weightage: 'all',
+  keyStatuses: [],
+  weightages: [],
   progressFilter: 'all',
   repeatedOnly: false,
 };
+
+function normalizePresetFilters(raw = {}) {
+  const out = {};
+  if (raw.search !== undefined) out.search = raw.search;
+  if (raw.clauseSearch !== undefined) out.clauseSearch = raw.clauseSearch;
+  if (raw.includeOverlap !== undefined) out.includeOverlap = raw.includeOverlap;
+  if (raw.stageBucket !== undefined) out.stageBucket = raw.stageBucket;
+  if (raw.repeatedOnly !== undefined) out.repeatedOnly = raw.repeatedOnly;
+  if (raw.progressFilter !== undefined) out.progressFilter = raw.progressFilter;
+  if (raw.yearFrom !== undefined) out.yearFrom = raw.yearFrom;
+  if (raw.yearTo !== undefined) out.yearTo = raw.yearTo;
+
+  if (Array.isArray(raw.examIds)) out.examIds = raw.examIds;
+  else if (raw.examId && raw.examId !== 'all') out.examIds = [raw.examId];
+
+  if (Array.isArray(raw.stages)) out.stages = raw.stages;
+  else if (raw.stage && raw.stage !== 'all') out.stages = [raw.stage];
+
+  if (Array.isArray(raw.subjects)) out.subjects = raw.subjects;
+  else if (raw.subject && raw.subject !== 'all') out.subjects = [raw.subject];
+
+  if (Array.isArray(raw.syllabusUnitIds)) out.syllabusUnitIds = raw.syllabusUnitIds;
+  else if (raw.syllabusUnitId && raw.syllabusUnitId !== 'all') out.syllabusUnitIds = [raw.syllabusUnitId];
+
+  if (Array.isArray(raw.sourceIds)) out.sourceIds = raw.sourceIds;
+  else if (raw.sourceId && raw.sourceId !== 'all') out.sourceIds = [raw.sourceId];
+
+  if (Array.isArray(raw.keyStatuses)) out.keyStatuses = raw.keyStatuses;
+  else if (raw.keyStatus && raw.keyStatus !== 'all') out.keyStatuses = [raw.keyStatus];
+
+  if (Array.isArray(raw.weightages)) out.weightages = raw.weightages;
+  else if (raw.weightage && raw.weightage !== 'all') out.weightages = [raw.weightage];
+
+  return out;
+}
 
 const PAGE_SIZE = 25;
 
@@ -77,12 +115,12 @@ export default function PyqExplorer({
   const [selectedQuestionId, setSelectedQuestionId] = useState(null);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
-  // Apply external navigation presets (from Syllabus, Sources, Analytics)
+  // Apply external navigation presets (from Syllabus, Sources, References, Analytics)
   useEffect(() => {
     if (!preset) return;
     setFilters((prev) => ({
       ...(preset.resetOthers ? DEFAULT_FILTERS : prev),
-      ...preset.filters,
+      ...normalizePresetFilters(preset.filters || {}),
     }));
     setVisibleCount(PAGE_SIZE);
     if (preset.openFilters) setFiltersOpen(true);
@@ -99,40 +137,96 @@ export default function PyqExplorer({
     [sources]
   );
 
-  // Dynamic dropdown options
+  // Step 1: Scope questions strictly to selected Exam(s)
+  const examScopedQuestions = useMemo(() => {
+    return questions.filter((q) =>
+      matchesExam(q, filters.examIds, filters.includeOverlap)
+    );
+  }, [questions, filters.examIds, filters.includeOverlap]);
+
+  // Step 2: Prelims vs Mains bucket counts inside selected Exam(s)
+  const stageBucketCounts = useMemo(() => {
+    let prelims = 0;
+    let mains = 0;
+    for (const q of examScopedQuestions) {
+      if (getStageBucket(q.stage, q.paper) === 'prelims') prelims++;
+      else mains++;
+    }
+    return { all: examScopedQuestions.length, prelims, mains };
+  }, [examScopedQuestions]);
+
+  // Step 3: Scope by Prelims/Mains bucket
+  const stageBucketScopedQuestions = useMemo(() => {
+    if (filters.stageBucket === 'all') return examScopedQuestions;
+    return examScopedQuestions.filter(
+      (q) => getStageBucket(q.stage, q.paper) === filters.stageBucket
+    );
+  }, [examScopedQuestions, filters.stageBucket]);
+
+  // Cascading Stage / Paper options
   const stageOptions = useMemo(() => {
-    const set = new Set();
-    questions.forEach((q) => {
-      if (q.stage) set.add(q.stage);
-    });
-    return Array.from(set).sort();
-  }, [questions]);
+    const counts = new Map();
+    for (const q of stageBucketScopedQuestions) {
+      if (q.stage) counts.set(q.stage, (counts.get(q.stage) || 0) + 1);
+    }
+    return Array.from(counts.entries())
+      .sort((a, b) => a[0].localeCompare(b[0]))
+      .map(([val, count]) => ({ value: val, label: val, count }));
+  }, [stageBucketScopedQuestions]);
 
+  // Scope further by selected Stages
+  const stageScopedQuestions = useMemo(() => {
+    if (filters.stages.length === 0) return stageBucketScopedQuestions;
+    const set = new Set(filters.stages);
+    return stageBucketScopedQuestions.filter((q) => set.has(q.stage));
+  }, [stageBucketScopedQuestions, filters.stages]);
+
+  // Cascading Subject options strictly matching selected Exam(s) + Stage(s)
   const subjectOptions = useMemo(() => {
-    const set = new Set();
-    questions.forEach((q) => {
-      if (q.subject) set.add(q.subject);
-    });
-    (syllabus?.exams || []).forEach((ex) => {
-      (ex.papers || []).forEach((p) => {
-        (p.units || []).forEach((u) => {
-          if (u.subject) set.add(u.subject);
-        });
-      });
-    });
-    return Array.from(set).sort();
-  }, [questions, syllabus]);
+    const counts = new Map();
+    for (const q of stageScopedQuestions) {
+      if (q.subject) counts.set(q.subject, (counts.get(q.subject) || 0) + 1);
+    }
+    // Include syllabus subjects for the selected exam(s) + stageBucket when explicit exam selected
+    const activeExamIds =
+      filters.examIds.length > 0 ? filters.examIds : EXAMS.map((e) => e.id);
+    for (const exId of activeExamIds) {
+      for (const u of unitsByExam.get(exId) || []) {
+        if (!u.subject) continue;
+        if (
+          filters.stageBucket !== 'all' &&
+          getStageBucket(u.stage, u.paperName) !== filters.stageBucket
+        ) {
+          continue;
+        }
+        if (filters.stages.length > 0 && u.stage && !filters.stages.includes(u.stage)) {
+          continue;
+        }
+        if (!counts.has(u.subject)) counts.set(u.subject, 0);
+      }
+    }
+    return Array.from(counts.entries())
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .map(([val, count]) => ({ value: val, label: val, count }));
+  }, [stageScopedQuestions, filters.examIds, filters.stageBucket, filters.stages, unitsByExam]);
 
+  // Scope further by selected Subjects
+  const subjectScopedQuestions = useMemo(() => {
+    if (filters.subjects.length === 0) return stageScopedQuestions;
+    const set = new Set(filters.subjects);
+    return stageScopedQuestions.filter((q) => set.has(q.subject));
+  }, [stageScopedQuestions, filters.subjects]);
+
+  // Cascading Syllabus Unit options strictly matching Exam(s) + StageBucket + Subject(s)
   const availableUnits = useMemo(() => {
     let list = [];
-    if (filters.examId === 'all') {
-      // Combine all units + common GSMA units deduplicated by id
-      const seen = new Set();
+    const seen = new Set();
+    if (filters.examIds.length === 0) {
       for (const cu of syllabus?.commonGsmaUnits || []) {
         const uid = cu.code || cu.id;
         if (uid && !seen.has(uid)) {
           seen.add(uid);
-          list.push({ ...cu, id: uid, examShortName: 'Common GSMA' });
+          list.push({ ...cu, id: uid, examShortName: 'Common GSMA', stage: 'Common Paper-I' });
         }
       }
       for (const ex of EXAMS) {
@@ -144,17 +238,63 @@ export default function PyqExplorer({
         }
       }
     } else {
-      list = unitsByExam.get(filters.examId) || [];
+      for (const exId of filters.examIds) {
+        for (const u of unitsByExam.get(exId) || []) {
+          if (u.id && !seen.has(u.id)) {
+            seen.add(u.id);
+            list.push(u);
+          }
+        }
+      }
     }
 
-    if (filters.subject !== 'all') {
+    if (filters.stageBucket !== 'all') {
       list = list.filter(
-        (u) =>
-          (u.subject || '').toLowerCase() === filters.subject.toLowerCase()
+        (u) => getStageBucket(u.stage, u.paperName) === filters.stageBucket
       );
     }
-    return list;
-  }, [filters.examId, filters.subject, syllabus, unitsByExam]);
+    if (filters.subjects.length > 0) {
+      const subLower = new Set(filters.subjects.map((s) => s.toLowerCase()));
+      list = list.filter((u) => subLower.has((u.subject || '').toLowerCase()));
+    }
+
+    const qCountByUnit = new Map();
+    for (const q of subjectScopedQuestions) {
+      if (q.syllabusUnitId) {
+        qCountByUnit.set(q.syllabusUnitId, (qCountByUnit.get(q.syllabusUnitId) || 0) + 1);
+      }
+      for (const r of q.relatedUnitIds || []) {
+        qCountByUnit.set(r, (qCountByUnit.get(r) || 0) + 1);
+      }
+    }
+
+    return list.map((u) => ({
+      value: u.id,
+      label: `[${u.examShortName || 'Syllabus'}] ${u.title}`,
+      count: qCountByUnit.get(u.id) || 0,
+    }));
+  }, [filters.examIds, filters.stageBucket, filters.subjects, syllabus, unitsByExam, subjectScopedQuestions]);
+
+  // Cascading Sources matching current exam/stage/subject questions
+  const sourceOptions = useMemo(() => {
+    const counts = new Map();
+    for (const q of subjectScopedQuestions) {
+      if (q.sourceId) counts.set(q.sourceId, (counts.get(q.sourceId) || 0) + 1);
+    }
+    return (sources || [])
+      .filter((s) => {
+        if (counts.has(s.id)) return true;
+        if (filters.examIds.length > 0 && !filters.examIds.some((id) => (s.exams || []).includes(id))) {
+          return false;
+        }
+        return filters.subjects.length === 0;
+      })
+      .map((s) => ({
+        value: s.id,
+        label: s.title,
+        count: counts.get(s.id) || 0,
+      }));
+  }, [sources, subjectScopedQuestions, filters.examIds, filters.subjects]);
 
   const yearsList = useMemo(() => {
     const arr = [];
@@ -170,29 +310,35 @@ export default function PyqExplorer({
 
     return questions
       .filter((q) => {
-        if (!matchesExam(q, filters.examId, filters.includeOverlap)) {
+        if (!matchesExam(q, filters.examIds, filters.includeOverlap)) {
           return false;
         }
-        if (filters.stage !== 'all' && q.stage !== filters.stage) {
+        if (
+          filters.stageBucket !== 'all' &&
+          getStageBucket(q.stage, q.paper) !== filters.stageBucket
+        ) {
           return false;
         }
-        if (filters.subject !== 'all' && q.subject !== filters.subject) {
+        if (filters.stages.length > 0 && !filters.stages.includes(q.stage)) {
           return false;
         }
-        if (!matchesUnit(q, filters.syllabusUnitId, filters.includeOverlap)) {
+        if (filters.subjects.length > 0 && !filters.subjects.includes(q.subject)) {
           return false;
         }
-        if (filters.sourceId !== 'all' && q.sourceId !== filters.sourceId) {
+        if (!matchesUnit(q, filters.syllabusUnitIds, filters.includeOverlap)) {
+          return false;
+        }
+        if (filters.sourceIds.length > 0 && !filters.sourceIds.includes(q.sourceId)) {
           return false;
         }
         const y = Number(q.year);
         if (y && (y < Number(filters.yearFrom) || y > Number(filters.yearTo))) {
           return false;
         }
-        if (filters.keyStatus !== 'all' && q.keyStatus !== filters.keyStatus) {
+        if (filters.keyStatuses.length > 0 && !filters.keyStatuses.includes(q.keyStatus)) {
           return false;
         }
-        if (filters.weightage !== 'all' && q.weightage !== filters.weightage) {
+        if (filters.weightages.length > 0 && !filters.weightages.includes(q.weightage)) {
           return false;
         }
         if (filters.repeatedOnly && !(Number(q.repeatedCount) >= 2)) {
@@ -251,10 +397,9 @@ export default function PyqExplorer({
         return true;
       })
       .sort((a, b) => {
-        // Direct exam matches first when overlap is enabled, then newest year, then questionNumber
-        if (filters.examId !== 'all') {
-          const aDirect = a.examId === filters.examId ? 0 : 1;
-          const bDirect = b.examId === filters.examId ? 0 : 1;
+        if (filters.examIds.length > 0) {
+          const aDirect = filters.examIds.includes(a.examId) ? 0 : 1;
+          const bDirect = filters.examIds.includes(b.examId) ? 0 : 1;
           if (aDirect !== bDirect) return aDirect - bDirect;
         }
         const yd = (Number(b.year) || 0) - (Number(a.year) || 0);
@@ -266,15 +411,16 @@ export default function PyqExplorer({
   const activeFilterCount = useMemo(() => {
     let count = 0;
     if (filters.search) count++;
-    if (filters.examId !== 'all') count++;
-    if (filters.stage !== 'all') count++;
-    if (filters.subject !== 'all') count++;
-    if (filters.syllabusUnitId !== 'all') count++;
+    if (filters.examIds.length > 0) count++;
+    if (filters.stageBucket !== 'all') count++;
+    if (filters.stages.length > 0) count++;
+    if (filters.subjects.length > 0) count++;
+    if (filters.syllabusUnitIds.length > 0) count++;
     if (filters.clauseSearch) count++;
-    if (filters.sourceId !== 'all') count++;
+    if (filters.sourceIds.length > 0) count++;
     if (filters.yearFrom !== YEAR_MIN || filters.yearTo !== YEAR_MAX) count++;
-    if (filters.keyStatus !== 'all') count++;
-    if (filters.weightage !== 'all') count++;
+    if (filters.keyStatuses.length > 0) count++;
+    if (filters.weightages.length > 0) count++;
     if (filters.progressFilter !== 'all') count++;
     if (filters.repeatedOnly) count++;
     return count;
@@ -293,10 +439,36 @@ export default function PyqExplorer({
   function updateFilter(key, value) {
     setFilters((prev) => {
       const next = { ...prev, [key]: value };
-      if (key === 'examId') {
-        next.syllabusUnitId = 'all';
+      // Cascade resets: changing parent facet clears invalid child selections
+      if (key === 'examIds' || key === 'stageBucket') {
+        next.stages = [];
+        next.subjects = [];
+        next.syllabusUnitIds = [];
+        next.sourceIds = [];
+      } else if (key === 'stages') {
+        next.subjects = [];
+        next.syllabusUnitIds = [];
+      } else if (key === 'subjects') {
+        next.syllabusUnitIds = [];
       }
       return next;
+    });
+    setVisibleCount(PAGE_SIZE);
+  }
+
+  function toggleExamChip(examId) {
+    setFilters((prev) => {
+      const set = new Set(prev.examIds || []);
+      if (set.has(examId)) set.delete(examId);
+      else set.add(examId);
+      return {
+        ...prev,
+        examIds: Array.from(set),
+        stages: [],
+        subjects: [],
+        syllabusUnitIds: [],
+        sourceIds: [],
+      };
     });
     setVisibleCount(PAGE_SIZE);
   }
@@ -422,28 +594,63 @@ export default function PyqExplorer({
           )}
         </div>
 
-        {/* Exam Quick Tabs */}
-        <div className="tabs-scroll" style={{ marginBottom: 10 }}>
+        {/* Exam Quick Tabs (Multi-Select) */}
+        <div className="tabs-scroll" style={{ marginBottom: 8 }}>
           <button
             type="button"
-            className={`tab-btn ${filters.examId === 'all' ? 'active' : ''}`}
-            onClick={() => updateFilter('examId', 'all')}
+            className={`tab-btn ${filters.examIds.length === 0 ? 'active' : ''}`}
+            onClick={() => updateFilter('examIds', [])}
           >
             All Exams ({questions.length})
           </button>
-          {EXAMS.map((ex) => (
+          {EXAMS.map((ex) => {
+            const active = filters.examIds.includes(ex.id);
+            return (
+              <button
+                key={ex.id}
+                type="button"
+                className={`tab-btn ${active ? 'active' : ''}`}
+                onClick={() => toggleExamChip(ex.id)}
+                title="Click to toggle exam (multi-select supported)"
+              >
+                {active ? '✓ ' : ''}
+                {ex.shortName}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Prelims / Screening vs Mains / Core Segregation Pills */}
+        <div
+          style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            alignItems: 'center',
+            gap: 6,
+            marginBottom: 10,
+          }}
+        >
+          <span className="xs muted" style={{ fontWeight: 700, marginRight: 2 }}>
+            Stage Tier:
+          </span>
+          {[
+            { id: 'all', label: `All Stages (${stageBucketCounts.all})` },
+            { id: 'prelims', label: `Prelims / Screening / Paper-I (${stageBucketCounts.prelims})` },
+            { id: 'mains', label: `Mains / Core Papers II–V (${stageBucketCounts.mains})` },
+          ].map((b) => (
             <button
-              key={ex.id}
+              key={b.id}
               type="button"
-              className={`tab-btn ${filters.examId === ex.id ? 'active' : ''}`}
-              onClick={() => updateFilter('examId', ex.id)}
+              className={`btn btn-sm ${filters.stageBucket === b.id ? 'btn-primary' : ''}`}
+              style={{ fontSize: '0.76rem', padding: '4px 10px' }}
+              onClick={() => updateFilter('stageBucket', b.id)}
             >
-              {ex.shortName}
+              {b.label}
             </button>
           ))}
         </div>
 
-        {filters.examId !== 'all' && (
+        {filters.examIds.length > 0 && (
           <label className="checkbox-row">
             <input
               type="checkbox"
@@ -452,12 +659,13 @@ export default function PyqExplorer({
             />
             <span>
               Include overlapping syllabus PYQs from other exams (
-              <span className="mono xs">examCrossRefs</span>)
+              <span className="mono xs">examCrossRefs</span> &amp;{' '}
+              <span className="mono xs">relatedUnitIds</span>)
             </span>
           </label>
         )}
 
-        {/* Collapsible Multi-Facet Drawer */}
+        {/* Collapsible Cascading Multi-Select Facet Drawer */}
         {filtersOpen && (
           <div
             style={{
@@ -467,57 +675,37 @@ export default function PyqExplorer({
             }}
           >
             <div className="filter-grid">
-              <div>
-                <label className="field-label">Stage / Paper</label>
-                <select
-                  className="select"
-                  value={filters.stage}
-                  onChange={(e) => updateFilter('stage', e.target.value)}
-                >
-                  <option value="all">All Stages</option>
-                  {stageOptions.map((st) => (
-                    <option key={st} value={st}>
-                      {st}
-                    </option>
-                  ))}
-                </select>
-              </div>
+              <MultiSelectFilter
+                label={`Exams (${EXAMS.length})`}
+                options={EXAMS.map((ex) => ({ value: ex.id, label: ex.shortName }))}
+                selected={filters.examIds}
+                onChange={(vals) => updateFilter('examIds', vals)}
+                placeholder="All Exams"
+              />
 
-              <div>
-                <label className="field-label">Subject</label>
-                <select
-                  className="select"
-                  value={filters.subject}
-                  onChange={(e) => updateFilter('subject', e.target.value)}
-                >
-                  <option value="all">All Subjects</option>
-                  {subjectOptions.map((sub) => (
-                    <option key={sub} value={sub}>
-                      {sub}
-                    </option>
-                  ))}
-                </select>
-              </div>
+              <MultiSelectFilter
+                label={`Paper / Specific Stage (${stageOptions.length})`}
+                options={stageOptions}
+                selected={filters.stages}
+                onChange={(vals) => updateFilter('stages', vals)}
+                placeholder="All Stages"
+              />
 
-              <div>
-                <label className="field-label">
-                  2026 Syllabus Unit ({availableUnits.length})
-                </label>
-                <select
-                  className="select"
-                  value={filters.syllabusUnitId}
-                  onChange={(e) =>
-                    updateFilter('syllabusUnitId', e.target.value)
-                  }
-                >
-                  <option value="all">All Syllabus Units</option>
-                  {availableUnits.map((u) => (
-                    <option key={`${u.examId}-${u.id}`} value={u.id}>
-                      [{u.examShortName}] {u.title}
-                    </option>
-                  ))}
-                </select>
-              </div>
+              <MultiSelectFilter
+                label={`Subjects (${subjectOptions.length} matching)`}
+                options={subjectOptions}
+                selected={filters.subjects}
+                onChange={(vals) => updateFilter('subjects', vals)}
+                placeholder="All Subjects"
+              />
+
+              <MultiSelectFilter
+                label={`2026 Syllabus Topics (${availableUnits.length})`}
+                options={availableUnits}
+                selected={filters.syllabusUnitIds}
+                onChange={(vals) => updateFilter('syllabusUnitIds', vals)}
+                placeholder="All Topics / Units"
+              />
 
               <div>
                 <label className="field-label">
@@ -532,21 +720,13 @@ export default function PyqExplorer({
                 />
               </div>
 
-              <div>
-                <label className="field-label">Source / Textbook / Portal</label>
-                <select
-                  className="select"
-                  value={filters.sourceId}
-                  onChange={(e) => updateFilter('sourceId', e.target.value)}
-                >
-                  <option value="all">All Sources ({sources.length})</option>
-                  {sources.map((src) => (
-                    <option key={src.id} value={src.id}>
-                      {src.title}
-                    </option>
-                  ))}
-                </select>
-              </div>
+              <MultiSelectFilter
+                label={`Sources / Textbooks (${sourceOptions.length})`}
+                options={sourceOptions}
+                selected={filters.sourceIds}
+                onChange={(vals) => updateFilter('sourceIds', vals)}
+                placeholder="All Sources"
+              />
 
               <div>
                 <label className="field-label">Year Range (2011–2026)</label>
@@ -581,35 +761,30 @@ export default function PyqExplorer({
                 </div>
               </div>
 
-              <div>
-                <label className="field-label">Official Key Status</label>
-                <select
-                  className="select"
-                  value={filters.keyStatus}
-                  onChange={(e) => updateFilter('keyStatus', e.target.value)}
-                >
-                  <option value="all">All Key Statuses</option>
-                  {Object.entries(KEY_STATUS_META).map(([k, meta]) => (
-                    <option key={k} value={k}>
-                      {meta.label}
-                    </option>
-                  ))}
-                </select>
-              </div>
+              <MultiSelectFilter
+                label="Official Key Status"
+                options={Object.entries(KEY_STATUS_META).map(([k, meta]) => ({
+                  value: k,
+                  label: meta.label,
+                }))}
+                selected={filters.keyStatuses}
+                onChange={(vals) => updateFilter('keyStatuses', vals)}
+                placeholder="All Key Statuses"
+              />
 
               <div>
                 <label className="field-label">Weightage &amp; Progress</label>
-                <div style={{ display: 'flex', gap: 6 }}>
-                  <select
-                    className="select"
-                    value={filters.weightage}
-                    onChange={(e) => updateFilter('weightage', e.target.value)}
-                  >
-                    <option value="all">All Weightages</option>
-                    <option value="high">High Weightage</option>
-                    <option value="medium">Medium</option>
-                    <option value="standard">Standard</option>
-                  </select>
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6 }}>
+                  <MultiSelectFilter
+                    options={[
+                      { value: 'high', label: 'High Weightage' },
+                      { value: 'medium', label: 'Medium' },
+                      { value: 'standard', label: 'Standard' },
+                    ]}
+                    selected={filters.weightages}
+                    onChange={(vals) => updateFilter('weightages', vals)}
+                    placeholder="Weightages"
+                  />
                   <select
                     className="select"
                     value={filters.progressFilter}
@@ -655,7 +830,7 @@ export default function PyqExplorer({
             const isBookmarked = bookmarkSet.has(q.id);
             const isRevised = revisedSet.has(q.id);
             const isCrossOverlap =
-              filters.examId !== 'all' && q.examId !== filters.examId;
+              filters.examIds.length > 0 && !filters.examIds.includes(q.examId);
             const keyMeta =
               KEY_STATUS_META[q.keyStatus] || KEY_STATUS_META.verified_final_key;
             const weightMeta =
@@ -949,7 +1124,7 @@ export default function PyqExplorer({
           }}
           onFilterByUnit={(unitId) => {
             setSelectedQuestionId(null);
-            updateFilter('syllabusUnitId', unitId);
+            updateFilter('syllabusUnitIds', [unitId]);
           }}
           onEditQuestion={(q) => {
             setSelectedQuestionId(null);
