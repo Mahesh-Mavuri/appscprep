@@ -132,16 +132,32 @@ async function runViewportChecks(browser, viewport, label) {
   await page.locator('button:visible:has-text("Basics")').first().click();
   await page.waitForTimeout(300);
   const basicsTxt = await page.textContent('body');
-  if (!/Prerequisites/i.test(basicsTxt) || !/Mark Baseline Ready/i.test(basicsTxt)) {
-    throw new Error(`[${label}] Basics & Prerequisites view not rendered`);
+  if (
+    !/Prerequisites/i.test(basicsTxt) ||
+    !/Mark Baseline Ready/i.test(basicsTxt) ||
+    !/Where to Study These Basics/i.test(basicsTxt)
+  ) {
+    throw new Error(`[${label}] Basics & Prerequisites view or Where to Study resources not rendered`);
   }
 
-  // 4a. Test Learning Paths view (Exam -> Subject -> Topic roadmap + Overlap)
+  // 4a. Test Learning Paths view (Subject Book Study Plans + Single-Activity Homework Download)
   await page.locator(`button:visible:has-text("${isMobile ? 'Paths' : 'Learning Paths'}")`).first().click();
   await page.waitForTimeout(400);
   const pathsTxt = await page.textContent('body');
-  if (!/Learning Path|Cross-Exam Overlap|Roadmap/i.test(pathsTxt)) {
-    throw new Error(`[${label}] Learning Paths view did not render roadmap/overlaps`);
+  if (
+    !/Learning Path|Cross-Exam Overlap|Roadmap/i.test(pathsTxt) ||
+    !/Single-Activity Homework/i.test(pathsTxt) ||
+    !/Subject Book Study Plan/i.test(pathsTxt) ||
+    !/Uncovered Paperbacks/i.test(pathsTxt)
+  ) {
+    throw new Error(`[${label}] Learning Paths view missing Subject Book Study Plan or Homework Pack`);
+  }
+  const [hwDownload] = await Promise.all([
+    page.waitForEvent('download', { timeout: 5000 }),
+    page.locator('button:visible:has-text("Homework (.md)")').first().click(),
+  ]);
+  if (!/Homework_Plan\.md$/i.test(hwDownload.suggestedFilename())) {
+    throw new Error(`[${label}] Unexpected Homework download filename: ${hwDownload.suggestedFilename()}`);
   }
 
   // 4b. Test Portal-Level References Hierarchy (Exam -> Stage -> Subject Consolidation -> Topic & Progress Toggle)

@@ -13,6 +13,7 @@ import {
   EXAMS,
   resolveReferenceUrls,
 } from '../lib/constants';
+import { getBookPlanForSubject } from '../data/subjectBookPlans';
 
 /**
  * Step 0 Domain Prerequisites & Foundation Concepts per Subject.
@@ -244,6 +245,9 @@ export default function BasicsView({
           const isReady = completedSet.has(mod.id);
           const src = sourceById.get(mod.sourceId);
           const resolved = src ? resolveReferenceUrls(src, driveConfig) : null;
+          const bookPlan = getBookPlanForSubject(mod.subject);
+          const freeResList = Array.isArray(src?.freeLearningResources) ? src.freeLearningResources : [];
+          const chapterLinks = Array.isArray(src?.chapterLinks) ? src.chapterLinks : [];
 
           return (
             <article
@@ -272,6 +276,12 @@ export default function BasicsView({
                       {mod.badge}
                     </span>
                     <span className="badge">{mod.subject}</span>
+                    {bookPlan?.driveFolder && (
+                      <span className="badge badge-success">
+                        <FolderOpen size={11} />
+                        Drive: {bookPlan.driveFolder}
+                      </span>
+                    )}
                   </div>
                   <h3 style={{ margin: '2px 0', fontSize: '1.04rem' }}>{mod.title}</h3>
                   <div className="xs muted" style={{ marginTop: 2 }}>
@@ -311,6 +321,79 @@ export default function BasicsView({
                   ))}
                 </ul>
               </div>
+
+              {/* Where to Study These Basics: Drive PDFs + Free Online Courses/Portals */}
+              {(bookPlan || freeResList.length > 0 || chapterLinks.length > 0) && (
+                <div
+                  style={{
+                    padding: '10px 12px',
+                    borderRadius: 8,
+                    border: '1px dashed var(--info)',
+                    background: 'var(--bg-card)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 6,
+                  }}
+                >
+                  <div className="xs" style={{ fontWeight: 700, color: 'var(--info)', textTransform: 'uppercase' }}>
+                    Where to Study These Basics (Free Drive PDFs, NCERTs &amp; Courses)
+                  </div>
+                  {bookPlan?.coveredInDrive?.length > 0 && (
+                    <div className="xs" style={{ lineHeight: 1.5 }}>
+                      <strong>In Your Drive / Complete Study Pack ZIP:</strong>{' '}
+                      {bookPlan.coveredInDrive.slice(0, 2).join(' | ')}
+                    </div>
+                  )}
+                  {(freeResList.length > 0 || chapterLinks.length > 0) && (
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 2 }}>
+                      {chapterLinks.slice(0, 3).map((cl, idx) => {
+                        const cRes = resolveReferenceUrls(
+                          { id: cl.driveHint || mod.sourceId, title: cl.label, url: cl.url },
+                          driveConfig,
+                          cl.url
+                        );
+                        if (!cRes.primaryUrl) return null;
+                        return (
+                          <a
+                            key={`ch-${idx}`}
+                            href={cRes.primaryUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn btn-sm"
+                            style={{
+                              textDecoration: 'none',
+                              fontSize: '0.75rem',
+                              padding: '4px 9px',
+                              ...(cRes.isDrivePrimary
+                                ? { borderColor: 'var(--success)', color: 'var(--success)' }
+                                : {}),
+                            }}
+                          >
+                            <BookOpen size={11} />
+                            {cl.label}
+                            <ExternalLink size={11} />
+                          </a>
+                        );
+                      })}
+                      {freeResList.map((fr, idx) => (
+                        <a
+                          key={`fr-${idx}`}
+                          href={fr.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn btn-sm"
+                          style={{ textDecoration: 'none', fontSize: '0.75rem', padding: '4px 9px' }}
+                          title="Free online video/course portal (external)"
+                        >
+                          <GraduationCap size={11} />
+                          {fr.label}
+                          <ExternalLink size={11} />
+                        </a>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
 
               {mod.formulaQuickCheck && (
                 <div

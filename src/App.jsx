@@ -456,6 +456,7 @@ export default function App() {
             questions={questions}
             sources={sources}
             progress={progress}
+            driveConfig={driveConfig}
             onToggleUnitCompleted={handleToggleUnitCompleted}
             onJumpToSyllabusUnit={(examId, unitId) => {
               setSyllabusFocus({ examId, unitId });

@@ -7,6 +7,10 @@ import {
   ChevronUp,
   Circle,
   Compass,
+  Download,
+  ExternalLink,
+  FileText,
+  FolderOpen,
   GitBranch,
   Layers,
   Repeat,
@@ -18,7 +22,15 @@ import {
   getPaperUnits,
   getQuestionUnitIds,
   getUnitId,
+  resolveReferenceUrls,
 } from '../lib/constants';
+import {
+  DRIVE_PACK_SUMMARY,
+  buildBareActsHelperScript,
+  buildHomeworkMarkdown,
+  getBookPlanForSubject,
+  triggerTextDownload,
+} from '../data/subjectBookPlans';
 
 const OVERLAP_CLUSTERS = [
   {
@@ -76,6 +88,7 @@ export default function LearningPathsView({
   questions,
   sources = [],
   progress = { completedUnits: [], revised: [] },
+  driveConfig = {},
   onToggleUnitCompleted,
   onJumpToSyllabusUnit,
   onJumpToSource,
@@ -337,10 +350,101 @@ export default function LearningPathsView({
         </div>
       )}
 
+      {/* Single-Activity Homework & Offline Study Pack */}
+      {activeExam && (
+        <section
+          className="card card-pad"
+          style={{
+            marginBottom: 14,
+            borderColor: 'var(--primary)',
+            background: 'var(--bg-card)',
+          }}
+        >
+          <div
+            style={{
+              display: 'flex',
+              flexWrap: 'wrap',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              gap: 12,
+            }}
+          >
+            <div style={{ flex: '1 1 300px', minWidth: 0 }}>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: 4 }}>
+                <span className="badge badge-primary">
+                  <Download size={11} />
+                  Single-Activity Homework &amp; Offline Study Pack
+                </span>
+                <span className="badge badge-success">
+                  {DRIVE_PACK_SUMMARY.totalFilesInPack} Verified PDFs in Drive / ZIP
+                </span>
+              </div>
+              <h3 style={{ margin: '2px 0', fontSize: '1rem' }}>
+                Download Homework Plan, Paperback Chapter Map &amp; Offline Files
+              </h3>
+              <p className="xs muted" style={{ margin: '2px 0 0', lineHeight: 1.5 }}>
+                Export your live <strong>[x]/[ ]</strong> homework checklist, ordered Subject Book Sequence, exact chapters for uncovered paperbacks (Laxmikanth, Spectrum, Vivek Singh, Theraja, O.P. Khanna, Harshananda), and official Bare-Act helper script in one click. Re-uploading Drive subfolders inside your shared folder never touches your Google Sheets Sync progress.
+              </p>
+            </div>
+
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+              <button
+                type="button"
+                className="btn btn-sm btn-primary"
+                onClick={() => {
+                  const md = buildHomeworkMarkdown({
+                    exam: activeExam,
+                    subjects: roadmap.subjects,
+                    progress,
+                  });
+                  triggerTextDownload(`APPSC_${activeExam.id}_Homework_Plan.md`, md);
+                }}
+              >
+                <Download size={14} />
+                Download {activeExam.shortName} Homework (.md)
+              </button>
+              <button
+                type="button"
+                className="btn btn-sm"
+                onClick={() => {
+                  const script = buildBareActsHelperScript();
+                  triggerTextDownload(
+                    'download-remaining-acts.ps1',
+                    script,
+                    'text/plain;charset=utf-8'
+                  );
+                }}
+              >
+                <FileText size={14} />
+                Bare-Act Helper (.ps1)
+              </button>
+              {driveConfig?.folderUrl && (
+                <a
+                  href={driveConfig.folderUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-sm"
+                  style={{
+                    textDecoration: 'none',
+                    borderColor: 'var(--success)',
+                    color: 'var(--success)',
+                  }}
+                >
+                  <FolderOpen size={14} />
+                  Open Shared Drive Pack
+                  <ExternalLink size={12} />
+                </a>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Subject-Level Roadmap Cards -> Expand to Topic-Level Checklist */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 18 }}>
         {roadmap.subjects.map((sub, idx) => {
           const isOpen = expandedSubjects.has(sub.subject) || idx === 0 && expandedSubjects.size === 0;
+          const bookPlan = getBookPlanForSubject(sub.subject);
           return (
             <section key={sub.subject} className="card card-pad">
               <div
@@ -411,9 +515,111 @@ export default function LearningPathsView({
                 <div className="bar-fill-primary" style={{ width: `${sub.pct}%`, background: 'var(--success)' }} />
               </div>
 
-              {/* Topic-Level Path inside Subject */}
+              {/* Subject Book Study Plan + Topic-Level Path inside Subject */}
               {isOpen && (
-                <div style={{ marginTop: 12, display: 'flex', flexDirection: 'column', gap: 8 }}>
+                <div style={{ marginTop: 12, display: 'flex', flexDirection: 'column', gap: 10 }}>
+                  {bookPlan && (
+                    <div
+                      style={{
+                        padding: '11px 13px',
+                        borderRadius: 10,
+                        border: '1px solid var(--border-strong)',
+                        background: 'var(--bg-card)',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: 8,
+                      }}
+                    >
+                      <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontWeight: 700, fontSize: '0.88rem' }}>
+                          <BookOpen size={15} style={{ color: 'var(--primary)' }} />
+                          Subject Book Study Plan (What to Study &amp; Where)
+                        </div>
+                        <span className="badge badge-success">
+                          <FolderOpen size={11} />
+                          Drive Pack: {bookPlan.driveFolder}
+                        </span>
+                      </div>
+
+                      <div className="xs" style={{ lineHeight: 1.55 }}>
+                        <strong>Ordered Reading Plan:</strong>
+                        <ol style={{ margin: '4px 0 0 18px', padding: 0 }}>
+                          {bookPlan.studySequence.map((step, sIdx) => (
+                            <li key={sIdx}>{step}</li>
+                          ))}
+                        </ol>
+                      </div>
+
+                      <div
+                        style={{
+                          display: 'grid',
+                          gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+                          gap: 8,
+                        }}
+                      >
+                        <div
+                          style={{
+                            padding: '8px 10px',
+                            borderRadius: 8,
+                            background: 'var(--bg-subtle)',
+                            border: '1px solid var(--border)',
+                          }}
+                        >
+                          <div className="xs" style={{ fontWeight: 700, color: 'var(--success)', marginBottom: 4 }}>
+                            Covered in Drive / Offline Pack
+                          </div>
+                          <ul className="unit-points" style={{ margin: 0 }}>
+                            {bookPlan.coveredInDrive.map((fItem, fIdx) => (
+                              <li key={fIdx}>{fItem}</li>
+                            ))}
+                          </ul>
+                        </div>
+
+                        <div
+                          style={{
+                            padding: '8px 10px',
+                            borderRadius: 8,
+                            background: 'var(--bg-subtle)',
+                            border: '1px solid var(--border)',
+                          }}
+                        >
+                          <div className="xs" style={{ fontWeight: 700, color: 'var(--warning)', marginBottom: 4 }}>
+                            Uncovered Paperbacks &amp; Manual Bare Acts (Exact Chapters)
+                          </div>
+                          {bookPlan.uncoveredBooks.map((bk, bIdx) => {
+                            const refRes = bk.manualUrl
+                              ? resolveReferenceUrls(
+                                  { id: bookPlan.driveFolder, title: bk.title, url: bk.manualUrl },
+                                  driveConfig,
+                                  bk.manualUrl
+                                )
+                              : null;
+                            return (
+                              <div key={bIdx} className="xs" style={{ marginBottom: bIdx < bookPlan.uncoveredBooks.length - 1 ? 6 : 0, lineHeight: 1.45 }}>
+                                <div>
+                                  <strong>{bk.title}</strong>{' '}
+                                  <span className="muted">({bk.status})</span>
+                                </div>
+                                <div className="muted">{bk.chapters}</div>
+                                {bk.manualUrl && (
+                                  <a
+                                    href={refRes?.isDrivePrimary ? refRes.primaryUrl : bk.manualUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    style={{ color: 'var(--primary)', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: 4, marginTop: 2 }}
+                                  >
+                                    {refRes?.isDrivePrimary ? refRes.primaryLabel : 'Open Official Portal in Browser'}
+                                    <ExternalLink size={11} />
+                                  </a>
+                                )}
+                              </div>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
                   {sub.topics.map((t, tIdx) => (
                     <div
                       key={`${t.stage}-${t.unitId}`}
