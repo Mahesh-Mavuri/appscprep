@@ -35,12 +35,13 @@ import {
   saveSheetsConfig,
 } from './lib/sheetsSync';
 import {
-  clearTabSession,
-  loadTabSession,
-  saveTabSession,
+  clearPersistedSession,
+  loadPersistedSession,
+  savePersistedSession,
 } from './lib/vaultCrypto';
 
 const THEME_KEY = 'appscprep_theme';
+const ACTIVE_TAB_KEY = 'appscprep_active_tab_v1';
 
 export default function App() {
   const [theme, setTheme] = useState(() => {
@@ -56,8 +57,15 @@ export default function App() {
     return 'light';
   });
 
-  const [session, setSession] = useState(() => loadTabSession());
-  const [activeTab, setActiveTab] = useState('today');
+  const [session, setSession] = useState(null);
+  const [hydratingSession, setHydratingSession] = useState(true);
+  const [activeTab, setActiveTab] = useState(() => {
+    try {
+      return sessionStorage.getItem(ACTIVE_TAB_KEY) || 'today';
+    } catch {
+      return 'today';
+    }
+  });
   const [syllabusSubView, setSyllabusSubView] = useState('references');
   const [progress, setProgress] = useState({
     bookmarks: [],
@@ -79,6 +87,29 @@ export default function App() {
   const [sessionWarning, setSessionWarning] = useState('');
   const [driveConfig, setDriveConfig] = useState({ folderUrl: '', files: [], lastLoadedAt: null });
   const [installPromptEvt, setInstallPromptEvt] = useState(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    loadPersistedSession()
+      .then((restored) => {
+        if (!cancelled && restored) setSession(restored);
+      })
+      .finally(() => {
+        if (!cancelled) setHydratingSession(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!session) return;
+    try {
+      sessionStorage.setItem(ACTIVE_TAB_KEY, activeTab);
+    } catch {
+      // ignore storage errors
+    }
+  }, [activeTab, session]);
 
   useEffect(() => {
     function onBeforeInstall(e) {
@@ -166,22 +197,19 @@ export default function App() {
     setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
   }, []);
 
-  const handleUnlocked = useCallback((unlocked, rememberTab) => {
+  const handleUnlocked = useCallback(async (unlocked, staySignedIn) => {
+    await savePersistedSession(unlocked, staySignedIn);
     setSession(unlocked);
     setActiveTab('today');
     setDirtyCount(0);
-    if (rememberTab) {
-      const res = saveTabSession(unlocked);
-      if (!res.saved && res.warning) setSessionWarning(res.warning);
-      else setSessionWarning('');
-    } else {
-      clearTabSession();
-      setSessionWarning('');
-    }
+    setSessionWarning('');
   }, []);
 
-  const handleLock = useCallback(() => {
-    clearTabSession();
+  const handleLock = useCallback(async () => {
+    await clearPersistedSession();
+    try {
+      sessionStorage.removeItem(ACTIVE_TAB_KEY);
+    } catch {}
     setSession(null);
     setSessionWarning('');
     setDirtyCount(0);
@@ -324,7 +352,9 @@ export default function App() {
         ...prev,
         data: { ...prev.data, questions: nextQuestions },
       };
-      if (loadTabSession()) saveTabSession(nextSession);
+      if (sessionStorage.getItem('appscprep_decrypted_session_v1') === '1') {
+        savePersistedSession(nextSession, true);
+      }
       return nextSession;
     });
     setDirtyCount((c) => c + 1);
@@ -340,11 +370,23 @@ export default function App() {
         ...prev,
         data: { ...prev.data, questions: nextQuestions },
       };
-      if (loadTabSession()) saveTabSession(nextSession);
+      if (sessionStorage.getItem('appscprep_decrypted_session_v1') === '1') {
+        savePersistedSession(nextSession, true);
+      }
       return nextSession;
     });
     setDirtyCount((c) => c + 1);
   }, []);
+
+  if (hydratingSession) {
+    return (
+      <div className="login-page">
+        <div className="login-card" style={{ textAlign: 'center', padding: 32 }}>
+          <div className="small muted">Restoring your workspace...</div>
+        </div>
+      </div>
+    );
+  }
 
   if (!session) {
     return (

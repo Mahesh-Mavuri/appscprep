@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import {
   AlertCircle,
-  CheckCircle2,
   Eye,
   EyeOff,
   KeyRound,
@@ -56,7 +55,7 @@ export default function LoginScreen({ theme, onToggleTheme, onUnlocked }) {
     try {
       const unlocked = await unlockVault(vault, username, password);
       setPassword('');
-      onUnlocked(unlocked, rememberTab);
+      await onUnlocked(unlocked, rememberTab);
     } catch (err) {
       setAuthError(err.message || 'Invalid username or passphrase.');
     } finally {
@@ -83,23 +82,24 @@ export default function LoginScreen({ theme, onToggleTheme, onUnlocked }) {
 
         <div style={{ textAlign: 'center', marginBottom: 18 }}>
           <h1 style={{ margin: 0, fontSize: '1.38rem', fontWeight: 800 }}>
-            APPSC Prep Vault
+            APPSC Prep Portal
           </h1>
           <p className="muted small" style={{ margin: '5px 0 0' }}>
-            Client-Side AES-256-GCM Encrypted Study &amp; PYQ Repository
+            Unified Prelims, Mains, Syllabus &amp; PYQ Revision Workspace
           </p>
         </div>
 
-        {/* Vault Fetch Status */}
-        <div style={{ marginBottom: 16 }}>
-          {vaultStatus === 'loading' && (
+        {/* Workspace Load Indicator (quiet unless loading or errored) */}
+        {vaultStatus === 'loading' && (
+          <div style={{ marginBottom: 14 }}>
             <div className="alert alert-info">
               <Loader2 size={16} className="spin" style={{ flexShrink: 0, marginTop: 2 }} />
-              <span>Fetching encrypted vault (<span className="mono">./vault.enc.json</span>)...</span>
+              <span>Preparing workspace...</span>
             </div>
-          )}
-
-          {vaultStatus === 'error' && (
+          </div>
+        )}
+        {vaultStatus === 'error' && (
+          <div style={{ marginBottom: 14 }}>
             <div className="alert alert-danger" style={{ flexDirection: 'column', gap: 10 }}>
               <div style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}>
                 <AlertCircle size={16} style={{ flexShrink: 0, marginTop: 2 }} />
@@ -112,23 +112,11 @@ export default function LoginScreen({ theme, onToggleTheme, onUnlocked }) {
                 style={{ alignSelf: 'flex-start' }}
               >
                 <RefreshCw size={14} />
-                Retry Fetch
+                Retry Connection
               </button>
             </div>
-          )}
-
-          {vaultStatus === 'ready' && vault && (
-            <div className="alert alert-success">
-              <CheckCircle2 size={16} style={{ flexShrink: 0, marginTop: 2 }} />
-              <div>
-                <div style={{ fontWeight: 600 }}>Encrypted Vault Locked</div>
-                <div className="xs" style={{ opacity: 0.9 }}>
-                  Authorized credentials required to decrypt study data.
-                </div>
-              </div>
-            </div>
-          )}
-        </div>
+          </div>
+        )}
 
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
           <div>
@@ -152,7 +140,7 @@ export default function LoginScreen({ theme, onToggleTheme, onUnlocked }) {
 
           <div>
             <label htmlFor="vault-password" className="field-label">
-              Vault Passphrase
+              Passphrase
             </label>
             <div style={{ position: 'relative' }}>
               <input
@@ -193,7 +181,7 @@ export default function LoginScreen({ theme, onToggleTheme, onUnlocked }) {
               onChange={(e) => setRememberTab(e.target.checked)}
               disabled={unlocking}
             />
-            <span>Remember decrypted session in this tab (sessionStorage)</span>
+            <span>Keep me signed in across refresh</span>
           </label>
 
           {authError && (
@@ -212,12 +200,12 @@ export default function LoginScreen({ theme, onToggleTheme, onUnlocked }) {
             {unlocking ? (
               <>
                 <Loader2 size={17} className="spin" />
-                Deriving Key &amp; Decrypting...
+                Signing in...
               </>
             ) : (
               <>
                 <KeyRound size={17} />
-                Unlock Vault
+                Sign In
               </>
             )}
           </button>
@@ -236,8 +224,7 @@ export default function LoginScreen({ theme, onToggleTheme, onUnlocked }) {
         >
           <ShieldCheck size={16} style={{ flexShrink: 0, color: 'var(--primary)' }} />
           <span>
-            100% browser-side decryption via Web Crypto API. No plaintext data or
-            credentials ever leave your device.
+            Private on-device session storage. Your credentials never leave your browser.
           </span>
         </div>
       </div>

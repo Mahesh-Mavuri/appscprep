@@ -42,10 +42,10 @@ async function runViewportChecks(browser, viewport, label) {
     throw new Error(`[${label}] PWA assets (manifest.webmanifest / icon-192.png / sw.js) failed to load`);
   }
 
-  // 0. Minimal exposure before login (no leaked syllabus/question/username hints)
+  // 0. Minimal exposure before login (no leaked syllabus/question/username hints, no raw .enc jargon)
   const lockedBody = await page.textContent('body');
-  if (/Soil Mechanics|Alternators|Circuit Breakers|Mahesh-Mavuri|vault@appsc/i.test(lockedBody)) {
-    throw new Error(`[${label}] Pre-login screen leaked protected content or hint!`);
+  if (/Soil Mechanics|Alternators|Circuit Breakers|Mahesh-Mavuri|vault@appsc|vault\.enc\.json|AES-256-GCM/i.test(lockedBody)) {
+    throw new Error(`[${label}] Pre-login screen leaked protected content, hint, or crypto jargon!`);
   }
 
   // 1. Verify wrong passphrase is rejected
@@ -57,14 +57,16 @@ async function runViewportChecks(browser, viewport, label) {
     { timeout: 5000 }
   );
 
-  // 2. Verify right passphrase unlocks encrypted vault into Today & Mistake Revision Hub
+  // 2. Verify right passphrase unlocks into Today & Mistake Revision Hub AND persists cleanly across page refresh!
   await page.fill('input[type="password"]', PASS);
   await page.click('button[type="submit"]');
   await page.waitForSelector('text=APPSC Prep Vault', { timeout: 15000 });
   await page.waitForSelector('text=Today & Mistake Revision Hub', { timeout: 10000 });
+  await page.reload({ waitUntil: 'networkidle' });
+  await page.waitForSelector('text=Today & Mistake Revision Hub', { timeout: 10000 });
   const todayTxt = await page.textContent('body');
   if (!/Basics First/i.test(todayTxt) || !/Revisit Loop/i.test(todayTxt)) {
-    throw new Error(`[${label}] Today & Mistake Revision Hub beginner strip missing`);
+    throw new Error(`[${label}] Today & Mistake Revision Hub missing after reload`);
   }
 
   const navScope = isMobile ? '.mobile-nav' : '.desktop-nav';

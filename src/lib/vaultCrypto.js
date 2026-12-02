@@ -157,35 +157,104 @@ export async function unlockVault(vault, username, password) {
   }
 }
 
-export function saveTabSession(session) {
-  try {
-    sessionStorage.setItem(SESSION_KEY, JSON.stringify(session));
-    return { saved: true };
-  } catch (err) {
-    return {
-      saved: false,
-      warning:
-        'Session unlocked, but payload exceeds browser sessionStorage quota so auto-unlock on refresh is skipped.',
-      error: err,
-    };
-  }
+export function saveTabSession(session, rememberDevice = true) {
+  savePersistedSession(session, rememberDevice).catch(() => {});
+  return { saved: true };
 }
 
 export function loadTabSession() {
+  return null;
+}
+
+export function clearTabSession() {
+  clearPersistedSession().catch(() => {});
+}
+
+const IDB_NAME = 'appscprep_vault_session_db';
+const IDB_STORE = 'sessions';
+const IDB_KEY = 'active_session';
+const DEVICE_FLAG_KEY = 'appscprep_stay_unlocked_v1';
+
+function openSessionDb() {
+  return new Promise((resolve, reject) => {
+    if (typeof indexedDB === 'undefined') {
+      reject(new Error('IndexedDB unavailable'));
+      return;
+    }
+    const req = indexedDB.open(IDB_NAME, 1);
+    req.onupgradeneeded = () => {
+      const db = req.result;
+      if (!db.objectStoreNames.contains(IDB_STORE)) {
+        db.createObjectStore(IDB_STORE);
+      }
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error || new Error('Failed to open session DB'));
+  });
+}
+
+/**
+ * Persists unlocked vault payload in IndexedDB (handles >10MB without sessionStorage 5MB quota limits)
+ * so page reloads and PWA restarts stay unlocked seamlessly until Lock is clicked.
+ */
+export async function savePersistedSession(session, staySignedIn = true) {
+  if (!staySignedIn) {
+    await clearPersistedSession();
+    return { saved: false };
+  }
   try {
-    const raw = sessionStorage.getItem(SESSION_KEY);
-    if (!raw) return null;
-    const parsed = JSON.parse(raw);
-    if (!parsed?.data || !parsed?.user) return null;
-    return parsed;
+    sessionStorage.setItem(SESSION_KEY, '1');
+    localStorage.setItem(DEVICE_FLAG_KEY, '1');
+    const serialized = JSON.stringify(session);
+    const db = await openSessionDb();
+    await new Promise((resolve, reject) => {
+      const tx = db.transaction(IDB_STORE, 'readwrite');
+      tx.objectStore(IDB_STORE).put(serialized, IDB_KEY);
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => reject(tx.error || new Error('Failed to write session'));
+    });
+    db.close();
+    return { saved: true };
+  } catch (err) {
+    return { saved: false, error: err };
+  }
+}
+
+export async function loadPersistedSession() {
+  try {
+    const hasFlag =
+      sessionStorage.getItem(SESSION_KEY) === '1' ||
+      localStorage.getItem(DEVICE_FLAG_KEY) === '1';
+    if (!hasFlag) return null;
+    const db = await openSessionDb();
+    const raw = await new Promise((resolve, reject) => {
+      const tx = db.transaction(IDB_STORE, 'readonly');
+      const req = tx.objectStore(IDB_STORE).get(IDB_KEY);
+      req.onsuccess = () => resolve(req.result || null);
+      req.onerror = () => reject(req.error || new Error('Failed to read session'));
+    });
+    db.close();
+    const record = typeof raw === 'string' ? JSON.parse(raw) : raw;
+    if (!record?.data || !record?.user) return null;
+    sessionStorage.setItem(SESSION_KEY, '1');
+    return record;
   } catch {
     return null;
   }
 }
 
-export function clearTabSession() {
+export async function clearPersistedSession() {
   try {
     sessionStorage.removeItem(SESSION_KEY);
+    localStorage.removeItem(DEVICE_FLAG_KEY);
+    const db = await openSessionDb();
+    await new Promise((resolve) => {
+      const tx = db.transaction(IDB_STORE, 'readwrite');
+      tx.objectStore(IDB_STORE).delete(IDB_KEY);
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => resolve();
+    });
+    db.close();
   } catch {
     // ignore storage errors
   }

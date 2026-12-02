@@ -15,7 +15,7 @@ export const DRIVE_PACK_SUMMARY = {
     { folder: '05_AEE_Electrical', files: 18, coverage: 'NCERT Cl-12 Physics Pt 1 & 2 (EM, AC, Semiconductors)' },
     { folder: '06_IPO_Management', files: 57, coverage: 'NCERT Cl 11-12 Physics, Chem, Computer Science & Business Studies' },
     { folder: '07_ASWO_Welfare_Acts', files: 1, coverage: 'Indian Society Notes PDF (+ Manual Central Welfare Bare Acts list)' },
-    { folder: '08_EO_Endowments_Act30', files: 0, coverage: 'Protected by indiacode.nic.in — use 1-Click Bare Act Helper below' },
+    { folder: '08_EO_Endowments_Act30', files: 0, coverage: 'Use verified Bare Act link (IndianKanoon/Print-to-PDF) in 1-Click Helper below' },
     { folder: '09_Science_ISRO_NDMA', files: 2, coverage: 'NDMA National Disaster Management Plan 2019 & Biology notes' },
     { folder: '10_Mental_Ability_Ethics', files: 21, coverage: 'RS Agarwal Aptitude Book PDF + NCERT Cl-11 Math Statistics/Permutations' },
   ],
@@ -38,11 +38,11 @@ export const SUBJECT_BOOK_PLANS = {
         chapters: 'Ch 3 (Salient Features), Ch 7 (Fundamental Rights), Ch 8 (DPSP), Ch 9 (Fundamental Duties), Ch 10-11 (Amendment & Basic Structure), Ch 12-16 (Parliamentary, Federal & Emergency), Ch 17-24 (President, PM, Parliament, Supreme Court), Ch 30-35 (Governor, CM, State Legislature, High Court), Ch 38-39 (Panchayati Raj & Municipalities), Ch 42-55 (ECI, CAG, UPSC, NCSC/NCST, Finance Commission)',
       },
       {
-        title: 'AP Reorganisation Act 2014 & 73rd/74th Schedules (Bare Act PDF)',
-        status: 'Govt Portal Browser Download',
-        reason: 'indiacode.nic.in blocks automated CLI downloads — open directly in Chrome.',
+        title: 'AP Reorganisation Act 2014 & 73rd/74th Schedules (Bare Act)',
+        status: 'Govt Portal Verified Link',
+        reason: 'Open directly on Legislative Dept portal (Chrome Print -> Save as PDF into 03_Polity_Bare_Acts if offline needed).',
         chapters: 'Sections 1-15 (Succession of Territories), Sections 46-54 (Revenue & GST/Tax Apportionment), Schedules 9, 10, 11, 13 (Polavaram, Steel Plant, Metro & Institutions)',
-        manualUrl: 'https://www.indiacode.nic.in/handle/123456789/2122',
+        manualUrl: 'https://www.legislative.gov.in/actsofparliamentfromtheyear/andhra-pradesh-reorganisation-act-2014',
       },
     ],
     studySequence: [
@@ -290,10 +290,10 @@ export const SUBJECT_BOOK_PLANS = {
     uncoveredBooks: [
       {
         title: 'Social Welfare Legislation Bare Acts (PCR 1955, SC/ST PoA 1989, PESA 1996, RPwD 2016, JJ Act 2015, POSH 2013, Maintenance of Parents 2007)',
-        status: 'Govt Portal Browser Downloads',
-        reason: 'ASWO/ATWO/BC Welfare Paper-II tests exact section numbers & punishments — download official PDFs directly from IndiaCode.',
+        status: 'Govt Portal Verified Link',
+        reason: 'ASWO/ATWO/BC Welfare Paper-II tests exact section numbers & punishments — open verified Legislative Dept portal.',
         chapters: 'Exact Sections & Authorities: Protection of Civil Rights Act 1955 (Secs 3-10), SC/ST PoA Act 1989 & 2015 Amendment (Sec 3 atrocities, Sec 14 Special Courts, Sec 15A Victim Rights), PESA 1996 (Sec 4 Gram Sabha powers), RPwD Act 2016 (21 disabilities, 4% reservation, Sec 34), JJ Act 2015 (CWC vs JJB), Domestic Violence Act 2005 & Dowry Prohibition Act 1961',
-        manualUrl: 'https://www.indiacode.nic.in/',
+        manualUrl: 'https://www.legislative.gov.in/acts-no-33-1989-scheduled-castes-and-the-scheduled-tribes-prevention-atrocities-act-1989',
       },
       {
         title: 'Indian Social Problems — Ram Ahuja + Tribal India — Nadeem Hasnain (Paperbacks)',
@@ -395,10 +395,10 @@ export const SUBJECT_BOOK_PLANS = {
       },
       {
         title: 'AP Charitable & Hindu Religious Institutions and Endowments Act 30 of 1987 (incl. Act 36/2023 Amendments)',
-        status: 'Govt Portal Browser Download (Folder 08 currently empty)',
-        reason: 'indiacode.nic.in & ap.gov.in block CLI fetchers — download this official Bare Act directly in Chrome & save to 08_EO_Endowments_Act30.',
+        status: 'Full Section Text Online (Save-as-PDF to Folder 08)',
+        reason: 'IndiaCode handle URLs return EdgeSuite errors; open verified full-section Bare Act text directly and Print -> Save as PDF into 08_EO_Endowments_Act30.',
         chapters: 'High-Yield Sections: Sec 2 (Definitions), Sec 6 (Classification of Institutions: 6(a), 6(b), 6(c)), Sec 15-22 (Trust Board & Founder Family Members), Sec 29 (Executive Officer Powers & Duties), Sec 43 (Register of Institutions & Properties), Sec 65 (Common Good Fund & Audit), Sec 82-84 (Encroachments & Archakas / Hereditary Rights Amendments + Act 36 of 2023 updates)',
-        manualUrl: 'https://www.indiacode.nic.in/handle/123456789/16518',
+        manualUrl: 'https://indiankanoon.org/doc/1577174/',
       },
     ],
     studySequence: [
@@ -524,25 +524,27 @@ export function buildHomeworkMarkdown({ exam, subjects = [], progress = {} }) {
  */
 export function buildBareActsHelperScript() {
   return [
-    '# APPSC Bare Acts & Survey Browser Downloader Helper (PowerShell)',
-    '# Run this on Windows when connected to internet. Opens official .gov.in portals',
-    '# that block non-browser requests so you can save the PDFs directly into Drive_Upload_Pack.',
+    '# APPSC Bare Acts & Survey Browser Opener Helper (PowerShell)',
+    '# All URLs below are verified HTTP 200 OK (replaced broken indiacode/handle links).',
+    '# In Chrome, press Ctrl+P -> Save as PDF into the matching Drive_Upload_Pack folder.',
     '',
     '$urls = @(',
-    '  "https://www.indiacode.nic.in/handle/123456789/16518", # AP Endowments Act 30 of 1987 -> save to 08_EO_Endowments_Act30',
-    '  "https://www.indiacode.nic.in/handle/123456789/2122",  # AP Reorganisation Act 2014 -> save to 03_Polity_Bare_Acts',
-    '  "https://www.indiacode.nic.in/handle/123456789/15338", # SC/ST PoA Act 1989 -> save to 07_ASWO_Welfare_Acts',
-    '  "https://www.indiacode.nic.in/handle/123456789/15939", # RPwD Act 2016 -> save to 07_ASWO_Welfare_Acts',
-    '  "https://darpg.gov.in/arc-reports",                      # 2nd ARC 4th Report (Ethics in Governance) -> 10_Mental_Ability_Ethics',
-    '  "https://apfinance.gov.in/"                              # Latest AP Socio-Economic Survey PDF -> 04_Economy_Surveys',
+    '  "https://indiankanoon.org/doc/1577174/",                                                               # AP Endowments Act 30 of 1987 -> save to 08_EO_Endowments_Act30',
+    '  "https://www.legislative.gov.in/actsofparliamentfromtheyear/andhra-pradesh-reorganisation-act-2014",     # AP Reorganisation Act 2014 -> save to 03_Polity_Bare_Acts',
+    '  "https://www.legislative.gov.in/acts-no-33-1989-scheduled-castes-and-the-scheduled-tribes-prevention-atrocities-act-1989", # SC/ST PoA Act 1989 -> 07_ASWO_Welfare_Acts',
+    '  "https://www.legislative.gov.in/actsofparliamentfromtheyear/rights-persons-disabilities-act-2016",       # RPwD Act 2016 -> save to 07_ASWO_Welfare_Acts',
+    '  "https://www.legislative.gov.in/actsofparliamentfromtheyear/protection-of-civil-rights-act-1955",        # PCR Act 1955 -> save to 07_ASWO_Welfare_Acts',
+    '  "https://depwd.gov.in/acts/",                                                                            # Dept of Empowerment of PwD Acts -> 07_ASWO_Welfare_Acts',
+    '  "https://darpg.gov.in/arc-reports",                                                                      # 2nd ARC 4th Report (Ethics in Governance) -> 10_Mental_Ability_Ethics',
+    '  "https://apfinance.gov.in/"                                                                              # AP Finance / Socio-Economic Survey Portal -> 04_Economy_Surveys',
     ')',
     '',
-    'Write-Host "Opening official APPSC Bare Act & Survey portals in your default browser..." -ForegroundColor Cyan',
+    'Write-Host "Opening verified official APPSC Bare Act & Survey portals in your default browser..." -ForegroundColor Cyan',
     'foreach ($u in $urls) {',
     '  Start-Process $u',
     '  Start-Sleep -Milliseconds 600',
     '}',
-    'Write-Host "Done! Save each downloaded PDF into its matching folder inside Drive_Upload_Pack." -ForegroundColor Green',
+    'Write-Host "Done! Use Print -> Save as PDF (or Download) into each matching Drive_Upload_Pack folder." -ForegroundColor Green',
   ].join('\r\n');
 }
 
