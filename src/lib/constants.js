@@ -331,7 +331,16 @@ export function getOptionLetter(optionText, index) {
 }
 
 export function loadUserProgress(username) {
-  const empty = { bookmarks: [], revised: [], completedUnits: [], attempts: {} };
+  const empty = {
+    bookmarks: [],
+    revised: [],
+    completedUnits: [],
+    attempts: {},
+    notes: {},
+    revisedAt: {},
+    mockHistory: [],
+    lastSession: null,
+  };
   if (!username) return empty;
   try {
     const raw = localStorage.getItem(
@@ -347,6 +356,17 @@ export function loadUserProgress(username) {
         parsed.attempts && typeof parsed.attempts === 'object'
           ? parsed.attempts
           : {},
+      notes:
+        parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : {},
+      revisedAt:
+        parsed.revisedAt && typeof parsed.revisedAt === 'object'
+          ? parsed.revisedAt
+          : {},
+      mockHistory: Array.isArray(parsed.mockHistory) ? parsed.mockHistory : [],
+      lastSession:
+        parsed.lastSession && typeof parsed.lastSession === 'object'
+          ? parsed.lastSession
+          : null,
     };
   } catch {
     return empty;

@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
+  AlertCircle,
   AlertTriangle,
   ArrowRight,
   Bookmark,
@@ -9,6 +10,7 @@ import {
   ChevronLeft,
   ChevronRight,
   ChevronUp,
+  Clock,
   Edit3,
   ExternalLink,
   Eye,
@@ -20,6 +22,7 @@ import {
   Play,
   Repeat,
   RotateCcw,
+  Save,
   Search,
   Shuffle,
   Sparkles,
@@ -68,6 +71,9 @@ function normalizePresetFilters(raw = {}) {
   if (raw.stageBucket !== undefined) out.stageBucket = raw.stageBucket;
   if (raw.repeatedOnly !== undefined) out.repeatedOnly = raw.repeatedOnly;
   if (raw.progressFilter !== undefined) out.progressFilter = raw.progressFilter;
+  if (raw.wrongOnly) out.progressFilter = 'incorrect';
+  if (raw.unattemptedOnly) out.progressFilter = 'unattempted';
+  if (raw.hasNoteOnly) out.progressFilter = 'noted';
   if (raw.yearFrom !== undefined) out.yearFrom = raw.yearFrom;
   if (raw.yearTo !== undefined) out.yearTo = raw.yearTo;
 
@@ -109,6 +115,9 @@ export default function PyqExplorer({
   onToggleBookmark,
   onToggleRevised,
   onRecordAttempt,
+  onSaveNote,
+  onSaveMockResult,
+  onTrackLastSession,
   onJumpToSyllabusUnit,
   onJumpToSource,
   onEditQuestion,
@@ -121,6 +130,9 @@ export default function PyqExplorer({
   const [revealedIds, setRevealedIds] = useState(() => new Set());
   const [selectedQuestionId, setSelectedQuestionId] = useState(null);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [mockState, setMockState] = useState(null);
+  const [mockSecondsLeft, setMockSecondsLeft] = useState(0);
+  const [mockResult, setMockResult] = useState(null);
 
   // Apply external navigation presets (from Syllabus, Sources, References, Analytics)
   useEffect(() => {
@@ -373,6 +385,12 @@ export default function PyqExplorer({
           const att = progress.attempts?.[q.id];
           if (!att || att.isCorrect !== false) return false;
         }
+        if (filters.progressFilter === 'unattempted') {
+          if (progress.attempts?.[q.id]) return false;
+        }
+        if (filters.progressFilter === 'noted') {
+          if (!progress.notes?.[q.id]?.text?.trim()) return false;
+        }
 
         if (clauseKw) {
           const unit = unitById.get(q.syllabusUnitId);
@@ -533,9 +551,125 @@ export default function PyqExplorer({
     });
   }
 
+  const wrongCount = useMemo(
+    () => Object.values(progress?.attempts || {}).filter((a) => a?.isCorrect === false).length,
+    [progress?.attempts]
+  );
+
+  const displayedQuestions = useMemo(() => {
+    if (!mockState) return visibleQuestions;
+    const byId = new Map(questions.map((q) => [q.id, q]));
+    return mockState.ids.map((id) => byId.get(id)).filter(Boolean);
+  }, [mockState, visibleQuestions, questions]);
+
+  useEffect(() => {
+    if (!mockState) return undefined;
+    const tick = () => {
+      const rem = Math.max(0, Math.ceil((mockState.endsAt - Date.now()) / 1000));
+      setMockSecondsLeft(rem);
+      if (rem <= 0) {
+        finishMiniMock();
+      }
+    };
+    tick();
+    const id = setInterval(tick, 1000);
+    return () => clearInterval(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mockState?.id]);
+
+  function startMiniMock(size = 15) {
+    const mcqPool = filteredQuestions.filter(
+      (q) => Array.isArray(q.options) && q.options.length > 0 && q.keyStatus !== 'deleted_by_appsc'
+    );
+    const chosen = mcqPool.slice(0, size);
+    if (chosen.length === 0) return;
+    const durationSec = chosen.length * 60;
+    const examLabel =
+      filters.examIds.length === 1 ? getExamShortName(filters.examIds[0]) : 'Mixed APPSC';
+    setMockResult(null);
+    setRevealedIds(new Set());
+    setMockSecondsLeft(durationSec);
+    setMockState({
+      id: `mock_${Date.now()}`,
+      title: `${examLabel} ${chosen.length}Q Timed Mock`,
+      examId: filters.examIds[0] || 'all',
+      ids: chosen.map((q) => q.id),
+      responses: {},
+      durationSec,
+      startedAt: Date.now(),
+      endsAt: Date.now() + durationSec * 1000,
+    });
+  }
+
+  function finishMiniMock() {
+    if (!mockState) return;
+    const byId = new Map(questions.map((q) => [q.id, q]));
+    let correct = 0;
+    let wrong = 0;
+    let skipped = 0;
+    const wrongIds = [];
+    for (const qId of mockState.ids) {
+      const q = byId.get(qId);
+      const selected = mockState.responses[qId];
+      if (!selected) {
+        skipped++;
+        continue;
+      }
+      const official = (q?.finalAnswer || '').trim().toUpperCase();
+      const ok = official ? selected === official : null;
+      onRecordAttempt?.(qId, selected, ok);
+      if (ok === true) correct++;
+      else if (ok === false) {
+        wrong++;
+        wrongIds.push(qId);
+      }
+    }
+    const elapsedSec = Math.max(1, Math.round((Date.now() - mockState.startedAt) / 1000));
+    const netScore = Number((correct - wrong / 3).toFixed(2));
+    const summary = {
+      id: mockState.id,
+      title: mockState.title,
+      examId: mockState.examId,
+      total: mockState.ids.length,
+      correct,
+      wrong,
+      skipped,
+      netScore,
+      durationSec: elapsedSec,
+      wrongIds,
+      at: Date.now(),
+    };
+    setMockResult(summary);
+    setMockState(null);
+    setPracticeMode(false);
+    onSaveMockResult?.(summary);
+  }
+
+  function openQuestionInFlow(q) {
+    if (!q) return;
+    setSelectedQuestionId(q.id);
+    onTrackLastSession?.({
+      tab: 'explorer',
+      questionId: q.id,
+      label: `${getExamShortName(q.examId)} · ${q.subject || 'PYQ'}`,
+      filters: {
+        examIds: filters.examIds,
+        stageBucket: filters.stageBucket,
+        subjects: filters.subjects,
+      },
+      at: Date.now(),
+    });
+  }
+
   function handleOptionClick(q, optionText, index) {
-    if (!practiceMode) return;
     const chosen = getOptionLetter(optionText, index);
+    if (mockState) {
+      setMockState((prev) =>
+        prev ? { ...prev, responses: { ...prev.responses, [q.id]: chosen } } : prev
+      );
+      return;
+    }
+    if (!practiceMode) return;
     const official = (q.finalAnswer || '').trim().toUpperCase();
     const isCorrect =
       q.keyStatus === 'deleted_by_appsc' || !official
@@ -574,6 +708,35 @@ export default function PyqExplorer({
           >
             <Repeat size={15} />
             Repeated Only
+          </button>
+
+          <button
+            type="button"
+            className={`btn ${filters.progressFilter === 'incorrect' ? 'btn-accent' : ''}`}
+            onClick={() =>
+              updateFilter(
+                'progressFilter',
+                filters.progressFilter === 'incorrect' ? 'all' : 'incorrect'
+              )
+            }
+            title="Review and re-attempt questions you answered wrong"
+          >
+            <AlertCircle size={15} />
+            Mistakes ({wrongCount})
+          </button>
+
+          <button
+            type="button"
+            className={`btn ${filters.progressFilter === 'unattempted' ? 'btn-accent' : ''}`}
+            onClick={() =>
+              updateFilter(
+                'progressFilter',
+                filters.progressFilter === 'unattempted' ? 'all' : 'unattempted'
+              )
+            }
+            title="Filter to fresh PYQs you have not attempted yet"
+          >
+            Unattempted
           </button>
 
           <button
@@ -732,17 +895,29 @@ export default function PyqExplorer({
             >
               Newest Year
             </button>
-            {filteredQuestions.length > 0 && (
-              <button
-                type="button"
-                className="btn btn-sm btn-accent"
-                style={{ fontSize: '0.75rem', padding: '4px 10px' }}
-                onClick={() => setSelectedQuestionId(filteredQuestions[0].id)}
-                title="Open Question-by-Question Guided Study Flow (with Prev / Next)"
-              >
-                <Play size={12} />
-                Start Q-by-Q Flow (Q1)
-              </button>
+            {filteredQuestions.length > 0 && !mockState && (
+              <>
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  style={{ fontSize: '0.75rem', padding: '4px 10px' }}
+                  onClick={() => startMiniMock(15)}
+                  title="Start a 15-question timed sprint with APPSC -1/3 negative marking"
+                >
+                  <Clock size={12} />
+                  15Q Timed Mock
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-sm btn-accent"
+                  style={{ fontSize: '0.75rem', padding: '4px 10px' }}
+                  onClick={() => openQuestionInFlow(filteredQuestions[0])}
+                  title="Open Question-by-Question Guided Study Flow (with Prev / Next)"
+                >
+                  <Play size={12} />
+                  Start Q-by-Q Flow (Q1)
+                </button>
+              </>
             )}
           </div>
         </div>
@@ -935,10 +1110,12 @@ export default function PyqExplorer({
                     }
                   >
                     <option value="all">All Status</option>
+                    <option value="unattempted">Unattempted Only</option>
+                    <option value="incorrect">Wrongly Answered (Mistakes)</option>
                     <option value="bookmarked">Bookmarked</option>
+                    <option value="noted">Has My Micro-Note</option>
                     <option value="revised">Revised</option>
                     <option value="unrevised">Unrevised</option>
-                    <option value="incorrect">Wrongly Answered</option>
                   </select>
                 </div>
               </div>
@@ -947,8 +1124,100 @@ export default function PyqExplorer({
         )}
       </div>
 
+      {/* Timed Mini-Mock Running Banner */}
+      {mockState && (
+        <div
+          className="card card-pad"
+          style={{
+            marginBottom: 14,
+            borderColor: 'var(--primary)',
+            background: 'var(--primary-soft)',
+            display: 'flex',
+            flexWrap: 'wrap',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            gap: 10,
+          }}
+        >
+          <div>
+            <div style={{ fontWeight: 700, fontSize: '0.96rem', display: 'flex', alignItems: 'center', gap: 6 }}>
+              <Clock size={16} />
+              {mockState.title} &middot;{' '}
+              <span className="mono">
+                {String(Math.floor(mockSecondsLeft / 60)).padStart(2, '0')}:
+                {String(mockSecondsLeft % 60).padStart(2, '0')}
+              </span>
+            </div>
+            <div className="xs muted">
+              Answered: {Object.keys(mockState.responses).length} / {mockState.ids.length} &middot; Negative Marking: -1/3 per wrong answer
+            </div>
+          </div>
+          <div style={{ display: 'flex', gap: 8 }}>
+            <button type="button" className="btn btn-sm btn-primary" onClick={finishMiniMock}>
+              Finish &amp; Score Mock
+            </button>
+            <button
+              type="button"
+              className="btn btn-sm"
+              onClick={() => setMockState(null)}
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Finished Mini-Mock Scorecard Banner */}
+      {mockResult && !mockState && (
+        <div
+          className="card card-pad"
+          style={{
+            marginBottom: 14,
+            borderColor: 'var(--success)',
+            display: 'flex',
+            flexWrap: 'wrap',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            gap: 10,
+          }}
+        >
+          <div>
+            <div style={{ fontWeight: 700, fontSize: '0.98rem' }}>
+              {mockResult.title} Completed &mdash; Net Score: {mockResult.netScore} / {mockResult.total}
+            </div>
+            <div className="xs muted">
+              Right (+1): <strong>{mockResult.correct}</strong> &middot; Wrong (-1/3):{' '}
+              <strong>{mockResult.wrong}</strong> &middot; Skipped: <strong>{mockResult.skipped}</strong> &middot; Time:{' '}
+              {Math.max(1, Math.round(mockResult.durationSec / 60))}m
+            </div>
+          </div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+            {mockResult.wrong > 0 && (
+              <button
+                type="button"
+                className="btn btn-sm btn-accent"
+                onClick={() => {
+                  setMockResult(null);
+                  updateFilter('progressFilter', 'incorrect');
+                }}
+              >
+                <AlertCircle size={13} />
+                Fix Wrong Mistakes ({mockResult.wrong})
+              </button>
+            )}
+            <button
+              type="button"
+              className="btn btn-sm"
+              onClick={() => setMockResult(null)}
+            >
+              Dismiss
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* Empty State */}
-      {filteredQuestions.length === 0 ? (
+      {displayedQuestions.length === 0 ? (
         <div className="card card-pad" style={{ textAlign: 'center', padding: 36 }}>
           <BookOpen
             size={30}
@@ -968,17 +1237,22 @@ export default function PyqExplorer({
         </div>
       ) : (
         <div className="question-list">
-          {visibleQuestions.map((q) => {
+          {displayedQuestions.map((q) => {
             const isBookmarked = bookmarkSet.has(q.id);
             const isRevised = revisedSet.has(q.id);
+            const hasNote = Boolean(progress.notes?.[q.id]?.text?.trim());
             const isCrossOverlap =
               filters.examIds.length > 0 && !filters.examIds.includes(q.examId);
             const keyMeta =
               KEY_STATUS_META[q.keyStatus] || KEY_STATUS_META.verified_final_key;
             const weightMeta =
               WEIGHTAGE_META[q.weightage] || WEIGHTAGE_META.standard;
-            const attempt = progress.attempts?.[q.id];
-            const showAnswer = !practiceMode || revealedIds.has(q.id);
+            const attempt = mockState
+              ? mockState.responses[q.id]
+                ? { selected: mockState.responses[q.id] }
+                : null
+              : progress.attempts?.[q.id];
+            const showAnswer = !mockState && (!practiceMode || revealedIds.has(q.id));
             const officialAns = (q.finalAnswer || '').trim().toUpperCase();
 
             return (
@@ -993,6 +1267,12 @@ export default function PyqExplorer({
                     {q.questionNumber ? ` #${q.questionNumber}` : ''}
                   </span>
                   {q.subject && <span className="badge">{q.subject}</span>}
+                  {hasNote && (
+                    <span className="badge badge-info" title={progress.notes[q.id].text}>
+                      <FileText size={11} />
+                      My Note
+                    </span>
+                  )}
                   {q.weightage === 'high' && (
                     <span className="badge badge-warning">
                       <Sparkles size={11} />
@@ -1080,7 +1360,7 @@ export default function PyqExplorer({
                           type="button"
                           className={cls}
                           onClick={() => handleOptionClick(q, opt, idx)}
-                          style={{ cursor: practiceMode ? 'pointer' : 'default' }}
+                          style={{ cursor: practiceMode || mockState ? 'pointer' : 'default' }}
                         >
                           <span>{opt}</span>
                         </button>
@@ -1238,7 +1518,7 @@ export default function PyqExplorer({
                   <button
                     type="button"
                     className="btn btn-sm btn-ghost"
-                    onClick={() => setSelectedQuestionId(q.id)}
+                    onClick={() => openQuestionInFlow(q)}
                     style={{ color: 'var(--primary)', fontWeight: 600 }}
                   >
                     Syllabus &amp; Source Details
@@ -1249,7 +1529,7 @@ export default function PyqExplorer({
             );
           })}
 
-          {visibleCount < filteredQuestions.length && (
+          {!mockState && visibleCount < filteredQuestions.length && (
             <div style={{ textAlign: 'center', padding: '10px 0' }}>
               <button
                 type="button"
@@ -1271,6 +1551,8 @@ export default function PyqExplorer({
           totalCount={filteredQuestions.length}
           isRevised={revisedSet.has(selectedQuestion.id)}
           isBookmarked={bookmarkSet.has(selectedQuestion.id)}
+          noteText={progress.notes?.[selectedQuestion.id]?.text || ''}
+          onSaveNote={(txt) => onSaveNote?.(selectedQuestion.id, txt)}
           unit={unitById.get(selectedQuestion.syllabusUnitId)}
           source={sourceById.get(selectedQuestion.sourceId)}
           driveConfig={driveConfig}
@@ -1279,12 +1561,12 @@ export default function PyqExplorer({
           onClose={() => setSelectedQuestionId(null)}
           onPrev={() => {
             if (selectedIndex > 0) {
-              setSelectedQuestionId(filteredQuestions[selectedIndex - 1].id);
+              openQuestionInFlow(filteredQuestions[selectedIndex - 1]);
             }
           }}
           onNext={() => {
             if (selectedIndex >= 0 && selectedIndex + 1 < filteredQuestions.length) {
-              setSelectedQuestionId(filteredQuestions[selectedIndex + 1].id);
+              openQuestionInFlow(filteredQuestions[selectedIndex + 1]);
             }
           }}
           onMarkRevisedAndNext={() => {
@@ -1292,7 +1574,7 @@ export default function PyqExplorer({
               onToggleRevised(selectedQuestion.id);
             }
             if (selectedIndex >= 0 && selectedIndex + 1 < filteredQuestions.length) {
-              setSelectedQuestionId(filteredQuestions[selectedIndex + 1].id);
+              openQuestionInFlow(filteredQuestions[selectedIndex + 1]);
             }
           }}
           onToggleBookmark={() => onToggleBookmark(selectedQuestion.id)}
@@ -1324,6 +1606,8 @@ function QuestionDetailDrawer({
   totalCount = 0,
   isRevised = false,
   isBookmarked = false,
+  noteText = '',
+  onSaveNote,
   unit,
   source,
   driveConfig = {},
@@ -1338,6 +1622,13 @@ function QuestionDetailDrawer({
   onFilterByUnit,
   onEditQuestion,
 }) {
+  const [draftNote, setDraftNote] = useState(noteText);
+  const [noteSaved, setNoteSaved] = useState(false);
+
+  useEffect(() => {
+    setDraftNote(noteText || '');
+    setNoteSaved(false);
+  }, [q.id, noteText]);
   useEffect(() => {
     function handleKey(e) {
       const tag = (e.target?.tagName || '').toLowerCase();
@@ -1488,6 +1779,36 @@ function QuestionDetailDrawer({
             <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
               {q.answerExplanation || 'No explanation recorded yet.'}
             </p>
+          </div>
+
+          {/* Personal Micro-Note (Synced to Google Sheets) */}
+          <div className="card card-pad" style={{ borderColor: 'var(--info)' }}>
+            <div style={{ fontWeight: 700, fontSize: '0.88rem', marginBottom: 6, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <FileText size={15} style={{ color: 'var(--info)' }} />
+              My 1-Line Memory Hook / Quick Note
+            </div>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+              <input
+                type="text"
+                className="input"
+                style={{ flex: '1 1 220px', fontSize: '0.83rem' }}
+                placeholder="Save Article, Amendment, Formula or date mnemonic..."
+                value={draftNote}
+                onChange={(e) => setDraftNote(e.target.value)}
+              />
+              <button
+                type="button"
+                className="btn btn-sm btn-primary"
+                onClick={() => {
+                  onSaveNote?.(draftNote.trim());
+                  setNoteSaved(true);
+                  setTimeout(() => setNoteSaved(false), 1500);
+                }}
+              >
+                <Save size={13} />
+                {noteSaved ? 'Saved ✓' : 'Save Note'}
+              </button>
+            </div>
           </div>
 
           {/* Mapped 2026 Syllabus Unit */}

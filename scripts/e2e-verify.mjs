@@ -58,19 +58,30 @@ async function runViewportChecks(browser, viewport, label) {
     throw new Error(`[${label}] Wrong passphrase did not show error message`);
   }
 
-  // 2. Verify right passphrase unlocks encrypted vault
+  // 2. Verify right passphrase unlocks encrypted vault into Today & Mistake Revision Hub
   await page.fill('input[type="password"]', PASS);
   await page.click('button[type="submit"]');
   await page.waitForSelector('text=APPSC Prep Vault', { timeout: 15000 });
+  await page.waitForSelector('text=Today & Mistake Revision Hub', { timeout: 10000 });
+  const todayTxt = await page.textContent('body');
+  if (!/Basics First/i.test(todayTxt) || !/Revisit Loop/i.test(todayTxt)) {
+    throw new Error(`[${label}] Today & Mistake Revision Hub beginner strip missing`);
+  }
 
-  // 3. Check Question cards & Repeated PYQs filter
+  const navScope = isMobile ? '.mobile-nav' : '.desktop-nav';
+
+  // Navigate to PYQ Practice tab
+  await page.locator(`${navScope} button:visible:has-text("${isMobile ? 'PYQs' : 'PYQ Practice'}")`).first().click();
+  await page.waitForTimeout(300);
+
+  // 3. Check Question cards, Repeated PYQs, Mistakes & Unattempted pills
   await page.waitForFunction(
     () => /Group-I|AEE Electrical|EO Grade-III/i.test(document.body.textContent || ''),
     { timeout: 15000 }
   );
   const textAfterLogin = await page.textContent('body');
   if (!/Group-I|AEE Electrical|EO Grade-III/i.test(textAfterLogin)) {
-    throw new Error(`[${label}] Expected exam names not rendered after unlock`);
+    throw new Error(`[${label}] Expected exam names not rendered in PYQ Practice`);
   }
   const repBtn = page.locator('button:has-text("Repeated Only")').first();
   if (await repBtn.isVisible()) {
@@ -133,14 +144,39 @@ async function runViewportChecks(browser, viewport, label) {
   }
   await page.locator('.drawer-panel button:visible:has-text("Previous")').first().click();
   await page.waitForTimeout(200);
+  // Test Personal Micro-Note inside Q-by-Q Flow drawer
+  await page.fill('.drawer-panel input[type="text"]', 'Art 356 President Rule mnemonic');
+  await page.locator('.drawer-panel button:visible:has-text("Save Note")').click();
+  await page.waitForTimeout(200);
   await page.locator('.drawer-panel button[aria-label="Close details"]').click();
   await page.waitForTimeout(200);
+  // Test 15Q Timed Mini-Mock with -1/3 scoring
+  await page.locator('button:visible:has-text("15Q Timed Mock")').first().click();
+  await page.waitForTimeout(250);
+  await page.locator('.option-btn').first().click();
+  await page.waitForTimeout(150);
+  await page.locator('button:visible:has-text("Finish & Score Mock")').first().click();
+  await page.waitForTimeout(250);
+  const mockScoreTxt = await page.textContent('body');
+  if (!/Net Score:/i.test(mockScoreTxt)) {
+    throw new Error(`[${label}] Timed Mini-Mock scorecard not rendered`);
+  }
+  await page.locator('button:visible:has-text("Dismiss")').first().click();
+  await page.waitForTimeout(150);
   await page.locator('.tabs-scroll button:visible:has-text("All Exams")').first().click();
   await page.locator('button:visible:has-text("All Stages")').first().click();
   await page.waitForTimeout(200);
 
+  // Verify saved micro-note & mock history appear in Today & Mistake Revision Hub
+  await page.locator(`${navScope} button:visible:has-text("${isMobile ? 'Revise' : 'Today & Revise'}")`).first().click();
+  await page.waitForTimeout(300);
+  const reviseAfterTxt = await page.textContent('body');
+  if (!/My Micro-Notes \(1\)/i.test(reviseAfterTxt) || !/Recent Timed Mini-Mocks/i.test(reviseAfterTxt)) {
+    throw new Error(`[${label}] Today & Revise hub missing saved Micro-Note count or Mock History`);
+  }
+
   // 4. Test Basics & Prerequisites view
-  await page.locator('button:visible:has-text("Basics")').first().click();
+  await page.locator(`${navScope} button:visible:has-text("Basics")`).first().click();
   await page.waitForTimeout(300);
   const basicsTxt = await page.textContent('body');
   if (
@@ -151,8 +187,8 @@ async function runViewportChecks(browser, viewport, label) {
     throw new Error(`[${label}] Basics & Prerequisites view or Where to Study resources not rendered`);
   }
 
-  // 4a. Test Learning Paths view (Subject Book Study Plans + Single-Activity Homework Download)
-  await page.locator(`button:visible:has-text("${isMobile ? 'Paths' : 'Learning Paths'}")`).first().click();
+  // 4a. Test Study Paths view (Subject Book Study Plans + Single-Activity Homework Download)
+  await page.locator(`${navScope} button:visible:has-text("${isMobile ? 'Paths' : 'Study Paths'}")`).first().click();
   await page.waitForTimeout(400);
   const pathsTxt = await page.textContent('body');
   if (
@@ -161,7 +197,7 @@ async function runViewportChecks(browser, viewport, label) {
     !/Subject Book Study Plan/i.test(pathsTxt) ||
     !/Uncovered Paperbacks/i.test(pathsTxt)
   ) {
-    throw new Error(`[${label}] Learning Paths view missing Subject Book Study Plan or Homework Pack`);
+    throw new Error(`[${label}] Study Paths view missing Subject Book Study Plan or Homework Pack`);
   }
   const [hwDownload] = await Promise.all([
     page.waitForEvent('download', { timeout: 5000 }),
@@ -171,12 +207,12 @@ async function runViewportChecks(browser, viewport, label) {
     throw new Error(`[${label}] Unexpected Homework download filename: ${hwDownload.suggestedFilename()}`);
   }
 
-  // 4b. Test Portal-Level References Hierarchy (Exam -> Stage -> Subject Consolidation -> Topic & Progress Toggle)
-  await page.locator(`button:visible:has-text("${isMobile ? 'Refs' : 'References'}")`).first().click();
+  // 4b. Test Unified Syllabus & Books Hub (References -> Syllabus Clauses -> Sources)
+  await page.locator(`${navScope} button:visible:has-text("${isMobile ? 'Syllabus' : 'Syllabus & Books'}")`).first().click();
   await page.waitForTimeout(400);
   const refsTxt = await page.textContent('body');
   if (!/Level 1/i.test(refsTxt) || !/Level 2/i.test(refsTxt) || !/Stage Segregation/i.test(refsTxt) || !/Mark Topic Prepared/i.test(refsTxt)) {
-    throw new Error(`[${label}] References 3-tier hierarchy, Prelims/Mains stage toggle, or topic tracker not rendered`);
+    throw new Error(`[${label}] Syllabus Hub References 3-tier hierarchy or topic tracker not rendered`);
   }
   await page.locator('button:visible:has-text("Mark Topic Prepared")').first().click();
   await page.waitForTimeout(250);
@@ -187,8 +223,8 @@ async function runViewportChecks(browser, viewport, label) {
   await page.locator('button:visible:has-text("Prepared ✓")').first().click();
   await page.waitForTimeout(200);
 
-  // 5. Test Detailed Syllabus view shows verbatim granular clauses (no Civil leakage)
-  await page.locator('button:visible:has-text("Syllabus")').first().click();
+  // 5. Switch to Syllabus Clauses sub-view (verify AEE Electrical without Civil leakage)
+  await page.locator('button:visible:has-text("Syllabus Clauses")').first().click();
   await page.waitForTimeout(400);
   await page.locator('button:visible:has-text("AEE Electrical")').first().click();
   await page.waitForTimeout(300);
@@ -200,16 +236,16 @@ async function runViewportChecks(browser, viewport, label) {
     throw new Error(`[${label}] AEE view should NOT contain Civil Engineering Soil Mechanics!`);
   }
 
-  // 6. Test Sources & Chapters view (Authoritative Portals + High-Yield Chapters/Concepts)
-  await page.locator('button:visible:has-text("Sources")').first().click();
+  // 6. Switch to Sources & Drive Books sub-view
+  await page.locator('button:visible:has-text("Sources & Drive Books")').first().click();
   await page.waitForTimeout(400);
   const srcText = await page.textContent('body');
   if (!/NPTEL|NCERT|India Code|Endowments/i.test(srcText) || !/High-Yield Chapters/i.test(srcText)) {
     throw new Error(`[${label}] Authoritative sources or chapter/concept consolidation missing`);
   }
 
-  // 7. Test Preparedness & Weightage Tracker view
-  await page.locator(`button:visible:has-text("${isMobile ? 'Progress' : 'Preparedness'}")`).first().click();
+  // 7. Test Progress & Weightage Tracker view
+  await page.locator(`${navScope} button:visible:has-text("Progress")`).first().click();
   await page.waitForTimeout(400);
   const prepTxt = await page.textContent('body');
   if (!/Preparedness|Prelims|Mains|Topic/i.test(prepTxt)) {
@@ -217,7 +253,7 @@ async function runViewportChecks(browser, viewport, label) {
   }
 
   // 8. Test Admin Editor & Personal Sync panels (GitHub + Google Sheets + Drive + Multi-User Vault)
-  await page.locator(`button:visible:has-text("${isMobile ? 'Admin' : 'Admin & Sync'}")`).first().click();
+  await page.locator(`${navScope} button:visible:has-text("${isMobile ? 'Admin' : 'Admin & Sync'}")`).first().click();
   await page.waitForTimeout(300);
   await page.locator('button:visible:has-text("GitHub Repo Sync")').first().click();
   await page.waitForTimeout(400);

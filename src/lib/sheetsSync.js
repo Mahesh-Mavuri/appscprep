@@ -168,7 +168,44 @@ export function mergeProgress(local = {}, remote = {}) {
     }
   }
 
-  const result = { bookmarks, revised, completedUnits, attempts };
+  const notes = { ...(remote.notes || {}) };
+  for (const [id, note] of Object.entries(local.notes || {})) {
+    const rem = notes[id];
+    if (!rem || (note?.updatedAt || 0) >= (rem?.updatedAt || 0)) {
+      notes[id] = note;
+    }
+  }
+
+  const revisedAt = { ...(remote.revisedAt || {}) };
+  for (const [qId, ts] of Object.entries(local.revisedAt || {})) {
+    if (!revisedAt[qId] || ts > revisedAt[qId]) {
+      revisedAt[qId] = ts;
+    }
+  }
+
+  const mockMap = new Map();
+  [...(remote.mockHistory || []), ...(local.mockHistory || [])].forEach((m) => {
+    if (m?.id) mockMap.set(m.id, m);
+  });
+  const mockHistory = Array.from(mockMap.values())
+    .sort((a, b) => (b.at || 0) - (a.at || 0))
+    .slice(0, 30);
+
+  const lastSession =
+    (local.lastSession?.at || 0) >= (remote.lastSession?.at || 0)
+      ? local.lastSession || remote.lastSession || null
+      : remote.lastSession || local.lastSession || null;
+
+  const result = {
+    bookmarks,
+    revised,
+    completedUnits,
+    attempts,
+    notes,
+    revisedAt,
+    mockHistory,
+    lastSession,
+  };
   const mergedDrive = remote.driveConfig || local.driveConfig;
   if (mergedDrive) {
     result.driveConfig = {

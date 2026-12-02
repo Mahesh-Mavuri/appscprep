@@ -1,7 +1,6 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import {
   BarChart3,
-  BookMarked,
   BookOpen,
   Compass,
   Download,
@@ -10,6 +9,7 @@ import {
   Layers,
   LogOut,
   Moon,
+  RotateCcw,
   Settings2,
   Shield,
   Sun,
@@ -21,9 +21,8 @@ import BasicsView from './components/BasicsView';
 import LearningPathsView from './components/LearningPathsView';
 import LoginScreen from './components/LoginScreen';
 import PyqExplorer from './components/PyqExplorer';
-import ReferencesView from './components/ReferencesView';
-import SourcesView from './components/SourcesView';
-import SyllabusView from './components/SyllabusView';
+import SyllabusHubView from './components/SyllabusHubView';
+import TodayRevisionView from './components/TodayRevisionView';
 import { loadUserProgress, saveUserProgress } from './lib/constants';
 import {
   loadDriveConfig,
@@ -57,12 +56,17 @@ export default function App() {
   });
 
   const [session, setSession] = useState(() => loadTabSession());
-  const [activeTab, setActiveTab] = useState('explorer');
+  const [activeTab, setActiveTab] = useState('today');
+  const [syllabusSubView, setSyllabusSubView] = useState('references');
   const [progress, setProgress] = useState({
     bookmarks: [],
     revised: [],
     completedUnits: [],
     attempts: {},
+    notes: {},
+    revisedAt: {},
+    mockHistory: [],
+    lastSession: null,
   });
 
   // Bidirectional cross-view navigation states
@@ -143,7 +147,7 @@ export default function App() {
 
   const handleUnlocked = useCallback((unlocked, rememberTab) => {
     setSession(unlocked);
-    setActiveTab('explorer');
+    setActiveTab('today');
     setDirtyCount(0);
     if (rememberTab) {
       const res = saveTabSession(unlocked);
@@ -207,10 +211,54 @@ export default function App() {
     (qId) => {
       updateProgress((prev) => {
         const set = new Set(prev.revised);
-        if (set.has(qId)) set.delete(qId);
-        else set.add(qId);
-        return { ...prev, revised: Array.from(set) };
+        const nextRevisedAt = { ...(prev.revisedAt || {}) };
+        if (set.has(qId)) {
+          set.delete(qId);
+          delete nextRevisedAt[qId];
+        } else {
+          set.add(qId);
+          nextRevisedAt[qId] = Date.now();
+        }
+        return { ...prev, revised: Array.from(set), revisedAt: nextRevisedAt };
       });
+    },
+    [updateProgress]
+  );
+
+  const handleSaveNote = useCallback(
+    (entityId, text) => {
+      if (!entityId) return;
+      updateProgress((prev) => {
+        const nextNotes = { ...(prev.notes || {}) };
+        if (!text || !text.trim()) {
+          delete nextNotes[entityId];
+        } else {
+          nextNotes[entityId] = { text: text.trim(), updatedAt: Date.now() };
+        }
+        return { ...prev, notes: nextNotes };
+      });
+    },
+    [updateProgress]
+  );
+
+  const handleSaveMockResult = useCallback(
+    (summary) => {
+      if (!summary?.id) return;
+      updateProgress((prev) => ({
+        ...prev,
+        mockHistory: [summary, ...(prev.mockHistory || [])].slice(0, 30),
+      }));
+    },
+    [updateProgress]
+  );
+
+  const handleTrackLastSession = useCallback(
+    (sessionMeta) => {
+      if (!sessionMeta) return;
+      updateProgress((prev) => ({
+        ...prev,
+        lastSession: sessionMeta,
+      }));
     },
     [updateProgress]
   );
@@ -293,18 +341,33 @@ export default function App() {
   const sources = data.sources || [];
   const syllabus = data.syllabus || { commonGsmaUnits: [], exams: [] };
 
+  const wrongCount = Object.values(progress?.attempts || {}).filter(
+    (a) => a?.isCorrect === false
+  ).length;
+
   const navItems = [
-    { id: 'explorer', label: 'PYQ Explorer', short: 'PYQs', icon: FileSearch },
+    { id: 'today', label: `Today & Revise${wrongCount > 0 ? ` (${wrongCount})` : ''}`, short: 'Revise', icon: RotateCcw },
     { id: 'basics', label: 'Basics', short: 'Basics', icon: GraduationCap },
-    { id: 'paths', label: 'Learning Paths', short: 'Paths', icon: Compass },
-    { id: 'references', label: 'References', short: 'Refs', icon: BookMarked },
-    { id: 'syllabus', label: 'Syllabus', short: 'Syllabus', icon: Layers },
-    { id: 'sources', label: 'Sources', short: 'Sources', icon: BookOpen },
-    { id: 'analytics', label: 'Preparedness', short: 'Progress', icon: BarChart3 },
+    { id: 'paths', label: 'Study Paths', short: 'Paths', icon: Compass },
+    { id: 'syllabus_hub', label: 'Syllabus & Books', short: 'Syllabus', icon: Layers },
+    { id: 'explorer', label: 'PYQ Practice', short: 'PYQs', icon: FileSearch },
+    { id: 'analytics', label: 'Progress', short: 'Progress', icon: BarChart3 },
     ...(isAdmin
       ? [{ id: 'admin', label: 'Admin & Sync', short: 'Admin', icon: Settings2 }]
       : []),
   ];
+
+  const jumpToSyllabusUnit = (examId, unitId) => {
+    setSyllabusSubView('clauses');
+    setSyllabusFocus({ examId, unitId });
+    setActiveTab('syllabus_hub');
+  };
+
+  const jumpToSource = (sourceId) => {
+    setSyllabusSubView('sources');
+    setSourceFocusId(sourceId);
+    setActiveTab('syllabus_hub');
+  };
 
   return (
     <div className="app-shell">
@@ -402,6 +465,29 @@ export default function App() {
           </div>
         )}
 
+        {activeTab === 'today' && (
+          <TodayRevisionView
+            questions={questions}
+            syllabus={syllabus}
+            progress={progress}
+            onNavigateTab={(t) => setActiveTab(t)}
+            onExploreFilter={(presetPatch) => {
+              setExplorerPreset(presetPatch);
+              setActiveTab('explorer');
+            }}
+            onRecordAttempt={handleRecordAttempt}
+            onToggleRevised={handleToggleRevised}
+            onToggleBookmark={handleToggleBookmark}
+            onSaveNote={handleSaveNote}
+            onResumeSession={(saved) => {
+              if (saved?.filters) {
+                setExplorerPreset({ resetOthers: true, filters: saved.filters });
+              }
+              setActiveTab(saved?.tab || 'explorer');
+            }}
+          />
+        )}
+
         {activeTab === 'explorer' && (
           <PyqExplorer
             questions={questions}
@@ -415,14 +501,11 @@ export default function App() {
             onToggleBookmark={handleToggleBookmark}
             onToggleRevised={handleToggleRevised}
             onRecordAttempt={handleRecordAttempt}
-            onJumpToSyllabusUnit={(examId, unitId) => {
-              setSyllabusFocus({ examId, unitId });
-              setActiveTab('syllabus');
-            }}
-            onJumpToSource={(sourceId) => {
-              setSourceFocusId(sourceId);
-              setActiveTab('sources');
-            }}
+            onSaveNote={handleSaveNote}
+            onSaveMockResult={handleSaveMockResult}
+            onTrackLastSession={handleTrackLastSession}
+            onJumpToSyllabusUnit={jumpToSyllabusUnit}
+            onJumpToSource={jumpToSource}
             onEditQuestion={(q) => {
               setEditingTarget(q);
               setActiveTab('admin');
@@ -458,14 +541,8 @@ export default function App() {
             progress={progress}
             driveConfig={driveConfig}
             onToggleUnitCompleted={handleToggleUnitCompleted}
-            onJumpToSyllabusUnit={(examId, unitId) => {
-              setSyllabusFocus({ examId, unitId });
-              setActiveTab('syllabus');
-            }}
-            onJumpToSource={(sourceId) => {
-              setSourceFocusId(sourceId);
-              setActiveTab('sources');
-            }}
+            onJumpToSyllabusUnit={jumpToSyllabusUnit}
+            onJumpToSource={jumpToSource}
             onExploreFilter={(filterPatch) => {
               setExplorerPreset({
                 resetOthers: true,
@@ -476,13 +553,26 @@ export default function App() {
           />
         )}
 
-        {activeTab === 'references' && (
-          <ReferencesView
+        {activeTab === 'syllabus_hub' && (
+          <SyllabusHubView
+            initialSubView={syllabusSubView}
             syllabus={syllabus}
             sources={sources}
             questions={questions}
             progress={progress}
             driveConfig={driveConfig}
+            syllabusFocus={syllabusFocus}
+            sourceFocusId={sourceFocusId}
+            onClearSyllabusFocus={() => setSyllabusFocus(null)}
+            onClearSourceFocus={() => setSourceFocusId(null)}
+            onFocusSyllabusUnit={(examId, unitId) => {
+              setSyllabusFocus({ examId, unitId });
+              setSyllabusSubView('clauses');
+            }}
+            onFocusSourceId={(sourceId) => {
+              setSourceFocusId(sourceId);
+              setSyllabusSubView('sources');
+            }}
             onToggleUnitCompleted={handleToggleUnitCompleted}
             onSelectUnitForPyqs={(examId, syllabusUnitId, searchQuery = '') => {
               setExplorerPreset({
@@ -496,52 +586,6 @@ export default function App() {
               });
               setActiveTab('explorer');
             }}
-            onJumpToSyllabusUnit={(examId, unitId) => {
-              setSyllabusFocus({ examId, unitId });
-              setActiveTab('syllabus');
-            }}
-            onJumpToSource={(sourceId) => {
-              setSourceFocusId(sourceId);
-              setActiveTab('sources');
-            }}
-          />
-        )}
-
-        {activeTab === 'syllabus' && (
-          <SyllabusView
-            syllabus={syllabus}
-            questions={questions}
-            sources={sources}
-            progress={progress}
-            driveConfig={driveConfig}
-            onToggleUnitCompleted={handleToggleUnitCompleted}
-            focusTarget={syllabusFocus}
-            onClearFocus={() => setSyllabusFocus(null)}
-            onSelectUnitForPyqs={(examId, syllabusUnitId) => {
-              setExplorerPreset({
-                resetOthers: true,
-                filters: {
-                  examId: examId || 'all',
-                  includeOverlap: true,
-                  syllabusUnitId,
-                },
-              });
-              setActiveTab('explorer');
-            }}
-            onJumpToSource={(sourceId) => {
-              setSourceFocusId(sourceId);
-              setActiveTab('sources');
-            }}
-          />
-        )}
-
-        {activeTab === 'sources' && (
-          <SourcesView
-            sources={sources}
-            questions={questions}
-            driveConfig={driveConfig}
-            focusSourceId={sourceFocusId}
-            onClearFocus={() => setSourceFocusId(null)}
             onSelectSourceForPyqs={(sourceId, examId = 'all', searchQuery = '') => {
               setExplorerPreset({
                 resetOthers: true,
@@ -563,10 +607,7 @@ export default function App() {
             syllabus={syllabus}
             progress={progress}
             onToggleUnitCompleted={handleToggleUnitCompleted}
-            onJumpToSyllabusUnit={(examId, unitId) => {
-              setSyllabusFocus({ examId, unitId });
-              setActiveTab('syllabus');
-            }}
+            onJumpToSyllabusUnit={jumpToSyllabusUnit}
             onExploreFilter={(filterPatch) => {
               setExplorerPreset({
                 resetOthers: true,
