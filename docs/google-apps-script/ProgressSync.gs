@@ -221,9 +221,9 @@ function authorizeDrive() {
 }
 
 function collectDriveTree_(folder, prefix, depth, files, folders) {
-  if (depth > 4 || files.length >= 600) return;
+  if (depth > 5 || files.length >= 2000) return;
   var fit = folder.getFiles();
-  while (fit.hasNext() && files.length < 600) {
+  while (fit.hasNext() && files.length < 2000) {
     var f = fit.next();
     var fName = f.getName() || '';
     if (/\.zip$/i.test(fName)) continue;
@@ -236,7 +236,7 @@ function collectDriveTree_(folder, prefix, depth, files, folders) {
     });
   }
   var sit = folder.getFolders();
-  while (sit.hasNext() && files.length < 600) {
+  while (sit.hasNext() && files.length < 2000) {
     var sub = sit.next();
     var subId = sub.getId();
     var nextPrefix = prefix ? (prefix + '/' + sub.getName()) : sub.getName();

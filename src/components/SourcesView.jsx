@@ -299,7 +299,9 @@ export default function SourcesView({
                           }}
                         >
                           <BookOpen size={11} />
-                          {cl.label}
+                          {cRes.isDrivePrimary && cRes.matchedDriveFile?.name
+                            ? `${cl.label} (${cRes.matchedDriveFile.name})`
+                            : cl.label}
                           <ExternalLink size={11} />
                         </a>
                       );

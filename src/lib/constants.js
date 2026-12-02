@@ -214,7 +214,7 @@ const SOURCE_DRIVE_RULES = {
   },
   src_telugu_akademi_ap_history: {
     folder: '02_AP_History_Culture',
-    preferred: ['history_of_modern_andhra_p_raghunadha_rao.pdf', 'ap history.pdf', 'history sem i.pdf', 'ii sem history.pdf', 'iii sem history.pdf'],
+    preferred: ['ap history.pdf', 'history sem i.pdf', 'ii sem history.pdf', 'iii sem history.pdf', 'history_of_modern_andhra_p_raghunadha_rao.pdf'],
   },
   src_ncert_scert_social_6_12: {
     folder: '01_NCERT_Books',
@@ -283,11 +283,12 @@ export function findDriveFolderForSource(src, driveConfig = {}) {
   const folders = Array.isArray(driveConfig?.folders) ? driveConfig.folders : [];
   if (folders.length === 0) return null;
   const rule = src?.id ? SOURCE_DRIVE_RULES[src.id] : null;
-  if (rule?.folder) {
+  const targetFolder = rule?.folder || src?.id || '';
+  if (targetFolder) {
     const exact = folders.find(
       (fl) =>
-        (fl.name || '').toLowerCase() === rule.folder.toLowerCase() ||
-        (fl.path || '').toLowerCase().startsWith(rule.folder.toLowerCase())
+        (fl.name || '').toLowerCase() === targetFolder.toLowerCase() ||
+        (fl.path || '').toLowerCase().startsWith(targetFolder.toLowerCase())
     );
     if (exact) return exact;
   }
@@ -317,41 +318,85 @@ export function findDriveFileForSource(src, driveOrFiles = {}, chapterHint = '')
 
   if (pdfFiles.length > 0) {
     const rule = src?.id ? SOURCE_DRIVE_RULES[src.id] : null;
-    const chapTwo = extractChapterCode(`${src?.title || ''} ${chapterHint || ''}`);
+    const isPolityOrWelfareSrc = [
+      'src_laxmikanth',
+      'src_constitution_bare_act',
+      'src_ignou_indian_society_welfare',
+      'src_ethics_arc_law',
+    ].includes(src?.id);
+    const hasNcertChapterCode = /\b(?:fees|gess|hess|lehs|keps|kegy|legy|keec|leec|jesc|lebo|keph|kech|lech|kemh|lebs|lecs)\d?\b|\bncert\b/i.test(
+      `${src?.title || ''} ${src?.localRef || ''} ${chapterHint || ''}`
+    );
+    const chapTwo = hasNcertChapterCode
+      ? extractChapterCode(`${src?.title || ''} ${chapterHint || ''}`)
+      : null;
 
-    // Direct keyword-to-filename shortcuts for unambiguous high-frequency bare acts / books
+    // Direct keyword-to-filename shortcuts ONLY for matching domains (never hijack History with Polity Bare Acts!)
     const directNeedles = [];
-    if (/reorganisation|2014|bifurcation/i.test(combinedHint)) directNeedles.push('ap_reorganisation_act_2014');
-    if (/atrocity|atrocities|sc\/st|poa/i.test(combinedHint)) directNeedles.push('sc_st_prevention_of_atrocities_act_1989');
-    if (/rpwd|disabilit/i.test(combinedHint)) directNeedles.push('rpwd_act_2016');
-    if (/frbm|budget in brief/i.test(combinedHint)) directNeedles.push('ap_budget_26-27_volume-vi', 'ap_frbm_frbm_be_2026-27_bookfinal');
-    if (/\brti\b|right to information/i.test(combinedHint)) directNeedles.push('rti_act_2005');
-    if (/constitution|art\.?\s*\d+|fundamental|dpsp|president|governor|parliament/i.test(combinedHint)) {
-      directNeedles.push('constitution_of_india');
+    if (isPolityOrWelfareSrc) {
+      if (/reorganisation|2014|bifurcation/i.test(combinedHint)) directNeedles.push('ap_reorganisation_act_2014');
+      if (/atrocity|atrocities|sc\/st|poa/i.test(combinedHint)) directNeedles.push('sc_st_prevention_of_atrocities_act_1989');
+      if (/rpwd|disabilit/i.test(combinedHint)) directNeedles.push('rpwd_act_2016');
+      if (/\brti\b|right to information/i.test(combinedHint)) directNeedles.push('rti_act_2005');
+      if (/constitution at work|\bkeps2\b/i.test(combinedHint)) directNeedles.push('keps2');
+      else if (/political theory|\bkeps1\b/i.test(combinedHint)) directNeedles.push('keps1');
+      else if (/democratic politics|\biess4\b|\bjess4\b/i.test(combinedHint)) directNeedles.push('jess4', 'iess4');
+      else if (/constitution|art\.?\s*\d+|fundamental|dpsp|president|governor|parliament/i.test(combinedHint)) {
+        directNeedles.push('constitution_of_india');
+      }
+      if (/indian society|\blesy1\b/i.test(combinedHint)) directNeedles.push('lesy1');
     }
+
+    if (src?.id === 'src_ap_socio_economic_survey' || src?.id === 'src_indian_economy_ramesh') {
+      if (/socio.?economic survey|ap_socio_economic_survey/i.test(combinedHint)) directNeedles.push('ap_socio_economic_survey_2024_25');
+      if (/frbm|budget/i.test(combinedHint)) directNeedles.push('ap_budget_26-27_volume-vi', 'ap_frbm_frbm_be_2026-27_bookfinal');
+      if (/union economic survey/i.test(combinedHint)) directNeedles.push('union_economic_survey');
+      if (/macroeconom|\bleec1\b/i.test(combinedHint)) directNeedles.push('leec1');
+      if (/indian economic development|\bkeec1\b/i.test(combinedHint)) directNeedles.push('keec1');
+    }
+
     if (/ndma|disaster|sendai/i.test(combinedHint)) directNeedles.push('ndma_national_disaster');
-    if (/union economic survey/i.test(combinedHint)) directNeedles.push('union_economic_survey');
-    if (/macroeconom/i.test(combinedHint)) directNeedles.push('leec1');
-    if (/indian economic development/i.test(combinedHint)) directNeedles.push('keec1');
     if (/physical environment|\bkegy1\b/i.test(combinedHint)) directNeedles.push('kegy1');
     if (/physical geography|\bkegy2\b/i.test(combinedHint)) directNeedles.push('kegy2');
     if (/people and economy|\blegy2\b/i.test(combinedHint)) directNeedles.push('legy2');
-    if (/constitution at work|\bkeps2\b/i.test(combinedHint)) directNeedles.push('keps2');
-    if (/political theory|\bkeps1\b/i.test(combinedHint)) directNeedles.push('keps1');
-    if (/democratic politics|\biess4\b|\bjess4\b/i.test(combinedHint)) directNeedles.push('jess4', 'iess4');
-    if (/indian society|\blesy1\b/i.test(combinedHint)) directNeedles.push('lesy1');
     if (/biotech|ecology|biology|\blebo1\b/i.test(combinedHint)) directNeedles.push('lebo1');
     if (/class 10 science|\bjesc1\b/i.test(combinedHint)) directNeedles.push('jesc1');
-    if (/our pasts.*ii\b|\bgess1\b/i.test(combinedHint)) directNeedles.push('gess1');
-    if (/our pasts.*iii|\bhess2\b/i.test(combinedHint)) directNeedles.push('hess2');
     if (/physics.*pt\.?\s*2|thermodynamic|fluid|\bkeph2\b/i.test(combinedHint)) directNeedles.push('keph2');
     if (/physics.*pt\.?\s*1|\bkeph1\b/i.test(combinedHint)) directNeedles.push('keph1');
     if (/chemistry|\bkech1\b|\blech1\b/i.test(combinedHint)) directNeedles.push('lech1', 'kech1');
     if (/business studies|\blebs[12]\b/i.test(combinedHint)) directNeedles.push('lebs1', 'lebs2');
     if (/computer science|sql|python|\blecs1\b/i.test(combinedHint)) directNeedles.push('lecs1');
-    if (/themes.*part.*1|indus|harappa|vedic|\blehs1\b/i.test(combinedHint)) directNeedles.push('lehs1');
-    if (/themes.*part.*2|bhakti|sufi|vijayanagara|mughal|\blehs2\b/i.test(combinedHint)) directNeedles.push('lehs2');
-    if (/themes.*part.*3|1857|gandhi|nationalism|\blehs3\b/i.test(combinedHint)) directNeedles.push('lehs3');
+    const chapOnly = String(chapterHint || '').toLowerCase();
+
+    // Era-aware History routing using chapterHint first so src.localRef ("Sem I-III" / "Early India") doesn't override!
+    if (src?.id === 'src_telugu_akademi_ap_history' || src?.id === '02_AP_History_Culture') {
+      const eraHint = chapOnly || combinedHint;
+      if (/raghunadha|modern andhra|\biii\s*sem\b|\bunit\s*[345]\b|1857|british|veeresalingam|gurajada|rampa|alluri|andhra movement|mahasabha|visalandhra|sri bagh|gentlemen|potti sriramulu|1953|1956|bifurcation/i.test(eraHint)) {
+        directNeedles.push('history_of_modern_andhra_p_raghunadha_rao.pdf', 'iii sem history.pdf', 'ap history.pdf');
+      } else if (/\bii\s*sem\b|\bsem\s*ii\b|\bunit\s*2\b|kakatiya|vijayanagara|qutb shahi|reddy kingdom|gajapati|asaf jahi|nizam|potana|annamayya|medieval ap/i.test(eraHint)) {
+        directNeedles.push('ii sem history.pdf', 'ap history.pdf');
+      } else if (/\bsem\s*i\b|\bunit\s*1\b|satavahana|ikshvaku|vishnukundin|eastern chalukya|salankayana|amaravati|nagarjunakonda|pre.?history|ancient ap/i.test(eraHint)) {
+        directNeedles.push('history sem i.pdf', 'ap history.pdf');
+      } else if (/ap_history|ap history/i.test(combinedHint)) {
+        directNeedles.push('ap history.pdf');
+      }
+    }
+
+    const histHint = chapOnly || combinedHint;
+    if (/harshavardhana|tripartite/i.test(histHint)) {
+      directNeedles.push('fees109', 'lehs2', 'gess1');
+    } else if (/themes.*part.*2|themes\s*pt\s*ii|our pasts\s*ii|\blehs2\b|\bgess1\b|delhi sultan|mughal|bhakti|sufi|chola|pallava|rashtrakuta|medieval/i.test(histHint)) {
+      directNeedles.push('lehs2', 'gess1');
+    } else if (/themes.*part.*1|themes\s*pt\s*i|\blehs1\b/i.test(histHint)) {
+      directNeedles.push('lehs1', 'fees1');
+    } else if (/ancient indian history|romila thapar|\bindus\b|\bvedic\b|\bmaurya|\bgupta\b|\bbuddhis|\bjainis|\bearly india\b/i.test(histHint)) {
+      directNeedles.push('ancient indian history by romila thapar', 'lehs1', 'fees1');
+    } else if (/themes.*part.*3|1857|gandhi|nationalism|\blehs3\b|\bhess2\b/i.test(histHint)) {
+      directNeedles.push('lehs3', 'hess2');
+    }
+    if (/our pasts.*i\b|\bfees1\b/i.test(chapOnly)) directNeedles.push('fees1');
+    if (/our pasts.*ii\b|\bgess1\b/i.test(chapOnly)) directNeedles.push('gess1');
+    if (/our pasts.*iii|\bhess2\b/i.test(chapOnly)) directNeedles.push('hess2');
     if (/agarwal|aptitude|percentage|ratio|syllogism|permutation/i.test(combinedHint)) {
       directNeedles.push('rs agarwal book', 'kemh1');
     }
@@ -359,7 +404,7 @@ export function findDriveFileForSource(src, driveOrFiles = {}, chapterHint = '')
       directNeedles.push('endowments', 'act_30', 'eo_2025_p2', 'eo_2021_p2');
     }
     const directCount = directNeedles.length;
-    if (rule?.preferred) directNeedles.push(...rule.preferred);
+    const extraPreferred = [...directNeedles, ...(rule?.preferred || [])];
 
     let best = null;
     let bestScore = 0;
@@ -367,25 +412,30 @@ export function findDriveFileForSource(src, driveOrFiles = {}, chapterHint = '')
     for (const f of pdfFiles) {
       const fName = (f.name || '').toLowerCase();
       const fPath = `${f.folderPath || ''}/${fName}`.toLowerCase();
+      const inExpectedFolder = !rule?.folder || fPath.includes(rule.folder.toLowerCase());
       let score = 0;
 
-      if (rule?.folder && fPath.includes(rule.folder.toLowerCase())) score += 4;
+      if (rule?.folder && inExpectedFolder) score += 8;
 
-      for (let i = 0; i < directNeedles.length; i++) {
-        const nd = directNeedles[i];
+      let matchedNeedle = false;
+      for (let i = 0; i < extraPreferred.length; i++) {
+        const nd = extraPreferred[i];
         if (fName.includes(nd) || fPath.includes(nd)) {
-          score += i < directCount ? 14 - Math.min(i, 4) : 6 - Math.min(i - directCount, 4);
+          matchedNeedle = true;
+          score += i < directCount ? 16 - Math.min(i, 5) : 7 - Math.min(i - directCount, 4);
         }
       }
 
-      // Match 2-digit NCERT chapter number inside filename (e.g., leec102.pdf for Ch 2)
-      if (chapTwo && new RegExp(`${chapTwo}\\.pdf$`).test(fName)) {
+      // Only apply chapter number match (e.g. lehs102.pdf) when file is already anchored to expected folder or explicit book needle!
+      if (chapTwo && (inExpectedFolder || matchedNeedle) && new RegExp(`${chapTwo}\\.pdf$`).test(fName)) {
         score += 10;
       }
 
-      const cleanTokens = fPath.replace(/\.[a-z0-9]+$/i, '').split(/[^a-z0-9]+/).filter((w) => w.length >= 3);
-      for (const tok of cleanTokens) {
-        if (combinedHint.includes(tok)) score += 1;
+      if (inExpectedFolder || matchedNeedle) {
+        const cleanTokens = fPath.replace(/\.[a-z0-9]+$/i, '').split(/[^a-z0-9]+/).filter((w) => w.length >= 4);
+        for (const tok of cleanTokens) {
+          if (combinedHint.includes(tok)) score += 1;
+        }
       }
 
       if (score > bestScore) {
@@ -393,7 +443,7 @@ export function findDriveFileForSource(src, driveOrFiles = {}, chapterHint = '')
         best = f;
       }
     }
-    if (best && bestScore >= 4) return best;
+    if (best && bestScore >= 6) return best;
   }
 
   if (src?.id && explicitMap[src.id]) {

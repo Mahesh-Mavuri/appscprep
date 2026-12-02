@@ -18,8 +18,8 @@
       "Ch 42-55: Election Commission, CAG, Finance Commission, NCSC/NCST/NCBC"
     ],
     "chapterLinks": [
-      { "label": "NCERT Cl-11 Constitution at Work (All 10 Ch)", "url": "https://ncert.nic.in/textbook.php?keps2=0-10", "driveHint": "Constitution" },
-      { "label": "Constitution Official Bare Act PDF Repository", "url": "https://www.legislative.gov.in/constitution-of-india", "driveHint": "Constitution" }
+      { "label": "NCERT Cl-11 Constitution at Work (All 10 Ch)", "url": "https://ncert.nic.in/textbook.php?keps2=0-10", "driveHint": "keps2" },
+      { "label": "Constitution Official Bare Act PDF Repository", "url": "https://www.legislative.gov.in/constitution-of-india", "driveHint": "Constitution_of_India_Official" }
     ],
     "examRecallTip": "Keep Article clusters in comparative tables (Parliament Art 79-122 vs State Art 168-212; President vs Governor Ordinance/Pardon powers) and revise 42nd/44th/73rd/74th/101st-106th Amendments together.",
     "freeLearningResources": [
@@ -71,6 +71,10 @@
       "Ch 15-21: Gandhian Era (NCM, CDM, Quit India, Constitutional Developments)",
       "Ch 22-25: Towards Freedom, Cabinet Mission, Partition & Integration"
     ],
+    "chapterLinks": [
+      { "label": "NCERT Cl-12 Themes Pt 3: Modern India (1857, Gandhi, Partition)", "url": "https://ncert.nic.in/textbook.php?lehs3=0-4", "driveHint": "lehs3" },
+      { "label": "NCERT Cl-8 Our Pasts III: Modern India", "url": "https://ncert.nic.in/textbook.php?hess2=0-8", "driveHint": "hess2" }
+    ],
     "examRecallTip": "Use Spectrum's Appendices (Governors-General, INC Sessions, Newspapers & Reformers tables) in the final 7 days for 100% chronological accuracy.",
     "freeLearningResources": [
       { "label": "Pratik Nayak Modern History Marathon", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Spectrum+Modern+History+complete+revision+marathon" },
@@ -93,6 +97,11 @@
       "Ch 4-5: Buddhism, Jainism & Mahajanapadas",
       "Ch 6-7: Mauryan Empire (Ashoka Dhamma) & Post-Mauryan",
       "Ch 8-10: Gupta Golden Age, Harshavardhana & South Indian Kingdoms (Satavahanas, Pallavas, Cholas)"
+    ],
+    "chapterLinks": [
+      { "label": "Ancient Indian History (Romila Thapar)", "url": "https://diksha.gov.in/", "driveHint": "Ancient Indian History by Romila Thapar" },
+      { "label": "NCERT Cl-12 Themes Pt 1: Ancient India (Ch 1-4)", "url": "https://ncert.nic.in/textbook.php?lehs1=0-4", "driveHint": "lehs1" },
+      { "label": "NCERT Cl-12 Themes Pt 2: Medieval India & Empires", "url": "https://ncert.nic.in/textbook.php?lehs2=0-4", "driveHint": "lehs2" }
     ],
     "examRecallTip": "Group Buddhist Councils (President/King/Venue) + Ashoka Rock/Pillar Edicts + South Indian Architecture styles (Nagara, Dravida, Vesara) into 1-page visual mindmaps.",
     "freeLearningResources": [
@@ -117,6 +126,12 @@
       "Unit 3: British Rule in Andhra, 1857-1947 Freedom Struggle & Vandemataram/Rampa",
       "Unit 4: Social Reform in Andhra (Veeresalingam, Gurajada, Raghupati Venkataratnam)",
       "Unit 5: Andhra Movement (1913-1953), Potti Sriramulu, Visalandhra & 2014 Bifurcation"
+    ],
+    "chapterLinks": [
+      { "label": "Ancient AP History Sem I (Satavahanas, Ikshvakus, Eastern Chalukyas)", "url": "https://cse.ap.gov.in/loadacademictextbookpublicview", "driveHint": "History Sem I" },
+      { "label": "Medieval AP History Sem II (Kakatiyas, Vijayanagara, Qutb Shahis)", "url": "https://cse.ap.gov.in/loadacademictextbookpublicview", "driveHint": "II Sem History" },
+      { "label": "Telugu Akademi AP History Complete Reference", "url": "https://cse.ap.gov.in/loadacademictextbookpublicview", "driveHint": "AP History" },
+      { "label": "Modern Andhra History (P. Raghunadha Rao — 1857 to 1956)", "url": "https://cse.ap.gov.in/loadacademictextbookpublicview", "driveHint": "History_of_Modern_Andhra_P_Raghunadha_Rao" }
     ],
     "examRecallTip": "Build a Dynasty -> Inscriptions -> Copper Plates -> Capitals -> Poets chart (Satavahana Nanaghat/Nasik; Ikshvaku Nagarjunakonda; Chalukya Vipparla/Addanki; Kakatiya Bayyaram/Motupalli).",
     "freeLearningResources": [
@@ -168,7 +183,7 @@
       "Welfare Programmes (Navaratnalu, Annadata Sukhibhava, Thalliki Vandanam, Social Security)"
     ],
     "chapterLinks": [
-      { "label": "AP Budget & Socio-Economic Survey Portal", "url": "https://apfinance.gov.in/budget", "driveHint": "AP_History_Culture" },
+      { "label": "AP Budget & Socio-Economic Survey Portal", "url": "https://apfinance.gov.in/budget", "driveHint": "ap_socio_economic_survey" },
       { "label": "Union Economic Survey Portal (Ch-wise PDFs)", "url": "https://www.indiabudget.gov.in/economicsurvey/", "driveHint": "Union_Economic_Survey_Full" }
     ],
     "examRecallTip": "Always keep exact latest AP GSDP current/constant growth rates, Agri/Industry/Services shares, and AP vs India MMR/IMR/Literacy comparisons on one flash sheet.",

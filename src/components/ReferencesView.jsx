@@ -1315,7 +1315,9 @@ export default function ReferencesView({
                                             }}
                                           >
                                             <BookOpen size={11} />
-                                            {cl.label}
+                                            {cRes.isDrivePrimary && cRes.matchedDriveFile?.name
+                                              ? `${cl.label} (${cRes.matchedDriveFile.name})`
+                                              : cl.label}
                                             <ExternalLink size={10} />
                                           </a>
                                         );

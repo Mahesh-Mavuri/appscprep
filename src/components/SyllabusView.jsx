@@ -624,7 +624,9 @@ function SyllabusUnitCard({
                     className="xs"
                     style={{ display: 'inline-flex', alignItems: 'center', gap: 2 }}
                   >
-                    {resolved.isDrivePrimary ? 'My Drive' : 'Portal'} <ExternalLink size={10} />
+                    {resolved.isDrivePrimary
+                      ? (resolved.matchedDriveFile?.name ? `Drive PDF: ${resolved.matchedDriveFile.name}` : 'My Drive')
+                      : 'Portal'} <ExternalLink size={10} />
                   </a>
                 )}
                 {!resolved.isDrivePrimary && src.freeLearningResources?.[0]?.url && (
