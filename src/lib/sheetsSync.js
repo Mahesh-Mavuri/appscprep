@@ -183,6 +183,14 @@ export function mergeProgress(local = {}, remote = {}) {
     }
   }
 
+  const srs = { ...(remote.srs || {}) };
+  for (const [qId, entry] of Object.entries(local.srs || {})) {
+    const rem = srs[qId];
+    if (!rem || (entry?.lastAt || 0) >= (rem?.lastAt || 0)) {
+      srs[qId] = entry;
+    }
+  }
+
   const mockMap = new Map();
   [...(remote.mockHistory || []), ...(local.mockHistory || [])].forEach((m) => {
     if (m?.id) mockMap.set(m.id, m);
@@ -203,6 +211,7 @@ export function mergeProgress(local = {}, remote = {}) {
     attempts,
     notes,
     revisedAt,
+    srs,
     mockHistory,
     lastSession,
   };

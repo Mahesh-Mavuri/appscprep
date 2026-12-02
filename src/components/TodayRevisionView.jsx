@@ -3,13 +3,18 @@ import {
   AlertCircle,
   ArrowRight,
   Bookmark,
+  Brain,
   Calendar,
   CheckCircle2,
   Circle,
   Clock,
   Compass,
+  ExternalLink,
+  Eye,
+  EyeOff,
   FileText,
   GraduationCap,
+  HelpCircle,
   Layers,
   Play,
   RotateCcw,
@@ -23,9 +28,14 @@ import {
   getOptionLetter,
 } from '../lib/constants';
 import {
+  DAILY_LIVING_ROUTINE,
   DAY_BY_DAY_BLOCKS,
   EXAM_PRIORITY_ORDER,
 } from '../data/dailyStudyPlan';
+import {
+  EXAM_MINDMAPS,
+  POST_BOOK_VIDEO_GUIDES,
+} from '../data/mindmapsAndTours';
 
 const MS_7_DAYS = 7 * 24 * 60 * 60 * 1000;
 
@@ -38,16 +48,19 @@ export default function TodayRevisionView({
   syllabus = { exams: [], commonGsmaUnits: [] },
   progress = {},
   onNavigateTab,
+  onOpenTour,
   onToggleUnitCompleted,
   onExploreFilter,
   onRecordAttempt,
   onToggleRevised,
+  onRateRecall,
   onToggleBookmark,
   onSaveNote,
   onResumeSession,
 }) {
-  const [deckTab, setDeckTab] = useState('mistakes'); // mistakes | bookmarks | due | notes | schedule | exam_order
+  const [deckTab, setDeckTab] = useState('mistakes'); // mistakes | bookmarks | due | notes | schedule | mindmaps | exam_order
   const [planPhaseFilter, setPlanPhaseFilter] = useState('all');
+  const [activeRecallHideOpts, setActiveRecallHideOpts] = useState(false);
   const [revealedIds, setRevealedIds] = useState(() => new Set());
   const [draftNotes, setDraftNotes] = useState({});
   const [savedNoticeId, setSavedNoticeId] = useState('');
@@ -55,6 +68,7 @@ export default function TodayRevisionView({
   const attempts = progress?.attempts || {};
   const notesMap = progress?.notes || {};
   const revisedAtMap = progress?.revisedAt || {};
+  const srsMap = progress?.srs || {};
   const bookmarkSet = useMemo(() => new Set(progress?.bookmarks || []), [progress?.bookmarks]);
   const revisedSet = useMemo(() => new Set(progress?.revised || []), [progress?.revised]);
   const completedSet = useMemo(() => new Set(progress?.completedUnits || []), [progress?.completedUnits]);
@@ -62,11 +76,12 @@ export default function TodayRevisionView({
 
   const qById = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]);
 
-  // 1. Derive Mistake Queue, Due Revision Queue, Notes List & Subject Accuracy
+  // 1. Derive Mistake Queue, SM-2 Due Recall Queue, Box Counts, Notes List & Subject Accuracy
   const {
     wrongQuestions,
     bookmarkedQuestions,
     dueRevisionQuestions,
+    srsBoxCounts,
     notedEntries,
     weakSubjects,
     basicsReadyCount,
@@ -75,10 +90,17 @@ export default function TodayRevisionView({
     const wrong = [];
     const bookmarked = [];
     const due = [];
+    const dueIds = new Set();
+    const boxCounts = { 1: 0, 2: 0, 3: 0, 4: 0 };
     const subjAcc = new Map();
 
     for (const q of questions) {
       const att = attempts[q.id];
+      const srs = srsMap[q.id];
+      if (srs?.box && boxCounts[srs.box] !== undefined) {
+        boxCounts[srs.box] += 1;
+      }
+
       if (att) {
         const sub = q.subject || 'General';
         if (!subjAcc.has(sub)) subjAcc.set(sub, { subject: sub, right: 0, wrong: 0 });
@@ -87,15 +109,28 @@ export default function TodayRevisionView({
         else if (att.isCorrect === false) {
           sa.wrong += 1;
           wrong.push({ q, att });
+          const ratedAfterMistake = srs && srs.lastAt >= (att.at || 0) && srs.rating !== 'again';
+          if (!ratedAfterMistake) {
+            due.push({ q, reason: 'Active Mistake (Box 1)', revisedAt: srs?.lastAt || att.at || 0 });
+            dueIds.add(q.id);
+          }
         }
       }
       if (bookmarkSet.has(q.id)) {
         bookmarked.push(q);
       }
-      if (revisedSet.has(q.id)) {
+      if (!dueIds.has(q.id) && srs && srs.nextAt <= now) {
+        due.push({
+          q,
+          reason: `Scheduled Box ${srs.box || 1} (${srs.intervalDays || 1}d) Due`,
+          revisedAt: srs.lastAt || 0,
+        });
+        dueIds.add(q.id);
+      } else if (!dueIds.has(q.id) && !srs && revisedSet.has(q.id)) {
         const ts = revisedAtMap[q.id] || 0;
         if (!ts || now - ts >= MS_7_DAYS) {
-          due.push({ q, revisedAt: ts });
+          due.push({ q, reason: 'Revised 7d+ ago (Unscheduled)', revisedAt: ts });
+          dueIds.add(q.id);
         }
       }
     }
@@ -128,11 +163,12 @@ export default function TodayRevisionView({
       wrongQuestions: wrong,
       bookmarkedQuestions: bookmarked,
       dueRevisionQuestions: due,
+      srsBoxCounts: boxCounts,
       notedEntries: noted,
       weakSubjects: weak,
       basicsReadyCount: bCount,
     };
-  }, [questions, attempts, bookmarkSet, revisedSet, revisedAtMap, notesMap, qById, completedSet]);
+  }, [questions, attempts, bookmarkSet, revisedSet, revisedAtMap, srsMap, notesMap, qById, completedSet]);
 
   function handleSaveInlineNote(entityId) {
     const val = (draftNotes[entityId] ?? notesMap[entityId]?.text ?? '').trim();
@@ -167,9 +203,11 @@ export default function TodayRevisionView({
     );
   }
 
-  function renderInteractiveQuestionRow(q, att = null) {
+  function renderInteractiveQuestionRow(q, att = null, recallReason = '') {
     const isRevealed = revealedIds.has(q.id);
     const official = (q.finalAnswer || '').trim().toUpperCase();
+    const srsEntry = srsMap[q.id];
+    const hideOptsNow = activeRecallHideOpts && !isRevealed;
     return (
       <div
         key={q.id}
@@ -192,6 +230,12 @@ export default function TodayRevisionView({
             {q.subject && <span className="badge badge-info">{q.subject}</span>}
             {att?.isCorrect === false && (
               <span className="badge badge-warning">Your Attempt: {att.selected} (Wrong)</span>
+            )}
+            {recallReason && <span className="badge">{recallReason}</span>}
+            {srsEntry?.nextAt && (
+              <span className="badge badge-success">
+                Box {srsEntry.box} &middot; Next in {srsEntry.intervalDays}d
+              </span>
             )}
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
@@ -230,35 +274,61 @@ export default function TodayRevisionView({
 
         <div style={{ fontWeight: 600, fontSize: '0.92rem', lineHeight: 1.45 }}>{q.questionText}</div>
 
-        {Array.isArray(q.options) && q.options.length > 0 && (
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 6 }}>
-            {q.options.map((opt, idx) => {
-              const letter = getOptionLetter(opt, idx);
-              const isAns = isRevealed && official && letter === official;
-              return (
-                <button
-                  key={idx}
-                  type="button"
-                  className={`btn btn-sm ${isAns ? 'btn-primary' : ''}`}
-                  style={{
-                    justifyContent: 'flex-start',
-                    textAlign: 'left',
-                    whiteSpace: 'normal',
-                    height: 'auto',
-                    padding: '6px 9px',
-                    ...(isAns ? { background: 'var(--success)', borderColor: 'var(--success)' } : {}),
-                  }}
-                  onClick={() => {
-                    const correct = official ? letter === official : null;
-                    onRecordAttempt?.(q.id, letter, correct);
-                    setRevealedIds((prev) => new Set(prev).add(q.id));
-                  }}
-                >
-                  {opt}
-                </button>
-              );
-            })}
+        {hideOptsNow ? (
+          <div
+            className="xs"
+            style={{
+              padding: '8px 10px',
+              borderRadius: 8,
+              border: '1px dashed var(--primary)',
+              background: 'var(--primary-soft)',
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              gap: 8,
+            }}
+          >
+            <span>Active Recall ON: reproduce the answer mentally before revealing options.</span>
+            <button
+              type="button"
+              className="btn btn-sm btn-primary"
+              onClick={() => setRevealedIds((prev) => new Set(prev).add(q.id))}
+            >
+              Reveal Answer &amp; Options
+            </button>
           </div>
+        ) : (
+          Array.isArray(q.options) &&
+          q.options.length > 0 && (
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 6 }}>
+              {q.options.map((opt, idx) => {
+                const letter = getOptionLetter(opt, idx);
+                const isAns = isRevealed && official && letter === official;
+                return (
+                  <button
+                    key={idx}
+                    type="button"
+                    className={`btn btn-sm ${isAns ? 'btn-primary' : ''}`}
+                    style={{
+                      justifyContent: 'flex-start',
+                      textAlign: 'left',
+                      whiteSpace: 'normal',
+                      height: 'auto',
+                      padding: '6px 9px',
+                      ...(isAns ? { background: 'var(--success)', borderColor: 'var(--success)' } : {}),
+                    }}
+                    onClick={() => {
+                      const correct = official ? letter === official : null;
+                      onRecordAttempt?.(q.id, letter, correct);
+                      setRevealedIds((prev) => new Set(prev).add(q.id));
+                    }}
+                  >
+                    {opt}
+                  </button>
+                );
+              })}
+            </div>
+          )
         )}
 
         {isRevealed && (
@@ -280,6 +350,28 @@ export default function TodayRevisionView({
           </div>
         )}
 
+        {onRateRecall && (
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, alignItems: 'center' }}>
+            <span className="xs muted" style={{ fontWeight: 600 }}>Spaced Recall:</span>
+            {[
+              { id: 'again', label: 'Again (1d)' },
+              { id: 'hard', label: 'Hard (3d)' },
+              { id: 'good', label: 'Good (7d)' },
+              { id: 'mastered', label: 'Mastered (15d)' },
+            ].map((lvl) => (
+              <button
+                key={lvl.id}
+                type="button"
+                className={`btn btn-sm ${srsEntry?.rating === lvl.id ? 'btn-primary' : ''}`}
+                style={{ fontSize: '0.73rem', padding: '3px 8px' }}
+                onClick={() => onRateRecall(q.id, lvl.id)}
+              >
+                {lvl.label}
+              </button>
+            ))}
+          </div>
+        )}
+
         {renderNoteEditor(q.id)}
       </div>
     );
@@ -292,11 +384,21 @@ export default function TodayRevisionView({
         <div>
           <h2 className="section-title">Today &amp; Mistake Revision Hub</h2>
           <p className="section-subtitle">
-            Beginner-friendly daily loop: fix yesterday&apos;s mistakes, review 1-line memory notes, check weak subjects, and launch focused timed mocks.
+            Beginner-friendly daily loop: fix yesterday&apos;s mistakes, clear 1d/3d/7d/15d spaced repetition boxes, use mindmaps, and follow the Jan 24 sprint.
           </p>
         </div>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+          {onOpenTour && (
+            <button
+              type="button"
+              className="btn btn-sm"
+              onClick={onOpenTour}
+            >
+              <HelpCircle size={14} />
+              Quick App Tour
+            </button>
+          )}
           {progress?.lastSession?.label && (
             <button
               type="button"
@@ -541,8 +643,9 @@ export default function TodayRevisionView({
             {[
               { id: 'mistakes', label: `Wrong Answers (${wrongQuestions.length})` },
               { id: 'bookmarks', label: `Bookmarked Hard (${bookmarkedQuestions.length})` },
-              { id: 'due', label: `Due for Revision (${dueRevisionQuestions.length})` },
+              { id: 'due', label: `Spaced Recall (${dueRevisionQuestions.length})` },
               { id: 'notes', label: `My Micro-Notes (${notedEntries.length})` },
+              { id: 'mindmaps', label: `Mindmaps & Playbook (${EXAM_MINDMAPS.length})` },
               {
                 id: 'schedule',
                 label: `Jan 24 Plan (${DAY_BY_DAY_BLOCKS.filter((b) => completedSet.has(b.id)).length}/${DAY_BY_DAY_BLOCKS.length})`,
@@ -559,7 +662,40 @@ export default function TodayRevisionView({
               </button>
             ))}
           </div>
+          {(deckTab === 'mistakes' || deckTab === 'bookmarks' || deckTab === 'due') && (
+            <button
+              type="button"
+              className={`btn btn-sm ${activeRecallHideOpts ? 'btn-primary' : ''}`}
+              onClick={() => setActiveRecallHideOpts((v) => !v)}
+              title="Hide choices so you actively reproduce the answer from memory before seeing A/B/C/D"
+            >
+              {activeRecallHideOpts ? <EyeOff size={13} /> : <Eye size={13} />}
+              {activeRecallHideOpts ? 'Active Recall (Hide Options): ON' : 'Active Recall (Hide Options)'}
+            </button>
+          )}
         </div>
+
+        {deckTab === 'due' && (
+          <div
+            className="xs"
+            style={{
+              marginBottom: 10,
+              padding: '8px 12px',
+              borderRadius: 8,
+              background: 'var(--bg-subtle)',
+              border: '1px solid var(--border)',
+              display: 'flex',
+              flexWrap: 'wrap',
+              gap: 10,
+              justifyContent: 'space-between',
+            }}
+          >
+            <span>
+              <strong>Leitner Boxes:</strong> Box 1 (1d): {srsBoxCounts[1]} &middot; Box 2 (3d): {srsBoxCounts[2]} &middot; Box 3 (7d): {srsBoxCounts[3]} &middot; Mastered (15d): {srsBoxCounts[4]}
+            </span>
+            <span className="muted">Tip: Turn ON Active Recall (Hide Options) &amp; rate confidence after each answer.</span>
+          </div>
+        )}
 
         {deckTab === 'mistakes' && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
@@ -590,12 +726,12 @@ export default function TodayRevisionView({
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             {dueRevisionQuestions.length === 0 ? (
               <div className="xs muted" style={{ padding: '14px 4px' }}>
-                No questions currently overdue for spaced revision (7+ days since last <em>Mark Revised</em>).
+                All scheduled Spaced Repetition boxes (1d / 3d / 7d / 15d) are caught up! Rate any PYQ inside <em>PYQ Practice</em> with <strong>Recall 1d / 3d / 7d / 15d</strong> to build your daily spaced repetition queue.
               </div>
             ) : (
               dueRevisionQuestions
                 .slice(0, 20)
-                .map(({ q }) => renderInteractiveQuestionRow(q, attempts[q.id]))
+                .map(({ q, reason }) => renderInteractiveQuestionRow(q, attempts[q.id], reason))
             )}
           </div>
         )}
@@ -639,8 +775,137 @@ export default function TodayRevisionView({
           </div>
         )}
 
+        {deckTab === 'mindmaps' && (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+            <div
+              className="xs"
+              style={{
+                padding: '10px 12px',
+                borderRadius: 8,
+                background: 'var(--primary-soft)',
+                border: '1px solid var(--border)',
+              }}
+            >
+              <strong style={{ color: 'var(--primary)' }}>
+                <Brain size={13} style={{ verticalAlign: 'text-bottom', marginRight: 5 }} />
+                Active Recall Mindmaps, AP Geo Corridor Map &amp; -1/3 Negative-Marking Playbook
+              </strong>
+              <div className="muted" style={{ marginTop: 2 }}>
+                Review 1 Mindmap every evening before sleeping. Try reproducing the Recall Check without looking first!
+              </div>
+            </div>
+
+            {EXAM_MINDMAPS.map((mm) => (
+              <div
+                key={mm.id}
+                style={{
+                  padding: '12px 14px',
+                  borderRadius: 10,
+                  border: '1px solid var(--border)',
+                  background: 'var(--bg-subtle)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 8,
+                }}
+              >
+                <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+                  <div>
+                    <strong style={{ fontSize: '0.96rem', color: 'var(--primary)' }}>{mm.title}</strong>
+                    <div className="xs muted">{mm.examYield}</div>
+                  </div>
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-primary"
+                    onClick={() => onExploreFilter?.({ examId: 'group1', subject: mm.subject })}
+                  >
+                    <Play size={12} /> Drill {mm.subject} PYQs
+                  </button>
+                </div>
+
+                <div
+                  style={{
+                    fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
+                    fontSize: '0.78rem',
+                    lineHeight: 1.55,
+                    background: 'var(--bg-card)',
+                    border: '1px solid var(--border)',
+                    borderRadius: 8,
+                    padding: '10px 12px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 4,
+                  }}
+                >
+                  {mm.keyVisual.map((line, i) => (
+                    <div key={i}>{line}</div>
+                  ))}
+                </div>
+
+                <div className="xs" style={{ color: 'var(--primary)' }}>
+                  <strong>Reproduce From Memory:</strong> {mm.recallCheck}
+                </div>
+              </div>
+            ))}
+
+            {POST_BOOK_VIDEO_GUIDES.map((grp, gi) => (
+              <div
+                key={gi}
+                style={{
+                  padding: '12px 14px',
+                  borderRadius: 10,
+                  border: '1px solid var(--border)',
+                  background: 'var(--bg-subtle)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 8,
+                }}
+              >
+                <div style={{ fontWeight: 700, fontSize: '0.92rem' }}>
+                  Book-First Learning Escalation &amp; Verified Optional Channels
+                </div>
+                <div className="xs muted">{grp.ruleOrder}</div>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: 8 }}>
+                  {grp.channels.map((ch) => (
+                    <a
+                      key={ch.title}
+                      href={ch.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="unit-card"
+                      style={{ textDecoration: 'none', color: 'inherit', padding: '10px 12px' }}
+                    >
+                      <div style={{ fontWeight: 700, fontSize: '0.84rem', color: 'var(--primary)', display: 'flex', justifyContent: 'space-between', gap: 6 }}>
+                        <span>{ch.title}</span>
+                        <ExternalLink size={12} />
+                      </div>
+                      <div className="xs muted" style={{ marginTop: 4 }}>{ch.whenToUse}</div>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+
         {deckTab === 'schedule' && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+            <div
+              className="xs"
+              style={{
+                padding: '10px 12px',
+                borderRadius: 8,
+                border: '1px solid var(--border)',
+                background: 'var(--bg-subtle)',
+              }}
+            >
+              <strong style={{ color: 'var(--primary)' }}>{DAILY_LIVING_ROUTINE.title}</strong>
+              <ul style={{ margin: '6px 0 0 18px', padding: 0, lineHeight: 1.55 }} className="muted">
+                {DAILY_LIVING_ROUTINE.blocks.map((line, i) => (
+                  <li key={i}>{line}</li>
+                ))}
+              </ul>
+            </div>
+
             <div
               style={{
                 display: 'flex',
@@ -656,20 +921,16 @@ export default function TodayRevisionView({
               <div className="xs">
                 <strong style={{ color: 'var(--primary)' }}>
                   <Calendar size={13} style={{ verticalAlign: 'text-bottom', marginRight: 5 }} />
-                  53-Day Group-I Prelims Sprint (Dec 2, 2026 → Jan 24, 2027)
+                  Front-Loaded Sprint: 100% Syllabus by Jan 6 · Buffer &amp; Mocks Until Jan 24
                 </strong>
                 <div className="muted" style={{ marginTop: 2 }}>
-                  Finish Paper-I + Paper-II systematically, then pivot smoothly to Group-II (Feb 21) &amp; specialized exams. Tick each block as completed — progress syncs to your Google Sheet.
+                  Finish all Pass-1 syllabus 18 days BEFORE exam day (Jan 6), complete Pass-2 + SRS Box Clearout + 2 Full Mocks by Jan 19, and enter Jan 20–24 with a calm buffer.
                 </div>
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
                 {[
                   'all',
-                  'Phase 1: Foundation & Polity',
-                  'Phase 2: History & AP Culture',
-                  'Phase 3: Economy & Geography',
-                  'Phase 4: Prelims Paper-II S&T, Env & Aptitude',
-                  'Phase 5: CA, Mistake Revisit & Full Mocks',
+                  ...Array.from(new Set(DAY_BY_DAY_BLOCKS.map((b) => b.phase))),
                 ].map((ph) => (
                   <button
                     key={ph}

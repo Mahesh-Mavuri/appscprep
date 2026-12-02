@@ -3,18 +3,18 @@
  * Verified Drive Pack Mappings, and 1-Click Offline Homework Plan Exporters.
  */
 
-import { DAY_BY_DAY_BLOCKS, EXAM_PRIORITY_ORDER } from './dailyStudyPlan.js';
+import { DAILY_LIVING_ROUTINE, DAY_BY_DAY_BLOCKS, EXAM_PRIORITY_ORDER } from './dailyStudyPlan.js';
 
 export const DRIVE_PACK_SUMMARY = {
   zipFileName: 'APPSC_Complete_Study_Pack.zip',
-  totalFilesInPack: 393,
+  totalFilesInPack: 419,
   folders: [
-    { folder: '00_APPSC_Notifications_And_PYQs', files: 55, coverage: 'Official Notifications, Syllabus PDFs & Solved PYQ Papers' },
+    { folder: '00_APPSC_Notifications_And_PYQs', files: 56, coverage: 'Official Notifications, Syllabus PDFs, Solved PYQs & Group-I Mains Practice' },
     { folder: '01_NCERT_Books', files: 136, coverage: 'NCERT Classes 6-12 History, Polity, Society, Science & Geography PDFs' },
-    { folder: '02_AP_History_Culture', files: 4, coverage: 'NCERT Fine Arts + SCERT AP Heritage & History PDFs' },
+    { folder: '02_AP_History_Culture', files: 5, coverage: 'P. Raghunadha Rao Modern Andhra + Telugu Akademi Sem I-III + AP History PDFs' },
     { folder: '03_Polity_Bare_Acts', files: 41, coverage: 'Constitution of India, RTI Act 2005, AP Reorganisation Act 2014 (75p) & NCERT Polity Cl 7-11' },
-    { folder: '04_Economy_Surveys', files: 39, coverage: 'Union Survey + 12 AP Budget 26-27 Brief/Outcome/FRBM/SC-ST Sub-Plans + NCERT Econ Cl 11-12' },
-    { folder: '05_AEE_Electrical', files: 18, coverage: 'NCERT Cl-12 Physics Pt 1 & 2 (EM, AC, Semiconductors)' },
+    { folder: '04_Economy_Surveys', files: 40, coverage: 'AP Socio-Economic Survey 2024-25 + Union Survey + AP Budget 26-27/FRBM + NCERT Econ' },
+    { folder: '05_AEE_Electrical', files: 41, coverage: 'AEE Short K-Notes (8 subs) + Full Electrical Modules (Circuits/Machines/PS/Control/PE) + NCERT Physics' },
     { folder: '06_IPO_Management', files: 61, coverage: 'NCERT Cl 11-12 Physics (Pt 1 & 2), Chem, Computer Science & Business Studies' },
     { folder: '07_ASWO_Welfare_Acts', files: 3, coverage: 'Indian Society Notes + SC/ST PoA Act 1989 (14p) + RPwD Act 2016 (35p)' },
     { folder: '08_EO_Endowments_Act30', files: 1, coverage: 'AP Endowments Act 30 of 1987 Complete PDF (181 pages)' },
@@ -448,10 +448,12 @@ export function buildHomeworkMarkdown({ exam, subjects = [], progress = {} }) {
   lines.push(`# APPSC Offline Homework & Complete Study Plan — ${exam?.name || 'All Exams'}`);
   lines.push(`Generated: ${today}`);
   lines.push('');
-  lines.push('> How to use this single Homework sheet offline:');
-  lines.push(`> 1. Extract \`${DRIVE_PACK_SUMMARY.zipFileName}\` (or open your shared Google Drive folder) for the ${DRIVE_PACK_SUMMARY.totalFilesInPack} free NCERT, Bare Act, Economic Survey, NDMA & PYQ PDFs.`);
-  lines.push('> 2. For commercial paperbacks not included due to copyright (Laxmikanth, Spectrum, Vivek/Ramesh Singh, Theraja, O.P. Khanna, Harshananda, Telugu Akademi), read ONLY the exact chapters listed below.');
-  lines.push('> 3. AP Endowments Act 30/1987, SC/ST PoA 1989, RPwD 2016 & AP Reorganisation Act 2014 PDFs are ALREADY in Folders 03, 07 & 08; run `download-ap-finance-selected.ps1` only to refresh future-year `apfinance.gov.in` Budgets.');
+  lines.push('> Why this file exists (Purpose of Homework_Plan.md):');
+  lines.push('> - Use THIS file strictly as an offline printable / phone reading sheet when away from the web app.');
+  lines.push('> - Do NOT manually edit checkboxes here — use the live web app for 1d/3d/7d/15d Spaced Repetition, Active Recall, Mindmaps & Google Sheet sync.');
+  lines.push(`> 1. Extract \`${DRIVE_PACK_SUMMARY.zipFileName}\` (or open your shared Google Drive folder) for all ${DRIVE_PACK_SUMMARY.totalFilesInPack} free NCERT, Bare Act, Economic Survey, AEE K-Notes, NDMA & PYQ PDFs.`);
+  lines.push('> 2. Book-First Order: Easy NCERT/Drive PDF -> Standard Paperback chapters (Laxmikanth, Spectrum, Vivek/Ramesh Singh, Harshananda) -> Topic PYQs -> Mindmaps.');
+  lines.push('> 3. AP Endowments Act 30/1987, SC/ST PoA 1989, RPwD 2016, AP Reorganisation Act 2014 & AP Socio-Economic Survey 2024-25 are ALREADY in the Drive Pack.');
   lines.push('');
 
   let totalTopics = 0;
@@ -500,6 +502,10 @@ export function buildHomeworkMarkdown({ exam, subjects = [], progress = {} }) {
     lines.push('---');
     lines.push('');
   });
+
+  lines.push(`## ${DAILY_LIVING_ROUTINE.title}`);
+  DAILY_LIVING_ROUTINE.blocks.forEach((b) => lines.push(`- ${b}`));
+  lines.push('');
 
   lines.push('## Exam Priority Roadmap (Scheduled Timeline Order)');
   EXAM_PRIORITY_ORDER.forEach((ex) => {

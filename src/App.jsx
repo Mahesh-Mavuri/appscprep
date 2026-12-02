@@ -6,6 +6,7 @@ import {
   Download,
   FileSearch,
   GraduationCap,
+  HelpCircle,
   Layers,
   LogOut,
   Moon,
@@ -14,6 +15,7 @@ import {
   Shield,
   Sun,
   User,
+  X,
 } from 'lucide-react';
 import AdminEditor from './components/AdminEditor';
 import AnalyticsView from './components/AnalyticsView';
@@ -23,7 +25,15 @@ import LoginScreen from './components/LoginScreen';
 import PyqExplorer from './components/PyqExplorer';
 import SyllabusHubView from './components/SyllabusHubView';
 import TodayRevisionView from './components/TodayRevisionView';
-import { loadUserProgress, saveUserProgress } from './lib/constants';
+import {
+  APP_TOUR_STEPS,
+  HOMEWORK_MD_PURPOSE,
+} from './data/mindmapsAndTours';
+import {
+  computeNextSrsEntry,
+  loadUserProgress,
+  saveUserProgress,
+} from './lib/constants';
 import {
   listDriveReferenceFiles,
   loadDriveConfig,
@@ -74,9 +84,11 @@ export default function App() {
     attempts: {},
     notes: {},
     revisedAt: {},
+    srs: {},
     mockHistory: [],
     lastSession: null,
   });
+  const [tourOpen, setTourOpen] = useState(false);
 
   // Bidirectional cross-view navigation states
   const [explorerPreset, setExplorerPreset] = useState(null);
@@ -269,6 +281,25 @@ export default function App() {
           nextRevisedAt[qId] = Date.now();
         }
         return { ...prev, revised: Array.from(set), revisedAt: nextRevisedAt };
+      });
+    },
+    [updateProgress]
+  );
+
+  const handleRateRecall = useCallback(
+    (qId, rating = 'good') => {
+      if (!qId) return;
+      const now = Date.now();
+      const srsEntry = computeNextSrsEntry(rating, now);
+      updateProgress((prev) => {
+        const set = new Set(prev.revised || []);
+        set.add(qId);
+        return {
+          ...prev,
+          revised: Array.from(set),
+          revisedAt: { ...(prev.revisedAt || {}), [qId]: now },
+          srs: { ...(prev.srs || {}), [qId]: srsEntry },
+        };
       });
     },
     [updateProgress]
@@ -499,6 +530,17 @@ export default function App() {
 
             <button
               type="button"
+              className="btn btn-sm"
+              onClick={() => setTourOpen(true)}
+              title="Open Quick App Tour & Study System Overview"
+              style={{ padding: '4px 8px' }}
+            >
+              <HelpCircle size={14} />
+              <span className="xs">Tour</span>
+            </button>
+
+            <button
+              type="button"
               className="btn btn-icon"
               onClick={toggleTheme}
               title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
@@ -534,6 +576,7 @@ export default function App() {
             syllabus={syllabus}
             progress={progress}
             onNavigateTab={(t) => setActiveTab(t)}
+            onOpenTour={() => setTourOpen(true)}
             onToggleUnitCompleted={handleToggleUnitCompleted}
             onExploreFilter={(presetPatch) => {
               setExplorerPreset(presetPatch);
@@ -541,6 +584,7 @@ export default function App() {
             }}
             onRecordAttempt={handleRecordAttempt}
             onToggleRevised={handleToggleRevised}
+            onRateRecall={handleRateRecall}
             onToggleBookmark={handleToggleBookmark}
             onSaveNote={handleSaveNote}
             onResumeSession={(saved) => {
@@ -564,6 +608,7 @@ export default function App() {
             onClearPreset={() => setExplorerPreset(null)}
             onToggleBookmark={handleToggleBookmark}
             onToggleRevised={handleToggleRevised}
+            onRateRecall={handleRateRecall}
             onRecordAttempt={handleRecordAttempt}
             onSaveNote={handleSaveNote}
             onSaveMockResult={handleSaveMockResult}
@@ -726,6 +771,96 @@ export default function App() {
           />
         )}
       </main>
+
+      {/* Quick App Tour & Study Method Modal */}
+      {tourOpen && (
+        <div className="drawer-backdrop" onClick={() => setTourOpen(false)}>
+          <div
+            className="drawer-panel"
+            style={{ maxWidth: 680 }}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="drawer-header">
+              <div>
+                <h3 style={{ margin: 0, fontSize: '1.08rem' }}>
+                  Quick App Tour: Study First, Score Maximum
+                </h3>
+                <div className="xs muted" style={{ marginTop: 2 }}>
+                  Every tab has one simple job so you spend time learning — not figuring out menus.
+                </div>
+              </div>
+              <button
+                type="button"
+                className="btn btn-icon"
+                onClick={() => setTourOpen(false)}
+                aria-label="Close app tour"
+              >
+                <X size={18} />
+              </button>
+            </div>
+
+            <div className="drawer-body" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+              <div
+                style={{
+                  padding: '10px 12px',
+                  borderRadius: 8,
+                  background: 'var(--primary-soft)',
+                  border: '1px solid var(--border)',
+                }}
+              >
+                <div className="xs" style={{ fontWeight: 700, color: 'var(--primary)' }}>
+                  {HOMEWORK_MD_PURPOSE.title}
+                </div>
+                <div className="xs muted" style={{ marginTop: 4, lineHeight: 1.5 }}>
+                  {HOMEWORK_MD_PURPOSE.summary}
+                </div>
+              </div>
+
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+                {APP_TOUR_STEPS.map((st) => (
+                  <div
+                    key={st.step}
+                    style={{
+                      padding: '10px 12px',
+                      borderRadius: 8,
+                      border: '1px solid var(--border)',
+                      background: 'var(--bg-subtle)',
+                    }}
+                  >
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+                      <strong style={{ fontSize: '0.9rem' }}>{st.shortName}</strong>
+                      <span className="badge badge-primary">{st.tab}</span>
+                    </div>
+                    <div className="xs muted" style={{ marginTop: 4, lineHeight: 1.45 }}>
+                      {st.purpose}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="drawer-footer">
+              <button
+                type="button"
+                className="btn btn-sm"
+                onClick={() => {
+                  setTourOpen(false);
+                  setActiveTab('today');
+                }}
+              >
+                Open Today &amp; Revise
+              </button>
+              <button
+                type="button"
+                className="btn btn-sm btn-primary"
+                onClick={() => setTourOpen(false)}
+              >
+                Got It — Start Studying
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Mobile Bottom Navigation */}
       <nav className="mobile-nav" aria-label="Mobile navigation">

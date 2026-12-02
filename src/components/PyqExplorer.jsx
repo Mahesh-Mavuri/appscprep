@@ -114,6 +114,7 @@ export default function PyqExplorer({
   onClearPreset,
   onToggleBookmark,
   onToggleRevised,
+  onRateRecall,
   onRecordAttempt,
   onSaveNote,
   onSaveMockResult,
@@ -1551,6 +1552,8 @@ export default function PyqExplorer({
           currentIndex={selectedIndex}
           totalCount={filteredQuestions.length}
           isRevised={revisedSet.has(selectedQuestion.id)}
+          srsEntry={progress?.srs?.[selectedQuestion.id] || null}
+          onRateRecall={(rating) => onRateRecall?.(selectedQuestion.id, rating)}
           isBookmarked={bookmarkSet.has(selectedQuestion.id)}
           noteText={progress.notes?.[selectedQuestion.id]?.text || ''}
           onSaveNote={(txt) => onSaveNote?.(selectedQuestion.id, txt)}
@@ -1606,6 +1609,8 @@ function QuestionDetailDrawer({
   currentIndex = -1,
   totalCount = 0,
   isRevised = false,
+  srsEntry = null,
+  onRateRecall,
   isBookmarked = false,
   noteText = '',
   onSaveNote,
@@ -2039,7 +2044,7 @@ function QuestionDetailDrawer({
             Previous
           </button>
 
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, alignItems: 'center' }}>
             <button
               type="button"
               className={`btn btn-sm ${isBookmarked ? 'btn-accent' : ''}`}
@@ -2048,6 +2053,30 @@ function QuestionDetailDrawer({
               <Bookmark size={14} fill={isBookmarked ? 'currentColor' : 'none'} />
               {isBookmarked ? 'Bookmarked' : 'Bookmark'}
             </button>
+
+            {onRateRecall && (
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4, alignItems: 'center' }} title="Schedule spaced repetition interval">
+                {[
+                  { id: 'again', label: '1d' },
+                  { id: 'hard', label: '3d' },
+                  { id: 'good', label: '7d' },
+                  { id: 'mastered', label: '15d' },
+                ].map((lvl) => (
+                  <button
+                    key={lvl.id}
+                    type="button"
+                    className={`btn btn-sm ${srsEntry?.rating === lvl.id ? 'btn-primary' : ''}`}
+                    style={{ padding: '4px 7px', fontSize: '0.73rem' }}
+                    onClick={() => {
+                      onRateRecall(lvl.id);
+                      if (currentIndex + 1 < totalCount) onNext();
+                    }}
+                  >
+                    Recall {lvl.label}
+                  </button>
+                ))}
+              </div>
+            )}
 
             <button
               type="button"

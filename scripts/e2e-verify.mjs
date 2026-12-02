@@ -191,11 +191,19 @@ async function runViewportChecks(browser, viewport, label) {
   if (!/My Micro-Notes \(1\)/i.test(reviseAfterTxt) || !/Recent Timed Mini-Mocks/i.test(reviseAfterTxt)) {
     throw new Error(`[${label}] Today & Revise hub missing saved Micro-Note count or Mock History`);
   }
+  await page.locator('button:visible:has-text("Spaced Recall")').first().click();
+  await page.waitForTimeout(150);
+  await page.locator('button:visible:has-text("Mindmaps & Playbook")').first().click();
+  await page.waitForTimeout(200);
+  const mmTxt = await page.textContent('body');
+  if (!/Polity Diff Matrix/i.test(mmTxt) || !/OMR Eliminator/i.test(mmTxt)) {
+    throw new Error(`[${label}] Today & Revise Mindmaps & Playbook tab did not render mindmaps`);
+  }
   await page.locator('button:visible:has-text("Jan 24 Plan")').first().click();
   await page.waitForTimeout(200);
   const planTxt = await page.textContent('body');
-  if (!/53-Day Group-I Prelims Sprint/i.test(planTxt) || !/Days 1-2/i.test(planTxt)) {
-    throw new Error(`[${label}] Today & Revise Jan 24 Plan tab did not render daily blocks`);
+  if (!/Front-Loaded Sprint/i.test(planTxt) || !/How to Live With This Plan Daily/i.test(planTxt)) {
+    throw new Error(`[${label}] Today & Revise Jan 24 Plan tab did not render front-loaded plan & daily routine`);
   }
   await page.locator('button:visible:has-text("Exam Order")').first().click();
   await page.waitForTimeout(200);
@@ -203,6 +211,14 @@ async function runViewportChecks(browser, viewport, label) {
   if (!/Priority #1/i.test(orderTxt) || !/24 Jan 2027/i.test(orderTxt)) {
     throw new Error(`[${label}] Today & Revise Exam Order tab did not render ordered schedule`);
   }
+  await page.locator('button:visible:has-text("Quick App Tour")').first().click();
+  await page.waitForTimeout(200);
+  const tourTxt = await page.textContent('body');
+  if (!/Homework_Plan\.md/i.test(tourTxt) || !/Quick App Tour/i.test(tourTxt)) {
+    throw new Error(`[${label}] Quick App Tour modal did not render`);
+  }
+  await page.locator('button[aria-label="Close app tour"]').click();
+  await page.waitForTimeout(150);
 
   // 4. Test Basics & Prerequisites view
   await page.locator(`${navScope} button:visible:has-text("Basics")`).first().click();

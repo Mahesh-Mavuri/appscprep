@@ -214,7 +214,7 @@ const SOURCE_DRIVE_RULES = {
   },
   src_telugu_akademi_ap_history: {
     folder: '02_AP_History_Culture',
-    preferred: ['ap history.pdf', 'history sem i.pdf', 'ii sem history.pdf', 'iii sem history.pdf'],
+    preferred: ['history_of_modern_andhra_p_raghunadha_rao.pdf', 'ap history.pdf', 'history sem i.pdf', 'ii sem history.pdf', 'iii sem history.pdf'],
   },
   src_ncert_scert_social_6_12: {
     folder: '01_NCERT_Books',
@@ -222,7 +222,7 @@ const SOURCE_DRIVE_RULES = {
   },
   src_ap_socio_economic_survey: {
     folder: '04_Economy_Surveys',
-    preferred: ['ap_budget_26-27_volume-vi.pdf', 'ap_frbm_frbm_be_2026-27_bookfinal.pdf', 'union_economic_survey_full.pdf', 'keec1', 'leec1'],
+    preferred: ['ap_socio_economic_survey_2024_25.pdf', 'ap_budget_26-27_volume-vi.pdf', 'ap_frbm_frbm_be_2026-27_bookfinal.pdf', 'union_economic_survey_full.pdf', 'keec1', 'leec1'],
   },
   src_indian_economy_ramesh: {
     folder: '04_Economy_Surveys',
@@ -246,7 +246,7 @@ const SOURCE_DRIVE_RULES = {
   },
   src_nptel_eee_aee: {
     folder: '05_AEE_Electrical',
-    preferred: ['leph1', 'leph2', 'aee_'],
+    preferred: ['network_theory_ee_k-notes.pdf', 'electrical_machine_k-notes.pdf', 'power_systems_k-notes.pdf', 'control_systems_k-notes.pdf', 'aee_', 'leph1', 'leph2'],
   },
   src_ipo_nptel_management_ncert: {
     folder: '06_IPO_Management',
@@ -521,6 +521,25 @@ export function getOptionLetter(optionText, index) {
   return String.fromCharCode(65 + index);
 }
 
+export const SRS_INTERVAL_DAYS = {
+  again: 1,
+  hard: 3,
+  good: 7,
+  mastered: 15,
+};
+
+export function computeNextSrsEntry(rating = 'good', now = Date.now()) {
+  const days = SRS_INTERVAL_DAYS[rating] || 7;
+  const boxMap = { again: 1, hard: 2, good: 3, mastered: 4 };
+  return {
+    box: boxMap[rating] || 3,
+    rating,
+    intervalDays: days,
+    lastAt: now,
+    nextAt: now + days * 24 * 60 * 60 * 1000,
+  };
+}
+
 export function loadUserProgress(username) {
   const empty = {
     bookmarks: [],
@@ -529,6 +548,7 @@ export function loadUserProgress(username) {
     attempts: {},
     notes: {},
     revisedAt: {},
+    srs: {},
     mockHistory: [],
     lastSession: null,
   };
@@ -553,6 +573,8 @@ export function loadUserProgress(username) {
         parsed.revisedAt && typeof parsed.revisedAt === 'object'
           ? parsed.revisedAt
           : {},
+      srs:
+        parsed.srs && typeof parsed.srs === 'object' ? parsed.srs : {},
       mockHistory: Array.isArray(parsed.mockHistory) ? parsed.mockHistory : [],
       lastSession:
         parsed.lastSession && typeof parsed.lastSession === 'object'
