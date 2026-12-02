@@ -32,6 +32,7 @@ import {
   YEAR_MAX,
   YEAR_MIN,
   buildSyllabusIndex,
+  getCanonicalPaperLabel,
   getExamShortName,
   getOptionLetter,
   getStageBucket,
@@ -169,22 +170,23 @@ export default function PyqExplorer({
     );
   }, [examScopedQuestions, filters.stageBucket]);
 
-  // Cascading Stage / Paper options
+  // Cascading Stage / Paper options (keeps Prelims Paper-I & Paper-II distinct!)
   const stageOptions = useMemo(() => {
     const counts = new Map();
     for (const q of stageBucketScopedQuestions) {
-      if (q.stage) counts.set(q.stage, (counts.get(q.stage) || 0) + 1);
+      const pLabel = getCanonicalPaperLabel(q);
+      if (pLabel) counts.set(pLabel, (counts.get(pLabel) || 0) + 1);
     }
     return Array.from(counts.entries())
       .sort((a, b) => a[0].localeCompare(b[0]))
       .map(([val, count]) => ({ value: val, label: val, count }));
   }, [stageBucketScopedQuestions]);
 
-  // Scope further by selected Stages
+  // Scope further by selected Papers / Stages
   const stageScopedQuestions = useMemo(() => {
     if (filters.stages.length === 0) return stageBucketScopedQuestions;
     const set = new Set(filters.stages);
-    return stageBucketScopedQuestions.filter((q) => set.has(q.stage));
+    return stageBucketScopedQuestions.filter((q) => set.has(getCanonicalPaperLabel(q)));
   }, [stageBucketScopedQuestions, filters.stages]);
 
   // Cascading Subject options strictly matching selected Exam(s) + Stage(s)
@@ -205,7 +207,12 @@ export default function PyqExplorer({
         ) {
           continue;
         }
-        if (filters.stages.length > 0 && u.stage && !filters.stages.includes(u.stage)) {
+        const unitPaperLabel = getCanonicalPaperLabel({ stage: u.stage, paper: u.paperName });
+        if (
+          filters.stages.length > 0 &&
+          !filters.stages.includes(unitPaperLabel) &&
+          !(u.stage && filters.stages.includes(u.stage))
+        ) {
           continue;
         }
         if (!counts.has(u.subject)) counts.set(u.subject, 0);
@@ -325,7 +332,10 @@ export default function PyqExplorer({
         ) {
           return false;
         }
-        if (filters.stages.length > 0 && !filters.stages.includes(q.stage)) {
+        if (
+          filters.stages.length > 0 &&
+          !filters.stages.includes(getCanonicalPaperLabel(q))
+        ) {
           return false;
         }
         if (filters.subjects.length > 0 && !filters.subjects.includes(q.subject)) {
@@ -737,6 +747,51 @@ export default function PyqExplorer({
           </div>
         </div>
 
+        {/* Quick Paper Pills when selected exam + stage tier splits into 2+ papers (e.g. Group-I Prelims Paper-I vs Paper-II) */}
+        {filters.examIds.length === 1 &&
+          filters.stageBucket !== 'all' &&
+          stageOptions.length >= 2 && (
+            <div
+              style={{
+                display: 'flex',
+                flexWrap: 'wrap',
+                alignItems: 'center',
+                gap: 6,
+                marginBottom: 10,
+                padding: '7px 10px',
+                borderRadius: 8,
+                background: 'var(--bg-subtle)',
+                border: '1px solid var(--border)',
+              }}
+            >
+              <span className="xs muted" style={{ fontWeight: 700, marginRight: 2 }}>
+                Papers ({stageOptions.length}):
+              </span>
+              <button
+                type="button"
+                className={`btn btn-sm ${filters.stages.length === 0 ? 'btn-primary' : ''}`}
+                style={{ fontSize: '0.75rem', padding: '3px 9px' }}
+                onClick={() => updateFilter('stages', [])}
+              >
+                All Papers ({stageBucketScopedQuestions.length})
+              </button>
+              {stageOptions.map((opt) => {
+                const isSelected = filters.stages.includes(opt.value);
+                return (
+                  <button
+                    key={opt.value}
+                    type="button"
+                    className={`btn btn-sm ${isSelected ? 'btn-primary' : ''}`}
+                    style={{ fontSize: '0.75rem', padding: '3px 9px' }}
+                    onClick={() => updateFilter('stages', isSelected ? [] : [opt.value])}
+                  >
+                    {opt.label} ({opt.count})
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
         {filters.examIds.length > 0 && (
           <label className="checkbox-row">
             <input
@@ -934,7 +989,7 @@ export default function PyqExplorer({
                     {getExamShortName(q.examId)}
                   </span>
                   <span className="badge">
-                    {q.year} &middot; {q.stage}
+                    {q.year} &middot; {getCanonicalPaperLabel(q)}
                     {q.questionNumber ? ` #${q.questionNumber}` : ''}
                   </span>
                   {q.subject && <span className="badge">{q.subject}</span>}

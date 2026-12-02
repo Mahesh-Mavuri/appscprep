@@ -147,6 +147,23 @@ export function getStageBucket(stageStr = '', paperStr = '') {
 }
 
 /**
+ * Normalizes a question's `paper` (falling back to `stage`) into a clean canonical paper label
+ * so Group-I Prelims Paper-I and Paper-II remain distinct instead of collapsing to "Prelims".
+ */
+export function getCanonicalPaperLabel(q) {
+  const rawPaper = (q?.paper || '').trim();
+  const rawStage = (q?.stage || '').trim();
+  if (!rawPaper) return rawStage;
+  if (/^prelims\s*paper[- ]?i\b/i.test(rawPaper)) {
+    return 'Prelims Paper-I: General Studies';
+  }
+  if (/^prelims\s*paper[- ]?ii\b/i.test(rawPaper)) {
+    return 'Prelims Paper-II: General Aptitude, S&T & CA';
+  }
+  return rawPaper;
+}
+
+/**
  * Matches a question against an explicit unitId (or array of unitIds), optionally including
  * overlapping syllabus units in `relatedUnitIds`.
  */

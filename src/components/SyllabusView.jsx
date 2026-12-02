@@ -131,10 +131,11 @@ export default function SyllabusView({
       const bucketOk =
         stageBucket === 'all' ||
         getStageBucket(p.stage, p.name) === stageBucket;
-      if (bucketOk && p.stage) stages.add(p.stage);
+      const paperLabel = p.name || p.stage || '';
+      if (bucketOk && paperLabel) stages.add(paperLabel);
       const stageOk =
         bucketOk &&
-        (stageFilters.length === 0 || stageFilters.includes(p.stage));
+        (stageFilters.length === 0 || stageFilters.includes(paperLabel));
       const pUnits = getPaperUnits(p, commonGsmaUnits);
       for (const u of pUnits) {
         if (stageOk && u.subject) subs.add(u.subject);
@@ -282,7 +283,7 @@ export default function SyllabusView({
             )}
 
             {stageOptions.length > 0 && (
-              <div style={{ minWidth: 185 }}>
+              <div style={{ minWidth: 215 }}>
                 <MultiSelectFilter
                   options={stageOptions.map((st) => ({ value: st, label: st }))}
                   selected={stageFilters}
@@ -290,7 +291,7 @@ export default function SyllabusView({
                     setStageFilters(vals);
                     setSubjectFilters([]);
                   }}
-                  placeholder="Specific Stages"
+                  placeholder={`All Papers (${stageOptions.length})`}
                 />
               </div>
             )}
@@ -416,7 +417,7 @@ export default function SyllabusView({
               (p) =>
                 (stageBucket === 'all' ||
                   getStageBucket(p.stage, p.name) === stageBucket) &&
-                (stageFilters.length === 0 || stageFilters.includes(p.stage))
+                (stageFilters.length === 0 || stageFilters.includes(p.name || p.stage || ''))
             )
             .map((paper) => {
               const paperUnits = getPaperUnits(paper, commonGsmaUnits);

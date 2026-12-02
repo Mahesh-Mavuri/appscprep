@@ -102,10 +102,21 @@ async function runViewportChecks(browser, viewport, label) {
   await page.locator('button:visible:has-text("All Stages")').first().click();
   await page.waitForTimeout(200);
 
-  // 3c. Verify Group-I Prelims Shuffle Papers & Guided Prev/Next Question Flow
+  // 3c. Verify Group-I Prelims Paper-I & Paper-II pills + Shuffle Papers + Guided Prev/Next Question Flow
   await page.locator('.tabs-scroll button:visible:has-text("Group-I")').first().click();
   await page.locator('button:visible:has-text("Prelims / Screening / Paper-I")').first().click();
   await page.waitForTimeout(250);
+  const g1PrelimsTxt = await page.textContent('body');
+  if (
+    !/Prelims Paper-I: General Studies/i.test(g1PrelimsTxt) ||
+    !/Prelims Paper-II: General Aptitude/i.test(g1PrelimsTxt)
+  ) {
+    throw new Error(`[${label}] Group-I Prelims should display BOTH Paper-I and Paper-II selector pills`);
+  }
+  await page.locator('button:visible:has-text("Prelims Paper-II:")').first().click();
+  await page.waitForTimeout(200);
+  await page.locator('button:visible:has-text("All Papers")').first().click();
+  await page.waitForTimeout(200);
   await page.locator('button:visible:has-text("Shuffle Papers")').first().click();
   await page.waitForTimeout(200);
   await page.locator('button:visible:has-text("Start Q-by-Q Flow (Q1)")').first().click();
