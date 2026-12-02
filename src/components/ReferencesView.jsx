@@ -8,6 +8,7 @@ import {
   ChevronRight,
   Circle,
   ExternalLink,
+  FolderOpen,
   Layers,
   PlayCircle,
   Repeat,
@@ -15,7 +16,9 @@ import {
   Sparkles,
 } from 'lucide-react';
 import {
+  findDriveFileForSource,
   getPaperUnits,
+  getQuestionUnitIds,
   getUnitId,
   matchSourcesForUnit,
 } from '../lib/constants';
@@ -24,13 +27,14 @@ import {
  * Portal-level Reference Hierarchy:
  *   Exam Level -> Subject Level -> Topic Level Reference
  * Covers 2026 syllabus clauses, cited PYQ chapters, authoritative textbooks/gov portals,
- * free rapid-revision videos/courses, and per-topic progress tracking synced globally.
+ * Google Drive backup folder references, free rapid-revision videos, and topic-level tracking.
  */
 export default function ReferencesView({
   syllabus,
   sources = [],
   questions = [],
   progress = { completedUnits: [], revised: [] },
+  driveConfig = { folderUrl: '', files: [] },
   onToggleUnitCompleted,
   onSelectUnitForPyqs,
   onJumpToSyllabusUnit,
@@ -55,44 +59,45 @@ export default function ReferencesView({
     [progress?.revised]
   );
 
-  // Build topic-level PYQ stats & deduplicated PYQ reference citations (sourceTitle, sourceChapter, sourceUrl)
+  // Build topic-level PYQ stats & deduplicated PYQ reference citations (primary + overlapping relatedUnitIds)
   const pyqByUnit = useMemo(() => {
     const map = new Map();
     for (const q of questions) {
-      const uid = q.syllabusUnitId;
-      if (!uid) continue;
-      if (!map.has(uid)) {
-        map.set(uid, {
-          total: 0,
-          high: 0,
-          revised: 0,
-          repeated: 0,
-          byExam: {},
-          citationsMap: new Map(),
-        });
-      }
-      const entry = map.get(uid);
-      entry.total += 1;
-      if (q.weightage === 'high') entry.high += 1;
-      if (revisedSet.has(q.id)) entry.revised += 1;
-      if (q.isRepeated || (q.repeatCount && q.repeatCount > 1)) {
-        entry.repeated += 1;
-      }
-      if (q.examId) {
-        entry.byExam[q.examId] = (entry.byExam[q.examId] || 0) + 1;
-      }
-      if (q.sourceTitle || q.sourceChapter || q.sourceUrl) {
-        const key = `${q.sourceId || ''}|${q.sourceTitle || ''}|${q.sourceChapter || ''}`;
-        if (!entry.citationsMap.has(key)) {
-          entry.citationsMap.set(key, {
-            sourceId: q.sourceId || '',
-            sourceTitle: q.sourceTitle || '',
-            sourceChapter: q.sourceChapter || '',
-            sourceUrl: q.sourceUrl || '',
-            count: 0,
+      const uids = getQuestionUnitIds(q, true);
+      for (const uid of uids) {
+        if (!map.has(uid)) {
+          map.set(uid, {
+            total: 0,
+            high: 0,
+            revised: 0,
+            repeated: 0,
+            byExam: {},
+            citationsMap: new Map(),
           });
         }
-        entry.citationsMap.get(key).count += 1;
+        const entry = map.get(uid);
+        entry.total += 1;
+        if (q.weightage === 'high') entry.high += 1;
+        if (revisedSet.has(q.id)) entry.revised += 1;
+        if (q.isRepeated || (q.repeatCount && q.repeatCount > 1)) {
+          entry.repeated += 1;
+        }
+        if (q.examId) {
+          entry.byExam[q.examId] = (entry.byExam[q.examId] || 0) + 1;
+        }
+        if (q.sourceTitle || q.sourceChapter || q.sourceUrl) {
+          const key = `${q.sourceId || ''}|${q.sourceTitle || ''}|${q.sourceChapter || ''}`;
+          if (!entry.citationsMap.has(key)) {
+            entry.citationsMap.set(key, {
+              sourceId: q.sourceId || '',
+              sourceTitle: q.sourceTitle || '',
+              sourceChapter: q.sourceChapter || '',
+              sourceUrl: q.sourceUrl || '',
+              count: 0,
+            });
+          }
+          entry.citationsMap.get(key).count += 1;
+        }
       }
     }
     return map;
@@ -953,6 +958,30 @@ export default function ReferencesView({
                                         <ExternalLink size={11} />
                                       </a>
                                     )}
+                                    {(() => {
+                                      const dFile = findDriveFileForSource(src, driveConfig?.files);
+                                      const fallbackUrl = dFile?.url || driveConfig?.folderUrl;
+                                      if (!fallbackUrl) return null;
+                                      return (
+                                        <a
+                                          href={fallbackUrl}
+                                          target="_blank"
+                                          rel="noopener noreferrer"
+                                          className="btn btn-sm"
+                                          title={dFile ? `Open Google Drive PDF: ${dFile.name}` : 'Open your Google Drive Reference Folder'}
+                                          style={{
+                                            textDecoration: 'none',
+                                            fontSize: '0.73rem',
+                                            padding: '3px 8px',
+                                            borderColor: 'var(--success)',
+                                            color: 'var(--success)',
+                                          }}
+                                        >
+                                          <FolderOpen size={11} />
+                                          {dFile ? 'Drive PDF' : 'Drive Backup'}
+                                        </a>
+                                      );
+                                    })()}
                                   </div>
                                 </div>
 

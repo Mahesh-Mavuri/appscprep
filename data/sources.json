@@ -65,7 +65,7 @@
     "examRecallTip": "Use Spectrum's Appendices (Governors-General, INC Sessions, Newspapers & Reformers tables) in the final 7 days for 100% chronological accuracy.",
     "freeLearningResources": [
       { "label": "Pratik Nayak Modern History Marathon", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=Spectrum+Modern+History+complete+revision+marathon" },
-      { "label": "ePathshala NCERT History", "type": "Portal", "url": "https://epathshala.nic.in/" }
+      { "label": "DIKSHA Official NCERT Portal", "type": "Portal", "url": "https://diksha.gov.in/" }
     ]
   },
   {
@@ -75,7 +75,8 @@
     "category": "University & NCERT Textbook",
     "authority": "Prestigious Scholarly Text + Official NCERT Government Portal",
     "subject": "History & Culture",
-    "url": "https://ncert.nic.in/textbook.php?lehs1=0-4",
+    "url": "https://diksha.gov.in/",
+    "officialComplementUrl": "https://ncert.nic.in/textbook.php",
     "localRef": "Books/Ancient Indian History by Romila Thapar.pdf; Social VI/fees101-114.pdf",
     "exams": ["group1", "group2", "eo_grade3", "aswo_bc_welfare"],
     "chapters": [
@@ -93,11 +94,12 @@
   {
     "id": "src_telugu_akademi_ap_history",
     "title": "Social & Cultural History of Andhra Pradesh",
-    "authorOrBody": "Telugu Akademi / B.S.L. Hanumantha Rao / AP SCERT",
+    "authorOrBody": "Telugu Akademi / B.S.L. Hanumantha Rao / AP CSE SCERT",
     "category": "State Academic & Government Textbook",
     "authority": "Official State Akademi & University Curriculum Textbook",
     "subject": "History & AP Culture",
-    "url": "https://scert.ap.gov.in/",
+    "url": "https://cse.ap.gov.in/loadacademictextbookpublicview",
+    "officialComplementUrl": "https://ap.gov.in/",
     "localRef": "Books/AP History.pdf; Books/History Sem I-III.pdf",
     "exams": ["group1", "group2", "aswo_bc_welfare", "aee_electrical", "ipo", "eo_grade3"],
     "chapters": [
@@ -115,13 +117,13 @@
   },
   {
     "id": "src_ncert_scert_social_6_12",
-    "title": "NCERT (Class VI-XII) & AP SCERT Official Textbooks",
-    "authorOrBody": "National Council of Educational Research and Training (NCERT) & SCERT AP",
+    "title": "DIKSHA / NCERT (Class VI-XII) & AP CSE Official Textbooks",
+    "authorOrBody": "NCERT / DIKSHA & Commissioner of School Education, AP",
     "category": "Government Portal",
     "authority": "Official Central & State Government Textbook Portal",
     "subject": "Geography",
-    "url": "https://ncert.nic.in/textbook.php",
-    "officialComplementUrl": "https://scert.ap.gov.in/",
+    "url": "https://diksha.gov.in/",
+    "officialComplementUrl": "https://cse.ap.gov.in/loadacademictextbookpublicview",
     "localRef": "Social VI/fees101.pdf - fees114.pdf",
     "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
     "chapters": [
@@ -185,7 +187,7 @@
     "category": "University & Government Portal",
     "authority": "National Open University Official Repository + Central Ministries",
     "subject": "Indian Society & Welfare",
-    "url": "https://egyankosh.ac.in/",
+    "url": "https://www.ignou.ac.in/",
     "officialComplementUrl": "https://socialjustice.gov.in/",
     "localRef": "GROUP-II SERVICES/Indian Society Notes.pdf",
     "exams": ["group1", "group2", "aswo_bc_welfare"],
@@ -198,7 +200,7 @@
     "examRecallTip": "Remember exact enactment years & key section numbers of PCR Act 1955, Dowry Prohibition 1961, SC/ST PoA Act 1989 (amended 2015/2018), PESA 1996, and Forest Rights Act 2006.",
     "freeLearningResources": [
       { "label": "APPSC Indian Society & Welfare Classes", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=APPSC+Group+2+Indian+Society+complete+classes" },
-      { "label": "Ministry of Tribal Affairs Schemes", "type": "Portal", "url": "https://tribal.nic.in/" }
+      { "label": "Social Justice & Empowerment Portal", "type": "Portal", "url": "https://socialjustice.gov.in/" }
     ]
   },
   {
@@ -248,7 +250,8 @@
     "category": "Standard Textbook",
     "authority": "Prestigious Standard Exam Textbook",
     "subject": "Mental Ability",
-    "url": "https://ncert.nic.in/textbook.php",
+    "url": "https://diksha.gov.in/",
+    "officialComplementUrl": "https://swayam.gov.in/",
     "localRef": "Books/Aptitude/RS Agarwal Book.pdf",
     "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
     "chapters": [
@@ -315,8 +318,8 @@
     "category": "Government Act & Prestigious Religious Texts",
     "authority": "Official AP Statutory Bare Acts + Tirumala Tirupati Devasthanams & Ministry of Culture",
     "subject": "Hindu Philosophy & Endowments",
-    "url": "https://endowments.ap.gov.in/",
-    "officialComplementUrl": "https://ccrtindia.gov.in/",
+    "url": "https://aptemples.ap.gov.in/",
+    "officialComplementUrl": "https://www.indiacode.nic.in/",
     "exams": ["eo_grade3"],
     "chapters": [
       "Itihasas & Puranas: Valmiki Ramayana, Mahabharata, Bhagavata Purana, 18 Mahapuranas (TTD)",

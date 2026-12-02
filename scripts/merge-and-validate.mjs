@@ -4,7 +4,136 @@ import path from 'node:path';
 const CHUNKS_DIR = path.resolve('data/chunks');
 const OUT_QUESTIONS = path.resolve('data/questions.json');
 const OUT_META = path.resolve('data/meta.json');
+const SYLLABUS_FILE = path.resolve('data/syllabus.json');
 const VALID_EXAMS = new Set(['group1', 'group2', 'aee_electrical', 'ipo', 'aswo_bc_welfare', 'eo_grade3']);
+
+const URL_REPLACEMENTS = new Map([
+  ['https://endowments.ap.gov.in/', 'https://aptemples.ap.gov.in/'],
+  ['https://scert.ap.gov.in/', 'https://cse.ap.gov.in/loadacademictextbookpublicview'],
+  ['https://epathshala.nic.in/', 'https://diksha.gov.in/'],
+  ['https://tribal.nic.in/', 'https://socialjustice.gov.in/'],
+]);
+
+const STOPWORDS = new Set([
+  'unit', 'paper', 'india', 'indian', 'andhra', 'pradesh', 'with', 'from', 'their', 'about',
+  'basic', 'general', 'studies', 'concepts', 'introduction', 'major', 'issues', 'system',
+  'systems', 'history', 'culture', 'polity', 'economy', 'science', 'technology', 'society',
+  'welfare', 'development', 'state', 'national', 'government', 'public', 'policy', 'social',
+  'economic', 'various', 'important', 'features', 'overview', 'principles', 'special', 'focus',
+]);
+
+function extractUnitTokens(text) {
+  return String(text || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .split(' ')
+    .filter((w) => w.length >= 4 && !STOPWORDS.has(w));
+}
+
+function normalizeSubjectBucket(sub = '') {
+  const s = sub.toLowerCase();
+  if (s.includes('electrical') || s.includes('machine') || s.includes('power') || s.includes('circuit') || s.includes('control') || s.includes('measurement') || s.includes('switchgear') || s.includes('utilization') || s.includes('electronics')) return 'electrical';
+  if (s.includes('hindu') || s.includes('endowment') || s.includes('agama') || s.includes('vedic')) return 'endowments';
+  if (s.includes('welfare') || s.includes('society')) return 'welfare_society';
+  if (s.includes('polity') || s.includes('constitution') || s.includes('governance') || s.includes('ethics') || s.includes('law') || s.includes('foreign')) return 'polity';
+  if (s.includes('history') || s.includes('satavahana') || s.includes('andhra')) return 'history';
+  if (s.includes('econom') || s.includes('plan') || s.includes('budget') || s.includes('finance')) return 'economy';
+  if (s.includes('geograph')) return 'geography';
+  if (s.includes('science') || s.includes('environment') || s.includes('disaster') || s.includes('physics') || s.includes('chem')) return 'science';
+  if (s.includes('mental') || s.includes('aptitude') || s.includes('data') || s.includes('math')) return 'aptitude';
+  if (s.includes('current')) return 'current_affairs';
+  if (s.includes('management') || s.includes('computer') || s.includes('ipo')) return 'ipo_tech';
+  return 'general';
+}
+
+function buildSyllabusMatchers() {
+  if (!fs.existsSync(SYLLABUS_FILE)) return [];
+  const syl = JSON.parse(fs.readFileSync(SYLLABUS_FILE, 'utf8'));
+  const entries = [];
+  for (const cu of syl.commonGsmaUnits || []) {
+    const id = cu.code || cu.id;
+    const text = [cu.title, cu.subject, ...(cu.detailedPoints || [])].join(' ');
+    entries.push({
+      unitId: id,
+      examId: 'common_gsma',
+      appliesToExams: ['group1', 'group2', 'aee_electrical', 'ipo', 'aswo_bc_welfare', 'eo_grade3'],
+      bucket: normalizeSubjectBucket(cu.subject || cu.title),
+      tokens: new Set(extractUnitTokens(text)),
+    });
+  }
+  for (const ex of syl.exams || []) {
+    for (const p of ex.papers || []) {
+      if (p.usesCommonGsma) continue;
+      for (const u of p.units || []) {
+        const id = u.code || u.id;
+        const text = [u.title, u.subject, ...(u.detailedPoints || [])].join(' ');
+        entries.push({
+          unitId: id,
+          examId: ex.id,
+          appliesToExams: [ex.id],
+          bucket: normalizeSubjectBucket(u.subject || u.title),
+          tokens: new Set(extractUnitTokens(text)),
+        });
+      }
+    }
+  }
+  return entries;
+}
+
+/**
+ * Links every APPSC question across all exams and syllabus units sharing that topic
+ * so topic-wise exploration surfaces overlapping questions from every notification.
+ */
+function annotateCrossSyllabusCoverage(questions) {
+  const unitEntries = buildSyllabusMatchers();
+  if (unitEntries.length === 0) return;
+
+  for (const q of questions) {
+    if (q.sourceUrl && URL_REPLACEMENTS.has(q.sourceUrl)) {
+      q.sourceUrl = URL_REPLACEMENTS.get(q.sourceUrl);
+    }
+
+    const qBucket = normalizeSubjectBucket(`${q.subject || ''} ${q.topic || ''} ${q.syllabusUnitTitle || ''}`);
+    const qTokens = new Set(extractUnitTokens(`${q.questionText || ''} ${q.topic || ''} ${q.syllabusUnitTitle || ''} ${q.answerExplanation || ''}`));
+
+    const matches = [];
+    for (const ue of unitEntries) {
+      if (ue.unitId === q.syllabusUnitId) continue;
+      if (ue.bucket !== qBucket && !(ue.bucket === 'history' && qBucket === 'welfare_society') && !(ue.bucket === 'polity' && qBucket === 'welfare_society')) {
+        continue;
+      }
+      let overlap = 0;
+      for (const t of ue.tokens) {
+        if (qTokens.has(t)) overlap++;
+      }
+      if (overlap >= 2) {
+        matches.push({ unitId: ue.unitId, appliesToExams: ue.appliesToExams, overlap });
+      }
+    }
+
+    matches.sort((a, b) => b.overlap - a.overlap);
+    const topMatches = matches.slice(0, 6);
+    const relSet = new Set(Array.isArray(q.relatedUnitIds) ? q.relatedUnitIds : []);
+    const crossSet = new Set(Array.isArray(q.examCrossRefs) ? q.examCrossRefs : []);
+
+    for (const m of topMatches) {
+      relSet.add(m.unitId);
+      for (const exId of m.appliesToExams) {
+        if (exId !== q.examId) crossSet.add(exId);
+      }
+    }
+
+    // Ensure Common GSMA units also project to all exams using Common Paper-I
+    if ((q.syllabusUnitId && q.syllabusUnitId.startsWith('GSMA-')) || q.stage?.toLowerCase().includes('paper-i')) {
+      for (const exId of ['group1', 'group2', 'aee_electrical', 'ipo', 'aswo_bc_welfare', 'eo_grade3']) {
+        if (exId !== q.examId) crossSet.add(exId);
+      }
+    }
+
+    if (relSet.size > 0) q.relatedUnitIds = Array.from(relSet);
+    if (crossSet.size > 0) q.examCrossRefs = Array.from(crossSet);
+  }
+}
 
 const EXAM_SHORT = {
   group1: 'Group-I',
@@ -202,6 +331,7 @@ function main() {
   }
 
   annotateRepeatedQuestions(all);
+  annotateCrossSyllabusCoverage(all);
 
   all.sort((a, b) => (b.year || 0) - (a.year || 0) || a.examId.localeCompare(b.examId) || (a.questionNumber || 0) - (b.questionNumber || 0));
 

@@ -9,11 +9,12 @@ import {
   Search,
   Sparkles,
 } from 'lucide-react';
-import { EXAMS, getExamShortName } from '../lib/constants';
+import { EXAMS, findDriveFileForSource, getExamShortName } from '../lib/constants';
 
 export default function SourcesView({
   sources,
   questions,
+  driveConfig = { folderUrl: '', files: [] },
   focusSourceId,
   onClearFocus,
   onSelectSourceForPyqs,
@@ -365,6 +366,28 @@ export default function SourcesView({
                       <ExternalLink size={13} />
                     </a>
                   )}
+                  {(() => {
+                    const dFile = findDriveFileForSource(src, driveConfig?.files);
+                    const fallbackUrl = dFile?.url || driveConfig?.folderUrl;
+                    if (!fallbackUrl) return null;
+                    return (
+                      <a
+                        href={fallbackUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-sm"
+                        title={dFile ? `Open Google Drive PDF: ${dFile.name}` : 'Open your Google Drive Reference Folder'}
+                        style={{
+                          textDecoration: 'none',
+                          borderColor: 'var(--success)',
+                          color: 'var(--success)',
+                        }}
+                      >
+                        <FolderOpen size={13} />
+                        {dFile ? 'Drive PDF' : 'Drive Backup'}
+                      </a>
+                    );
+                  })()}
                 </div>
 
                 <button

@@ -23,10 +23,12 @@ import SourcesView from './components/SourcesView';
 import SyllabusView from './components/SyllabusView';
 import { loadUserProgress, saveUserProgress } from './lib/constants';
 import {
+  loadDriveConfig,
   loadSheetsConfig,
   mergeProgress,
   pullProgressFromSheets,
   pushProgressToSheets,
+  saveDriveConfig,
   saveSheetsConfig,
 } from './lib/sheetsSync';
 import {
@@ -67,6 +69,7 @@ export default function App() {
   const [editingTarget, setEditingTarget] = useState(null);
   const [dirtyCount, setDirtyCount] = useState(0);
   const [sessionWarning, setSessionWarning] = useState('');
+  const [driveConfig, setDriveConfig] = useState({ folderUrl: '', files: [], lastLoadedAt: null });
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -81,6 +84,7 @@ export default function App() {
     if (session?.user?.username) {
       const localProg = loadUserProgress(session.user.username);
       setProgress(localProg);
+      setDriveConfig(loadDriveConfig(session.user.username));
 
       // If personal Google Sheets Sync is configured on this device, pull & merge cross-device state
       const sCfg = loadSheetsConfig(session.user.username);
@@ -414,6 +418,7 @@ export default function App() {
             sources={sources}
             questions={questions}
             progress={progress}
+            driveConfig={driveConfig}
             onToggleUnitCompleted={handleToggleUnitCompleted}
             onSelectUnitForPyqs={(examId, syllabusUnitId) => {
               setExplorerPreset({
@@ -468,6 +473,7 @@ export default function App() {
           <SourcesView
             sources={sources}
             questions={questions}
+            driveConfig={driveConfig}
             focusSourceId={sourceFocusId}
             onClearFocus={() => setSourceFocusId(null)}
             onSelectSourceForPyqs={(sourceId, examId = 'all') => {
@@ -512,6 +518,11 @@ export default function App() {
             dirtyCount={dirtyCount}
             username={user.username}
             progress={progress}
+            driveConfig={driveConfig}
+            onReplaceDriveConfig={(nextDrive) => {
+              saveDriveConfig(user.username, nextDrive);
+              setDriveConfig(nextDrive);
+            }}
             onReplaceProgress={(merged) => {
               saveUserProgress(user.username, merged);
               setProgress(merged);

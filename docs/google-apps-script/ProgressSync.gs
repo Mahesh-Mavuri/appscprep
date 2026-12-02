@@ -1,40 +1,84 @@
 /**
- * APPSC Prep Vault — Personal Google Sheets Sync Bridge
+ * APPSC Prep Vault — Personal Google Sheets Sync & Google Drive Reference Bridge
  *
  * SETUP IN YOUR OWN GOOGLE ACCOUNT:
- * 1. Create a new Google Sheet in Google Drive (e.g. "APPSC Prep Tracker DB").
- * 2. Click Extensions -> Apps Script, delete placeholder code, and paste this file.
+ * 1. Create a Google Sheet in Google Drive (e.g. "APPSC Prep Tracker DB").
+ * 2. Click Extensions -> Apps Script, delete placeholder code, and paste this entire file.
  * 3. Go to Project Settings -> Script Properties -> Add script property:
- *      SYNC_KEY = <your-private-random-passkey>
+ *      SYNC_KEY = <your-private-random-passkey>   (also supports API_SECRET)
+ *    Optional:
+ *      DRIVE_FOLDER_ID = <folder-id-from-drive.google.com/drive/folders/FOLDER_ID>
  * 4. Click Deploy -> New deployment -> Select type: Web app
  *      - Execute as: Me (your Google account)
- *      - Who has access: Anyone (requests still require your private SYNC_KEY!)
- * 5. Copy the Web App URL and paste URL + SYNC_KEY into APPSC Prep Vault -> Sync Settings.
+ *      - Who has access: Anyone   (every action still requires your private SYNC_KEY!)
+ *    IMPORTANT: Whenever you update this script later, choose
+ *      Deploy -> Manage deployments -> Edit (pencil) -> Version: "New version" -> Deploy.
+ * 5. Copy the Web App URL ending in `/exec` (NOT `/dev`) and paste URL + SYNC_KEY
+ *    into APPSC Prep Vault -> Admin & Sync -> Personal Google Sheets Cross-Device DB.
  */
 
 function doGet(e) {
-  return handleRequest_(e && e.parameter ? e.parameter : {}, null);
+  var params = (e && e.parameter) ? e.parameter : {};
+  return handleRequest_(params, null);
 }
 
 function doPost(e) {
+  var params = (e && e.parameter) ? e.parameter : {};
   var body = {};
   try {
     if (e && e.postData && e.postData.contents) {
       body = JSON.parse(e.postData.contents);
     }
   } catch (err) {
-    return jsonResponse_({ ok: false, error: 'Invalid JSON body' });
+    return outputResponse_({ ok: false, error: 'Invalid JSON body' }, params.callback);
   }
-  return handleRequest_(e && e.parameter ? e.parameter : {}, body);
+  return handleRequest_(params, body);
 }
 
 function handleRequest_(params, body) {
+  var callback = params.callback || '';
   var props = PropertiesService.getScriptProperties();
-  var expectedKey = props.getProperty('SYNC_KEY');
+  var expectedKey = props.getProperty('SYNC_KEY') || props.getProperty('API_SECRET') || '';
   var providedKey = (body && body.syncKey) || params.syncKey || '';
 
   if (!expectedKey || providedKey !== expectedKey) {
-    return jsonResponse_({ ok: false, error: 'Unauthorized: invalid or missing SYNC_KEY' });
+    return outputResponse_(
+      { ok: false, error: 'Unauthorized: invalid or missing SYNC_KEY / API_SECRET Script Property.' },
+      callback
+    );
+  }
+
+  var action = (body && body.action) || params.action || 'pull';
+
+  if (action === 'ping') {
+    return outputResponse_({ ok: true, pong: new Date().toISOString() }, callback);
+  }
+
+  if (action === 'listDriveFiles') {
+    var folderId = ((body && body.folderId) || params.folderId || props.getProperty('DRIVE_FOLDER_ID') || '').trim();
+    if (!folderId) {
+      return outputResponse_({ ok: false, error: 'Missing Google Drive folderId (or DRIVE_FOLDER_ID Script Property).' }, callback);
+    }
+    try {
+      var folder = DriveApp.getFolderById(folderId);
+      var it = folder.getFiles();
+      var files = [];
+      while (it.hasNext()) {
+        var f = it.next();
+        files.push({
+          id: f.getId(),
+          name: f.getName(),
+          url: f.getUrl(),
+          mimeType: f.getMimeType(),
+          sizeKb: Math.round(f.getSize() / 1024),
+          updatedAt: f.getLastUpdated().toISOString(),
+        });
+      }
+      files.sort(function (a, b) { return a.name.localeCompare(b.name); });
+      return outputResponse_({ ok: true, folderName: folder.getName(), files: files }, callback);
+    } catch (err) {
+      return outputResponse_({ ok: false, error: 'Drive folder read failed: ' + err.message }, callback);
+    }
   }
 
   var ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -49,24 +93,29 @@ function handleRequest_(params, body) {
     'Correct MCQs',
   ]);
 
-  var action = (body && body.action) || params.action || 'pull';
   var userKey = ((body && body.userKey) || params.userKey || 'mahesh').toLowerCase();
 
   if (action === 'pull') {
     var existing = findUserRow_(stateSheet, userKey);
     if (!existing) {
-      return jsonResponse_({ ok: true, found: false, progress: null });
+      return outputResponse_({ ok: true, found: false, progress: null }, callback);
     }
-    return jsonResponse_({
-      ok: true,
-      found: true,
-      updatedAt: existing.updatedAt,
-      progress: JSON.parse(existing.payloadJson),
-    });
+    return outputResponse_(
+      {
+        ok: true,
+        found: true,
+        updatedAt: existing.updatedAt,
+        progress: JSON.parse(existing.payloadJson),
+      },
+      callback
+    );
   }
 
   if (action === 'push') {
     var progress = (body && body.progress) || {};
+    if (!body && params.payload) {
+      progress = JSON.parse(params.payload);
+    }
     var nowIso = new Date().toISOString();
     var serialized = JSON.stringify(progress);
     var existingRow = findUserRow_(stateSheet, userKey);
@@ -77,7 +126,6 @@ function handleRequest_(params, body) {
       stateSheet.appendRow([userKey, nowIso, serialized]);
     }
 
-    // Update human-readable summary row in Exam_Readiness_Summary
     var attempts = progress.attempts || {};
     var attemptKeys = Object.keys(attempts);
     var correctCount = 0;
@@ -101,10 +149,10 @@ function handleRequest_(params, body) {
       summarySheet.appendRow(summaryRow);
     }
 
-    return jsonResponse_({ ok: true, savedAt: nowIso });
+    return outputResponse_({ ok: true, savedAt: nowIso }, callback);
   }
 
-  return jsonResponse_({ ok: false, error: 'Unsupported action: ' + action });
+  return outputResponse_({ ok: false, error: 'Unsupported action: ' + action }, callback);
 }
 
 function ensureSheet_(ss, name, headers) {
@@ -134,8 +182,14 @@ function findUserRow_(sheet, userKey) {
   return null;
 }
 
-function jsonResponse_(obj) {
-  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(
+function outputResponse_(obj, callback) {
+  var payload = JSON.stringify(obj);
+  if (callback && /^[a-zA-Z0-9_.$]+$/.test(callback)) {
+    return ContentService.createTextOutput(callback + '(' + payload + ')').setMimeType(
+      ContentService.MimeType.JAVASCRIPT
+    );
+  }
+  return ContentService.createTextOutput(payload).setMimeType(
     ContentService.MimeType.JSON
   );
 }

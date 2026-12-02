@@ -1,25 +1,20 @@
 /**
- * Cross-device personal Google Sheets synchronization via user-owned Apps Script Web App.
- * Credentials (Web App URL & syncKey) live ONLY in the authenticated user's browser localStorage,
- * never in the GitHub repository or build bundle.
+ * Cross-device personal Google Sheets synchronization & Google Drive Reference bridge
+ * via user-owned Apps Script Web App.
+ * Credentials live ONLY in the authenticated user's browser localStorage.
  */
 
 const SHEETS_CFG_KEY_PREFIX = 'appscprep_sheets_cfg_';
+const DRIVE_CFG_KEY_PREFIX = 'appscprep_drive_cfg_';
 
 export function loadSheetsConfig(username) {
-  if (!username) return { webAppUrl: '', syncKey: '', autoSync: true, lastSyncedAt: null };
+  const empty = { webAppUrl: '', syncKey: '', autoSync: true, lastSyncedAt: null };
+  if (!username) return empty;
   try {
     const raw = localStorage.getItem(`${SHEETS_CFG_KEY_PREFIX}${username.trim().toLowerCase()}`);
-    if (!raw) return { webAppUrl: '', syncKey: '', autoSync: true, lastSyncedAt: null };
-    return {
-      webAppUrl: '',
-      syncKey: '',
-      autoSync: true,
-      lastSyncedAt: null,
-      ...JSON.parse(raw),
-    };
+    return raw ? { ...empty, ...JSON.parse(raw) } : empty;
   } catch {
-    return { webAppUrl: '', syncKey: '', autoSync: true, lastSyncedAt: null };
+    return empty;
   }
 }
 
@@ -33,6 +28,117 @@ export function saveSheetsConfig(username, cfg) {
   } catch {
     // ignore storage errors
   }
+}
+
+export function loadDriveConfig(username) {
+  const empty = { folderUrl: '', files: [], lastLoadedAt: null };
+  if (!username) return empty;
+  try {
+    const raw = localStorage.getItem(`${DRIVE_CFG_KEY_PREFIX}${username.trim().toLowerCase()}`);
+    return raw ? { ...empty, ...JSON.parse(raw) } : empty;
+  } catch {
+    return empty;
+  }
+}
+
+export function saveDriveConfig(username, cfg) {
+  if (!username) return;
+  try {
+    localStorage.setItem(
+      `${DRIVE_CFG_KEY_PREFIX}${username.trim().toLowerCase()}`,
+      JSON.stringify(cfg)
+    );
+  } catch {
+    // ignore storage errors
+  }
+}
+
+export function extractDriveFolderId(urlOrId = '') {
+  const s = String(urlOrId || '').trim();
+  if (!s) return '';
+  const m = s.match(/folders\/([a-zA-Z0-9_-]{10,})/) || s.match(/[?&]id=([a-zA-Z0-9_-]{10,})/);
+  if (m) return m[1];
+  return /^[a-zA-Z0-9_-]{15,}$/.test(s) ? s : '';
+}
+
+export function validateWebAppUrl(webAppUrl) {
+  const trimmed = String(webAppUrl || '').trim();
+  if (!trimmed) {
+    throw new Error('Google Apps Script Web App URL is required.');
+  }
+  let parsed;
+  try {
+    parsed = new URL(trimmed);
+  } catch {
+    throw new Error('Invalid Web App URL format.');
+  }
+  if (parsed.hostname.includes('docs.google.com') || parsed.pathname.includes('/spreadsheets/')) {
+    throw new Error('You pasted a Google Sheet URL. Please paste your Apps Script Web App URL ending in `/exec`.');
+  }
+  if (parsed.pathname.endsWith('/dev')) {
+    throw new Error('URL ends with `/dev` (test mode). Deploy as a Web App and paste the production `/exec` URL.');
+  }
+  if (!parsed.hostname.includes('script.google.com') || !parsed.pathname.includes('/macros/s/') || !parsed.pathname.endsWith('/exec')) {
+    throw new Error('Web App URL must look like `https://script.google.com/macros/s/AKfycb.../exec`. Check your deployment URL (and make sure "Who has access" is set to "Anyone").');
+  }
+  return trimmed;
+}
+
+/**
+ * JSONP transport for Google Apps Script GET calls — completely bypasses
+ * browser CORS / multi-Google-account 302 redirect blocking on `/exec`.
+ */
+function jsonpRequest(baseUrl, params = {}, timeoutMs = 12000) {
+  return new Promise((resolve, reject) => {
+    const cbName = `__appscSyncCb_${Date.now()}_${Math.floor(Math.random() * 1e6)}`;
+    const url = new URL(baseUrl);
+    for (const [k, v] of Object.entries(params)) {
+      url.searchParams.set(k, String(v));
+    }
+    url.searchParams.set('callback', cbName);
+
+    const script = document.createElement('script');
+    let settled = false;
+
+    const cleanup = () => {
+      try { delete window[cbName]; } catch { window[cbName] = undefined; }
+      if (script.parentNode) script.parentNode.removeChild(script);
+    };
+
+    const timer = setTimeout(() => {
+      if (settled) return;
+      settled = true;
+      cleanup();
+      reject(
+        new Error(
+          'Apps Script timed out or returned HTML instead of JSONP. Confirm: (1) Latest `ProgressSync.gs` is deployed as "New version", (2) "Who has access" = "Anyone", and (3) Script Property `SYNC_KEY` is saved.'
+        )
+      );
+    }, timeoutMs);
+
+    window[cbName] = (data) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      cleanup();
+      resolve(data);
+    };
+
+    script.onerror = () => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      cleanup();
+      reject(
+        new Error(
+          'Failed to reach Apps Script Web App. Verify your `/exec` URL and confirm "Execute as: Me" & "Who has access: Anyone".'
+        )
+      );
+    };
+
+    script.src = url.toString();
+    document.head.appendChild(script);
+  });
 }
 
 /**
@@ -57,38 +163,78 @@ export function mergeProgress(local = {}, remote = {}) {
 }
 
 export async function pullProgressFromSheets({ webAppUrl, syncKey, username }) {
-  if (!webAppUrl?.trim() || !syncKey?.trim()) {
-    throw new Error('Google Apps Script Web App URL and Sync Key are required.');
+  const cleanUrl = validateWebAppUrl(webAppUrl);
+  if (!syncKey?.trim()) {
+    throw new Error('Private Sync Key (SYNC_KEY property) is required.');
   }
-  const url = new URL(webAppUrl.trim());
-  url.searchParams.set('action', 'pull');
-  url.searchParams.set('syncKey', syncKey.trim());
-  url.searchParams.set('userKey', (username || 'mahesh').trim().toLowerCase());
-
-  const res = await fetch(url.toString(), { method: 'GET', cache: 'no-store' });
-  if (!res.ok) throw new Error(`Sheets sync HTTP ${res.status}`);
-  const data = await res.json();
-  if (!data.ok) throw new Error(data.error || 'Failed to pull progress from Google Sheets');
+  const params = {
+    action: 'pull',
+    syncKey: syncKey.trim(),
+    userKey: (username || 'mahesh').trim().toLowerCase(),
+  };
+  // JSONP avoids Chrome Fetch cross-origin redirect (script.google.com -> script.googleusercontent.com) CORS failures
+  const data = await jsonpRequest(cleanUrl, params);
+  if (!data?.ok) throw new Error(data?.error || 'Failed to pull progress from Google Sheets');
   return data;
 }
 
 export async function pushProgressToSheets({ webAppUrl, syncKey, username, progress }) {
-  if (!webAppUrl?.trim() || !syncKey?.trim()) {
-    throw new Error('Google Apps Script Web App URL and Sync Key are required.');
+  const cleanUrl = validateWebAppUrl(webAppUrl);
+  if (!syncKey?.trim()) {
+    throw new Error('Private Sync Key (SYNC_KEY property) is required.');
   }
-  // Use text/plain to avoid CORS preflight failures on Google Apps Script Web Apps
-  const res = await fetch(webAppUrl.trim(), {
+  const cleanKey = syncKey.trim();
+  const cleanUser = (username || 'mahesh').trim().toLowerCase();
+  const serialized = JSON.stringify(progress || {});
+
+  // For typical payloads (<5500 chars URI), push directly via JSONP GET with immediate JSON confirmation & zero CORS error
+  if (encodeURIComponent(serialized).length < 5500) {
+    const data = await jsonpRequest(cleanUrl, {
+      action: 'push',
+      syncKey: cleanKey,
+      userKey: cleanUser,
+      payload: serialized,
+    });
+    if (!data?.ok) throw new Error(data?.error || 'Failed to push progress to Google Sheets');
+    return data;
+  }
+
+  // Large payloads: deliver POST via no-cors (no preflight/redirect CORS block) then verify via JSONP pull
+  await fetch(cleanUrl, {
     method: 'POST',
+    mode: 'no-cors',
     headers: { 'Content-Type': 'text/plain;charset=utf-8' },
     body: JSON.stringify({
       action: 'push',
-      syncKey: syncKey.trim(),
-      userKey: (username || 'mahesh').trim().toLowerCase(),
+      syncKey: cleanKey,
+      userKey: cleanUser,
       progress,
     }),
   });
-  if (!res.ok) throw new Error(`Sheets push HTTP ${res.status}`);
-  const data = await res.json();
-  if (!data.ok) throw new Error(data.error || 'Failed to push progress to Google Sheets');
+  await new Promise((r) => setTimeout(r, 800));
+  const check = await jsonpRequest(cleanUrl, {
+    action: 'pull',
+    syncKey: cleanKey,
+    userKey: cleanUser,
+  });
+  if (!check?.ok) {
+    throw new Error(check?.error || 'Push verification failed. Ensure latest ProgressSync.gs is deployed as New Version.');
+  }
+  return { ok: true, savedAt: check.updatedAt || new Date().toISOString(), viaNoCors: true };
+}
+
+export async function listDriveReferenceFiles({ webAppUrl, syncKey, folderUrlOrId }) {
+  const cleanUrl = validateWebAppUrl(webAppUrl);
+  if (!syncKey?.trim()) {
+    throw new Error('Private Sync Key (SYNC_KEY property) is required to list Drive folder files.');
+  }
+  const folderId = extractDriveFolderId(folderUrlOrId);
+  const params = {
+    action: 'listDriveFiles',
+    syncKey: syncKey.trim(),
+    ...(folderId ? { folderId } : {}),
+  };
+  const data = await jsonpRequest(cleanUrl, params);
+  if (!data?.ok) throw new Error(data?.error || 'Could not read Google Drive folder.');
   return data;
 }

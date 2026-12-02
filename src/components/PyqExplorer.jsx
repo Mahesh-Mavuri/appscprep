@@ -31,6 +31,7 @@ import {
   getExamShortName,
   getOptionLetter,
   matchesExam,
+  matchesUnit,
 } from '../lib/constants';
 
 const DEFAULT_FILTERS = {
@@ -176,10 +177,7 @@ export default function PyqExplorer({
         if (filters.subject !== 'all' && q.subject !== filters.subject) {
           return false;
         }
-        if (
-          filters.syllabusUnitId !== 'all' &&
-          q.syllabusUnitId !== filters.syllabusUnitId
-        ) {
+        if (!matchesUnit(q, filters.syllabusUnitId, filters.includeOverlap)) {
           return false;
         }
         if (filters.sourceId !== 'all' && q.sourceId !== filters.sourceId) {

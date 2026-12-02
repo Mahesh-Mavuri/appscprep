@@ -132,6 +132,63 @@ export function buildSyllabusIndex(syllabus) {
 }
 
 /**
+ * Matches a question against an explicit unitId, optionally including
+ * overlapping syllabus units in `relatedUnitIds`.
+ */
+export function matchesUnit(question, unitId, includeOverlap = true) {
+  if (!unitId || unitId === 'all') return true;
+  if (question.syllabusUnitId === unitId) return true;
+  if (
+    includeOverlap &&
+    Array.isArray(question.relatedUnitIds) &&
+    question.relatedUnitIds.includes(unitId)
+  ) {
+    return true;
+  }
+  return false;
+}
+
+/**
+ * Returns all syllabus unit IDs covered by a question (primary + cross-syllabus related).
+ */
+export function getQuestionUnitIds(question, includeOverlap = true) {
+  const set = new Set();
+  if (question?.syllabusUnitId) set.add(question.syllabusUnitId);
+  if (includeOverlap && Array.isArray(question?.relatedUnitIds)) {
+    for (const rid of question.relatedUnitIds) {
+      if (rid) set.add(rid);
+    }
+  }
+  return Array.from(set);
+}
+
+/**
+ * Matches a source item against synced Google Drive reference files by title/subject/localRef.
+ */
+export function findDriveFileForSource(src, driveFiles = []) {
+  if (!src || !Array.isArray(driveFiles) || driveFiles.length === 0) return null;
+  const hay = [src.title, src.subject, src.localRef, src.id].filter(Boolean).join(' ').toLowerCase();
+  let best = null;
+  let bestScore = 0;
+  for (const f of driveFiles) {
+    const words = String(f.name || '')
+      .toLowerCase()
+      .replace(/\.[a-z0-9]+$/i, '')
+      .split(/[^a-z0-9]+/)
+      .filter((w) => w.length >= 3);
+    let score = 0;
+    for (const w of words) {
+      if (hay.includes(w)) score++;
+    }
+    if (score > bestScore) {
+      bestScore = score;
+      best = f;
+    }
+  }
+  return bestScore >= 1 ? best : null;
+}
+
+/**
  * Matches authoritative sources from `sources.json` for a syllabus unit & exam.
  */
 export function matchSourcesForUnit(unit, examId, sources = []) {

@@ -126,14 +126,14 @@ async function runViewportChecks(browser, viewport, label) {
     throw new Error(`[${label}] Preparedness tracker view not rendered`);
   }
 
-  // 8. Test Admin Editor & Personal Sync panels (GitHub + Google Sheets)
+  // 8. Test Admin Editor & Personal Sync panels (GitHub + Google Sheets + Drive + Multi-User Vault)
   await page.locator(`button:visible:has-text("${isMobile ? 'Admin' : 'Admin & Sync'}")`).first().click();
   await page.waitForTimeout(300);
   await page.locator('button:visible:has-text("GitHub Repo Sync")').first().click();
   await page.waitForTimeout(400);
   const adminTxt = await page.textContent('body');
-  if (!/GitHub/i.test(adminTxt) || !/Google Sheets/i.test(adminTxt)) {
-    throw new Error(`[${label}] Admin GitHub or Google Sheets Sync panel not visible`);
+  if (!/GitHub/i.test(adminTxt) || !/Google Sheets/i.test(adminTxt) || !/Google Drive Reference Folder/i.test(adminTxt) || !/VAULT_USERS_JSON/i.test(adminTxt)) {
+    throw new Error(`[${label}] Admin GitHub, Google Sheets, Google Drive, or Multi-User Vault panel not visible`);
   }
 
   if (pageErrors.length > 0) {

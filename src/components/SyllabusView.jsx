@@ -18,6 +18,7 @@ import {
 import {
   getExamShortName,
   getPaperUnits,
+  getQuestionUnitIds,
   getUnitId,
   matchSourcesForUnit,
 } from '../lib/constants';
@@ -74,27 +75,28 @@ export default function SyllabusView({
     [progress?.revised]
   );
 
-  // Precompute PYQs grouped per syllabusUnitId
+  // Precompute PYQs grouped per syllabusUnitId + cross-syllabus relatedUnitIds
   const unitStats = useMemo(() => {
     const map = new Map();
     for (const q of questions) {
-      const uid = q.syllabusUnitId;
-      if (!uid) continue;
-      if (!map.has(uid)) {
-        map.set(uid, {
-          total: 0,
-          high: 0,
-          revised: 0,
-          exams: new Set(),
-          samplePyqs: [],
-        });
+      const uids = getQuestionUnitIds(q, true);
+      for (const uid of uids) {
+        if (!map.has(uid)) {
+          map.set(uid, {
+            total: 0,
+            high: 0,
+            revised: 0,
+            exams: new Set(),
+            samplePyqs: [],
+          });
+        }
+        const entry = map.get(uid);
+        entry.total += 1;
+        if (q.weightage === 'high') entry.high += 1;
+        if (revisedSet.has(q.id)) entry.revised += 1;
+        if (q.examId) entry.exams.add(q.examId);
+        if (entry.samplePyqs.length < 5) entry.samplePyqs.push(q);
       }
-      const entry = map.get(uid);
-      entry.total += 1;
-      if (q.weightage === 'high') entry.high += 1;
-      if (revisedSet.has(q.id)) entry.revised += 1;
-      if (q.examId) entry.exams.add(q.examId);
-      if (entry.samplePyqs.length < 5) entry.samplePyqs.push(q);
     }
     return map;
   }, [questions, revisedSet]);

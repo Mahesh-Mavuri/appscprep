@@ -2,8 +2,10 @@ import React, { useEffect, useMemo, useState } from 'react';
 import {
   AlertCircle,
   CheckCircle2,
+  Copy,
   Download,
   ExternalLink,
+  FolderOpen,
   GitCommit,
   KeyRound,
   Loader2,
@@ -13,6 +15,7 @@ import {
   Search,
   Trash2,
   UploadCloud,
+  Users,
 } from 'lucide-react';
 import {
   EXAMS,
@@ -29,6 +32,7 @@ import {
   saveStoredPat,
 } from '../lib/githubSync';
 import {
+  listDriveReferenceFiles,
   loadSheetsConfig,
   mergeProgress,
   pullProgressFromSheets,
@@ -75,6 +79,8 @@ export default function AdminEditor({
   dirtyCount,
   username,
   progress,
+  driveConfig = { folderUrl: '', files: [], lastLoadedAt: null },
+  onReplaceDriveConfig,
   onReplaceProgress,
   editingTarget,
   onClearEditingTarget,
@@ -105,6 +111,59 @@ export default function AdminEditor({
   const [sheetsBusy, setSheetsBusy] = useState(false);
   const [sheetsMsg, setSheetsMsg] = useState('');
   const [sheetsErr, setSheetsErr] = useState('');
+
+  // Google Drive Reference Backup Folder state
+  const [driveUrlInput, setDriveUrlInput] = useState(driveConfig?.folderUrl || '');
+  const [driveBusy, setDriveBusy] = useState(false);
+  const [driveMsg, setDriveMsg] = useState('');
+  const [driveErr, setDriveErr] = useState('');
+
+  // Multi-user Vault Secret Builder state (browser memory only, never committed)
+  const [vaultUsersDraft, setVaultUsersDraft] = useState([
+    { username: username || 'mahesh', password: '', role: 'admin', displayName: 'Mahesh Mavuri' },
+    { username: 'study1', password: '', role: 'viewer', displayName: 'Study Partner' },
+  ]);
+  const [vaultCopiedMsg, setVaultCopiedMsg] = useState('');
+
+  async function handleSaveDriveFolder(scanFiles = false) {
+    setDriveErr('');
+    setDriveMsg('');
+    const nextCfg = {
+      ...(driveConfig || { files: [] }),
+      folderUrl: driveUrlInput.trim(),
+    };
+    onReplaceDriveConfig?.(nextCfg);
+
+    if (!scanFiles) {
+      setDriveMsg('Saved Google Drive folder fallback URL for Sources & References!');
+      return;
+    }
+    if (!sheetsCfg.webAppUrl?.trim() || !sheetsCfg.syncKey?.trim()) {
+      setDriveErr('Save your Apps Script Web App URL & SYNC_KEY above first to index individual Drive PDFs automatically.');
+      return;
+    }
+    setDriveBusy(true);
+    try {
+      const res = await listDriveReferenceFiles({
+        webAppUrl: sheetsCfg.webAppUrl,
+        syncKey: sheetsCfg.syncKey,
+        folderUrlOrId: driveUrlInput.trim(),
+      });
+      const updated = {
+        folderUrl: driveUrlInput.trim(),
+        files: res.files || [],
+        lastLoadedAt: new Date().toISOString(),
+      };
+      onReplaceDriveConfig?.(updated);
+      setDriveMsg(
+        `Indexed ${updated.files.length} file(s) from Drive folder "${res.folderName || 'References'}"! Matching PDFs now appear directly in Sources & References.`
+      );
+    } catch (err) {
+      setDriveErr(err.message || 'Could not index Google Drive folder.');
+    } finally {
+      setDriveBusy(false);
+    }
+  }
 
   async function handleSaveAndSyncSheets(direction = 'both') {
     setSheetsErr('');
@@ -1142,6 +1201,164 @@ export default function AdminEditor({
                   Last synced: {new Date(sheetsCfg.lastSyncedAt).toLocaleString()}
                 </span>
               )}
+            </div>
+          </div>
+
+          {/* Google Drive Reference Backup Folder */}
+          <div className="card card-pad">
+            <h3 style={{ margin: '0 0 6px', fontSize: '1.03rem', display: 'flex', gap: 7, alignItems: 'center' }}>
+              <FolderOpen size={17} style={{ color: 'var(--primary)' }} />
+              Google Drive Reference Folder (Always-Available Backup Links)
+            </h3>
+            <p className="small muted" style={{ margin: '0 0 12px' }}>
+              Upload PDFs, standard textbooks, and notes to a folder in your Google Drive, paste its URL here, and every card in <strong>Sources</strong> and <strong>References</strong> will display a direct <strong>Drive Backup / Drive PDF</strong> link whenever an official government portal is down.
+            </p>
+
+            <div style={{ marginBottom: 10 }}>
+              <label className="field-label">Google Drive Folder URL (or Folder ID)</label>
+              <input
+                type="url"
+                className="input mono"
+                placeholder="https://drive.google.com/drive/folders/1AbC..."
+                value={driveUrlInput}
+                onChange={(e) => setDriveUrlInput(e.target.value)}
+              />
+            </div>
+
+            {driveErr && (
+              <div className="alert alert-danger" style={{ marginBottom: 10 }}>
+                <AlertCircle size={15} />
+                <span>{driveErr}</span>
+              </div>
+            )}
+            {driveMsg && (
+              <div className="alert alert-success" style={{ marginBottom: 10 }}>
+                <CheckCircle2 size={15} />
+                <span>{driveMsg}</span>
+              </div>
+            )}
+
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+              <button
+                type="button"
+                className="btn btn-primary"
+                onClick={() => handleSaveDriveFolder(false)}
+              >
+                <Save size={14} />
+                Save Folder Backup URL
+              </button>
+              <button
+                type="button"
+                className="btn"
+                onClick={() => handleSaveDriveFolder(true)}
+                disabled={driveBusy}
+              >
+                <RefreshCw size={14} className={driveBusy ? 'spin' : ''} />
+                Scan Drive PDFs via Apps Script ({driveConfig?.files?.length || 0} indexed)
+              </button>
+            </div>
+          </div>
+
+          {/* Multi-User Vault Setup Helper */}
+          <div className="card card-pad">
+            <h3 style={{ margin: '0 0 6px', fontSize: '1.03rem', display: 'flex', gap: 7, alignItems: 'center' }}>
+              <Users size={17} style={{ color: 'var(--primary)' }} />
+              Multiple Logins &amp; Vault Encryption Secret Builder (<span className="mono">VAULT_USERS_JSON</span>)
+            </h3>
+            <p className="small muted" style={{ margin: '0 0 12px' }}>
+              Generate an encrypted multi-user JSON secret locally (never saved to git). Copy the generated JSON into GitHub Repository Secret <span className="mono">VAULT_USERS_JSON</span> so multiple users can unlock with independent usernames/passphrases (<span className="mono">admin</span> vs read-only <span className="mono">viewer</span>).
+            </p>
+
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 8, marginBottom: 10 }}>
+              {vaultUsersDraft.map((u, idx) => (
+                <div key={idx} className="filter-grid" style={{ alignItems: 'center' }}>
+                  <input
+                    type="text"
+                    className="input mono"
+                    placeholder="username"
+                    value={u.username}
+                    onChange={(e) => setVaultUsersDraft((arr) => arr.map((x, i) => (i === idx ? { ...x, username: e.target.value } : x)))}
+                  />
+                  <input
+                    type="password"
+                    className="input"
+                    placeholder="Strong passphrase"
+                    value={u.password}
+                    onChange={(e) => setVaultUsersDraft((arr) => arr.map((x, i) => (i === idx ? { ...x, password: e.target.value } : x)))}
+                  />
+                  <select
+                    className="select"
+                    value={u.role}
+                    onChange={(e) => setVaultUsersDraft((arr) => arr.map((x, i) => (i === idx ? { ...x, role: e.target.value } : x)))}
+                  >
+                    <option value="admin">admin (full edit + sync)</option>
+                    <option value="viewer">viewer (study &amp; track only)</option>
+                  </select>
+                  <div style={{ display: 'flex', gap: 6 }}>
+                    <input
+                      type="text"
+                      className="input"
+                      placeholder="Display Name"
+                      value={u.displayName}
+                      onChange={(e) => setVaultUsersDraft((arr) => arr.map((x, i) => (i === idx ? { ...x, displayName: e.target.value } : x)))}
+                    />
+                    {vaultUsersDraft.length > 1 && (
+                      <button
+                        type="button"
+                        className="btn btn-icon"
+                        onClick={() => setVaultUsersDraft((arr) => arr.filter((_, i) => i !== idx))}
+                        title="Remove user slot"
+                      >
+                        <Trash2 size={14} />
+                      </button>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {vaultCopiedMsg && (
+              <div className="alert alert-success" style={{ marginBottom: 10 }}>
+                <CheckCircle2 size={15} />
+                <span>{vaultCopiedMsg}</span>
+              </div>
+            )}
+
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+              <button
+                type="button"
+                className="btn btn-sm"
+                onClick={() =>
+                  setVaultUsersDraft((arr) => [
+                    ...arr,
+                    { username: '', password: '', role: 'viewer', displayName: '' },
+                  ])
+                }
+              >
+                <Plus size={14} />
+                Add Login Slot
+              </button>
+              <button
+                type="button"
+                className="btn btn-sm btn-primary"
+                onClick={async () => {
+                  const clean = vaultUsersDraft.filter((u) => u.username.trim() && u.password);
+                  if (clean.length === 0) {
+                    setVaultCopiedMsg('Enter at least 1 username + passphrase first.');
+                    return;
+                  }
+                  const json = JSON.stringify(clean);
+                  try {
+                    await navigator.clipboard.writeText(json);
+                    setVaultCopiedMsg(`Copied VAULT_USERS_JSON for ${clean.length} user(s)! Paste it in GitHub -> Settings -> Secrets -> VAULT_USERS_JSON and re-run Actions.`);
+                  } catch {
+                    setVaultCopiedMsg(json);
+                  }
+                }}
+              >
+                <Copy size={14} />
+                Copy VAULT_USERS_JSON Secret
+              </button>
             </div>
           </div>
         </div>

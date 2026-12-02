@@ -16,6 +16,7 @@ import {
   EXAMS,
   getExamShortName,
   getPaperUnits,
+  getQuestionUnitIds,
   getUnitId,
 } from '../lib/constants';
 
@@ -95,20 +96,20 @@ export default function LearningPathsView({
     [progress?.revised]
   );
 
-  // Index PYQs & overlapping exams per syllabusUnitId + common subject
+  // Index PYQs & overlapping exams per syllabusUnitId + relatedUnitIds
   const { unitStats, unitToExams } = useMemo(() => {
     const uStats = new Map();
     for (const q of questions) {
-      const uid = q.syllabusUnitId;
-      if (!uid) continue;
-      if (!uStats.has(uid)) {
-        uStats.set(uid, { total: 0, high: 0, repeated: 0, revised: 0 });
+      for (const uid of getQuestionUnitIds(q, true)) {
+        if (!uStats.has(uid)) {
+          uStats.set(uid, { total: 0, high: 0, repeated: 0, revised: 0 });
+        }
+        const entry = uStats.get(uid);
+        entry.total += 1;
+        if (q.weightage === 'high') entry.high += 1;
+        if ((q.repeatedCount || 0) >= 2) entry.repeated += 1;
+        if (revisedSet.has(q.id)) entry.revised += 1;
       }
-      const entry = uStats.get(uid);
-      entry.total += 1;
-      if (q.weightage === 'high') entry.high += 1;
-      if ((q.repeatedCount || 0) >= 2) entry.repeated += 1;
-      if (revisedSet.has(q.id)) entry.revised += 1;
     }
 
     // Map each unit ID / shared subject to all APPSC exams where it appears

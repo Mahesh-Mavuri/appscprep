@@ -16,6 +16,7 @@ import {
   YEAR_MIN,
   getExamShortName,
   getPaperUnits,
+  getQuestionUnitIds,
   getUnitId,
   matchesExam,
 } from '../lib/constants';
@@ -85,11 +86,12 @@ export default function AnalyticsView({
 
     const qByUnit = new Map();
     for (const q of questions) {
-      if (!q.syllabusUnitId) continue;
-      if (!qByUnit.has(q.syllabusUnitId)) qByUnit.set(q.syllabusUnitId, { total: 0, revised: 0 });
-      const st = qByUnit.get(q.syllabusUnitId);
-      st.total++;
-      if (revisedSet.has(q.id)) st.revised++;
+      for (const uid of getQuestionUnitIds(q, true)) {
+        if (!qByUnit.has(uid)) qByUnit.set(uid, { total: 0, revised: 0 });
+        const st = qByUnit.get(uid);
+        st.total++;
+        if (revisedSet.has(q.id)) st.revised++;
+      }
     }
 
     const examSummaries = exams.map((ex) => {
