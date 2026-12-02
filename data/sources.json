@@ -131,8 +131,8 @@
     "category": "Government Portal",
     "authority": "Official Central & State Government Textbook Portal",
     "subject": "Geography",
-    "url": "https://ncert.nic.in/textbook.php?kegy1=0-7",
-    "officialComplementUrl": "https://ncert.nic.in/textbook.php?legy2=0-12",
+    "url": "https://diksha.gov.in/",
+    "officialComplementUrl": "https://cse.ap.gov.in/loadacademictextbookpublicview",
     "localRef": "Social VI/fees101.pdf - fees114.pdf",
     "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
     "chapters": [
@@ -141,9 +141,9 @@
       "Class XII India People and Economy & Indian Society"
     ],
     "chapterLinks": [
-      { "label": "NCERT Cl-11 India Physical Env (Ch 1-7)", "url": "https://ncert.nic.in/textbook.php?kegy1=0-7", "driveHint": "kegy1" },
-      { "label": "NCERT Cl-11 Physical Geography (Ch 1-14)", "url": "https://ncert.nic.in/textbook.php?kegy2=0-14", "driveHint": "kegy2" },
-      { "label": "NCERT Cl-12 India People & Economy", "url": "https://ncert.nic.in/textbook.php?legy2=0-12", "driveHint": "legy2" }
+      { "label": "NCERT Cl-11 India Physical Env (Ch 1-7)", "url": "https://diksha.gov.in/", "driveHint": "kegy1" },
+      { "label": "NCERT Cl-11 Physical Geography (Ch 1-14)", "url": "https://diksha.gov.in/", "driveHint": "kegy2" },
+      { "label": "NCERT Cl-12 India People & Economy", "url": "https://diksha.gov.in/", "driveHint": "legy2" }
     ],
     "examRecallTip": "Map AP river tributaries (Godavari, Krishna, Penna, Vamsadhara, Nagavali), eastern ghats peaks, red/black/alluvial soil belts, and National Parks on a blank AP map.",
     "freeLearningResources": [
@@ -167,10 +167,14 @@
       "Public Finance, 16th Finance Commission, Fiscal Deficit & AP Reorganisation Act Grants",
       "Welfare Programmes (Navaratnalu, Annadata Sukhibhava, Thalliki Vandanam, Social Security)"
     ],
+    "chapterLinks": [
+      { "label": "AP Budget & Socio-Economic Survey Portal", "url": "https://apfinance.gov.in/budget", "driveHint": "AP_History_Culture" },
+      { "label": "Union Economic Survey Portal (Ch-wise PDFs)", "url": "https://www.indiabudget.gov.in/economicsurvey/", "driveHint": "Union_Economic_Survey_Full" }
+    ],
     "examRecallTip": "Always keep exact latest AP GSDP current/constant growth rates, Agri/Industry/Services shares, and AP vs India MMR/IMR/Literacy comparisons on one flash sheet.",
     "freeLearningResources": [
       { "label": "AP Socio-Economic Survey Highlights (YouTube)", "type": "YouTube", "url": "https://www.youtube.com/results?search_query=AP+Socio+Economic+Survey+2025+2026+APPSC" },
-      { "label": "PIB India Budget & Survey Explainers", "type": "Portal", "url": "https://pib.gov.in/" }
+      { "label": "PIB India All Releases (Budget & Survey)", "type": "Portal", "url": "https://pib.gov.in/AllRelease.aspx" }
     ]
   },
   {
@@ -180,14 +184,18 @@
     "category": "Standard Textbook",
     "authority": "Prestigious Standard Textbook + Official Monetary/Planning Portals",
     "subject": "Economy",
-    "url": "https://www.rbi.org.in/",
-    "officialComplementUrl": "https://www.niti.gov.in/",
+    "url": "https://www.rbi.org.in/Scripts/MonetaryPolicyReports.aspx",
+    "officialComplementUrl": "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx",
     "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare"],
     "chapters": [
       "National Income, HDI, MPI & Sustainable Development Goals",
       "Monetary Policy, RBI Instruments, Inflation & Banking Reforms",
       "Fiscal Policy, GST, FRBM Act & Capital Markets",
       "Balance of Payments, WTO, FDI & Infrastructure"
+    ],
+    "chapterLinks": [
+      { "label": "RBI Monetary Policy Reports", "url": "https://www.rbi.org.in/Scripts/MonetaryPolicyReports.aspx", "driveHint": "Macroeconomics" },
+      { "label": "RBI Annual Report Publications", "url": "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx", "driveHint": "Indian_Economic_Development" }
     ],
     "examRecallTip": "Focus on RBI repo/SLR/CRR mechanisms, FRBM deficit definitions (Revenue vs Effective Revenue vs Fiscal vs Primary), and Finance Commission horizontal devolution criteria.",
     "freeLearningResources": [
@@ -224,14 +232,18 @@
     "category": "Government Portal",
     "authority": "Official Science, Space & Disaster Management Portals",
     "subject": "Science & Technology",
-    "url": "https://www.isro.gov.in/",
-    "officialComplementUrl": "https://ndma.gov.in/",
+    "url": "https://www.isro.gov.in/Launchers.html",
+    "officialComplementUrl": "https://ndma.gov.in/sites/default/files/PDF/ndmp-2019.pdf",
     "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
     "chapters": [
       "ISRO Launch Vehicles (PSLV, GSLV Mk-III/LVM3), Chandrayaan-3, Aditya-L1 & Gaganyaan",
       "DRDO Missiles, IGMDP, Defence Indigenisation & Strategic Tech",
       "Biotechnology, CRISPR, Vaccines, Renewable Energy & National Green Hydrogen Mission",
       "Sendai Framework, NDMA Act 2005, Cyclone/Flood Early Warning & Remote Sensing (NRSC)"
+    ],
+    "chapterLinks": [
+      { "label": "NDMA National Disaster Management Plan (PDF)", "url": "https://ndma.gov.in/sites/default/files/PDF/ndmp-2019.pdf", "driveHint": "NDMA" },
+      { "label": "ISRO Launch Vehicles & Rockets", "url": "https://www.isro.gov.in/Launchers.html", "driveHint": "Science" }
     ],
     "examRecallTip": "Revise ISRO orbit types (LEO/SSO vs GEO) + recent 2024-2026 PSLV/GSLV/SSLV payloads + Environmental Acts (Wildlife 1972, Water 1974, Forest Conservation 1980, EPA 1986).",
     "freeLearningResources": [
@@ -245,7 +257,8 @@
     "category": "Government Portal",
     "authority": "Official Union & State Government Release Portals",
     "subject": "Current Affairs",
-    "url": "https://pib.gov.in/",
+    "url": "https://pib.gov.in/AllRelease.aspx",
+    "officialComplementUrl": "https://ap.gov.in/",
     "exams": ["group1", "group2", "aee_electrical", "ipo", "aswo_bc_welfare", "eo_grade3"],
     "chapters": [
       "National Indices, Summit Declarations & Constitutional Bills",
@@ -332,8 +345,8 @@
     "category": "Government Act & Prestigious Religious Texts",
     "authority": "Official AP Statutory Bare Acts + Tirumala Tirupati Devasthanams & Ministry of Culture",
     "subject": "Hindu Philosophy & Endowments",
-    "url": "https://www.indiacode.nic.in/handle/123456789/1628",
-    "officialComplementUrl": "https://aptemples.ap.gov.in/",
+    "url": "https://aptemples.ap.gov.in/",
+    "officialComplementUrl": "https://www.prsindia.org/billtrack/the-andhra-pradesh-charitable-and-hindu-religious-institutions-and-endowments-act-1987",
     "exams": ["eo_grade3"],
     "chapters": [
       "Itihasas & Puranas: Valmiki Ramayana, Mahabharata, Bhagavata Purana, 18 Mahapuranas (TTD)",

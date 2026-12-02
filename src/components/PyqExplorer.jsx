@@ -968,7 +968,8 @@ export default function PyqExplorer({
                   {isCrossOverlap && (
                     <span className="badge badge-info">
                       <GitBranch size={11} />
-                      Overlap for {getExamShortName(filters.examId)}
+                      Overlap for{' '}
+                      {(filters.examIds || []).map((id) => getExamShortName(id)).join(', ')}
                     </span>
                   )}
                   {(Number(q.repeatedCount) >= 2 || (Array.isArray(q.repeatedAppearances) && q.repeatedAppearances.length >= 2)) && (
@@ -1082,37 +1083,53 @@ export default function PyqExplorer({
                       </p>
                     )}
 
-                    {(q.sourceTitle || q.sourceUrl) && (
-                      <div
-                        className="xs muted"
-                        style={{
-                          marginTop: 7,
-                          display: 'flex',
-                          flexWrap: 'wrap',
-                          gap: 10,
-                          alignItems: 'center',
-                        }}
-                      >
-                        <span>
-                          <strong>Source:</strong> {q.sourceTitle}
-                          {q.sourceChapter ? ` — ${q.sourceChapter}` : ''}
-                        </span>
-                        {q.sourceUrl && (
-                          <a
-                            href={q.sourceUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            style={{
-                              display: 'inline-flex',
-                              alignItems: 'center',
-                              gap: 3,
-                            }}
-                          >
-                            Reference <ExternalLink size={11} />
-                          </a>
-                        )}
-                      </div>
-                    )}
+                    {(() => {
+                      const srcObj = sourceById.get(q.sourceId);
+                      const cardRef = resolveReferenceUrls(
+                        srcObj || { id: q.sourceId, title: q.sourceTitle, url: q.sourceUrl },
+                        driveConfig,
+                        q.sourceUrl
+                      );
+                      const bookName = q.sourceTitle || srcObj?.title;
+                      const chapText = q.sourceChapter || srcObj?.chapters?.[0] || '';
+                      if (!bookName && !cardRef.primaryUrl) return null;
+                      return (
+                        <div
+                          className="xs muted"
+                          style={{
+                            marginTop: 7,
+                            display: 'flex',
+                            flexWrap: 'wrap',
+                            gap: 10,
+                            alignItems: 'center',
+                          }}
+                        >
+                          <span>
+                            <strong>Book / Paperback Chapter:</strong> {bookName}
+                            {chapText ? ` — ${chapText}` : ''}
+                            {srcObj?.authorOrBody ? ` (${srcObj.authorOrBody})` : ''}
+                          </span>
+                          {cardRef.primaryUrl && (
+                            <a
+                              href={cardRef.primaryUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              style={{
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                gap: 3,
+                                ...(cardRef.isDrivePrimary
+                                  ? { color: 'var(--success)', fontWeight: 600 }
+                                  : {}),
+                              }}
+                            >
+                              {cardRef.isDrivePrimary ? cardRef.primaryLabel : 'Reference'}{' '}
+                              <ExternalLink size={11} />
+                            </a>
+                          )}
+                        </div>
+                      );
+                    })()}
                   </div>
                 ) : (
                   <div style={{ marginBottom: 10 }}>
@@ -1505,10 +1522,36 @@ function QuestionDetailDrawer({
 
             <div style={{ fontWeight: 600, fontSize: '0.92rem' }}>
               {q.sourceTitle || source?.title || 'Standard Reference'}
+              {source?.authorOrBody ? (
+                <span className="xs muted" style={{ fontWeight: 400 }}>
+                  {' '}({source.authorOrBody})
+                </span>
+              ) : null}
             </div>
-            {q.sourceChapter && (
+            {(q.sourceChapter || source?.chapters?.[0]) && (
               <div className="small" style={{ marginTop: 4, color: 'var(--text-secondary)' }}>
-                <strong>Chapter / Act Section:</strong> {q.sourceChapter}
+                <strong>Paperback Chapter / Act Section to Read:</strong>{' '}
+                {q.sourceChapter || source.chapters[0]}
+              </div>
+            )}
+            {Array.isArray(source?.chapters) && source.chapters.length > 0 && (
+              <div
+                style={{
+                  marginTop: 6,
+                  padding: '6px 9px',
+                  borderRadius: 6,
+                  background: 'var(--bg-subtle)',
+                  border: '1px solid var(--border)',
+                }}
+              >
+                <div className="xs muted" style={{ fontWeight: 700, marginBottom: 3 }}>
+                  Full Chapters in {source.title} (Paperback Guide):
+                </div>
+                <ul className="unit-points" style={{ margin: 0, fontSize: '0.76rem' }}>
+                  {source.chapters.map((c, idx) => (
+                    <li key={idx}>{c}</li>
+                  ))}
+                </ul>
               </div>
             )}
             {resolvedUrl && (

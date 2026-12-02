@@ -4,7 +4,9 @@ import {
   BookMarked,
   BookOpen,
   Compass,
+  Download,
   FileSearch,
+  GraduationCap,
   Layers,
   LogOut,
   Moon,
@@ -15,6 +17,7 @@ import {
 } from 'lucide-react';
 import AdminEditor from './components/AdminEditor';
 import AnalyticsView from './components/AnalyticsView';
+import BasicsView from './components/BasicsView';
 import LearningPathsView from './components/LearningPathsView';
 import LoginScreen from './components/LoginScreen';
 import PyqExplorer from './components/PyqExplorer';
@@ -70,6 +73,23 @@ export default function App() {
   const [dirtyCount, setDirtyCount] = useState(0);
   const [sessionWarning, setSessionWarning] = useState('');
   const [driveConfig, setDriveConfig] = useState({ folderUrl: '', files: [], lastLoadedAt: null });
+  const [installPromptEvt, setInstallPromptEvt] = useState(null);
+
+  useEffect(() => {
+    function onBeforeInstall(e) {
+      e.preventDefault();
+      setInstallPromptEvt(e);
+    }
+    function onInstalled() {
+      setInstallPromptEvt(null);
+    }
+    window.addEventListener('beforeinstallprompt', onBeforeInstall);
+    window.addEventListener('appinstalled', onInstalled);
+    return () => {
+      window.removeEventListener('beforeinstallprompt', onBeforeInstall);
+      window.removeEventListener('appinstalled', onInstalled);
+    };
+  }, []);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -275,6 +295,7 @@ export default function App() {
 
   const navItems = [
     { id: 'explorer', label: 'PYQ Explorer', short: 'PYQs', icon: FileSearch },
+    { id: 'basics', label: 'Basics', short: 'Basics', icon: GraduationCap },
     { id: 'paths', label: 'Learning Paths', short: 'Paths', icon: Compass },
     { id: 'references', label: 'References', short: 'Refs', icon: BookMarked },
     { id: 'syllabus', label: 'Syllabus', short: 'Syllabus', icon: Layers },
@@ -334,6 +355,22 @@ export default function App() {
               )}
             </div>
 
+            {installPromptEvt && (
+              <button
+                type="button"
+                className="btn btn-sm btn-primary"
+                onClick={async () => {
+                  installPromptEvt.prompt();
+                  await installPromptEvt.userChoice.catch(() => {});
+                  setInstallPromptEvt(null);
+                }}
+                title="Install APPSC Prep Vault as an App on Mobile or Desktop"
+              >
+                <Download size={14} />
+                <span className="xs">Install</span>
+              </button>
+            )}
+
             <button
               type="button"
               className="btn btn-icon"
@@ -389,6 +426,26 @@ export default function App() {
             onEditQuestion={(q) => {
               setEditingTarget(q);
               setActiveTab('admin');
+            }}
+          />
+        )}
+
+        {activeTab === 'basics' && (
+          <BasicsView
+            sources={sources}
+            progress={progress}
+            driveConfig={driveConfig}
+            onToggleUnitCompleted={handleToggleUnitCompleted}
+            onExploreSubject={(examId, subject) => {
+              setExplorerPreset({
+                resetOthers: true,
+                filters: {
+                  examId: examId || 'all',
+                  includeOverlap: true,
+                  ...(subject && subject !== 'Science, Geography & Data/Aptitude' ? { subject } : {}),
+                },
+              });
+              setActiveTab('explorer');
             }}
           />
         )}

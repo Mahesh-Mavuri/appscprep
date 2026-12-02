@@ -31,6 +31,17 @@ async function runViewportChecks(browser, viewport, label) {
   await page.goto(URL, { waitUntil: 'networkidle' });
   await page.waitForSelector('form', { timeout: 15000 });
 
+  // Verify PWA manifest & icon assets are served cleanly
+  const pwaOk = await page.evaluate(async () => {
+    const m = await fetch('./manifest.webmanifest');
+    const ic = await fetch('./icon-192.png');
+    const sw = await fetch('./sw.js');
+    return m.ok && ic.ok && sw.ok;
+  });
+  if (!pwaOk) {
+    throw new Error(`[${label}] PWA assets (manifest.webmanifest / icon-192.png / sw.js) failed to load`);
+  }
+
   // 0. Minimal exposure before login (no leaked syllabus/question/username hints)
   const lockedBody = await page.textContent('body');
   if (/Soil Mechanics|Alternators|Circuit Breakers|Mahesh-Mavuri|vault@appsc/i.test(lockedBody)) {
@@ -117,7 +128,15 @@ async function runViewportChecks(browser, viewport, label) {
   await page.locator('button:visible:has-text("All Stages")').first().click();
   await page.waitForTimeout(200);
 
-  // 4. Test Learning Paths view (Exam -> Subject -> Topic roadmap + Overlap)
+  // 4. Test Basics & Prerequisites view
+  await page.locator('button:visible:has-text("Basics")').first().click();
+  await page.waitForTimeout(300);
+  const basicsTxt = await page.textContent('body');
+  if (!/Prerequisites/i.test(basicsTxt) || !/Mark Baseline Ready/i.test(basicsTxt)) {
+    throw new Error(`[${label}] Basics & Prerequisites view not rendered`);
+  }
+
+  // 4a. Test Learning Paths view (Exam -> Subject -> Topic roadmap + Overlap)
   await page.locator(`button:visible:has-text("${isMobile ? 'Paths' : 'Learning Paths'}")`).first().click();
   await page.waitForTimeout(400);
   const pathsTxt = await page.textContent('body');

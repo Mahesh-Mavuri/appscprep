@@ -12,6 +12,14 @@ const URL_REPLACEMENTS = new Map([
   ['https://scert.ap.gov.in/', 'https://cse.ap.gov.in/loadacademictextbookpublicview'],
   ['https://epathshala.nic.in/', 'https://diksha.gov.in/'],
   ['https://tribal.nic.in/', 'https://socialjustice.gov.in/'],
+  ['https://pib.gov.in/', 'https://pib.gov.in/AllRelease.aspx'],
+  ['https://www.isro.gov.in/', 'https://www.isro.gov.in/Launchers.html'],
+  ['https://www.rbi.org.in/', 'https://www.rbi.org.in/Scripts/MonetaryPolicyReports.aspx'],
+  ['https://ndma.gov.in/', 'https://ndma.gov.in/sites/default/files/PDF/ndmp-2019.pdf'],
+  ['https://www.indiacode.nic.in/', 'https://www.legislative.gov.in/constitution-of-india'],
+  ['https://legislative.gov.in/constitution-of-india/', 'https://www.legislative.gov.in/constitution-of-india'],
+  ['https://ncert.nic.in/textbook.php', 'https://diksha.gov.in/'],
+  ['https://ncert.nic.in/textbook.php?lehs1=0-4', 'https://diksha.gov.in/'],
 ]);
 
 const STOPWORDS = new Set([

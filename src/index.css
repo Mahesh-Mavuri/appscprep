@@ -192,9 +192,9 @@ a:hover {
 .nav-pill {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 7px 10px;
-  font-size: 0.84rem;
+  gap: 4px;
+  padding: 6px 8px;
+  font-size: 0.8rem;
   border-radius: 10px;
   border: 1px solid transparent;
   background: transparent;
