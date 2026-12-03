@@ -16,6 +16,13 @@
   "options": ["A) ...", "B) ...", "C) ...", "D) ..."],
   "finalAnswer": "B",
   "answerExplanation": "Concise 2-4 sentence authoritative explanation citing article/section/fact.",
+  "optionExplanations": {
+    "A": "Why option A is incorrect, with the relevant fact or distinction.",
+    "B": "Why option B is correct, with the relevant fact or distinction.",
+    "C": "Why option C is incorrect, with the relevant fact or distinction.",
+    "D": "Why option D is incorrect, with the relevant fact or distinction."
+  },
+  "optionsSourceUrl": "https://example.com/source-that-lists-the-question-options",
   "keyStatus": "verified_final_key",
   "subject": "Polity & Governance",
   "topic": "Constitutional Amendments & Basic Structure",
@@ -31,6 +38,9 @@
   "overlapNote": "Same Basic Structure syllabus clause appears in Group-II Mains Paper-I Sec-B Unit 6 & ASWO Paper-III Unit 1."
 }
 ```
+`optionExplanations` is optional and keyed by option letter. It is shown after the answer is revealed, and its content is searchable. Keep only source-supported explanations; do not infer missing answer choices. `sourceChapter` and `sourceUrl` continue to provide the study chapter and reference; Drive links resolve through the user's configured/synced Drive files.
+`optionsSourceUrl` is optional and points to the source used to recover or verify the listed choices. The app displays it separately from the study/reference link.
+
 Allowed `examId` values:
 - `group1`, `group2`, `aee_electrical`, `ipo`, `aswo_bc_welfare`, `eo_grade3`
 Allowed `keyStatus` values:

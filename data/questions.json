@@ -375,7 +375,7 @@
       "D) 1 MW"
     ],
     "finalAnswer": "C",
-    "answerExplanation": "Boxed Final Key: (3) 1 GW.",
+    "answerExplanation": "Correct answer: C (1 GW). Visakhapatnam is planned to host Google's hyperscale AI data center campus anchored at ~1 GW power capacity as part of AP's AI & IT Digital Infrastructure push.",
     "keyStatus": "verified_final_key",
     "subject": "Current Affairs",
     "topic": "2026 Common GSMA (GSMA-U01)",
@@ -537,7 +537,7 @@
       "D) 1908"
     ],
     "finalAnswer": "A",
-    "answerExplanation": "Boxed Final Key: (1) 1893.",
+    "answerExplanation": "Correct answer: A (1893). The British Government conferred the title \"Rao Bahadur\" on Kandukuri Veeresalingam Pantulu in 1893 recognizing his pioneering widow remarriage & social reform campaigns in Andhra.",
     "keyStatus": "verified_final_key",
     "subject": "History & AP Culture",
     "topic": "2026 Common GSMA (GSMA-U03)",
@@ -67019,7 +67019,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Version 6.0 does not match the Integrated Pensioners' Portal launched on 18 October 2022.",
+      "B": "Incorrect — Version 2.0 does not match the Integrated Pensioners' portal version released on 18 October 2022.",
+      "C": "Correct — Bhavishya 9.0 version is the official portal integrated for pensioners launched in October 2022.",
+      "D": "Incorrect — Version 3.0 is incorrect as the portal launched at Vigyan Bhawan was version 9.0."
+    }
   },
   {
     "id": "eo-2021-p2-q033",
@@ -67052,7 +67058,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Regional Joint Commissioner is not the designated competent authority under Section 82 for this determination.",
+      "B": "Correct — The Assistant Commissioner is the competent authority to determine cultivating tenants as landless poor persons.",
+      "C": "Incorrect — TTD Chairman and members have no statutory role in determining landless poor cultivators under Section 82.",
+      "D": "Incorrect — Executive Officer does not possess the statutory competence assigned to the Assistant Commissioner here."
+    }
   },
   {
     "id": "ac-2021-p2-q033",
@@ -67085,7 +67097,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — West Bengal and Assam follow the Dayabhaga school, making Mitakshara school non-existent there.",
+      "B": "Incorrect — Odisha is governed by the Mitakshara school of Hindu law unlike Assam.",
+      "C": "Incorrect — Himachal Pradesh and Uttarakhand are jurisdictions where the Mitakshara school applies.",
+      "D": "Incorrect — Punjab and Haryana are traditionally governed by Mitakshara school principles and customs."
+    }
   },
   {
     "id": "ac-2021-p3-q033",
@@ -67118,7 +67136,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Correct — Section 23 prohibits trustees from spending endowment funds on personal suit expenses or legal costs.",
+      "B": "Incorrect — Construction related to the institution is a permitted and valid purpose for spending funds.",
+      "C": "Incorrect — Meeting day-to-day administration and operational expenses is authorized under the Act.",
+      "D": "Incorrect — Funding annual religious or charitable activities of the trust is a core statutory objective."
+    }
   },
   {
     "id": "gsma-2021-eo-q033",
@@ -67160,7 +67184,13 @@
     "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
     "relatedUnitIds": [
       "g1-m5-u8"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Whooping cough is prevented by DTP vaccines, not the qHPV vaccine announced in September 2022.",
+      "B": "Correct — The indigenously developed qHPV vaccine was launched specifically for the prevention of cervical cancer.",
+      "C": "Incorrect — Diphtheria is targeted by bacterial toxoid vaccines rather than the quadrivalent HPV vaccine.",
+      "D": "Incorrect — Influenza is targeted by separate seasonal flu vaccines rather than the qHPV vaccine."
+    }
   },
   {
     "id": "eo-2021-p2-q034",
@@ -67193,7 +67223,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Taittiriya Brahmana is not associated with the Rigveda liturgical collection.",
+      "B": "Incorrect — Shukla Yajurveda has distinct texts like the Shatapatha Brahmana, not Taittiriya.",
+      "C": "Correct — Taittiriya Brahmana directly belongs to the Krishna Yajurveda branch and tradition.",
+      "D": "Incorrect — Samaveda contains different Brahmana texts such as Tandya and Jaiminiya."
+    }
   },
   {
     "id": "ac-2021-p2-q034",
@@ -67226,7 +67262,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Junior members do not hold the managerial status of Karta in a Joint Hindu Family.",
+      "B": "Correct — Traditionally, the senior-most male member acts as the Karta of a Joint Hindu Family.",
+      "C": "Incorrect — Senior most female members traditionally did not hold Karta status prior to recent amendments.",
+      "D": "Incorrect — Senior coparcener is too broad as Karta traditionally requires the senior-most male."
+    }
   },
   {
     "id": "ac-2021-p3-q034",
@@ -67259,7 +67301,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Gyan Parishad is not mentioned under Section 24(4) for framing bye-laws.",
+      "B": "Correct — Section 24(4) requires the Commissioner to obtain approval of the Dharmika Parishad.",
+      "C": "Incorrect — The Commissioner acts with the approval of Dharmika Parishad, not independently.",
+      "D": "Incorrect — Deputy Commissioner lacks the statutory oversight role specified in Section 24(4)."
+    }
   },
   {
     "id": "gsma-2021-eo-q034",
@@ -67301,7 +67349,13 @@
     "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
     "relatedUnitIds": [
       "g2-m2-st-u1"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — AKS-452 is not Bharat Biotech's intranasal COVID vaccine approved as a primary booster.",
+      "B": "Correct — iNCOVACC by Bharat Biotech is the world's first intranasal COVID vaccine approved in India.",
+      "C": "Incorrect — Corbevax is a protein subunit COVID-19 vaccine, not an intranasal spray.",
+      "D": "Incorrect — HGCO19 is an mRNA vaccine candidate and not the approved intranasal vaccine."
+    }
   },
   {
     "id": "eo-2021-p2-q035",
@@ -67334,7 +67388,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Hanuman did not make this specific statement regarding Rama in the epic.",
+      "B": "Incorrect — Sugriva was an ally of Rama but did not utter this quoted phrase.",
+      "C": "Incorrect — Ravana was the antagonist and did not describe Rama as dharma incarnate.",
+      "D": "Correct — Maricha describes Rama as dharma incarnate (Rāmō vigrahavān dharmaḥ) in Valmiki Ramayana."
+    }
   },
   {
     "id": "ac-2021-p2-q035",
@@ -67367,7 +67427,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Dying with a conditional will means testate, not intestate.",
+      "B": "Incorrect — Dying with a valid will defines a testate succession, not intestate.",
+      "C": "Correct — Under the Hindu Succession Act, an intestate person is one who dies without making a will.",
+      "D": "Incorrect — Transferring assets prior to death relates to inter vivos gifts or settlements."
+    }
   },
   {
     "id": "ac-2021-p3-q035",
@@ -67400,7 +67466,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — 120 days exceeds the statutory time period prescribed for Dittam fixation proposals.",
+      "B": "Incorrect — 60 days is shorter than the statutory requirement specified under the Act.",
+      "C": "Correct — Trustees must submit proposals for Dittam fixation within 90 days of commencement or founding.",
+      "D": "Incorrect — 30 days is too short compared to the statutory 90-day requirement."
+    }
   },
   {
     "id": "gsma-2021-eo-q035",
@@ -67443,7 +67515,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Traffic violations are monitored via optical ANPR and CCTV systems, not AUM Photonics.",
+      "B": "Correct — The indigenously developed AUM Photonic system is deployed for real-time remote air quality monitoring.",
+      "C": "Incorrect — Noise pollution is measured using standard acoustic decibel meters rather than AUM Photonics.",
+      "D": "Incorrect — Land subsidence is monitored using satellite radar interferometry like DInSAR."
+    }
   },
   {
     "id": "eo-2021-p2-q036",
@@ -67476,7 +67554,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — The spring festival of Holi is traditionally celebrated as Madanotsavam dedicated to Kamadeva.",
+      "B": "Incorrect — Ugadi marks the Telugu New Year and is not celebrated as Madanotsavam.",
+      "C": "Incorrect — Navaratri is a nine-night festival dedicated to Goddess Durga, distinct from Madanotsavam.",
+      "D": "Incorrect — Sankranti is a harvest festival celebrating solar transition, not Madanotsavam."
+    }
   },
   {
     "id": "ac-2021-p2-q036",
@@ -67509,7 +67593,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Natural guardians are explicitly included under the Hindu Minority and Guardianship Act.",
+      "B": "Incorrect — Court-appointed guardians are legally recognized under the statutory definition.",
+      "C": "Incorrect — Testamentary guardians appointed by parents are included in the statutory definition.",
+      "D": "Correct — Guardians declared solely by grandparents without statutory appointment are excluded."
+    }
   },
   {
     "id": "ac-2021-p3-q036",
@@ -67542,7 +67632,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Section 12 pertains to different administrative provisions under the Act.",
+      "B": "Incorrect — Section 26 deals with other trustee responsibilities rather than invalidity protection.",
+      "C": "Correct — Section 27 lays down that acts of trustees or boards are not invalidated by informalities or vacancies.",
+      "D": "Incorrect — Section 37 governs separate service or archaka conditions."
+    }
   },
   {
     "id": "gsma-2021-eo-q036",
@@ -67581,7 +67677,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Incorrect — 25% overstates the forest loss reported in the RAISG and MapBiomas 2022 study.",
+      "B": "Incorrect — 40% is much higher than the actual recorded vegetation loss percentage.",
+      "C": "Incorrect — 20% exceeds the percentage reported for the Amazon region over the four-decade span.",
+      "D": "Correct — The 2022 RAISG and MapBiomas report stated the Amazon region lost 10% of native vegetation."
+    }
   },
   {
     "id": "eo-2021-p2-q037",
@@ -67614,7 +67716,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — The Commissioner is the competent authority for preparing codes of conduct for trustees and archakas.",
+      "B": "Incorrect — The Board of Trustees executes duties but does not formulate the overarching code of conduct.",
+      "C": "Incorrect — The Endowment Tribunal handles judicial disputes rather than administrative codes.",
+      "D": "Incorrect — Mathadhipathis manage mathas and are not the statutory code-making authority."
+    }
   },
   {
     "id": "ac-2021-p2-q037",
@@ -67647,7 +67755,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — Section 10 of the Hindu Succession Act provides four distinct rules for Class I property distribution.",
+      "B": "Incorrect — Three rules do not accurately reflect the statutory distribution provisions under Section 10.",
+      "C": "Incorrect — Two rules are insufficient for covering all Class I intestate heirs under Section 10.",
+      "D": "Incorrect — One rule fails to account for the detailed distribution hierarchy specified in Section 10."
+    }
   },
   {
     "id": "ac-2021-p3-q037",
@@ -67680,7 +67794,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Section 34 explicitly strikes down hereditary succession practices as illegal.",
+      "B": "Correct — Section 34 declares any usage or practice relating to hereditary office succession as void.",
+      "C": "Incorrect — 'Void' is the precise statutory terminology used in Section 34 rather than 'invalid'.",
+      "D": "Incorrect — 'Irrelevant' is legally insufficient compared to the statutory void declaration."
+    }
   },
   {
     "id": "gsma-2021-eo-q037",
@@ -67719,7 +67839,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Correct — eVIN (Electronic Vaccine Intelligence Network) digitises vaccine stocks and monitors cold chain temperatures.",
+      "B": "Incorrect — V-Guardian is a commercial electrical stabilizer brand, not a vaccine monitoring system.",
+      "C": "Incorrect — V Band is not an official vaccine stock digitisation or cold chain system.",
+      "D": "Incorrect — V-Guard is a consumer electrical goods manufacturing company."
+    }
   },
   {
     "id": "eo-2021-p2-q038",
@@ -67752,7 +67878,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Vedavyasa was the author-compiler of the epic and not the household priest.",
+      "B": "Incorrect — Drona was the martial preceptor of the Kuru princes, not their family priest.",
+      "C": "Correct — Sage Dhoumya served as the official priest (purohita) accompanying the Pandavas.",
+      "D": "Incorrect — Vishwamitra was an ancient sage associated with Rama and earlier royal dynasties."
+    }
   },
   {
     "id": "ac-2021-p2-q038",
@@ -67785,7 +67917,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Debts created after death cannot qualify as antecedent debts.",
+      "B": "Correct — In Hindu law, an antecedent debt means a debt prior in both time and fact incurred by the father.",
+      "C": "Incorrect — Limiting it strictly to the Karta's death misses the broader doctrine of father's antecedent debt.",
+      "D": "Incorrect — Simply being created by male members does not satisfy the legal test of antecedent debt."
+    }
   },
   {
     "id": "ac-2021-p3-q038",
@@ -67818,7 +67956,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Belonging to the founding family is no longer a mandatory qualification under Section 36.",
+      "B": "Incorrect — While religion is relevant, passing the recognized archaka examination is the specific qualification test.",
+      "C": "Incorrect — Practicing Sapthavyasanams (vices) would disqualify rather than qualify a person.",
+      "D": "Correct — Section 36 mandates passing the archaka examination recognized by the Commissioner."
+    }
   },
   {
     "id": "gsma-2021-eo-q038",
@@ -67861,7 +68005,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Correct — Mucous, chief (peptic), and parietal (oxyntic) cells are the major cell types in gastric glands.",
+      "B": "Incorrect — Intestinal mucosal goblet cells secrete mucus but do not include chief or parietal cells.",
+      "C": "Incorrect — Pancreatic cells include acinar and islet cells, not gastric chief or parietal cells.",
+      "D": "Incorrect — Liver lobes consist primarily of hepatocytes and Kupffer cells."
+    }
   },
   {
     "id": "eo-2021-p2-q039",
@@ -67894,7 +68044,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Isavasyopanishad focuses on spiritual realization and karma, not the Viswajit yajna.",
+      "B": "Incorrect — Mundakopanishad discusses higher and lower knowledge and does not describe Viswajit.",
+      "C": "Incorrect — Taittiriyopanishad contains graduation injunctions and ethical teachings, not Uddalaka's Viswajit.",
+      "D": "Correct — Kathopanishad describes the Viswajit Yajna performed by Sage Uddalaka (Vajasravasa)."
+    }
   },
   {
     "id": "ac-2021-p2-q039",
@@ -67927,7 +68083,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Transfer with consideration constitutes a sale or exchange, not a gift.",
+      "B": "Incorrect — Adding mandatory conditions alters the gratuitous nature defining a legal gift.",
+      "C": "Correct — A gift is the transfer of existing movable or immovable property made voluntarily and without consideration.",
+      "D": "Incorrect — While usually without consideration, saying 'without any condition' is imprecise as conditional gifts exist."
+    }
   },
   {
     "id": "ac-2021-p3-q039",
@@ -67960,7 +68122,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — The Government is not the direct authority designated for routine servant transfers under Section 39.",
+      "B": "Correct — Section 39 vests the power to transfer any office holder or servant in the Commissioner.",
+      "C": "Incorrect — 'An appropriate authority' is vague and imprecise compared to the named Commissioner.",
+      "D": "Incorrect — Board of Trustees does not hold overarching transfer powers across institutions under Section 39."
+    }
   },
   {
     "id": "gsma-2021-eo-q039",
@@ -68003,7 +68171,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Angiosperms have ovules enclosed within an ovary wall forming fruits.",
+      "B": "Correct — Gymnosperms are plants with naked ovules not enclosed by any ovary wall.",
+      "C": "Incorrect — Pteridophytes are seedless vascular plants reproducing via spores.",
+      "D": "Incorrect — Bryophytes are non-vascular land plants lacking flowers, seeds, and true leaves."
+    }
   },
   {
     "id": "eo-2021-p2-q040",
@@ -68036,7 +68210,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — 4 does not match the traditional branches of classical Ayurveda.",
+      "B": "Incorrect — 6 is incorrect as Ayurveda is traditionally classified into eight specialized branches.",
+      "C": "Correct — Ayurveda is traditionally divided into eight branches (Ashtanga Ayurveda).",
+      "D": "Incorrect — 10 exceeds the traditional classification count of Ayurvedic branches."
+    }
   },
   {
     "id": "ac-2021-p2-q040",
@@ -68069,7 +68249,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — This defines 'intestate' rather than the definition of an 'heir'.",
+      "B": "Incorrect — Persons succeeding by testamentary disposition are legatees, not statutory heirs.",
+      "C": "Incorrect — This describes agnatic relationship rather than the general definition of an heir.",
+      "D": "Correct — Section 3(f) of the Hindu Succession Act defines an heir as any person entitled to succeed to an intestate's property."
+    }
   },
   {
     "id": "ac-2021-p3-q040",
@@ -68102,7 +68288,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Correct — Section 43 mandates that applications for registration of institutions be made to the Assistant Commissioner.",
+      "B": "Incorrect — Joint Commissioner is not the initial receiving authority for registration applications.",
+      "C": "Incorrect — The Commissioner receives appeals or revisions rather than initial registration filings.",
+      "D": "Incorrect — The Government is not involved in routine institutional registrations."
+    }
   },
   {
     "id": "gsma-2021-eo-q040",
@@ -68141,7 +68333,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Correct — Phytoplankton, sulfur/volcanic bacteria, and seaweeds are primary producers occupying the first trophic level.",
+      "B": "Incorrect — Second trophic level comprises primary consumers (herbivores).",
+      "C": "Incorrect — Third trophic level consists of secondary consumers (carnivores).",
+      "D": "Incorrect — Fourth trophic level comprises tertiary top carnivores."
+    }
   },
   {
     "id": "eo-2021-p2-q041",
@@ -68174,7 +68372,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Shankaracharya propagated Advaita (Non-dualism) philosophy.",
+      "B": "Correct — Ramanujacharya was the principal proponent of Vishishthadvaita (Qualified Monism).",
+      "C": "Incorrect — Vallabhacharya propagated Shuddhadvaita (Pure Non-dualism) philosophy.",
+      "D": "Incorrect — Nimbarkacharya propagated Dvaitadvaita (Dualistic-Non-dualism)."
+    }
   },
   {
     "id": "ac-2021-p2-q041",
@@ -68207,7 +68411,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — The Schedule of the Hindu Succession Act divides heirs into two main categories (Classes I and II).",
+      "B": "Incorrect — Five classes do not exist in the statutory schedule of heirs.",
+      "C": "Incorrect — Three classes is incorrect as the schedule specifies Class I and Class II heirs.",
+      "D": "Incorrect — Four is incorrect regarding the primary classes of heirs under the schedule."
+    }
   },
   {
     "id": "ac-2021-p3-q041",
@@ -68240,7 +68450,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — The 1967 Act is not the correct enactment cited in Section 43(3).",
+      "B": "Incorrect — The 1973 Act does not match the prior registration saving provision.",
+      "C": "Incorrect — The 1954 Act predates the specific consolidation referenced in this sub-section.",
+      "D": "Correct — Section 43(3) references prior registration under the AP Endowments Act, 1966."
+    }
   },
   {
     "id": "gsma-2021-eo-q041",
@@ -68284,7 +68500,13 @@
       "g2-m2-eco-u3",
       "g1-p1-eco-u3",
       "g1-p1-eco-u5"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Omits statement B which is also a recognized mitigation strategy.",
+      "B": "Incorrect — Omits statement C which describes afforestation and bunding mitigation.",
+      "C": "Incorrect — Omits statement A regarding area-specific landslide measures.",
+      "D": "Correct — All statements (A, B, and C) represent valid mitigation strategies for landslide disasters."
+    }
   },
   {
     "id": "eo-2021-p2-q042",
@@ -68317,7 +68539,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Lord Krishna is not known as Gangeya in the epic.",
+      "B": "Incorrect — Arjuna is known as Partha or Dhananjaya, not Gangeya.",
+      "C": "Incorrect — Karna is known as Radheya or Kaunteya, not Gangeya.",
+      "D": "Correct — Bhishma is known as Gangeya because he was the son of Goddess Ganga."
+    }
   },
   {
     "id": "ac-2021-p2-q042",
@@ -68350,7 +68578,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Commencing a new business venture has no bearing on legal partition.",
+      "B": "Correct — Under Hindu law, partition means bringing the community of interest and joint status to an end.",
+      "C": "Incorrect — Creating physical objects does not define the legal concept of partition.",
+      "D": "Incorrect — Creating identical items is unrelated to coparcenary property division."
+    }
   },
   {
     "id": "ac-2021-p3-q042",
@@ -68383,7 +68617,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Ten thousand rupees exceeds the statutory fine limit prescribed for this default.",
+      "B": "Correct — Section 43(10) prescribes a fine extending up to one thousand rupees for failure to report alterations.",
+      "C": "Incorrect — Three thousand rupees is incorrect as the statutory cap is one thousand rupees.",
+      "D": "Incorrect — Five thousand rupees is higher than the penalty specified in the Act."
+    }
   },
   {
     "id": "gsma-2021-eo-q042",
@@ -68426,7 +68666,13 @@
     "relatedUnitIds": [
       "g1-p2-st-u22",
       "g1-m5-u5"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Central Relief Management Agency does not publish the Vulnerability Atlas.",
+      "B": "Incorrect — Earthquake Risk Evaluation Centre focuses on seismic data rather than the Atlas.",
+      "C": "Correct — BMTPC publishes the Vulnerability Atlas of India for natural disaster mitigation.",
+      "D": "Incorrect — Climate Monitoring Group deals with meteorological forecasts."
+    }
   },
   {
     "id": "eo-2021-p2-q043",
@@ -68459,7 +68705,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Daiva Vivaha involves gifting a daughter to a sacrificial priest.",
+      "B": "Correct — The mutual love union of Shakuntala and Dushyantha exemplifies Gandharva Vivaha.",
+      "C": "Incorrect — Arsha Vivaha involves a token bride-price of cattle given to the father.",
+      "D": "Incorrect — Brahma Vivaha is a formal arranged marriage to a learned man."
+    }
   },
   {
     "id": "ac-2021-p2-q043",
@@ -68492,7 +68744,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Adding redundant seniority qualifiers complicates the general agreement rule.",
+      "B": "Incorrect — Restricting agreement solely to males ignores modern coparcenary rights.",
+      "C": "Correct — A junior member can become Karta by mutual agreement among the coparceners.",
+      "D": "Incorrect — Limiting agreement exclusively to females contradicts coparcenary law."
+    }
   },
   {
     "id": "ac-2021-p3-q043",
@@ -68525,7 +68783,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Correct — Section 45 allows aggrieved persons regarding register entries to apply to the Endowments Tribunal.",
+      "B": "Incorrect — The Commissioner is not the judicial tribunal designated under Section 45.",
+      "C": "Incorrect — Jurisdiction is vested in the specialized Endowments Tribunal rather than civil courts.",
+      "D": "Incorrect — Municipalities have no statutory authority over endowment register modifications."
+    }
   },
   {
     "id": "gsma-2021-eo-q043",
@@ -68567,7 +68831,13 @@
     "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
     "relatedUnitIds": [
       "g2-p-ma"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Dynamic modelling is not a direct site monitoring measurement technique.",
+      "B": "Correct — GNSS (Global Navigation Satellite System) enables precise temporal slope deformation monitoring.",
+      "C": "Incorrect — Terrestrial Laser Scanners require line-of-sight instrument setups rather than long-term network-free remote monitoring.",
+      "D": "Incorrect — DInSAR is a satellite radar technique differing from ground-based local point sensor networks."
+    }
   },
   {
     "id": "eo-2021-p2-q044",
@@ -68600,7 +68870,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Kanuma is not celebrated as a thanksgiving to royalty.",
+      "B": "Incorrect — While deities are revered, Kanuma specifically focuses on agricultural livestock.",
+      "C": "Incorrect — Brahmanas and Purohitas receive honors on other occasions rather than Kanuma.",
+      "D": "Correct — Kanuma is celebrated as a festival of thanksgiving to cattle and birds vital to agriculture."
+    }
   },
   {
     "id": "ac-2021-p2-q044",
@@ -68633,7 +68909,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Widows traditionally do not become Karta under Dayabhaga law.",
+      "B": "Incorrect — While maintenance exists, Dayabhaga grants specific property rights to widows.",
+      "C": "Incorrect — Dayabhaga widows hold distinct rights to demand partition under specific conditions.",
+      "D": "Correct — Under Dayabhaga school, a widow steps into her husband's place as coparcener and can demand partition."
+    }
   },
   {
     "id": "ac-2021-p3-q044",
@@ -68666,7 +68948,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Section 80 pertains to different administrative procedures under the Act.",
+      "B": "Correct — Section 45(3) mandates that the Tribunal shall decide disputes within the meaning of Section 87.",
+      "C": "Incorrect — Section 90 deals with appellate remedies rather than the inquiry definition.",
+      "D": "Incorrect — Section 86 is not the section referenced for tribunal dispute inquiries."
+    }
   },
   {
     "id": "gsma-2021-eo-q044",
@@ -68709,7 +68997,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Delhi Earth Station is not the primary station receiving MODIS and SNPP-VIIRS fire data.",
+      "B": "Incorrect — Ahmedabad station (SAC) handles other meteorological payloads.",
+      "C": "Correct — Shadnagar Earth Station (NRSC/ISRO) receives MODIS and SNPP-VIIRS fire hotspot data.",
+      "D": "Incorrect — Balanagar is an industrial area and not the designated NRSC earth station facility."
+    }
   },
   {
     "id": "eo-2021-p2-q045",
@@ -68742,7 +69036,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Advaita was propagated by Adi Shankaracharya.",
+      "B": "Incorrect — Chaitanya propagated Gaudiya Vaishnavism.",
+      "C": "Correct — Basaveswara propagated Veera Shaivam (Lingayatism) philosophy.",
+      "D": "Incorrect — Dvaita philosophy was founded by Madhvacharya."
+    }
   },
   {
     "id": "ac-2021-p2-q045",
@@ -68775,7 +69075,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — The Hindu Marriage Act applies to Hindus, Buddhists, Jains, and Sikhs by religion.",
+      "B": "Incorrect — Muslims and Christians are governed by their respective personal laws.",
+      "C": "Incorrect — Restricting it to Hindus only ignores Buddhists, Jains, and Sikhs covered by Section 2.",
+      "D": "Incorrect — Muslims are strictly excluded from the scope of the Hindu Marriage Act."
+    }
   },
   {
     "id": "ac-2021-p3-q045",
@@ -68808,7 +69114,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Correct — Section 44 permits the Commissioner to recover registration costs from the funds of the institution.",
+      "B": "Incorrect — Costs are recovered from institutional funds rather than trustees' personal assets directly.",
+      "C": "Incorrect — 'Funds' is the exact statutory term used in the provision rather than strictly 'income'.",
+      "D": "Incorrect — Members of the institution are not personally liable for registration costs under Section 44."
+    }
   },
   {
     "id": "gsma-2021-eo-q045",
@@ -68847,7 +69159,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Incorrect — Very high zone corresponds to much higher rockfall frequencies per annum.",
+      "B": "Incorrect — High zone exceeds the 0.1 to 1.0 range specified in the NDMA guidelines.",
+      "C": "Correct — A rockfall frequency between 0.1 and 1.0 per annum per km falls in the moderate frequency zone.",
+      "D": "Incorrect — Very low zone represents frequencies well below 0.1."
+    }
   },
   {
     "id": "eo-2021-p2-q046",
@@ -68880,7 +69198,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Pappu Venkat Rao case dealt with different endowment matters.",
+      "B": "Incorrect — AS Narayana Deekshithulu case addressed archaka welfare and hereditary rights.",
+      "C": "Incorrect — Sri Vallabharayeshwara Swamy Temple case addressed alternate tenancy disputes.",
+      "D": "Correct — State of AP vs. Nallamalli Ramireddy upheld the constitutional validity of Section 82 lease cancellations."
+    }
   },
   {
     "id": "ac-2021-p2-q046",
@@ -68913,7 +69237,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Testamentary guardianship does not pass automatically upon adoption in this manner.",
+      "B": "Correct — Section 7 stipulates that natural guardianship of an adopted minor passes to the adoptive father then mother.",
+      "C": "Incorrect — Court-appointed guardians require fresh judicial modification upon adoption.",
+      "D": "Incorrect — Testamentary guardians are distinct from natural guardianship transference under Section 7."
+    }
   },
   {
     "id": "ac-2021-p3-q046",
@@ -68946,7 +69276,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Section 75 defines public documents generally rather than certified copies.",
+      "B": "Incorrect — Section 72 relates to proof of document not required by law to be attested.",
+      "C": "Correct — Certified copies of public documents like endowment registers are issued under Section 76 of the Indian Evidence Act.",
+      "D": "Incorrect — Section 70 deals with admission of execution of attested documents."
+    }
   },
   {
     "id": "gsma-2021-eo-q046",
@@ -68989,7 +69325,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Correct — GPS (Global Positioning System) provides precise geodetic measurements for monitoring tectonic plate movements.",
+      "B": "Incorrect — GIS is software for data analysis rather than direct crustal movement tracking.",
+      "C": "Incorrect — WSR-88D radars are weather surveillance radars, not tectonic monitors.",
+      "D": "Incorrect — GIDMaPS is a drought monitoring dataset, not a tectonic plate tracker."
+    }
   },
   {
     "id": "eo-2021-p2-q047",
@@ -69022,7 +69364,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Pampa river is associated with Kishkindha in the Ramayana.",
+      "B": "Correct — Ayodhya was situated on the banks of the sacred river Sarayu.",
+      "C": "Incorrect — While near the Ganga basin, Ayodhya specifically stands on the Sarayu.",
+      "D": "Incorrect — Tamasa river is located nearby where Valmiki witnessed the hunter incident."
+    }
   },
   {
     "id": "ac-2021-p2-q047",
@@ -69055,7 +69403,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Custom is a general source of law rather than the specific Matrilineal statute named.",
+      "B": "Incorrect — Marumakkattayam law governed Malabar matriarchal families, not Aliyasantana.",
+      "C": "Correct — Aliyasantana law specifically denotes the system applicable under the Madras Aliyasantana Act, 1949.",
+      "D": "Incorrect — Nambudri law governed orthodox Brahmin families of Kerala."
+    }
   },
   {
     "id": "ac-2021-p3-q047",
@@ -69088,7 +69442,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Six parts exceeds the statutory division count under Section 43(7).",
+      "B": "Incorrect — Three parts is incorrect as the register is divided into two distinct parts.",
+      "C": "Incorrect — Four parts does not match the statutory two-part register division.",
+      "D": "Correct — Section 43(7) mandates that the endowment register shall be divided into two parts."
+    }
   },
   {
     "id": "gsma-2021-eo-q047",
@@ -71263,7 +71623,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Incorrect — Pulicat Lake is a brackish water lagoon located on the Coromandel Coast.",
+      "B": "Incorrect — Wular Lake is a major freshwater lake situated in Jammu and Kashmir.",
+      "C": "Incorrect — Vembanad Lake is the longest lake in India, located in Kerala state.",
+      "D": "Correct — Kolleru lake is situated naturally between the deltas of Godavari and Krishna rivers."
+    }
   },
   {
     "id": "eo-2021-p2-q063",
@@ -71296,7 +71662,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Haridwar is a prominent holy city and pilgrimage center located along the Ganges.",
+      "B": "Incorrect — Prayaga Tirtha is the sacred confluence point of major rivers in northern India.",
+      "C": "Correct — Prabhasa Tirtha is traditionally known as the sacred site where Lord Krishna departed.",
+      "D": "Incorrect — Avanthika Tirtha refers to Ujjain, an ancient city associated with Mahakaleshwar temple."
+    }
   },
   {
     "id": "ac-2021-p2-q063",
@@ -71329,7 +71701,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Prior permission of the court is not required for cessation upon marriage under this provision.",
+      "B": "Incorrect — Prior consent of the mother is not the statutory condition stipulated when a minor girl marries.",
+      "C": "Correct — Section 9(6) of the Hindu Minority and Guardianship Act prescribes that the right will cease.",
+      "D": "Incorrect — The testamentary guardianship does not continue until majority age once the minor female marries."
+    }
   },
   {
     "id": "ac-2021-p3-q063",
@@ -71362,7 +71740,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — The statutory budgetary provision targets the institution rather than general Hindu religion objects.",
+      "B": "Correct — Section requires every budget to make adequate provision for institution or endowment object maintenance.",
+      "C": "Incorrect — Provisions pertain to institutional upkeep rather than the due maintenance of individual members.",
+      "D": "Incorrect - The focus is on institutional maintenance rather than principles of the original founders."
+    }
   },
   {
     "id": "gsma-2021-eo-q063",
@@ -71405,7 +71789,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Loktak Lake is famous for floating phumdis and is located in Manipur state.",
+      "B": "Incorrect — Haflong Lake is a picturesque hill station water body located in Assam state.",
+      "C": "Correct — Tam Dil Lake is a well-known natural reservoir located in the Indian state of Mizoram.",
+      "D": "Incorrect — Osudu Lake, also known as Ousteri Lake, is situated in the territory of Puducherry."
+    }
   },
   {
     "id": "eo-2021-p2-q064",
@@ -71438,7 +71828,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — Monogamy is the specific form of marital union where one man marries one woman.",
+      "B": "Incorrect — Polygyny refers to a marriage system where one man is married to multiple wives.",
+      "C": "Incorrect — Polyandry defines the marriage practice where one woman is married to multiple husbands.",
+      "D": "Incorrect — Hypergamy is the practice of marrying a person of a higher social status."
+    }
   },
   {
     "id": "ac-2021-p2-q064",
@@ -71471,7 +71867,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — The schedule and rules under Section 11 specifically govern succession for a Hindu male.",
+      "B": "Incorrect — Option names the status rather than the specific condition; intestate status governs the rule.",
+      "C": "Incorrect — Testamentary succession with a valid will is governed by the will, not class II schedule.",
+      "D": "Correct — Under Section 11 of the Act, property of an intestate male is divided equally."
+    }
   },
   {
     "id": "ac-2021-p3-q064",
@@ -71504,7 +71906,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Mathadhipati holds religious leadership roles and is not personally charged with routine accounts.",
+      "B": "Incorrect - Assistant Commissioner exercises supervisory oversight rather than maintaining primary disbursement accounts.",
+      "C": "Correct — Section 58 of the Act explicitly requires the Executive Officer to keep regular accounts.",
+      "D": "Incorrect — Deputy Commissioner handles administrative reviews rather than keeping routine institutional accounts."
+    }
   },
   {
     "id": "gsma-2021-eo-q064",
@@ -71543,7 +71951,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Incorrect — Khardung La Pass was previously famous for high altitude but is lower than Umling La.",
+      "B": "Correct — Umling La Pass reached 19,300 feet, recognized as the highest motorable road in November 2021.",
+      "C": "Incorrect — Dungri La, also known as Mana Pass, is located in Uttarakhand at a different elevation.",
+      "D": "Incorrect — Marsimik La Pass is situated in the Changthang region of Ladakh at different elevation."
+    }
   },
   {
     "id": "eo-2021-p2-q065",
@@ -71576,7 +71990,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — Govinda Bhagavatpada is traditionally revered as the spiritual guru of Adi Shankaracharya.",
+      "B": "Incorrect — Gaudapada was the grand-guru of Shankaracharya, being preceptor of Govinda Bhagavatpada.",
+      "C": "Incorrect — Upavarsha was an ancient scholar mentioned in commentaries rather than Shankaracharya's guru.",
+      "D": "Incorrect — Patanjali was the legendary author of Yoga Sutras and ancient grammatical treatises."
+    }
   },
   {
     "id": "ac-2021-p2-q065",
@@ -71609,7 +72029,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — Section 23(1) vests the court with full discretion to determine the maintenance amount awarded.",
+      "B": "Incorrect — Court-appointed counselor facilitates mediation rather than having statutory discretion over maintenance amounts.",
+      "C": "Incorrect — Mutual consent agreements can be submitted, but statutory discretion under Section 23(1) rests with court.",
+      "D": "Incorrect — Court-appointed guardians represent minors and do not possess statutory discretion over maintenance awards."
+    }
   },
   {
     "id": "ac-2021-p3-q065",
@@ -71642,7 +72068,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Section 56 deals with establishment budgets and salary limits rather than completed audit reports.",
+      "B": "Correct — Section 59 explicitly lays down the requirement for auditors to send completed audit reports.",
+      "C": "Incorrect — Section 61 pertains to auditor powers of rectification and reporting illegal expenditures.",
+      "D": "Incorrect — Section 62 provides powers to Commissioner to institute proceedings upon discovering illegal expenditure."
+    }
   },
   {
     "id": "gsma-2021-eo-q065",
@@ -71681,7 +72113,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Incorrect — Satpura Range is a major hill range in central India but does not serve as source.",
+      "B": "Correct — Amarkantak Region in Madhya Pradesh is the celebrated origin source of Narmada, Sone, and Johila.",
+      "C": "Incorrect — Badrinath is a sacred pilgrimage center located near headwaters of Alaknanda River in Uttarakhand.",
+      "D": "Incorrect — Vindhya Range runs parallel to Narmada valley but is distinct from Amarkantak source region."
+    }
   },
   {
     "id": "eo-2021-p2-q066",
@@ -71714,7 +72152,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Bhima and Balarama are mighty heroes and brothers in epic lore with different divine origins.",
+      "B": "Correct — Divine sages Nara and Narayana incarnated in the Kuru and Yadu dynasties as Arjuna and Krishna.",
+      "C": "Incorrect — Manu and Shatrupa are primordial progenitors of mankind in Hindu cosmological narratives.",
+      "D": "Incorrect — Duryodhana and Dushashana represent Kaurava antagonists in the Mahabharata epic."
+    }
   },
   {
     "id": "ac-2021-p2-q066",
@@ -71747,7 +72191,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Additional Chief Judicial Magistrate is not the baseline designation stipulated under Section 7 of Act.",
+      "B": "Correct — Section 7 specifies no court inferior to Metropolitan Magistrate or Judicial Magistrate shall try offences.",
+      "C": "Incorrect — Chief Judicial Magistrate represents a higher tier than minimum Class I or Metropolitan Magistrate requirement.",
+      "D": "Incorrect — Sub-Divisional Judicial Magistrate is not the minimum jurisdictional threshold established under Section 7."
+    }
   },
   {
     "id": "ac-2021-p3-q066",
@@ -71780,7 +72230,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Regular expenditure complies with rules and does not require adverse flagging by statutory auditor.",
+      "B": "Incorrect — Inappropriate is a colloquial term whereas exact statutory terminology used in Section 60 is irregular.",
+      "C": "Correct — Section 60 specifically requires the auditor to specify all cases of irregular or illegal expenditure.",
+      "D": "Incorrect — Illicit refers generally to criminal acts, while Section 60 specifically employs the term irregular expenditure."
+    }
   },
   {
     "id": "gsma-2021-eo-q066",
@@ -71823,7 +72279,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Correct — Kumbhalgarh Hill and its renowned historic fortress are located in the state of Rajasthan.",
+      "B": "Incorrect — Punjab is an agrarian northern Indian state characterized by alluvial plains rather than hill forts.",
+      "C": "Incorrect — Madhya Pradesh is located in central India with distinct plateau geography and historical monuments.",
+      "D": "Incorrect — Uttar Pradesh is situated in the Indo-Gangetic plain region of northern India."
+    }
   },
   {
     "id": "eo-2021-p2-q067",
@@ -71856,7 +72318,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Full blood describes a specific biological relationship between relatives rather than general successor term.",
+      "B": "Incorrect — Marumakkattayam Law refers to historic matrilineal inheritance system of Kerala, not general successor.",
+      "C": "Correct — An heir is legally defined as any person entitled to succeed to intestate property under Act.",
+      "D": "Incorrect — Nambudri Law governs specific customs of Brahmin communities in Kerala rather than universal succession."
+    }
   },
   {
     "id": "ac-2021-p2-q067",
@@ -71889,7 +72357,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Section 23 sets forth general decrees and relief conditions rather than specific child custody provisions.",
+      "B": "Incorrect — Section 28 deals with enforcement and appeals of decrees rather than minor child custody petitions.",
+      "C": "Correct — Section 26 of the Hindu Marriage Act empowers parents to apply for child custody orders.",
+      "D": "Incorrect — Section 28A relates to enforcement of orders rather than substantive applications for child custody."
+    }
   },
   {
     "id": "ac-2021-p3-q067",
@@ -71922,7 +72396,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Correct — Section 61(2) outlines the specific statutory procedure under which an order of surcharge is passed.",
+      "B": "Incorrect — Section 60(1) pertains to auditor's duty to report irregularities rather than passing surcharge orders.",
+      "C": "Incorrect — Section 63(3) deals with audit agency specification and administrative rules rather than surcharge orders.",
+      "D": "Incorrect — Section 56(2) concerns budget approvals and financial estimates rather than surcharge liability."
+    }
   },
   {
     "id": "gsma-2021-eo-q067",
@@ -71961,7 +72441,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Correct — Baratang Island in the Andaman and Nicobar group contains the famous mud volcanoes of India.",
+      "B": "Incorrect — Barren Island is known as India's only active volcanic island rather than mud volcanoes.",
+      "C": "Incorrect — Havelock Island, officially Swaraj Dweep, is renowned for pristine beaches and scuba diving.",
+      "D": "Incorrect — North Bay Island is a popular tourist destination near Port Blair known for coral reefs."
+    }
   },
   {
     "id": "eo-2021-p2-q068",
@@ -71994,7 +72480,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — Bhagavata Purana is classified as one of the principal Mahapuranas in Hindu literature.",
+      "B": "Incorrect — Upapuranas are secondary puranic texts, whereas Bhagavata is a primary Mahapurana.",
+      "C": "Incorrect — Mahakavya refers to classical epic poetry like the Ramayana rather than a Puranic text.",
+      "D": "Incorrect — Itihasa designates historical epics like Mahabharata rather than Puranic mythological collections."
+    }
   },
   {
     "id": "ac-2021-p2-q068",
@@ -72027,7 +72519,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Police departments do not conduct public auctions for ownerless intestate estates under succession law.",
+      "B": "Incorrect — Government trusts do not automatically claim estates unless specified by statutory escheat provisions.",
+      "C": "Incorrect — Non-profit organizations have no legal right to claim intestate properties lacking lawful heirs.",
+      "D": "Correct — Under Section 29, property devolves upon the government by escheat when intestate dies without heirs."
+    }
   },
   {
     "id": "ac-2021-p3-q068",
@@ -72060,7 +72558,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Conviction relates to criminal penal judgments rather than civil surcharge orders under Section 61.",
+      "B": "Incorrect — Acquittal denotes finding an accused not guilty in criminal proceedings, not surcharge orders.",
+      "C": "Correct — Section 61(5) specifies that a surcharge order shall not bar a subsequent suit for accounts.",
+      "D": "Incorrect — Interim relief provides temporary court protection, which is distinct from final surcharge orders."
+    }
   },
   {
     "id": "gsma-2021-eo-q068",
@@ -72103,7 +72607,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Jabalpur is situated on the Narmada River in Madhya Pradesh, away from Kaliasot Dam.",
+      "B": "Incorrect — Udaipur is a major tourist city in Rajasthan known for its artificial lakes and palaces.",
+      "C": "Correct — Kaliasot Dam is an important water storage structure located near Bhopal in Madhya Pradesh.",
+      "D": "Incorrect — Cochin is a major port city located in the coastal state of Kerala."
+    }
   },
   {
     "id": "eo-2021-p2-q069",
@@ -72136,7 +72646,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Temples are sacred places of worship and were not designated as a residence for Kali.",
+      "B": "Incorrect — Yajnas represent sacred ritual sacrifices dedicated to deities, distinct from Kali's residence.",
+      "C": "Incorrect — Tirthas are holy pilgrimage centers held in high spiritual reverence across India.",
+      "D": "Correct — According to mythological texts, King Parikshit assigned gambling as a permissible residence for Kali."
+    }
   },
   {
     "id": "ac-2021-p2-q069",
@@ -72169,7 +72685,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — The Hindu Succession (Amendment) Act, 2005 granted daughters coparcenary rights by birth.",
+      "B": "Incorrect — Indian Succession Act governs general testamentary matters and does not confer coparcenary rights.",
+      "C": "Incorrect - Original Hindu Succession Act of 1956 predates 2005 amendment establishing daughter coparcenary status.",
+      "D": "Incorrect — Special Marriage Act provides for civil marriages across religions rather than Mitakshara coparcenary rules."
+    }
   },
   {
     "id": "ac-2021-p3-q069",
@@ -72202,7 +72724,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Correct — Section 62 empowers the Commissioner to institute necessary criminal proceedings upon illegal expenditure.",
+      "B": "Incorrect — While civil remedies exist, Section 62 specifically highlights initiation of necessary criminal proceedings.",
+      "C": "Incorrect — Imposing arbitrary monetary penalties directly is not the primary mechanism outlined in Section 62.",
+      "D": "Incorrect — Immediate removal from office follows separate administrative procedures under endowment statutes."
+    }
   },
   {
     "id": "gsma-2021-eo-q069",
@@ -72245,7 +72773,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Correct — Sri Krishnadevaraya Andhra Bhasha Nilayam was the first Telugu library established in Hyderabad.",
+      "B": "Incorrect — Saraswata Niketanam is a prominent historic library located in Vetapalem, Andhra Pradesh.",
+      "C": "Incorrect — Sarasvati Mahal Library is a historic royal collection located in Thanjavur, Tamil Nadu.",
+      "D": "Incorrect — Sri Rajaraja Andhra Bhasha Nilayam is a different institution established in subsequent periods."
+    }
   },
   {
     "id": "eo-2021-p2-q070",
@@ -72297,7 +72831,13 @@
         "paper": "Allied Paper-III: AP Endowments Act 30/1987 & Lands",
         "label": "EO Grade-III (2019)"
       }
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — District Collectors are administrative civil servants appointed by government, not removed by Parishad.",
+      "B": "Correct — Dharmika Parishad is statutorily empowered to remove a Mathadhipathi under endowment regulations.",
+      "C": "Incorrect — Commissioners are senior endowment department officials appointed directly by the state government.",
+      "D": "Incorrect — Executive Officers are managed through distinct departmental service rules rather than Parishad removal."
+    }
   },
   {
     "id": "ac-2021-p2-q070",
@@ -72330,7 +72870,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Restricting maintenance solely to legitimate children contradicts explicit inclusive language of Section 20(2).",
+      "B": "Correct — Section 20(2) entitles both legitimate and illegitimate children to claim maintenance during minority.",
+      "C": "Incorrect — Father's heirs lack statutory right to claim child maintenance under Section 20.",
+      "D": "Incorrect — Siblings are not covered as primary claimants for minor maintenance under this specific section."
+    }
   },
   {
     "id": "ac-2021-p3-q070",
@@ -72363,7 +72909,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Institutions are audited entities rather than designated auditing agency specified by government.",
+      "B": "Incorrect — Individual officers are distinct from formal auditing agency specified under Section 63.",
+      "C": "Incorrect — Persons in individual capacity are not designated as institutional audit body under the section.",
+      "D": "Correct — Section 63 mandates that the government shall specify the agency for carrying out specified audits."
+    }
   },
   {
     "id": "gsma-2021-eo-q070",
@@ -72402,7 +72954,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Correct — Chittoor was constituted as a separate administrative district of Andhra Pradesh in 1911.",
+      "B": "Incorrect — 1882 predates the formal formation of Chittoor district from North Arcot in 1911.",
+      "C": "Incorrect — 1858 marks the assumption of direct British Crown rule following the revolt of 1857.",
+      "D": "Incorrect — 1800 marks the cession of Ceded Districts to the British East India Company."
+    }
   },
   {
     "id": "eo-2021-p2-q071",
@@ -72435,7 +72993,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Adhvaryu is the sacrificial priest responsible for performing manual rites in Yajur Veda.",
+      "B": "Incorrect — Brahma is the supervising priest overseeing the entire Vedic sacrifice ceremony.",
+      "C": "Correct — Udgata is the designated priest or Rtvik who chants hymns of the Sama Veda.",
+      "D": "Incorrect — Hota is the priest responsible for reciting invocations from the Rig Veda."
+    }
   },
   {
     "id": "ac-2021-p2-q071",
@@ -72468,7 +73032,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Primary evidence refers to original documents produced for inspection, not verification statements.",
+      "B": "Incorrect — Affidavits are sworn statements governed by separate procedural rules under civil procedure code.",
+      "C": "Correct — Section 20(2) provides that verification statements in petitions may be referred as evidence.",
+      "D": "Incorrect — Reports are investigative or expert findings rather than petition verification statements referred at hearing."
+    }
   },
   {
     "id": "ac-2021-p3-q071",
@@ -72501,7 +73071,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Executive officers assist administration, but statutory duty under Section 64 rests on trustees.",
+      "B": "Correct — Section 64 places explicit statutory duty on trustees to give all assistance to auditors.",
+      "C": "Incorrect — Commissioners oversee audit reports rather than being primary duty-bound entity assisting auditors on-site.",
+      "D": "Incorrect — Mathadheesh holds religious positions and is distinct from statutory trustee duty outlined."
+    }
   },
   {
     "id": "gsma-2021-eo-q071",
@@ -72572,7 +73148,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Shaiva Agamas focus on worship and philosophy associated with Lord Shiva.",
+      "B": "Correct — Vaikhanasa and Pancharatra are prominent traditions belonging to the Vaishnava Agamas.",
+      "C": "Incorrect — Shakta Agamas are centered around the worship of the Divine Mother Shakti.",
+      "D": "Incorrect — Ganapatya Agamas pertain to traditions dedicated to Lord Ganesha."
+    }
   },
   {
     "id": "ac-2021-p2-q072",
@@ -72605,7 +73187,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Witnesses produce testimony but do not bear statutory legal burden of proof under Section 8A.",
+      "B": "Incorrect — Parents of victim are complainants and do not shoulder defendant's statutory burden of proof.",
+      "C": "Incorrect — The victim is not prosecuted and therefore does not carry burden of proof under Section 8A.",
+      "D": "Correct — Section 8A places the burden of proof on the person prosecuted for taking dowry."
+    }
   },
   {
     "id": "ac-2021-p3-q072",
@@ -72638,7 +73226,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Forty per cent exceeds statutory salary expenditure limit established under Section 57.",
+      "B": "Incorrect — Twenty per cent is lower than maximum ceiling permitted under statutory provision.",
+      "C": "Correct — Section 57 stipulates that establishment salaries shall not exceed thirty per cent annual income.",
+      "D": "Incorrect — Ten per cent is below thirty per cent statutory limit specified for establishment salaries."
+    }
   },
   {
     "id": "gsma-2021-eo-q072",
@@ -72680,7 +73274,13 @@
     "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
     "relatedUnitIds": [
       "g2-p-hist"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Correct — Eluru in Andhra Pradesh was historically famous for carpet manufacturing during the 19th century.",
+      "B": "Incorrect — Kurnool is a historical city in Rayalaseema known for other trade and mineral resources.",
+      "C": "Incorrect — Berhampur is located in neighboring Odisha and known for distinct handloom silk traditions.",
+      "D": "Incorrect — Peddapuram is a town in East Godavari district famous for textiles and historical agriculture."
+    }
   },
   {
     "id": "eo-2021-p2-q073",
@@ -72713,7 +73313,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — Traditional lists identify primordial figures like Manu and Shatarupa among creation narratives.",
+      "B": "Incorrect — Indra and Shachi represent celestial deities rather than mind-born sons of Brahma.",
+      "C": "Incorrect — Vashishtha and Arundhathi are revered rishi figures in epic lineages.",
+      "D": "Incorrect — Vasudeva and Yashoda are foster parents of Lord Krishna in Dwapara Yuga."
+    }
   },
   {
     "id": "ac-2021-p2-q073",
@@ -72746,7 +73352,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — Section 16 mandates that registered adoption documents are presumed valid unless disproved.",
+      "B": "Incorrect — Challenging is procedural step, whereas statutory evidentiary standard requires adoption to be disproved.",
+      "C": "Incorrect — Approval is unnecessary for legal presumption since registration establishes prima facie validity.",
+      "D": "Incorrect — Sufficient stamping relates to revenue stamp acts rather than substantive validity of adoption deeds."
+    }
   },
   {
     "id": "ac-2021-p3-q073",
@@ -72779,7 +73391,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Section 76 covers separate administrative or financial matters under endowment statute.",
+      "B": "Correct — Section 65 lays down liability of institutions and endowments to pay annual contributions.",
+      "C": "Incorrect — Section 83 pertains to different regulatory aspects of charitable institutions.",
+      "D": "Incorrect — Section 64 deals specifically with auditor assistance and facilities rather than contribution liability."
+    }
   },
   {
     "id": "gsma-2021-eo-q073",
@@ -72818,7 +73436,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Incorrect — Nizapatnam was another early Dutch trading post but Masulipatnam was primary first factory.",
+      "B": "Correct — Masulipatnam was the location where the Dutch established their first factory in Andhra Pradesh.",
+      "C": "Incorrect — Tenganapatnam is not historically recognized site of early Dutch factory in Andhra Pradesh.",
+      "D": "Incorrect — Poppacamal is a fictitious or distorted place name not matching Dutch colonial records."
+    }
   },
   {
     "id": "eo-2021-p2-q074",
@@ -72851,7 +73475,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Section 140 deals with separate miscellaneous or transitional provisions of the Act.",
+      "B": "Incorrect — Section 142 pertains to different administrative rules under endowment legislation.",
+      "C": "Incorrect — Section 145 covers distinct penal or supplementary clauses rather than Hundi shares.",
+      "D": "Correct — Section 144 of the 1987 Act explicitly addresses abolition of shares in Hundi."
+    }
   },
   {
     "id": "ac-2021-p2-q074",
@@ -72884,7 +73514,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Section 31 does not exist in the Hindu Succession Act, 1956.",
+      "B": "Correct — Section 30 of the Hindu Succession Act permits any Hindu to dispose property by will.",
+      "C": "Incorrect — Section 28 abolishes disease-based disqualifications rather than governing testamentary disposition.",
+      "D": "Incorrect — Section 29 governs escheat and failure of heirs rather than making of wills."
+    }
   },
   {
     "id": "ac-2021-p3-q074",
@@ -72917,7 +73553,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Correct — Section 65(2) requires Tirupathi Devasthanams to pay seven per cent of annual income.",
+      "B": "Incorrect — Six per cent is lower than statutory contribution percentage stipulated for TTD.",
+      "C": "Incorrect — Five per cent does not match statutory seven per cent rate prescribed for TTD.",
+      "D": "Incorrect — Three per cent is incorrect as Section 65(2) mandates higher contribution percentage."
+    }
   },
   {
     "id": "gsma-2021-eo-q074",
@@ -72960,7 +73602,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Silver was not primary gemstone commodity for which Golconda markets were globally famous.",
+      "B": "Incorrect — Gold trading occurred, but diamonds from Golconda mines were defining luxury export.",
+      "C": "Correct — Machilipatnam was world-renowned during the 1600s as a major trading hub for diamonds.",
+      "D": "Incorrect — Platinum was neither mined nor traded as commercial commodity during the 1600s."
+    }
   },
   {
     "id": "eo-2021-p2-q075",
@@ -72993,7 +73641,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — Tirumala Tirupati Devasthanams was officially established as an institution in 1932.",
+      "B": "Incorrect — 1947 marks Indian independence and does not correspond to establishment year of TTD.",
+      "C": "Incorrect — 1952 falls after enactment of foundational administrative statutes governing TTD.",
+      "D": "Incorrect — 1956 coincides with formation of Andhra Pradesh state rather than TTD's establishment."
+    }
   },
   {
     "id": "ac-2021-p2-q075",
@@ -73026,7 +73680,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Nikhil Kumar case dealt with different matrimonial disputes rather than cooling-off period.",
+      "B": "Incorrect — Romesh Chander vs Savitri addressed powers under Article 145 rather than waiting periods.",
+      "C": "Correct — Amardeep Singh vs Harveen Kaur held that six months waiting period is not mandatory.",
+      "D": "Incorrect — Durga Prasanna Tripathy involved cruelty and desertion rather than waiving divorce cooling periods."
+    }
   },
   {
     "id": "ac-2021-p3-q075",
@@ -73059,7 +73719,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Maintenance costs are covered under separate operational budgets rather than this specific audit fee.",
+      "B": "Incorrect — Facilities rendered does not match statutory cost item specified in Section 65(4).",
+      "C": "Incorrect — Visiting officer expenses are not designated statutory purpose of this 1.5 percent levy.",
+      "D": "Correct — Section 65(4) requires every institution to pay one and half per cent for auditing accounts."
+    }
   },
   {
     "id": "gsma-2021-eo-q075",
@@ -73102,7 +73768,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — Muhammad Azam Shah was a Mughal prince, not reigning emperor who conquered Golconda.",
+      "B": "Correct — Mughal Emperor Aurangzeb successfully annexed and acquired the Golconda kingdom in 1687.",
+      "C": "Incorrect — Shah Jahan ruled prior to 1687 and was not emperor who finally conquered Golconda.",
+      "D": "Incorrect — Bahadur Shah II was last Mughal emperor, reigning long after 1687 campaign."
+    }
   },
   {
     "id": "eo-2021-p2-q076",
@@ -73135,7 +73807,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Vishwamitra was a prominent mentor to Rama and Lakshmana during their youth.",
+      "B": "Incorrect - Vashishtha served as royal preceptor of the Ikshvaku dynasty in epic accounts.",
+      "C": "Incorrect — Valmiki authored epic Ramayana rather than performing Dasaratha's ritual sacrifice.",
+      "D": "Correct — Sage Rushyasrunga performed the Putreshti Yaga for King Dasaratha in epic narrative."
+    }
   },
   {
     "id": "ac-2021-p2-q076",
@@ -73168,7 +73846,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — Ancestral debts are governed by separate liability rules rather than personal covenant restriction.",
+      "B": "Incorrect — Paternal debts involve customary pious obligation doctrines distinct from Section 8 restrictions.",
+      "C": "Incorrect — Different rights and duties do not form specific prohibited contractual binding under Section 8.",
+      "D": "Correct — Section 8 explicitly states that natural guardians can in no case bind minors by personal covenants."
+    }
   },
   {
     "id": "ac-2021-p3-q076",
@@ -73201,7 +73885,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Audit assistance duties are covered under Section 64 rather than Section 65-A.",
+      "B": "Incorrect — Assessment of contribution is regulated under Section 65 rather than Section 65-A.",
+      "C": "Incorrect — Institutional liability for costs is detailed under separate financial provisions.",
+      "D": "Correct — Section 65-A of the AP Hindu Religious Endowment Act deals with salaries of archakas and servants."
+    }
   },
   {
     "id": "gsma-2021-eo-q076",
@@ -73244,7 +73934,13 @@
     "relatedUnitIds": [
       "g1-p2-ca",
       "g2-p-ca"
-    ]
+    ],
+    "optionExplanations": {
+      "A": "Incorrect — 1825 is too early for Veeresalingam's journalistic activities in Andhra social reform.",
+      "B": "Incorrect — 1885 marks founding year of Indian National Congress rather than this journal.",
+      "C": "Incorrect — 1848 predates active reform period of Veeresalingam's public career.",
+      "D": "Correct — Kandukuri Veeresalingam established the social reform journal Vivekavardhini in 1874."
+    }
   },
   {
     "id": "ac-2021-p2-q077",
@@ -73277,7 +73973,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p2_hindu_law.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Correct — Section 22(2) provides that dependants are entitled to maintenance from those who take estate.",
+      "B": "Incorrect — Possession or charge is descriptive, whereas exact statutory term is estate.",
+      "C": "Incorrect — Management and control does not replace statutory entitlement derived directly from estate.",
+      "D": "Incorrect — Claim is procedural demand rather than substantive property mass termed estate."
+    }
   },
   {
     "id": "ac-2021-p3-q077",
@@ -73310,7 +74012,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2021_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-III).",
+    "optionExplanations": {
+      "A": "Incorrect — Deputy Commissioners exercise regional jurisdiction, whereas fund is vested with Commissioner.",
+      "B": "Correct — Section mandates that salary fund for archakas and office holders shall be vested with Commissioner.",
+      "C": "Incorrect — Vesting is established with departmental Commissioner rather than directly with general government.",
+      "D": "Incorrect — Charitable fund is a general term not matching specific statutory vesting authority."
+    }
   },
   {
     "id": "gsma-2021-eo-q077",
@@ -73349,7 +74057,13 @@
       "ipo",
       "aswo_bc_welfare"
     ],
-    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers."
+    "overlapNote": "Shared 10-unit GSMA Paper-I syllabus across EO Grade-III, AEE, IPO & Welfare Officers.",
+    "optionExplanations": {
+      "A": "Correct — Krishna District Association was formed in 1892 to organize public opinion and fight social issues.",
+      "B": "Incorrect — 1898 is later than actual establishment year of Krishna District Association.",
+      "C": "Incorrect — 1865 predates organized nationalist and political associations in Krishna district.",
+      "D": "Incorrect — 1845 is far too early for organized political associations in colonial Andhra."
+    }
   },
   {
     "id": "eo-2021-p2-q078",
@@ -73382,7 +74096,13 @@
     "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "eo_2021_p2_hindu_final.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II)."
+    "overlapNote": "Exam-specific syllabus (EO Grade-III CBRT Paper-II).",
+    "optionExplanations": {
+      "A": "Incorrect — 18 is fewer than total number of questions contained in Vaikhanasa Kalpasutra.",
+      "B": "Correct — Vaikhanasa Kalpasutra comprises 32 questions or sections detailing ritual observances.",
+      "C": "Incorrect — 40 exceeds exact traditional count of 32 questions in the text.",
+      "D": "Incorrect — 48 is higher than standard 32 questions recognized in Vaikhanasa Kalpasutra."
+    }
   },
   {
     "id": "ac-2021-p2-q078",
@@ -134177,10 +134897,20 @@
     "questionType": "mcq",
     "questionText": "Which team won the 2017 – 18 La Liga season ?",
     "options": [
-      "Final Key Answer: FC Barcelona"
+      "A) Atlético Madrid",
+      "B) FC Barcelona",
+      "C) Real Madrid CF",
+      "D) Sevilla FC"
     ],
-    "finalAnswer": "FC Barcelona",
-    "answerExplanation": "Correct answer: FC Barcelona. Verified from APPSC Final Key for \"4. Current Affairs (30M)\". [Source: Press Information Bureau (PIB) & I&PR Andhra Pradesh — PIB National/International & AP State Current Events]",
+    "finalAnswer": "B",
+    "answerExplanation": "Correct answer: FC Barcelona (option B). The APPSC final key identifies FC Barcelona. The exact-stem source identifies this as an APPSC Group 2 paper and lists the four choices; it also notes Barcelona won the title with four matches to spare, with Atlético Madrid as runner-up and Real Madrid as the defending champion.",
+    "optionExplanations": {
+      "A": "Atlético Madrid finished as runner-up in the 2017–18 season, not the champion.",
+      "B": "FC Barcelona won the 2017–18 La Liga title.",
+      "C": "Real Madrid were the defending champions; FC Barcelona won the 2017–18 season.",
+      "D": "Sevilla FC was not the 2017–18 champion; the cited source identifies FC Barcelona as the winner."
+    },
+    "optionsSourceUrl": "https://testbook.com/question-answer/which-team-won-the-2017-18-la-liga-season--618bdbaf29d4ce905923172b",
     "keyStatus": "verified_final_key",
     "subject": "Current Affairs",
     "topic": "4. Current Affairs (30M)",

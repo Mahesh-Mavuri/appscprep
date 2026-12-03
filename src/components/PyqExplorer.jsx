@@ -47,6 +47,60 @@ import {
 } from '../lib/constants';
 import MultiSelectFilter from './MultiSelectFilter';
 
+function OptionExplanations({ question }) {
+  const explanations = question.optionExplanations;
+  if (!explanations || !Array.isArray(question.options)) return null;
+
+  const rows = question.options
+    .map((option, index) => {
+      const letter = getOptionLetter(option, index);
+      const explanation = explanations[letter];
+      return explanation ? { letter, option, explanation } : null;
+    })
+    .filter(Boolean);
+
+  if (rows.length === 0) return null;
+
+  return (
+    <div
+      className="xs"
+      aria-label="Option-by-option explanations"
+      style={{
+        display: 'grid',
+        gap: 7,
+        marginTop: 9,
+        padding: '9px 10px',
+        border: '1px solid var(--border)',
+        borderRadius: 8,
+      }}
+    >
+      <strong>Option-by-option explanations</strong>
+      {rows.map(({ letter, option, explanation }) => (
+        <div key={letter} style={{ color: 'var(--text-secondary)', lineHeight: 1.5 }}>
+          <strong style={{ color: 'var(--text)' }}>{option}</strong>
+          <div>{explanation}</div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function OptionsSource({ question }) {
+  if (!question.optionsSourceUrl) return null;
+
+  return (
+    <a
+      href={question.optionsSourceUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="xs muted"
+      style={{ display: 'inline-flex', alignItems: 'center', gap: 3, marginTop: 7 }}
+    >
+      Recovered options source <ExternalLink size={11} />
+    </a>
+  );
+}
+
 const DEFAULT_FILTERS = {
   search: '',
   examIds: [],
@@ -443,6 +497,7 @@ export default function PyqExplorer({
             q.id,
             q.questionText,
             ...(q.options || []),
+            ...Object.values(q.optionExplanations || {}),
             q.answerExplanation,
             q.topic,
             q.subject,
@@ -1462,7 +1517,9 @@ export default function PyqExplorer({
                     <span>
                       {q.questionType === 'descriptive' || q.keyStatus === 'descriptive_mains'
                         ? 'Descriptive Mains prompt (no A/B/C/D options) — inspect the Model Answer Framework below.'
-                        : 'Commission Final-Key only question (APPSC published the official answer without A/B/C/D option choices).'}
+                        : q.keyStatus === 'deleted_by_appsc'
+                          ? 'Question deleted in the APPSC Final Key; no answer choices are shown.'
+                          : 'Full option choices are not available in this record; the recorded answer and reference are shown below.'}
                     </span>
                     {q.finalAnswer && q.keyStatus !== 'deleted_by_appsc' && (
                       <div style={{ display: 'flex', gap: 6 }}>
@@ -1551,6 +1608,9 @@ export default function PyqExplorer({
                         {q.answerExplanation}
                       </p>
                     )}
+
+                    <OptionExplanations question={q} />
+                    {showAnswer && <OptionsSource question={q} />}
 
                     {(() => {
                       const srcObj = sourceById.get(q.sourceId);
@@ -1908,6 +1968,8 @@ function QuestionDetailDrawer({
                 })}
               </div>
             )}
+            <OptionExplanations question={q} />
+            <OptionsSource question={q} />
           </div>
 
           {/* Official Answer & Explanation */}
