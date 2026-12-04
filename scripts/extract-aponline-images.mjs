@@ -143,5 +143,43 @@ async function processPdf(name, pdfPath, jsonPath) {
   console.log(`[OCR] ${name}: saved ${outJson}`);
 }
 
-await processPdf('elec_inspector_2024_p2', 'raw_backup/pdfs/aee/elec_inspector_2024_p2_final.pdf', 'raw_backup/parsed_aponline/elec_inspector_2024_p2.json');
-await processPdf('ipo_2022_p2', 'raw_backup/pdfs/ipo/ipo_2022_p2_final.pdf', 'raw_backup/parsed_aponline/ipo_2022_p2.json');
+const jobs = [
+  {
+    name: 'elec_inspector_2024_p2',
+    pdf: 'raw_backup/pdfs/aee/elec_inspector_2024_p2_final.pdf',
+    json: 'raw_backup/parsed_aponline/elec_inspector_2024_p2.json',
+  },
+  {
+    name: 'ipo_2022_p2',
+    pdf: 'raw_backup/pdfs/ipo/ipo_2022_p2_final.pdf',
+    json: 'raw_backup/parsed_aponline/ipo_2022_p2.json',
+  },
+  {
+    name: 'aswo_2019_p1_gsma',
+    pdf: 'raw_backup/pdfs/welfare/aswo_2019_p1_gsma_final.pdf',
+    json: 'raw_backup/parsed_aponline/aswo_2019_p1.json',
+  },
+  {
+    name: 'pl_2023_chem',
+    pdf: 'raw_backup/pdfs/ipo/pl_2023_chem_final.pdf',
+    json: 'raw_backup/parsed_aponline/pl_2023_chem.json',
+  },
+  {
+    name: 'pl_2023_cs',
+    pdf: 'raw_backup/pdfs/ipo/pl_2023_cs_final.pdf',
+    json: 'raw_backup/parsed_aponline/pl_2023_cs.json',
+  },
+];
+
+const requestedJob = process.argv[2];
+const selectedJobs = requestedJob
+  ? jobs.filter((job) => job.name === requestedJob)
+  : jobs.slice(0, 2);
+
+if (requestedJob && selectedJobs.length === 0) {
+  throw new Error(`Unknown APOnline image-extraction job: ${requestedJob}`);
+}
+
+for (const job of selectedJobs) {
+  await processPdf(job.name, job.pdf, job.json);
+}

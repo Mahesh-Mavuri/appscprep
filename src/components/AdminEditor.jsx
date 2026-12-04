@@ -714,7 +714,7 @@ export default function AdminEditor({
                 <input
                   type="text"
                   className="input"
-                  placeholder="A / B / C / D or Deleted"
+                  placeholder="A / B / C / D, multiple letters, or Deleted"
                   value={form.finalAnswer}
                   onChange={(e) => updateField('finalAnswer', e.target.value)}
                 />

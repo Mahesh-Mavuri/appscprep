@@ -26,6 +26,7 @@ import {
 import {
   formatQuestionAppearanceTooltip,
   getCanonicalPaperLabel,
+  getAcceptedAnswerLetters,
   getExamShortName,
   getOptionLetter,
   hasSelectableMcqOptions,
@@ -215,6 +216,7 @@ export default function TodayRevisionView({
   function renderInteractiveQuestionRow(q, att = null, recallReason = '') {
     const isRevealed = revealedIds.has(q.id);
     const official = (q.finalAnswer || '').trim().toUpperCase();
+    const officialAnswers = getAcceptedAnswerLetters(q.finalAnswer);
     const srsEntry = srsMap[q.id];
     const hideOptsNow = activeRecallHideOpts && !isRevealed;
     const appearanceTip = formatQuestionAppearanceTooltip(q);
@@ -329,9 +331,13 @@ export default function TodayRevisionView({
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 6 }}>
             {q.options.map((opt, idx) => {
               const letter = getOptionLetter(opt, idx);
-              const isAns = isRevealed && official && letter === official;
+              const isAns = isRevealed && officialAnswers.includes(letter);
               const isPicked = att?.selected === letter;
-              const isWrongPicked = isRevealed && isPicked && official && letter !== official;
+              const isWrongPicked =
+                isRevealed &&
+                isPicked &&
+                officialAnswers.length > 0 &&
+                !officialAnswers.includes(letter);
               return (
                 <button
                   key={idx}
@@ -350,7 +356,9 @@ export default function TodayRevisionView({
                       : {}),
                   }}
                   onClick={() => {
-                    const correct = official ? letter === official : null;
+                    const correct = officialAnswers.length
+                      ? officialAnswers.includes(letter)
+                      : null;
                     setSessionPinnedIds((prev) => new Set(prev).add(q.id));
                     onRecordAttempt?.(q.id, letter, correct);
                     setRevealedIds((prev) => new Set(prev).add(q.id));

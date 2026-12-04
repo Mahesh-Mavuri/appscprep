@@ -40,6 +40,7 @@
 ```
 `optionExplanations` is optional and keyed by option letter. It is shown after the answer is revealed, and its content is searchable. Keep only source-supported explanations; do not infer missing answer choices. `sourceChapter` and `sourceUrl` continue to provide the study chapter and reference; Drive links resolve through the user's configured/synced Drive files.
 `optionsSourceUrl` is optional and points to the source used to recover or verify the listed choices. The app displays it separately from the study/reference link.
+When an official key accepts more than one alternative answer, `finalAnswer` may contain a comma-separated list of letters, such as `"A, B, C"`. Each listed option is scored and displayed as correct.
 
 Allowed `examId` values:
 - `group1`, `group2`, `aee_electrical`, `ipo`, `aswo_bc_welfare`, `eo_grade3`

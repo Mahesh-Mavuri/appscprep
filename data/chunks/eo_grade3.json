@@ -17450,23 +17450,31 @@
     "questionType": "mcq",
     "questionText": "The Government has constituted the following Commission to review and suggest measures for better management of Institutions and Endowments:",
     "options": [
-      "Final Key Answer: Justice Sri Challa Kondaiah, Retd.Chief Justice of High Court of A.P."
+      "A) Fazlali Commission",
+      "B) Dhar Commission",
+      "C) Justice Shri Challa Kondaiah Commission",
+      "D) Reddy Commission"
     ],
-    "finalAnswer": "Justice Sri Challa Kondaiah, Retd.Chief Justice of High Court of A.P.",
-    "answerExplanation": "Official APPSC Final Key: \"Justice Sri Challa Kondaiah, Retd.Chief Justice of High Court of A.P.\". Verified against Shad-Darshanas, Bhakti Gurus & Vedanta Schools.",
+    "finalAnswer": "C",
+    "answerExplanation": "The official 2019 final key names Justice Sri Challa Kondaiah, retired Chief Justice of the Andhra Pradesh High Court. APPSC?s official 2021 initial paper repeats the question and marks option C. Study the Act?s historical background and institutional reform context.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
-    "syllabusUnitId": "eo-p2-u08",
-    "syllabusUnitTitle": "Unit 08: Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
+    "topic": "Commission reviewing management of institutions and endowments",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "Shad-Darshanas, Bhakti Gurus & Vedanta Schools",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 ? historical reform commission",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "Not the commission named in the official final key.",
+      "B": "Not the commission named in the official final key.",
+      "C": "Correct ? this is the commission named in the official final key.",
+      "D": "Not the commission named in the official final key."
+    }
   },
   {
     "id": "ac-2019-p3-q002",
@@ -17750,23 +17758,31 @@
     "questionType": "mcq",
     "questionText": "The Revenue Divisional Officer either suo-moto or an application of the Trustee E.O. or the Commissioner, etc., resume the following lands:",
     "options": [
-      "Final Key Answer: Inam lands"
+      "A) Inam land",
+      "B) Personal land",
+      "C) Public land",
+      "D) Cultivation land"
     ],
-    "finalAnswer": "Inam lands",
-    "answerExplanation": "Official APPSC Final Key: \"Inam lands\". Verified against AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86.",
+    "finalAnswer": "A",
+    "answerExplanation": "The official 2019 final key gives Inam lands. The same question appears in APPSC?s official 2021 initial paper as Q48, with Inam land marked correct. Study the Endowments Act land provisions, Sections 75?86.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
-    "syllabusUnitId": "eo-p2-u12",
-    "syllabusUnitTitle": "Unit 12: Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
+    "topic": "Endowment land resumption (Sections 75?86)",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP ROR Act 1971 & AP Endowments Act 30/1987 Sections 75?86",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "Correct ? Inam land is the category named in both official keys for resumption.",
+      "B": "Personal land is not the land category named by the official key.",
+      "C": "Public land is a general category; the keyed statutory category is Inam land.",
+      "D": "Cultivation land describes land use, not the specific land category named by the key."
+    }
   },
   {
     "id": "ac-2019-p3-q012",
@@ -17870,23 +17886,33 @@
     "questionType": "mcq",
     "questionText": "U/s.29 of the Endowments Act, the following persons are appointed :",
     "options": [
-      "Final Key Answer: The Executive Officer"
+      "A) The Chairman of TTD",
+      "B) The Deputy Commissioner",
+      "C) The Executive Officer",
+      "D) Administrative Staff"
     ],
-    "finalAnswer": "The Executive Officer",
-    "answerExplanation": "Official APPSC Final Key: \"The Executive Officer\". Verified against AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86.",
+    "finalAnswer": "C",
+    "answerExplanation": "The official 2019 final key gives The Executive Officer. APPSC?s official 2021 initial paper repeats the Section 29 question and marks option C. Study Section 29, appointment and duties of Executive Officers.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
-    "syllabusUnitId": "eo-p2-u12",
-    "syllabusUnitTitle": "Unit 12: Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
+    "topic": "Appointment of Executive Officers (Section 29)",
+    "syllabusUnitId": "eo-p2-u11",
+    "syllabusUnitTitle": "Unit 11: 11. Duties of Executive Officers of Endowment Institutions (Section 29 of Endowments Act, 30/87).",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 Section 29 ? Appointment of Executive Officers",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "The TTD Chairman is not the post appointed under Section 29.",
+      "B": "The Deputy Commissioner is a different departmental office.",
+      "C": "Correct ? Section 29 concerns appointment of the Executive Officer.",
+      "D": "Administrative staff is a broad staff category, not the post named in Section 29."
+    }
   },
   {
     "id": "ac-2019-p3-q016",
@@ -17960,23 +17986,31 @@
     "questionType": "mcq",
     "questionText": "The authority competent to prepare the code of conduct for the Trustee, Archaka and other office holders:",
     "options": [
-      "Final Key Answer: The Commissioner"
+      "A) The Commissioner",
+      "B) The Board of Trustees",
+      "C) The Endowment Tribunal",
+      "D) Mathadhipathi"
     ],
-    "finalAnswer": "The Commissioner",
-    "answerExplanation": "Official APPSC Final Key: \"The Commissioner\". Verified against Shad-Darshanas, Bhakti Gurus & Vedanta Schools.",
+    "finalAnswer": "A",
+    "answerExplanation": "The official 2019 final key names the Commissioner. APPSC?s official 2021 initial paper repeats this question; Section 13 assigns preparation of the code of conduct to the Commissioner. Study Section 13.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
-    "syllabusUnitId": "eo-p2-u08",
-    "syllabusUnitTitle": "Unit 08: Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
+    "topic": "Code of conduct authority (Section 13)",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "Shad-Darshanas, Bhakti Gurus & Vedanta Schools",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 Section 13 ? Code of conduct",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "Correct ? Section 13 assigns code-of-conduct preparation to the Commissioner.",
+      "B": "The Board of Trustees governs an institution but is not the authority named for preparing this code.",
+      "C": "The Endowments Tribunal is a judicial forum, not the code-preparing authority.",
+      "D": "A Mathadhipathi heads a Mutt; that role is not the authority named in Section 13."
+    }
   },
   {
     "id": "ac-2019-p3-q019",
@@ -18080,23 +18114,33 @@
     "questionType": "mcq",
     "questionText": "Authority competent to file a case of encroachment U/s.85 of the Endowments Act is :",
     "options": [
-      "Final Key Answer: The Dy. Commissioner"
+      "A) the executive officer",
+      "B) the deputy commissioner",
+      "C) the board of trustees",
+      "D) the government"
     ],
-    "finalAnswer": "The Dy. Commissioner",
-    "answerExplanation": "Official APPSC Final Key: \"The Dy. Commissioner\". Verified against AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86.",
+    "finalAnswer": "B",
+    "answerExplanation": "The official 2019 final key identifies the Deputy Commissioner. APPSC?s official 2021 initial paper repeats the Section 85 question and marks option B. Study Section 85 and the authority responsible for initiating encroachment proceedings.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
+    "topic": "Authority to file a Section 85 encroachment case",
     "syllabusUnitId": "eo-p2-u12",
-    "syllabusUnitTitle": "Unit 12: Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
+    "syllabusUnitTitle": "Unit 12: 12. Basic knowledge on Land Records – Law relating to Endowments Lands, [ROR Act (Record of Rights in Land a...",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 Section 85 ? Encroachment proceedings",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "An Executive Officer manages an institution; the official key does not identify this post as the filing authority.",
+      "B": "Correct ? the official keys identify the Deputy Commissioner for a Section 85 case.",
+      "C": "A Board of Trustees governs an institution; it is not the authority named in the official key.",
+      "D": "The Government is not the authority named in the official key."
+    }
   },
   {
     "id": "ac-2019-p3-q023",
@@ -18170,23 +18214,31 @@
     "questionType": "mcq",
     "questionText": "“ Chairman ” of the Endowments Tribunal means:",
     "options": [
-      "Final Key Answer: Judicial Officer not below the rank of District Judge"
+      "A) Minister of Endowments",
+      "B) Endowment Commissioner",
+      "C) Deputy Commissioner",
+      "D) Judicial officer not below the rank of District Judge"
     ],
-    "finalAnswer": "Judicial Officer not below the rank of District Judge",
-    "answerExplanation": "Official APPSC Final Key: \"Judicial Officer not below the rank of District Judge\". Verified against AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86.",
+    "finalAnswer": "D",
+    "answerExplanation": "The official 2019 final key requires a judicial officer not below the rank of District Judge. The same question and answer appear in APPSC?s official 2021 initial paper. Study the Act?s Endowments Tribunal provisions.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
-    "syllabusUnitId": "eo-p2-u12",
-    "syllabusUnitTitle": "Unit 12: Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
+    "topic": "Endowments Tribunal composition",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 ? Endowments Tribunal composition",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "The Minister is an executive office-holder, not the judicial qualification specified for the Tribunal chair.",
+      "B": "The Endowment Commissioner is an administrative officer, not the required judicial officer.",
+      "C": "A Deputy Commissioner is not the judicial rank stated in the key.",
+      "D": "Correct ? the chair must be a judicial officer at least at District Judge rank."
+    }
   },
   {
     "id": "ac-2019-p3-q026",
@@ -18500,23 +18552,31 @@
     "questionType": "mcq",
     "questionText": "Any person aggrieved by an entry or omission in the register maintained U/s.43 may apply to the following authority:",
     "options": [
-      "Final Key Answer: The Endowments Tribunal"
+      "A) Endowments Tribunal",
+      "B) The Commissioner",
+      "C) The Civil Court",
+      "D) The Municipality"
     ],
-    "finalAnswer": "The Endowments Tribunal",
-    "answerExplanation": "Official APPSC Final Key: \"The Endowments Tribunal\". Verified against Shad-Darshanas, Bhakti Gurus & Vedanta Schools.",
+    "finalAnswer": "A",
+    "answerExplanation": "The official 2019 final key gives the Endowments Tribunal. APPSC?s official 2021 initial Paper-III repeats the register-entry question under Section 45 and marks the Tribunal. Study Sections 43?45.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
-    "syllabusUnitId": "eo-p2-u08",
-    "syllabusUnitTitle": "Unit 08: Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
+    "topic": "Endowment register entries and Tribunal applications (Sections 43?45)",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "Shad-Darshanas, Bhakti Gurus & Vedanta Schools",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 Sections 43?45 ? Registers and Tribunal applications",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/Gazetted_19_2021/InitialKeys/Paper%20III%20Hindu%20Religious%20Endowments%20Act_8277882.pdf",
+    "optionExplanations": {
+      "A": "Correct ? Section 45 directs applications about Section 43 register entries to the Endowments Tribunal.",
+      "B": "The Commissioner is not the forum specified in Section 45 for this application.",
+      "C": "The Act names the specialized Endowments Tribunal, not the Civil Court, for this application.",
+      "D": "A Municipality has no role in modifying the statutory endowment register."
+    }
   },
   {
     "id": "ac-2019-p3-q037",
@@ -18560,23 +18620,31 @@
     "questionType": "mcq",
     "questionText": "“ Religious Charity ” means:",
     "options": [
-      "Final Key Answer: Public charity which associates with Hindu festival"
+      "A) public charity that is associated with Hindu festival",
+      "B) public charity that is associated with all festivals",
+      "C) property and religious offerings whether in cash or kind",
+      "D) a person whether known as mathadhipati, mohant or dharmakarta"
     ],
-    "finalAnswer": "Public charity which associates with Hindu festival",
-    "answerExplanation": "Official APPSC Final Key: \"Public charity which associates with Hindu festival\". Verified against Shad-Darshanas, Bhakti Gurus & Vedanta Schools.",
+    "finalAnswer": "A",
+    "answerExplanation": "The official 2019 final key defines religious charity as a public charity associated with a Hindu festival. The same definition and option A appear in APPSC?s official 2021 initial paper. Study Section 2, definitions.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
-    "syllabusUnitId": "eo-p2-u08",
-    "syllabusUnitTitle": "Unit 08: Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
+    "topic": "Definition of religious charity (Section 2)",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "Shad-Darshanas, Bhakti Gurus & Vedanta Schools",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 Section 2 ? Definitions: religious charity",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "Correct ? this matches the keyed definition of religious charity.",
+      "B": "This expands the definition to all festivals; that is not the wording in the key.",
+      "C": "This describes property or offerings, not the definition of religious charity.",
+      "D": "This describes a person or office-holder, not a charity."
+    }
   },
   {
     "id": "ac-2019-p3-q039",
@@ -18680,23 +18748,33 @@
     "questionType": "mcq",
     "questionText": "The salary of the Executive Officer working in the Charitable & Religious Institution shall be paid from the following fund:",
     "options": [
-      "Final Key Answer: Section 69 Fund"
+      "A) Section 69 Fund",
+      "B) Common Good Fund",
+      "C) Surplus Funds",
+      "D) Employees Welfare Fund"
     ],
-    "finalAnswer": "Section 69 Fund",
-    "answerExplanation": "Official APPSC Final Key: \"Section 69 Fund\". Verified against AP Act 30/1987 Section 29 & Duties of EO.",
+    "finalAnswer": "A",
+    "answerExplanation": "The official 2019 final key identifies the Section 69 Fund. APPSC?s official 2021 initial paper repeats the salary-fund question and marks this option. Study Section 69 and the Act?s fund-allocation provisions.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Duties of Executive Officers (Section 29 of Endowments Act, 30/87)",
-    "syllabusUnitId": "eo-p2-u11",
-    "syllabusUnitTitle": "Unit 11: Duties of Executive Officers (Section 29 of Endowments Act, 30/87)",
+    "topic": "Executive Officer salary fund (Section 69)",
+    "syllabusUnitId": "eo-p2-u10",
+    "syllabusUnitTitle": "Unit 10: 10. Sources of Income for Temples and Charitable Institutions. Allocation of funds of Endowment Institutions...",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "AP Act 30/1987 Section 29 & Duties of EO",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 Section 69 ? Executive Officer salary fund",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "Correct ? the official keys identify the Section 69 Fund as the salary source.",
+      "B": "The Common Good Fund is a separate fund and is not the keyed salary source.",
+      "C": "Surplus Funds are not the fund specified by the official keys.",
+      "D": "The Employees Welfare Fund is distinct from the salary fund specified in the key."
+    }
   },
   {
     "id": "ac-2019-p3-q043",
@@ -18830,23 +18908,31 @@
     "questionType": "mcq",
     "questionText": "“ Dharmika Parishad ” is constituted under the following provisions of the Endowments Act:",
     "options": [
-      "Final Key Answer: Section 152"
+      "A) Section 65",
+      "B) Section 79",
+      "C) Section 149",
+      "D) Section 152"
     ],
-    "finalAnswer": "Section 152",
-    "answerExplanation": "Official APPSC Final Key: \"Section 152\". Verified against AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86.",
+    "finalAnswer": "D",
+    "answerExplanation": "The official 2019 final key identifies Section 152. APPSC?s official 2021 initial paper repeats the question and marks Section 152. Study Section 152, constitution of the Dharmika Parishad.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
-    "syllabusUnitId": "eo-p2-u12",
-    "syllabusUnitTitle": "Unit 12: Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
+    "topic": "Dharmika Parishad constitution (Section 152)",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 Section 152 ? Dharmika Parishad",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "Section 65 is not the provision identified by the official keys for constituting the Parishad.",
+      "B": "Section 79 is not the provision identified by the official keys for constituting the Parishad.",
+      "C": "Section 149 is not the provision identified by the official keys for constituting the Parishad.",
+      "D": "Correct ? Section 152 is the provision named in both official keys."
+    }
   },
   {
     "id": "ac-2019-p3-q048",
@@ -19160,23 +19246,31 @@
     "questionType": "mcq",
     "questionText": "“ Dharmika Parishad ” may suo-moto or on an application remove the following:",
     "options": [
-      "Final Key Answer: The Mathadhipathi"
+      "A) District Collector",
+      "B) Mathadhipathi",
+      "C) Commissioner",
+      "D) Executive Officer"
     ],
-    "finalAnswer": "The Mathadhipathi",
-    "answerExplanation": "Official APPSC Final Key: \"The Mathadhipathi\". Verified against Shad-Darshanas, Bhakti Gurus & Vedanta Schools.",
+    "finalAnswer": "B",
+    "answerExplanation": "The official 2019 final key names the Mathadhipathi. APPSC?s official 2021 initial paper repeats the question and marks the Mathadhipathi. Study the Dharmika Parishad powers under Section 51.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
-    "syllabusUnitId": "eo-p2-u08",
-    "syllabusUnitTitle": "Unit 08: Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
+    "topic": "Dharmika Parishad removal powers (Section 51)",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "Shad-Darshanas, Bhakti Gurus & Vedanta Schools",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 Section 51 ? Dharmika Parishad powers",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "The District Collector is not the office named in the final key for this removal power.",
+      "B": "Correct ? the official keys identify the Mathadhipathi.",
+      "C": "The Commissioner is a separate departmental office, not the person named in the key.",
+      "D": "The Executive Officer is a distinct post and is not the answer in the key."
+    }
   },
   {
     "id": "ac-2019-p3-q059",
@@ -19580,23 +19674,33 @@
     "questionType": "mcq",
     "questionText": "Common Good Fund shall vest in a Committee constituted by :",
     "options": [
-      "Final Key Answer: The Government"
+      "A) Assistant commissioner",
+      "B) Executive officer",
+      "C) Chairman",
+      "D) Government"
     ],
-    "finalAnswer": "The Government",
-    "answerExplanation": "Official APPSC Final Key: \"The Government\". Verified against AP Act 30/1987 Section 57 & Financial Administration.",
+    "finalAnswer": "D",
+    "answerExplanation": "The official 2019 final key identifies the Government. APPSC?s official 2021 initial paper repeats the Common Good Fund question and marks Government. Study the Act?s Common Good Fund and fund-allocation provisions.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Sources of Income & Fund Allocation (Section 57 of Endowments Act, 30/87)",
+    "topic": "Common Good Fund administration",
     "syllabusUnitId": "eo-p2-u10",
-    "syllabusUnitTitle": "Unit 10: Sources of Income & Fund Allocation (Section 57 of Endowments Act, 30/87)",
+    "syllabusUnitTitle": "Unit 10: 10. Sources of Income for Temples and Charitable Institutions. Allocation of funds of Endowment Institutions...",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "AP Act 30/1987 Section 57 & Financial Administration",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 ? Common Good Fund administration and allocation",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "The Assistant Commissioner is not the authority named by the official keys.",
+      "B": "The Executive Officer is not the authority named by the official keys.",
+      "C": "The Chairman is not the authority named by the official keys.",
+      "D": "Correct ? both official keys identify the Government as the constituting authority."
+    }
   },
   {
     "id": "ac-2019-p3-q073",
@@ -19640,23 +19744,33 @@
     "questionType": "mcq",
     "questionText": "An employee of any Institution or Endowment can be authorized to exercise the powers and perform the functions and discharge the duties of the Executive Officer under:",
     "options": [
-      "Final Key Answer: Section 29 proviso"
+      "A) Section 16",
+      "B) Section 26",
+      "C) Section 29",
+      "D) Section 33"
     ],
-    "finalAnswer": "Section 29 proviso",
-    "answerExplanation": "Official APPSC Final Key: \"Section 29 proviso\". Verified against AP Act 30/1987 Section 29 & Duties of EO.",
+    "finalAnswer": "C",
+    "answerExplanation": "The official 2019 final key specifies the proviso to Section 29. APPSC?s official 2021 initial paper repeats the question and identifies Section 29 as option C. Study Section 29, including its proviso on authorizing an employee to perform Executive Officer functions.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Duties of Executive Officers (Section 29 of Endowments Act, 30/87)",
+    "topic": "Delegation of Executive Officer functions (Section 29 proviso)",
     "syllabusUnitId": "eo-p2-u11",
-    "syllabusUnitTitle": "Unit 11: Duties of Executive Officers (Section 29 of Endowments Act, 30/87)",
+    "syllabusUnitTitle": "Unit 11: 11. Duties of Executive Officers of Endowment Institutions (Section 29 of Endowments Act, 30/87).",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "AP Act 30/1987 Section 29 & Duties of EO",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 Section 29 proviso ? Executive Officer functions",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "Section 16 is not the provision identified in the official final key.",
+      "B": "Section 26 is not the provision identified in the official final key.",
+      "C": "Correct ? the official key specifies the proviso to Section 29.",
+      "D": "Section 33 is not the provision identified in the official final key."
+    }
   },
   {
     "id": "ac-2019-p3-q075",
@@ -19910,23 +20024,31 @@
     "questionType": "mcq",
     "questionText": "Classification of the Institutions is based on the following:",
     "options": [
-      "Final Key Answer: The Annual Income"
+      "A) Annual income",
+      "B) Daily income",
+      "C) Monthly income",
+      "D) Total number of Archakas"
     ],
-    "finalAnswer": "The Annual Income",
-    "answerExplanation": "Official APPSC Final Key: \"The Annual Income\". Verified against Shad-Darshanas, Bhakti Gurus & Vedanta Schools.",
+    "finalAnswer": "A",
+    "answerExplanation": "The official 2019 final key identifies annual income. APPSC?s official 2021 initial paper repeats the classification question and marks Annual income. Study the Act?s provisions for classification of institutions.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
-    "syllabusUnitId": "eo-p2-u08",
-    "syllabusUnitTitle": "Unit 08: Philosophies & Cults (Alwars, Nayanars, Sankara, Ramanuja, Madhva, Basava)",
+    "topic": "Institution classification by annual income",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "Shad-Darshanas, Bhakti Gurus & Vedanta Schools",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 ? Classification of institutions by annual income",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "Correct ? annual income is the classification basis named in both official keys.",
+      "B": "Daily income is not the measure identified by the official keys.",
+      "C": "Monthly income is not the measure identified by the official keys.",
+      "D": "The number of Archakas is not the classification basis identified by the official keys."
+    }
   },
   {
     "id": "ac-2019-p3-q084",
@@ -20060,23 +20182,33 @@
     "questionType": "mcq",
     "questionText": "Cancellation of leases of Agricultural lands U/s.82 of the Endowments Act was upheld in the following Judgment:",
     "options": [
-      "Final Key Answer: State of A.P. & Others vs. Nallamalli Ramireddy and Others"
+      "A) Pappu Venkata Rao vs. Commissioner of Endowments",
+      "B) A.S. Narayana Deekshithulu vs. State of Andhra Pradesh",
+      "C) Sri Vallabharayeshwara Swamy Temple vs. Bellamkonda Subramanya Sarma and another",
+      "D) State of A.P. and Others vs. Nallamalli Ramireddy and Others"
     ],
-    "finalAnswer": "State of A.P. & Others vs. Nallamalli Ramireddy and Others",
-    "answerExplanation": "Official APPSC Final Key: \"State of A.P. & Others vs. Nallamalli Ramireddy and Others\". Verified against AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86.",
+    "finalAnswer": "D",
+    "answerExplanation": "The official 2019 final key cites State of A.P. & Others vs. Nallamalli Ramireddy and Others. APPSC?s official 2021 initial paper repeats the question and marks this case as option D. Study Section 82 and the case law on cancellation of agricultural leases.",
     "keyStatus": "verified_final_key",
     "subject": "Hindu Philosophy & Endowments",
-    "topic": "Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
+    "topic": "Case upholding cancellation of agricultural leases under Section 82",
     "syllabusUnitId": "eo-p2-u12",
-    "syllabusUnitTitle": "Unit 12: Land Records (ROR Act) & Encroachment Removal (Sections 75-86 of Act 30/87)",
+    "syllabusUnitTitle": "Unit 12: 12. Basic knowledge on Land Records – Law relating to Endowments Lands, [ROR Act (Record of Rights in Land a...",
     "weightage": "high",
     "sourceId": "src_eo_ttd_act30_endowments",
     "sourceTitle": "AP Endowments Act 30/1987, AP ROR Act, TTD Publications & CCRT",
-    "sourceChapter": "AP ROR Act 1971 & AP Endowments Act 30/1987 Sec 75-86",
-    "sourceUrl": "https://endowments.ap.gov.in/",
+    "sourceChapter": "AP Endowments Act 30/1987 Section 82 ? Cancellation of agricultural leases and related case law",
+    "sourceUrl": "https://aptemples.ap.gov.in/",
     "pdfOrigin": "ac_endowments_2019_p3_act.pdf",
     "examCrossRefs": [],
-    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12."
+    "overlapNote": "Overlaps with EO Grade-III Units 10, 11, 12.",
+    "optionsSourceUrl": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+    "optionExplanations": {
+      "A": "Not the judgment identified by the official final key for upholding this cancellation.",
+      "B": "Not the judgment identified by the official final key for upholding this cancellation.",
+      "C": "Not the judgment identified by the official final key for upholding this cancellation.",
+      "D": "Correct ? this is the judgment named in the official final key."
+    }
   },
   {
     "id": "ac-2019-p3-q089",

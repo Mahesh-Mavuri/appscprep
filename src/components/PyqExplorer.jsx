@@ -36,6 +36,7 @@ import {
   YEAR_MIN,
   buildSyllabusIndex,
   formatQuestionAppearanceTooltip,
+  getAcceptedAnswerLetters,
   getCanonicalPaperLabel,
   getExamShortName,
   getOptionLetter,
@@ -710,8 +711,8 @@ export default function PyqExplorer({
         skipped++;
         continue;
       }
-      const official = (q?.finalAnswer || '').trim().toUpperCase();
-      const ok = official ? selected === official : null;
+      const officialAnswers = getAcceptedAnswerLetters(q?.finalAnswer);
+      const ok = officialAnswers.length ? officialAnswers.includes(selected) : null;
       onRecordAttempt?.(qId, selected, ok);
       if (ok === true) correct++;
       else if (ok === false) {
@@ -764,11 +765,11 @@ export default function PyqExplorer({
       );
       return;
     }
-    const official = (q.finalAnswer || '').trim().toUpperCase();
+    const officialAnswers = getAcceptedAnswerLetters(q.finalAnswer);
     const isCorrect =
-      q.keyStatus === 'deleted_by_appsc' || !official
+      q.keyStatus === 'deleted_by_appsc' || officialAnswers.length === 0
         ? null
-        : chosen === official;
+        : officialAnswers.includes(chosen);
 
     // Keep just-answered card visible under active filters (e.g. Unattempted / Mistakes) so user can inspect the right answer & explanation
     setSessionPinnedIds((prev) => new Set(prev).add(q.id));
@@ -1387,7 +1388,7 @@ export default function PyqExplorer({
                 : null
               : progress.attempts?.[q.id];
             const showAnswer = !mockState && (!practiceMode || revealedIds.has(q.id));
-            const officialAns = (q.finalAnswer || '').trim().toUpperCase();
+            const officialAnswers = getAcceptedAnswerLetters(q.finalAnswer);
             const appearanceTip = formatQuestionAppearanceTooltip(q);
 
             return (
@@ -1471,14 +1472,14 @@ export default function PyqExplorer({
                       const isOfficial =
                         showAnswer &&
                         q.keyStatus !== 'deleted_by_appsc' &&
-                        officialAns === letter;
+                        officialAnswers.includes(letter);
                       const isAttemptedThis = attempt?.selected === letter;
                       const isWrongAttempt =
                         showAnswer &&
                         isAttemptedThis &&
                         q.keyStatus !== 'deleted_by_appsc' &&
-                        officialAns &&
-                        letter !== officialAns;
+                        officialAnswers.length > 0 &&
+                        !officialAnswers.includes(letter);
 
                       let cls = 'option-btn';
                       if (isOfficial) cls += ' opt-correct';
@@ -1842,6 +1843,7 @@ function QuestionDetailDrawer({
 
   const keyMeta =
     KEY_STATUS_META[q.keyStatus] || KEY_STATUS_META.verified_final_key;
+  const officialAnswers = getAcceptedAnswerLetters(q.finalAnswer);
   const resolvedRef = resolveReferenceUrls(
     source || { id: q.sourceId, title: q.sourceTitle, url: q.sourceUrl },
     driveConfig,
@@ -1955,7 +1957,7 @@ function QuestionDetailDrawer({
                   const letter = getOptionLetter(opt, idx);
                   const isCorrect =
                     q.keyStatus !== 'deleted_by_appsc' &&
-                    (q.finalAnswer || '').trim().toUpperCase() === letter;
+                    officialAnswers.includes(letter);
                   return (
                     <div
                       key={idx}

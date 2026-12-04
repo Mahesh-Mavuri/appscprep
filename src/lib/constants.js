@@ -607,6 +607,14 @@ export function getOptionLetter(optionText, index) {
   return String.fromCharCode(65 + index);
 }
 
+export function getAcceptedAnswerLetters(finalAnswer) {
+  const answer = String(finalAnswer || '').trim().toUpperCase();
+  const letters = [...answer.matchAll(/(?:^|[^A-Z])([A-E])(?=$|[^A-Z])/g)].map(
+    (match) => match[1]
+  );
+  return [...new Set(letters)];
+}
+
 export const SRS_INTERVAL_DAYS = {
   again: 1,
   hard: 3,
