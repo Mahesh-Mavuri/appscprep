@@ -13,6 +13,7 @@ import {
   RotateCcw,
   Settings2,
   Shield,
+  Sparkles,
   Sun,
   User,
   X,
@@ -23,6 +24,7 @@ import BasicsView from './components/BasicsView';
 import LearningPathsView from './components/LearningPathsView';
 import LoginScreen from './components/LoginScreen';
 import PyqExplorer from './components/PyqExplorer';
+import ProbablesView from './components/ProbablesView';
 import SyllabusHubView from './components/SyllabusHubView';
 import TodayRevisionView from './components/TodayRevisionView';
 import {
@@ -460,6 +462,7 @@ export default function App() {
     { id: 'today', label: `Today & Revise${wrongCount > 0 ? ` (${wrongCount})` : ''}`, short: 'Revise', icon: RotateCcw },
     { id: 'basics', label: 'Basics', short: 'Basics', icon: GraduationCap },
     { id: 'paths', label: 'Study Paths', short: 'Paths', icon: Compass },
+    { id: 'probables', label: 'Probables', short: 'Probables', icon: Sparkles },
     { id: 'syllabus_hub', label: 'Syllabus & Books', short: 'Syllabus', icon: Layers },
     { id: 'explorer', label: 'PYQ Practice', short: 'PYQs', icon: FileSearch },
     { id: 'analytics', label: 'Progress', short: 'Progress', icon: BarChart3 },
@@ -671,6 +674,23 @@ export default function App() {
             onToggleUnitCompleted={handleToggleUnitCompleted}
             onJumpToSyllabusUnit={jumpToSyllabusUnit}
             onJumpToSource={jumpToSource}
+            onExploreFilter={(filterPatch) => {
+              setExplorerPreset({
+                resetOthers: true,
+                filters: filterPatch,
+              });
+              setActiveTab('explorer');
+            }}
+          />
+        )}
+
+        {activeTab === 'probables' && (
+          <ProbablesView
+            syllabus={syllabus}
+            questions={questions}
+            sources={sources}
+            driveConfig={driveConfig}
+            onJumpToSyllabusUnit={jumpToSyllabusUnit}
             onExploreFilter={(filterPatch) => {
               setExplorerPreset({
                 resetOthers: true,
